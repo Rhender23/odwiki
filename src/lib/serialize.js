@@ -1,0 +1,69 @@
+// Turns an entry into plain data and plain Markdown for machines.
+// The Markdown twin, JSON files, and llms-full.txt all use these two functions,
+// so every machine output says the same thing.
+import { renderPlain } from './markdown.js';
+import { formatCitation, sourceLink } from './citation.js';
+import { relationLabels } from '../schemas/types.js';
+
+const INTERNAL = new Set(['typeDef', 'file', 'body']);
+
+export function entryData(ctx, e) {
+  const base = ctx.site.url;
+  const out = {};
+  for (const [k, v] of Object.entries(e)) if (!INTERNAL.has(k)) out[k] = v;
+  out.url = `${base}${e.url}`;
+  out.markdown_url = `${base}${e.mdUrl}`;
+  out.type_label = e.typeDef.label;
+  for (const rel of [...e.typeDef.relations, 'related']) {
+    out[rel] = (e[rel] || []).map((id) => ({ id, title: ctx.byId.get(id)?.title, url: `${base}${ctx.byId.get(id)?.url}` }));
+  }
+  out.sources = e.sources.map((s) => ({ ...s, citation: formatCitation(s).replace(/\*/g, ''), link: sourceLink(s) }));
+  out.license = ctx.site.license.url;
+  return out;
+}
+
+export function entryMarkdown(ctx, e) {
+  const s = ctx.site;
+  const { text, order } = renderPlain(e.body, ctx);
+  const facts = [];
+  facts.push(`- Type: ${e.typeDef.label}`);
+  facts.push(`- Entry ID: ${e.id}`);
+  if (e.aliases.length) facts.push(`- Also known as: ${e.aliases.join('; ')}`);
+  if (e.born) facts.push(`- Born: ${e.born}`);
+  if (e.died) facts.push(`- Died: ${e.died}`);
+  if (e.roles?.length) facts.push(`- Roles: ${e.roles.join('; ')}`);
+  if (e.founded) facts.push(`- Founded: ${e.founded}`);
+  if (e.location) facts.push(`- Location: ${e.location}`);
+  if (e.introduced) facts.push(`- Introduced: ${e.introduced}`);
+  for (const rel of e.typeDef.relations) {
+    const ids = e[rel] || [];
+    if (ids.length) facts.push(`- ${relationLabels[rel]}: ${ids.map((id) => ctx.byId.get(id)?.title || id).join('; ')}`);
+  }
+  if (e.same_as.length) facts.push(`- Same as: ${e.same_as.join(' ; ')}`);
+
+  const ordered = [...order, ...e.sources.map((x) => x.id).filter((id) => !order.includes(id))];
+  const sources = ordered.map((id, i) => {
+    const src = e.sources.find((x) => x.id === id);
+    const link = sourceLink(src);
+    return `${i + 1}. ${formatCitation(src).replace(/\*/g, '')}${link ? ` ${link}` : ''}`;
+  });
+
+  return `# ${e.title}
+
+> ${e.summary}
+
+${facts.join('\n')}
+
+${text}
+
+## Sources
+
+${sources.join('\n')}
+
+---
+Source: ${s.url}${e.url}
+Publisher: ${s.name} (${s.publisher.name})
+License: ${s.license.name} (${s.license.url})
+Last updated: ${e.updated}. Last reviewed: ${e.review.last_reviewed} (${e.review.status}).
+`;
+}

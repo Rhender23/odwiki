@@ -1,0 +1,76 @@
+# Architecture
+
+The OD Wiki is a static site built by a small, modular Node.js generator. It has no server, no database, and no third-party scripts. Cloudflare Pages runs `npm run build` and serves `dist/`.
+
+## Design rule
+
+**Every module can be changed without changing the others.** Modules talk through one shared context object (`ctx`), never through each other's files. If a change needs edits across many modules, that is a signal to refactor.
+
+## Flow
+
+```
+content/*.md ──> lib/load.js ──> ctx ──> checks/* ──> generators/* ──> dist/
+config/*.json ──┘          lib/graph.js ─┘
+pages/*.md ─────┘
+```
+
+## Modules
+
+| Module | Location | Responsibility | To change it |
+| --- | --- | --- | --- |
+| Configuration | `config/site.json` | Name, URL, navigation, contacts, limits | Edit values |
+| Pipeline | `config/pipeline.json` | Which checks and generators run, in what order | Add, remove, or reorder names |
+| Crawler policy | `config/bots.json` | Which crawlers are welcomed | Edit the list |
+| Suppressions | `config/suppressions.json` | Permanent opt-out and takedown registry | Add IDs |
+| Redirects | `config/redirects.json` | Old-to-new URL rules | Add rules |
+| Schemas | `src/schemas/` | Fields and rules for each entry type | Edit `common.js` (shared) or one block in `types.js` |
+| Content | `content/<type>/` | One Markdown file per entry | Pure data |
+| Static pages | `pages/` | About, policies, legal | Edit Markdown |
+| Loader | `src/lib/load.js` | Reads and validates content into `ctx` | Swap to change storage (for example, a database) |
+| Graph | `src/lib/graph.js` | Relations, backlinks, lineage edges | Edit inverse rules |
+| Markdown | `src/lib/markdown.js` | Rendering, `[[links]]`, `[@citations]` | Edit syntax rules |
+| Citations | `src/lib/citation.js` | Citation style for people and machines | Change format |
+| Structured data | `src/lib/jsonld.js` | schema.org mappings | Change mappings |
+| Serialization | `src/lib/serialize.js` | Entry as JSON and Markdown for machines | One place for all machine outputs |
+| Layout | `src/render/layout.js` | Page shell, head metadata, header, footer | Edit shell |
+| Components | `src/render/components.js` | Infobox, sources, relations, citation box | Edit one function |
+| Type templates | `src/render/templates.js` | Infobox fields per type | Edit one type's block |
+| Theme | `static/assets/tokens.css` | Colors, type, spacing | Edit tokens only |
+| Styles | `static/assets/site.css` | Layout and components (tokens only) | Edit rules |
+| Checks | `src/checks/` | One rule per file | Add a file and list it in the pipeline |
+| Generators | `src/generators/` | One output per file | Add a file and list it in the pipeline |
+
+## Generators
+
+| Generator | Output |
+| --- | --- |
+| `static-assets` | Copies `static/` |
+| `entry-pages` | `/<type>/<slug>/` HTML |
+| `index-pages` | `/<type>/` listings |
+| `static-pages` | `/<page>/` from `pages/` |
+| `home-page` | `/` |
+| `search-page` | `/search/` (Pagefind, runs in the browser) |
+| `not-found` | `/404.html` |
+| `markdown-twins` | `.md` copy of every entry and page |
+| `llms-txt` | `/llms.txt`, `/llms-full.txt` |
+| `data-json` | `/data/*.json`, `/data/entries/<type>/<slug>.json`, `/data/graph.json` |
+| `sitemap` | `/sitemap.xml` |
+| `feed` | `/feed.json`, `/feed.xml` |
+| `robots` | `/robots.txt` |
+| `security-headers` | `/_headers` (strict CSP and security headers) |
+| `redirects` | `/_redirects` |
+
+## Checks
+
+Content checks run before every build and stop it on failure: `references`, `citations`, `summaries`, `quotes`, `suppressions`, plus schema validation in the loader. Site checks run on the built output with `npm run check:dist`: `internal-links`, `accessibility`.
+
+## Moderation hooks
+
+Every entry carries `review` (automated or human-reviewed, with a date) and `moderation` (`locked`, `locked_by`, `note`). Automation must never edit a locked entry. A future moderator dashboard reads and writes these same fields.
+
+## Adding things
+
+- **A new entry type:** add a block in `src/schemas/types.js` and an infobox in `src/render/templates.js`. Create `content/<folder>/`.
+- **A new machine output:** add `src/generators/<name>.js` exporting `default (ctx) => {}` and list it in `config/pipeline.json`.
+- **A new rule:** add `src/checks/<name>.js` returning a list of problems and list it in `config/pipeline.json`.
+- **A new domain** (for example, employee relations): add it to `config/site.json` under `domains`, then tag entries. URLs do not change.

@@ -1,0 +1,29 @@
+{
+  "_comment": "Crawler policy. The OD Wiki is built to be read, cited, and learned from by machines. Listing an agent here welcomes it explicitly; everyone else falls under User-agent: *. Remember to allow these in Cloudflare AI Crawl Control too, or Cloudflare may block them before robots.txt is read.",
+  "contentSignals": "search=yes, ai-input=yes, ai-train=yes",
+  "welcome": [
+    "Googlebot",
+    "Google-Extended",
+    "Bingbot",
+    "DuckDuckBot",
+    "Applebot",
+    "Applebot-Extended",
+    "GPTBot",
+    "OAI-SearchBot",
+    "ChatGPT-User",
+    "ClaudeBot",
+    "Claude-SearchBot",
+    "Claude-User",
+    "PerplexityBot",
+    "Perplexity-User",
+    "CCBot",
+    "Meta-ExternalAgent",
+    "Amazonbot",
+    "cohere-ai",
+    "MistralAI-User",
+    "YouBot"
+  ],
+  "disallowForAll": [
+    "/search/"
+  ]
+}

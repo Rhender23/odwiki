@@ -1,0 +1,10 @@
+{
+  "_comment": "Redirect rules for Cloudflare Pages. Add one when an entry's slug changes so old links keep working. The odwiki.com to odwiki.org redirect is a Cloudflare rule, not this file.",
+  "rules": [
+    { "from": "/person/*", "to": "/people/:splat", "status": 301 },
+    { "from": "/concept/*", "to": "/concepts/:splat", "status": 301 },
+    { "from": "/method/*", "to": "/methods/:splat", "status": 301 },
+    { "from": "/model/*", "to": "/models/:splat", "status": 301 },
+    { "from": "/organization/*", "to": "/organizations/:splat", "status": 301 }
+  ]
+}

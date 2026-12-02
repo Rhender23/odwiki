@@ -1,0 +1,44 @@
+# OD Wiki style guide
+
+The voice of the OD Wiki is **approachable business formal**: the tone of a well-edited professional reference. Clear enough for a first-year student, precise enough for a senior practitioner.
+
+## Voice
+
+- Write plainly. Prefer common words: "use" not "utilize", "help" not "facilitate".
+- Keep sentences under about 25 words. One idea per sentence.
+- Use the active voice where possible.
+- Be neutral. Describe; do not praise or promote. "Lewin is often described as..." is fine when sourced. "Lewin was a genius" is not.
+- Explain a technical term the first time it appears.
+- Use past tense for history and present tense for ideas still in use.
+- Avoid hype, filler, and stock phrases.
+
+## Structure of an entry
+
+1. **Summary** (frontmatter, 60 words maximum): what or who this is and why it matters. No links or citations.
+2. **Opening paragraph:** expands the summary with key facts.
+3. **Sections with `##` headings,** suited to the type:
+   - Person: Early life and education (brief), Career, Contributions, Influence and legacy, Assessment.
+   - Concept, model, method: Origins, How it works, Use in practice, Limitations and critiques.
+   - Organization: History, Work and programs, Influence.
+4. **Citations** with `[@source-id]` after the claim they support.
+5. **Links** to other entries with `[[type:slug]]` or `[[type:slug|label]]`.
+
+## Sourcing
+
+- At least two independent sources per entry; three or more preferred.
+- Prefer original works, peer-reviewed articles, and recognized histories.
+- Include DOIs where they exist.
+- Where accounts differ, say so and cite each.
+
+## Copyright
+
+- Summarize in original language.
+- Quotations: only when the exact wording matters, attributed, and 25 words or fewer.
+- Never reproduce assessments, instruments, worksheets, or figures.
+
+## Formatting
+
+- Use "Organization Development" in full at first mention on a page, "OD" after.
+- Use American spelling.
+- Dates: "1946", "the 1950s", "February 1947".
+- Numbers: spell out one to nine; use numerals for 10 and above.

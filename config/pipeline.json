@@ -1,0 +1,31 @@
+{
+  "_comment": "Build pipeline. Each generator is an independent module in src/generators/. Remove or reorder a line to disable or move it. Checks run before generators; a failing check stops the build.",
+  "checks": [
+    "references",
+    "citations",
+    "summaries",
+    "quotes",
+    "suppressions"
+  ],
+  "generators": [
+    "static-assets",
+    "entry-pages",
+    "index-pages",
+    "static-pages",
+    "home-page",
+    "search-page",
+    "not-found",
+    "markdown-twins",
+    "llms-txt",
+    "data-json",
+    "sitemap",
+    "feed",
+    "robots",
+    "security-headers",
+    "redirects"
+  ],
+  "distChecks": [
+    "internal-links",
+    "accessibility"
+  ]
+}
