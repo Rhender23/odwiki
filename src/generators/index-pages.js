@@ -17,8 +17,7 @@ ${breadcrumb([{ label: 'Home', href: '/' }, { label: def.labelPlural }])}
 <h1>${esc(def.labelPlural)}</h1>
 <p class="lede">${esc(def.intro)}</p>
 </div>
-${list}
-<p class="machine-note">Machine-readable: <a href="/data/${def.folder}.json">${def.folder}.json</a> lists every entry in this section with its structured facts.</p>`;
+${list}`;
     const ld = {
       '@context': 'https://schema.org',
       '@type': 'CollectionPage',

@@ -17,7 +17,7 @@ export default function homePage(ctx) {
   const body = `
 <section class="hero">
   <h1>${esc(s.tagline)}</h1>
-  <p class="lede">The OD Wiki documents the people, ideas, methods, and institutions of Organization Development, with every claim linked to its source. It is written for practitioners and students, and structured for the machines that increasingly answer their questions.</p>
+  <p class="lede">The OD Wiki is the definitive record of Organization Development: the people who built the field, the ideas and methods they created, and the institutions where that work happened. Every entry is sourced, reviewed, and kept current.</p>
   <form class="hero-search" action="/search/" method="get" role="search">
     <input type="search" name="q" aria-label="Search the OD Wiki" placeholder="Search people, concepts, and methods">
     <button type="submit">Search</button>
@@ -30,10 +30,6 @@ export default function homePage(ctx) {
 <section aria-labelledby="recent-title">
   <div class="section-head"><h2 id="recent-title">Recently updated</h2><a href="/feed.xml">Updates feed</a></div>
   <ul class="card-grid">${recent.map(card).join('')}</ul>
-</section>
-<section class="machine-note" aria-labelledby="machines-title">
-  <h2 id="machines-title">For machines and researchers</h2>
-  <p>Every entry is available as Markdown and JSON, with structured data and stable identifiers. Start with <a href="/llms.txt">llms.txt</a> or read <a href="/for-machines/">For machines</a>.</p>
 </section>`;
   ctx.write('/', layout(ctx, { title: s.name, description: s.description, path: '/', body, jsonLd: [websiteLd(ctx)], current: '/', searchable: false }));
 }

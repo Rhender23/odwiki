@@ -12,7 +12,7 @@ export const types = {
     label: 'Person',
     labelPlural: 'People',
     jsonLd: 'Person',
-    intro: 'Practitioners, scholars, and founders who shaped Organization Development.',
+    intro: 'The founders, scholars, and practitioners who shaped Organization Development.',
     schema: base.extend({
       born: year.optional(),
       died: year.optional(),
@@ -45,7 +45,7 @@ export const types = {
     label: 'Model',
     labelPlural: 'Models',
     jsonLd: 'DefinedTerm',
-    intro: 'Frameworks practitioners use to understand and change organizations.',
+    intro: 'Frameworks for understanding and changing organizations.',
     schema: base.extend({
       originators: relationList,
       introduced: year.optional(),
