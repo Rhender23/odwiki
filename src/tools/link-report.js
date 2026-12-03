@@ -33,7 +33,10 @@ for (const e of ctx.entries) {
     wanted.get(t).add(e.id);
   }
 }
-const wantedRanked = [...wanted.entries()].sort((a, b) => b[1].size - a[1].size || a[0].localeCompare(b[0]));
+// Ties break by position in docs/content-plan.md, which is ordered by how fundamental a page is.
+const planText = fs.readFileSync(path.join(process.cwd(), 'docs/content-plan.md'), 'utf8');
+const planPos = (id) => { const i = planText.indexOf(id + ','); return i < 0 ? planText.indexOf(id) : i; };
+const wantedRanked = [...wanted.entries()].sort((a, b) => b[1].size - a[1].size || planPos(a[0]) - planPos(b[0]));
 
 // 2. Unlinked mentions
 const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');

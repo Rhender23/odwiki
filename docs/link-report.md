@@ -9,34 +9,34 @@ Published entries: 40. Planned entries: 346. Links between entries: 230.
 Planned entries that published entries already link to, most-linked first. Content runs build these first.
 
 1. `concept:group-dynamics` (Group Dynamics): linked from 2
-2. `concept:autonomous-work-groups` (Autonomous Work Groups): linked from 1
-3. `concept:diagnostic-od` (Diagnostic OD): linked from 1
-4. `concept:feedback` (Feedback): linked from 1
-5. `concept:human-relations-movement` (Human Relations Movement): linked from 1
-6. `concept:organizational-culture` (Organizational Culture): linked from 1
-7. `concept:organizational-effectiveness` (Organizational Effectiveness): linked from 1
-8. `concept:organizational-learning` (Organizational Learning): linked from 1
-9. `concept:participation` (Participation): linked from 1
-10. `concept:resistance-to-change` (Resistance To Change): linked from 1
-11. `concept:social-constructionism` (Social Constructionism): linked from 1
-12. `person:alfred-marrow` (Alfred Marrow): linked from 1
-13. `person:amy-edmondson` (Amy Edmondson): linked from 1
-14. `person:bruce-tuckman` (Bruce Tuckman): linked from 1
-15. `person:david-isaacs` (David Isaacs): linked from 1
-16. `person:elton-mayo` (Elton Mayo): linked from 1
-17. `person:floyd-mann` (Floyd Mann): linked from 1
-18. `person:gervase-bushe` (Gervase Bushe): linked from 1
-19. `person:harrison-owen` (Harrison Owen): linked from 1
-20. `person:john-kotter` (John Kotter): linked from 1
-21. `person:john-r-p-french` (John R P French): linked from 1
+2. `concept:resistance-to-change` (Resistance To Change): linked from 1
+3. `concept:participation` (Participation): linked from 1
+4. `concept:organizational-culture` (Organizational Culture): linked from 1
+5. `concept:organizational-learning` (Organizational Learning): linked from 1
+6. `concept:feedback` (Feedback): linked from 1
+7. `concept:human-relations-movement` (Human Relations Movement): linked from 1
+8. `concept:diagnostic-od` (Diagnostic OD): linked from 1
+9. `person:rensis-likert` (Rensis Likert): linked from 1
+10. `person:warren-bennis` (Warren Bennis): linked from 1
+11. `person:elton-mayo` (Elton Mayo): linked from 1
+12. `person:floyd-mann` (Floyd Mann): linked from 1
+13. `person:john-r-p-french` (John R P French): linked from 1
+14. `person:alfred-marrow` (Alfred Marrow): linked from 1
+15. `person:ralph-white` (Ralph White): linked from 1
+16. `concept:organizational-effectiveness` (Organizational Effectiveness): linked from 1
+17. `concept:social-constructionism` (Social Constructionism): linked from 1
+18. `concept:autonomous-work-groups` (Autonomous Work Groups): linked from 1
+19. `person:marvin-weisbord` (Marvin Weisbord): linked from 1
+20. `person:sandra-janoff` (Sandra Janoff): linked from 1
+21. `person:harrison-owen` (Harrison Owen): linked from 1
 22. `person:juanita-brown` (Juanita Brown): linked from 1
-23. `person:marvin-weisbord` (Marvin Weisbord): linked from 1
-24. `person:ralph-white` (Ralph White): linked from 1
-25. `person:rensis-likert` (Rensis Likert): linked from 1
-26. `person:robert-marshak` (Robert Marshak): linked from 1
+23. `person:david-isaacs` (David Isaacs): linked from 1
+24. `person:robert-marshak` (Robert Marshak): linked from 1
+25. `person:john-kotter` (John Kotter): linked from 1
+26. `person:amy-edmondson` (Amy Edmondson): linked from 1
 27. `person:robert-quinn` (Robert Quinn): linked from 1
-28. `person:sandra-janoff` (Sandra Janoff): linked from 1
-29. `person:warren-bennis` (Warren Bennis): linked from 1
+28. `person:bruce-tuckman` (Bruce Tuckman): linked from 1
+29. `person:gervase-bushe` (Gervase Bushe): linked from 1
 
 ## Unlinked mentions
 
