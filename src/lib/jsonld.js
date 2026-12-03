@@ -58,6 +58,22 @@ export function entryLd(ctx, e) {
     const f = refs(e.founders);
     if (f.length) thing.founder = f;
     if (e.website) thing.sameAs = [...(thing.sameAs || []), e.website];
+  } else if (e.type === 'study') {
+    const r = refs(e.researchers);
+    thing.member = r.length ? r : e.researcher_names.map((n) => ({ '@type': 'Person', name: n }));
+    if (e.years) thing.temporalCoverage = e.years.replace('–', '/');
+    if (e.setting) thing.location = e.setting;
+  } else if (e.type === 'work') {
+    thing['@type'] = e.work_kind === 'book' ? 'Book' : 'ScholarlyArticle';
+    const a = refs(e.authors);
+    thing.author = a.length ? a : e.author_names.map((n) => ({ '@type': 'Person', name: n }));
+    thing.datePublished = String(e.published);
+    if (e.publisher_name) thing.publisher = { '@type': 'Organization', name: e.publisher_name };
+  } else if (e.type === 'program') {
+    thing.provider = { '@type': 'EducationalOrganization', name: e.institution_name };
+    thing.educationalCredentialAwarded = e.credential;
+    if (e.format !== 'unknown') thing.educationalProgramMode = e.format;
+    if (e.website) thing.sameAs = [...(thing.sameAs || []), e.website];
   } else {
     thing.inDefinedTermSet = { '@type': 'DefinedTermSet', name: `${s.name} ${e.typeDef.labelPlural}`, url: `${s.url}/${e.typeDef.folder}/` };
     const o = refs(e.originators);

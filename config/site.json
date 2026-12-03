@@ -47,6 +47,18 @@
       "href": "/organizations/"
     },
     {
+      "label": "Studies",
+      "href": "/studies/"
+    },
+    {
+      "label": "Works",
+      "href": "/works/"
+    },
+    {
+      "label": "Programs",
+      "href": "/programs/"
+    },
+    {
       "label": "About",
       "href": "/about/"
     }

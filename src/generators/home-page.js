@@ -9,7 +9,7 @@ const card = (e) => `<li class="card"><span class="type-label">${esc(e.typeDef.l
 export default function homePage(ctx) {
   const s = ctx.site;
   const recent = [...ctx.entries].sort((a, b) => b.updated.localeCompare(a.updated) || a.title.localeCompare(b.title)).slice(0, 6);
-  const sections = Object.values(types).map((t) => {
+  const sections = Object.values(types).filter((t) => ctx.entries.some((e) => e.typeDef === t)).map((t) => {
     const n = ctx.entries.filter((e) => e.typeDef === t).length;
     return `<li class="card"><h3><a href="/${t.folder}/">${esc(t.labelPlural)}</a></h3><p>${esc(t.intro)} ${n} ${n === 1 ? 'entry' : 'entries'}.</p></li>`;
   }).join('');

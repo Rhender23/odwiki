@@ -1,12 +1,14 @@
 // Page shell: head metadata, header, footer. Every HTML page passes through here.
 import { escapeHtml as esc } from '../lib/markdown.js';
+import { types } from '../schemas/types.js';
 
 export function layout(ctx, { title, description = '', path, body, jsonLd = [], mdUrl = null, jsonUrl = null, type = 'website', noindex = false, searchable = true, current = '' }) {
   const s = ctx.site;
   const fullTitle = path === '/' ? `${s.name}: ${s.tagline}` : `${title} | ${s.name}`;
   const canonical = `${s.url}${path}`;
   const ld = jsonLd.map((o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`).join('\n');
-  const nav = s.nav.map((n) =>
+  const emptySections = new Set(Object.values(types).filter((t) => !ctx.entries.some((e) => e.typeDef === t)).map((t) => `/${t.folder}/`));
+  const nav = s.nav.filter((n) => !emptySections.has(n.href)).map((n) =>
     `<li><a href="${n.href}"${current === n.href ? ' aria-current="page"' : ''}>${esc(n.label)}</a></li>`).join('');
   const footer = s.footerLinks.map((n) => `<li><a href="${n.href}">${esc(n.label)}</a></li>`).join('');
 

@@ -7,6 +7,7 @@ import { escapeHtml as esc } from '../lib/markdown.js';
 export default function indexPages(ctx) {
   for (const [key, def] of Object.entries(types)) {
     const items = ctx.entries.filter((e) => e.type === key).sort((a, b) => a.title.localeCompare(b.title));
+    if (!items.length) continue;
     const path = `/${def.folder}/`;
     const list = items.length
       ? `<ul class="entry-list">${items.map((e) => `<li><a href="${e.url}">${esc(e.title)}</a><p>${esc(e.summary)}</p></li>`).join('')}</ul>`

@@ -51,5 +51,33 @@ export const infoboxes = {
       { label: 'Status', html: e.org_status !== 'unknown' ? esc(e.org_status) : '' },
       { label: 'Website', html: e.website ? `<a href="${esc(e.website)}" rel="noopener noreferrer">${esc(e.website.replace(/^https?:\/\//, ''))}</a>` : '' }
     ]
+  }),
+  study: (ctx, e) => ({
+    title: 'At a glance',
+    rows: [
+      { label: 'Years', html: e.years ? esc(e.years) : '' },
+      { label: 'Setting', html: e.setting ? esc(e.setting) : '' },
+      { label: 'Researchers', html: e.researchers.length ? linkList(ctx, e.researchers) : list(e.researcher_names) }
+    ]
+  }),
+  work: (ctx, e) => ({
+    title: 'At a glance',
+    rows: [
+      { label: 'Type', html: esc(e.work_kind) },
+      { label: 'Published', html: esc(String(e.published)) },
+      { label: 'Authors', html: e.authors.length ? linkList(ctx, e.authors) : list(e.author_names) },
+      { label: 'Publisher', html: e.publisher_name ? esc(e.publisher_name) : '' }
+    ]
+  }),
+  program: (ctx, e) => ({
+    title: 'At a glance',
+    rows: [
+      { label: 'Institution', html: e.institution && ctx.byId.has(e.institution) ? linkList(ctx, [e.institution]) : esc(e.institution_name) },
+      { label: 'Credential', html: esc(e.credential) },
+      { label: 'Format', html: e.format !== 'unknown' ? esc(e.format) : '' },
+      { label: 'Founded', html: e.founded ? esc(String(e.founded)) : '' },
+      { label: 'Status', html: e.program_status !== 'unknown' ? esc(e.program_status.replace(/-/g, ' ')) : '' },
+      { label: 'Website', html: e.website ? `<a href="${esc(e.website)}" rel="noopener noreferrer">${esc(e.website.replace(/^https?:\/\//, ''))}</a>` : '' }
+    ]
   })
 };

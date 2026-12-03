@@ -84,6 +84,55 @@ export const types = {
       fact_sources: z.record(z.string(), z.array(z.string())).default({})
     }).strict(),
     relations: ['founders']
+  },
+  study: {
+    folder: 'studies',
+    label: 'Study',
+    labelPlural: 'Studies',
+    jsonLd: 'ResearchProject',
+    intro: 'The landmark research and field experiments behind the field.',
+    schema: base.extend({
+      researchers: relationList,
+      researcher_names: z.array(z.string()).default([]),
+      years: z.string().regex(/^\d{4}(–\d{4})?$/).optional(),
+      setting: z.string().optional(),
+      fact_sources: z.record(z.string(), z.array(z.string())).default({})
+    }).strict(),
+    relations: ['researchers']
+  },
+  work: {
+    folder: 'works',
+    label: 'Work',
+    labelPlural: 'Works',
+    jsonLd: 'Book',
+    intro: 'The books and papers that define the field.',
+    schema: base.extend({
+      work_kind: z.enum(['book', 'article', 'chapter', 'report']),
+      authors: relationList,
+      author_names: z.array(z.string()).min(1),
+      published: year,
+      publisher_name: z.string().optional(),
+      fact_sources: z.record(z.string(), z.array(z.string())).default({})
+    }).strict(),
+    relations: ['authors']
+  },
+  program: {
+    folder: 'programs',
+    label: 'Program',
+    labelPlural: 'Programs',
+    jsonLd: 'EducationalOccupationalProgram',
+    intro: 'Degree and certificate programs in Organization Development.',
+    schema: base.extend({
+      institution: entryId.optional(),
+      institution_name: z.string(),
+      credential: z.string(),
+      format: z.enum(['in-person', 'online', 'hybrid', 'low-residency', 'unknown']).default('unknown'),
+      founded: year.optional(),
+      program_status: z.enum(['active', 'closed', 'not-accepting', 'unknown']).default('unknown'),
+      website: z.string().url().optional(),
+      fact_sources: z.record(z.string(), z.array(z.string())).default({})
+    }).strict(),
+    relations: []
   }
 };
 
@@ -96,6 +145,8 @@ export const relationLabels = {
   studied_with: 'Studied or worked with',
   originators: 'Originated by',
   founders: 'Founders',
+  researchers: 'Researchers',
+  authors: 'Authors',
   related: 'Related entries'
 };
 
