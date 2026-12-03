@@ -70,6 +70,18 @@ export function pageTools(ctx, e) {
   const subject = encodeURIComponent(`Correction: ${e.id}`);
   return `<section class="page-tools" aria-labelledby="tools-title"><h2 id="tools-title">This entry</h2><ul>
 <li><a href="mailto:${ctx.site.contact.corrections}?subject=${subject}">Report an error</a></li>
+${e.gaps?.length ? `<li><a href="#gaps-title">Help fill a gap</a></li>` : ''}
 <li><a href="/opt-out-and-takedown/">Request removal</a></li>
 </ul></section>`;
+}
+
+// Gaps: what this entry does not yet know. Shown openly so people can help.
+export function gapsSection(ctx, e) {
+  if (!e.gaps?.length) return '';
+  const subject = encodeURIComponent(`Gap: ${e.id}`);
+  const items = e.gaps.map((g) => `<li>${esc(g.item)}${g.note ? `<span class="gap-note"> ${esc(g.note)}</span>` : ''}</li>`).join('');
+  return `<section class="gaps" data-pagefind-ignore aria-labelledby="gaps-title"><h2 id="gaps-title">Not yet confirmed</h2>
+<p>This entry leaves out the following because no published source has been found yet.</p>
+<ul>${items}</ul>
+<p>If you know a published source, <a href="mailto:${ctx.site.contact.corrections}?subject=${subject}">send it to the editors</a>. See <a href="/corrections/">Corrections</a>.</p></section>`;
 }

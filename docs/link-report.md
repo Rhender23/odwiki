@@ -48,3 +48,24 @@ None.
 - `model:tuckman-stages`: 1 in, 3 out
 - `method:process-consultation`: 1 in, 3 out
 - `study:longwall-coal-mining-study`: 0 in, 3 out
+
+## Open gaps
+
+Facts that entries leave out because no published source has been found yet. Each is shown on its page under "Not yet confirmed." Editors fill these with a source, then remove the gap.
+
+- `person:chris-argyris`: Birth year (Not yet added with a source.)
+- `person:douglas-mcgregor`: Birth year (Not yet added with a source.)
+- `person:douglas-mcgregor`: Death year (Not yet added with a source.)
+- `person:eric-trist`: Birth year (Not yet added with a source.)
+- `person:eric-trist`: Death year (Not yet added with a source.)
+- `person:floyd-mann`: Birth year (Searched university obituaries and the Institute for Social Research archives without success.)
+- `person:floyd-mann`: Death year (Searched university obituaries and the Institute for Social Research archives without success.)
+- `person:kenneth-benne`: Birth year (Not yet added with a source.)
+- `person:kenneth-benne`: Death year (Not yet added with a source.)
+- `person:leland-bradford`: Birth year (Not yet added with a source.)
+- `person:leland-bradford`: Death year (Not yet added with a source.)
+- `person:richard-beckhard`: Birth year (Not yet added with a source.)
+- `person:richard-beckhard`: Death year (Not yet added with a source.)
+- `person:ronald-lippitt`: Birth year (Not yet added with a source.)
+- `person:ronald-lippitt`: Death year (Not yet added with a source.)
+- `organization:ntl-institute`: Whether the institute is active today, and its current location (Needs a current, published source.)

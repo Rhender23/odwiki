@@ -17,6 +17,13 @@ related: [concept:organization-development]
 same_as: [https://en.wikipedia.org/wiki/Richard_Beckhard]
 fact_sources:
   roles: [beckhard-1969]
+gaps:
+  - item: Birth year
+    field: born
+    note: Not yet added with a source.
+  - item: Death year
+    field: died
+    note: Not yet added with a source.
 sources:
   - id: beckhard-1969
     type: book

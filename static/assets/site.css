@@ -173,3 +173,9 @@ p, ul, ol { margin: 0 0 var(--space-4); }
 .search-form { flex-wrap: wrap; }
 .search-form label { flex-basis: 100%; margin: 0; }
 .search-results mark { background: var(--mark); color: inherit; padding: 0 2px; border-radius: 2px; }
+
+/* Gaps: what an entry does not yet know */
+.gaps { margin-top: var(--space-6); background: var(--surface-2); border-radius: var(--radius); padding: var(--space-4) var(--space-5); font-size: var(--text-sm); }
+.gaps h2 { font-size: var(--text-base); margin: 0 0 var(--space-2); padding: 0; border: 0; }
+.gaps ul { margin: var(--space-2) 0; padding-left: var(--space-5); }
+.gap-note { color: var(--muted); }

@@ -22,6 +22,13 @@ fact_sources:
   affiliations: [src-1950]
   known_for: [mann-1957, alderfer-holbrook-1972]
   studied_with: [mann-likert-1952, mann-lippitt-1952]
+gaps:
+  - item: Birth year
+    field: born
+    note: Searched university obituaries and the Institute for Social Research archives without success.
+  - item: Death year
+    field: died
+    note: Searched university obituaries and the Institute for Social Research archives without success.
 sources:
   - id: src-1950
     type: report

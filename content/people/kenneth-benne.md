@@ -21,6 +21,13 @@ same_as: []
 fact_sources:
   affiliations: [highhouse-2002]
   studied_with: [highhouse-2002]
+gaps:
+  - item: Birth year
+    field: born
+    note: Not yet added with a source.
+  - item: Death year
+    field: died
+    note: Not yet added with a source.
 sources:
   - id: benne-sheats-1948
     type: article

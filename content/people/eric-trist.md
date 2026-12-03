@@ -20,6 +20,13 @@ same_as: [https://en.wikipedia.org/wiki/Eric_Trist]
 fact_sources:
   affiliations: [trist-murray-1990]
   known_for: [trist-bamforth-1951]
+gaps:
+  - item: Birth year
+    field: born
+    note: Not yet added with a source.
+  - item: Death year
+    field: died
+    note: Not yet added with a source.
 sources:
   - id: trist-bamforth-1951
     type: article

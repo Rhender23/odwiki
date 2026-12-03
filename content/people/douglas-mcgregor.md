@@ -18,6 +18,13 @@ related: [concept:organization-development]
 same_as: [https://en.wikipedia.org/wiki/Douglas_McGregor]
 fact_sources:
   known_for: [mcgregor-1960]
+gaps:
+  - item: Birth year
+    field: born
+    note: Not yet added with a source.
+  - item: Death year
+    field: died
+    note: Not yet added with a source.
 sources:
   - id: mcgregor-1960
     type: book

@@ -5,6 +5,7 @@
     "citations",
     "summaries",
     "quotes",
+    "gaps",
     "suppressions"
   ],
   "generators": [

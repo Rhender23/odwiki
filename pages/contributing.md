@@ -1,7 +1,7 @@
 ---
 title: Contributing
 description: Who can propose new pages and changes, and how contributions are reviewed.
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 The OD Wiki grows through careful, accountable contributions.
@@ -13,6 +13,10 @@ New pages can be proposed only by people with an active OD Wiki account who have
 ## Corrections
 
 Anyone may report an error by email to [editors@odwiki.org](mailto:editors@odwiki.org). See [Corrections](/corrections/).
+
+## Filling gaps
+
+Many entries list facts under "Not yet confirmed." Sending a published source for one of these is one of the most useful contributions. See [Corrections](/corrections/).
 
 ## How contributions are reviewed
 

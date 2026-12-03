@@ -62,7 +62,7 @@ pages/*.md ─────┘
 
 ## Checks
 
-Content checks run before every build and stop it on failure: `references`, `citations`, `summaries`, `quotes`, `suppressions`, plus schema validation in the loader. Site checks run on the built output with `npm run check:dist`: `internal-links`, `accessibility`.
+Content checks run before every build and stop it on failure: `references`, `citations`, `summaries`, `quotes`, `gaps`, `suppressions`, plus schema validation in the loader. Site checks run on the built output with `npm run check:dist`: `internal-links`, `accessibility`.
 
 ## Linking system
 
@@ -70,7 +70,11 @@ The OD Wiki is a network, and it is built to keep getting denser:
 
 - **Backlinks.** `src/lib/graph.js` turns relation fields and every `[[link]]` in entry text into edges. Each page shows the pages that point to it, without editing that page.
 - **Planned links.** `src/lib/planned.js` reads planned IDs from `docs/content-plan.md`. Entries may link to a planned page before it exists; the link renders as plain text and becomes live when the page is published.
-- **Link report.** `npm run links` (`src/tools/link-report.js`) writes `docs/link-report.md`: most-wanted planned pages ranked by how many entries point to them, unlinked mentions, and weakly connected entries. Content runs build the most-wanted pages first; weekly linking runs fix the rest.
+- **Link report.** `npm run links` (`src/tools/link-report.js`) writes `docs/link-report.md`: most-wanted planned pages ranked by how many entries point to them, unlinked mentions, weakly connected entries, and open gaps. Content runs build the most-wanted pages first; weekly linking runs fix the rest.
+
+## Gaps
+
+Every entry type shares an optional `gaps` list (`src/schemas/common.js`): facts the entry should have but cannot yet source. `gapsSection` in `src/render/components.js` shows them on the page under "Not yet confirmed" with a link to send a source; `src/lib/serialize.js` includes them in machine outputs; the `gaps` check keeps them honest; and the link report lists every open gap.
 
 ## Moderation hooks
 

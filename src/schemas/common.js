@@ -36,6 +36,15 @@ export const moderation = z.object({
   note: z.string().optional()
 }).strict().default({ locked: false });
 
+// A gap is something an entry should say but cannot yet, because no published
+// source has been found. Gaps are shown on the page so editors and readers can
+// fill them. Remove a gap when the fact is added with a source.
+export const gap = z.object({
+  item: z.string().min(3),                // what is missing, in plain words
+  field: z.string().optional(),           // the frontmatter field it would fill, if any
+  note: z.string().optional()             // what was tried, or where an answer may be found
+}).strict();
+
 export const base = z.object({
   id: entryId,
   title: z.string().min(1),
@@ -51,5 +60,6 @@ export const base = z.object({
   moderation: moderation,
   related: z.array(entryId).default([]),
   same_as: z.array(z.string().url()).default([]),
-  sources: z.array(source).default([])
+  sources: z.array(source).default([]),
+  gaps: z.array(gap).default([])
 });

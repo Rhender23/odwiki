@@ -55,7 +55,7 @@ export function entryMarkdown(ctx, e) {
 ${facts.join('\n')}
 
 ${text}
-
+${e.gaps?.length ? `\n## Not yet confirmed\n\nNo published source has been found yet for the following.\n\n${e.gaps.map((g) => `- ${g.item}${g.note ? ` (${g.note})` : ''}`).join('\n')}\n` : ''}
 ## Sources
 
 ${sources.join('\n')}

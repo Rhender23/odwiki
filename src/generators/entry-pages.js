@@ -1,6 +1,6 @@
 // One HTML page per published entry.
 import { layout } from '../render/layout.js';
-import { breadcrumb, infobox, sourcesList, relationsSection, entryMeta, pageTools } from '../render/components.js';
+import { breadcrumb, infobox, sourcesList, relationsSection, entryMeta, pageTools, gapsSection } from '../render/components.js';
 import { infoboxes } from '../render/templates.js';
 import { renderHtml, escapeHtml as esc } from '../lib/markdown.js';
 import { entryLd } from '../lib/jsonld.js';
@@ -18,6 +18,7 @@ ${breadcrumb([{ label: 'Home', href: '/' }, { label: e.typeDef.labelPlural, href
     ${e.aliases.length ? `<p class="aliases">Also known as ${e.aliases.map(esc).join(', ')}</p>` : ''}
     <p class="summary"><span class="summary-label" data-pagefind-ignore>Summary</span>${esc(e.summary)}</p>
     ${html}
+    ${gapsSection(ctx, e)}
     ${relationsSection(ctx, e)}
     ${sourcesList(e, order)}
     ${entryMeta(ctx, e)}

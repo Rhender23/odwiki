@@ -7,7 +7,7 @@ The working queue for the OD Wiki: the full Organization Development universe, a
 1. Run `npm run links`. Build every **most-wanted page** in `docs/link-report.md` first: pages that published entries already point to. Ties are ranked by position in this plan, so fundamentals come first. Clear this list before anything else.
 2. Then build **Phase 0: Core**, top to bottom. Keep new links to unbuilt pages to the ones that genuinely matter: each becomes a page the next run must build.
 3. Fill the rest of the batch from the phases below, top to bottom.
-4. Skip an item only if it cannot be sourced to standard. List it under "Skipped" with the reason.
+4. Publish what can be sourced and record the rest as gaps (CLAUDE.md, hard rule 9). Skip an item only if it cannot be sourced to standard. List it under "Skipped" with the reason.
 5. An item may be renamed (better slug or title) if sources show a more accurate name. Update its ID everywhere it appears in this file.
 6. If research reveals an important person, concept, method, model, study, work, organization, or program missing from this plan, add it to the most fitting phase. Organization Development only.
 7. When fewer than 60 items remain unbuilt, run the expansion steps at the bottom before writing entries.

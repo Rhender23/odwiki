@@ -19,6 +19,9 @@ same_as: [https://en.wikipedia.org/wiki/National_Training_Laboratories]
 fact_sources:
   founded: [highhouse-2002]
   location: [highhouse-2002]
+gaps:
+  - item: Whether the institute is active today, and its current location
+    note: Needs a current, published source.
 sources:
   - id: highhouse-2002
     type: article

@@ -21,6 +21,10 @@ fact_sources:
   died: [hgse-2013]
   roles: [hgse-2013]
   known_for: [argyris-1976]
+gaps:
+  - item: Birth year
+    field: born
+    note: Not yet added with a source.
 sources:
   - id: hgse-2013
     type: web

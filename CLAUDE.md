@@ -19,7 +19,8 @@ Any automated session working in this repository must follow these rules. They o
 6. **Human moderators override automation.** A moderator's change or decision is final; do not revert it.
 7. **New pages come from verified humans.** Outside proposals for new pages are accepted only from people with an active, verified account. Automated runs may draft entries from the master plan; they may not accept proposals from unverified sources.
 8. **Do not weaken security.** Do not loosen `src/generators/security-headers.js`, add third-party scripts, enable raw HTML in Markdown, or add tracking.
-9. **Every change must pass `npm run check` and `npm run build`, then `npm run check:dist`.** Never publish around a failing check.
+9. **State what is known; mark what is not.** Never guess to fill a fact. If a fact an entry should have cannot be sourced (a birth year, a date, an originator, a current status), leave it out and record it under `gaps` in the entry's frontmatter: `item` (what is missing), `field` (the field it would fill, if any), and `note` (what was searched). Gaps show on the page so editors and readers can supply a source. When a fact is added with a source, remove its gap. Never remove a gap without filling it.
+10. **Every change must pass `npm run check` and `npm run build`, then `npm run check:dist`.** Never publish around a failing check.
 
 ## Writing style
 
@@ -36,10 +37,16 @@ See `docs/architecture.md`. The system is modular on purpose: change one module 
 3. Research from real, published sources.
 4. Write `content/<folder>/<slug>.md` following an existing entry of the same type.
 5. Link generously: the first mention of any subject that is published or planned gets a `[[type:slug]]` link. Links to planned pages activate automatically when those pages are published.
-6. Set `status: published` only when it passes all checks. Set `review.status: automated`.
-7. Move built IDs to "Built" in `docs/content-plan.md`.
-8. Run `npm run links` again and fix every unlinked mention involving the new entries, in both directions, except in locked entries.
-9. Run checks and build. Fix every problem.
+6. Record a gap for every expected fact you could not source (hard rule 9).
+7. Set `status: published` only when it passes all checks. Set `review.status: automated`.
+8. Move built IDs to "Built" in `docs/content-plan.md`.
+9. Run `npm run links` again and fix every unlinked mention involving the new entries, in both directions, except in locked entries.
+10. Check "Open gaps" in `docs/link-report.md`. Fill any gap in the entries you touched when a real source turns up, and remove that gap.
+11. Run checks and build. Fix every problem.
+
+## Purpose
+
+The OD Wiki is a wiki that humans edit, fill in, and correct. Automation drafts; people complete. Publish what is known and sourced, leave out what is not, and make every omission visible as a gap.
 
 ## Linking runs
 

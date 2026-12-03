@@ -1,7 +1,7 @@
 ---
 title: Editorial standards
 description: The sourcing, writing, neutrality, and copyright rules every entry follows.
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 These standards apply to every entry on the OD Wiki, whether drafted by a person or by an automated system.
@@ -13,6 +13,7 @@ These standards apply to every entry on the OD Wiki, whether drafted by a person
 - Sources are listed in full, with a DOI or stable link where one exists.
 - Where sources disagree, the entry says so and presents each position fairly.
 - Dates, names, and figures are checked against the cited source before publication.
+- We publish what is known and leave out what is not. When an entry lacks a fact because no published source has been found, the page lists it under "Not yet confirmed" so that anyone with a source can help fill it.
 
 ## Original writing, not copying
 

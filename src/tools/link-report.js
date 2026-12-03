@@ -5,6 +5,7 @@
 //   2. Unlinked mentions: an entry names another entry (title or alias) in its
 //      text without linking to it. Linking runs add these links.
 //   3. Weakly connected entries: fewer than 2 links in or out.
+//   4. Open gaps: facts entries leave out because no source has been found.
 // Run with: npm run links
 import fs from 'node:fs';
 import path from 'node:path';
@@ -63,6 +64,9 @@ const weak = ctx.entries.map((e) => {
   return { id: e.id, out, inn };
 }).filter((x) => x.out < MIN_LINKS || x.inn < MIN_LINKS);
 
+// 4. Open gaps
+const gaps = ctx.entries.flatMap((e) => (e.gaps || []).map((g) => ({ id: e.id, ...g })));
+
 const lines = [
   '# Link report',
   '',
@@ -91,8 +95,16 @@ const lines = [
   ...(weak.length
     ? weak.map((w) => `- \`${w.id}\`: ${w.inn} in, ${w.out} out`)
     : ['None.']),
+  '',
+  '## Open gaps',
+  '',
+  'Facts that entries leave out because no published source has been found yet. Each is shown on its page under "Not yet confirmed." Editors fill these with a source, then remove the gap.',
+  '',
+  ...(gaps.length
+    ? gaps.map((g) => `- \`${g.id}\`: ${g.item}${g.note ? ` (${g.note})` : ''}`)
+    : ['None.']),
   ''
 ];
 
 fs.writeFileSync(path.join(ctx.root, 'docs/link-report.md'), lines.join('\n'));
-console.log(`Most-wanted: ${wantedRanked.length}. Unlinked mentions: ${unlinked.length}. Weakly connected: ${weak.length}. Wrote docs/link-report.md`);
+console.log(`Most-wanted: ${wantedRanked.length}. Unlinked mentions: ${unlinked.length}. Weakly connected: ${weak.length}. Open gaps: ${gaps.length}. Wrote docs/link-report.md`);

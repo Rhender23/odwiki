@@ -33,6 +33,13 @@ The voice of the OD Wiki is **approachable business formal**: the tone of a well
 - Include DOIs where they exist.
 - Where accounts differ, say so and cite each.
 
+## Gaps
+
+- Write only what a source supports. Never fill a fact with an estimate or a guess.
+- When an entry should have a fact that no source yet supports, leave it out of the text and the infobox, and add it to `gaps` in the frontmatter.
+- Write the gap `item` as a short noun phrase, such as "Birth year" or "Year the method was introduced". Use `note` to say what was searched or where an answer may be found.
+- Do not mention gaps in the body text. The page lists them under "Not yet confirmed."
+
 ## Copyright
 
 - Summarize in original language.

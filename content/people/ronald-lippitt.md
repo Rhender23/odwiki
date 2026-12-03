@@ -21,6 +21,13 @@ same_as: [https://en.wikipedia.org/wiki/Ronald_Lippitt]
 fact_sources:
   affiliations: [rcgd-history, highhouse-2002]
   studied_with: [lewin-lippitt-white-1939, highhouse-2002]
+gaps:
+  - item: Birth year
+    field: born
+    note: Not yet added with a source.
+  - item: Death year
+    field: died
+    note: Not yet added with a source.
 sources:
   - id: lewin-lippitt-white-1939
     type: article
