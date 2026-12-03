@@ -11,6 +11,9 @@ The voice of the OD Wiki is **approachable business formal**: the tone of a well
 - Explain a technical term the first time it appears.
 - Use past tense for history and present tense for ideas still in use.
 - Avoid hype, filler, and stock phrases.
+- Write with the authority of the definitive reference. Do not address the reader by audience ("for students", "for practitioners").
+- Never promise what is not yet true: no response times, features, people, or services that do not exist.
+- Do not describe machine-readable formats in visible copy. Machines find them through page metadata, robots.txt, the sitemap, and llms.txt.
 
 ## Structure of an entry
 
