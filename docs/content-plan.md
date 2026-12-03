@@ -1,8 +1,25 @@
 # Content plan
 
-Planned entries for the OD Wiki, in build order. Automated runs take the next unbuilt item. The full field map lives in the OWL master map document; this file is the working queue.
+The working queue for the OD Wiki: the full Organization Development universe, about 1,100 entries. Target: complete by summer 2027.
 
-## Built (first release)
+## How runs choose what to build
+
+1. Run `npm run links` first. Build the **most-wanted pages** in `docs/link-report.md` first: planned entries that published pages already link to, most-linked first. This builds outward from the densest part of the network.
+2. Fill the rest of the batch from the phases below, top to bottom.
+3. Skip an item only if it cannot be sourced to standard. List it under "Skipped" with the reason.
+4. An item may be renamed (better slug or title) if sources show a more accurate name. Update its ID everywhere it appears in this file.
+5. If research reveals an important person, concept, method, model, study, work, organization, or program missing from this plan, add it to the most fitting phase. Organization Development only.
+6. When fewer than 60 items remain unbuilt, run the expansion steps at the bottom before writing entries.
+7. Items marked * are living people: public professional facts only, every fact sourced.
+
+## Linking rules
+
+- Link the first mention of every subject that has a published or planned entry: `[[type:slug]]` or `[[type:slug|label]]`.
+- Linking to a planned entry is encouraged. It shows as plain text until that page is published, then becomes a live link automatically, and it raises that page's priority.
+- Fill relation fields (influenced_by, studied_with, originators, founders, authors, researchers, related) whenever a source supports the connection.
+- After writing, run `npm run links` and fix every unlinked mention involving the new entries, in both directions, except in locked entries.
+
+## Built
 
 - concept:organization-development
 - person:kurt-lewin
@@ -30,14 +47,54 @@ Planned entries for the OD Wiki, in build order. Automated runs take the next un
 - model:burke-litwin-model
 - model:six-box-model
 
-## Next: founders
+## Skipped
 
-person:rensis-likert, person:warren-bennis, person:robert-blake, person:jane-mouton, person:herbert-shepard, person:fred-emery, person:wilfred-bion, person:david-cooperrider, person:suresh-srivastva
+(none yet)
 
-## Next: institutions
+## Phase 1: Founders and foundations
 
-organization:institute-for-social-research, organization:gestalt-institute-of-cleveland, organization:od-network, organization:taos-institute
+person:rensis-likert, person:warren-bennis, person:robert-blake, person:jane-mouton, person:herbert-shepard, person:fred-emery, person:wilfred-bion, person:mary-parker-follett, person:elton-mayo, person:floyd-mann, person:robert-tannenbaum, person:jack-gibb, person:dorwin-cartwright, person:john-r-p-french, person:alvin-zander, person:alfred-marrow, person:a-k-rice, person:eric-miller, person:elliott-jaques, person:isabel-menzies-lyth, person:sheldon-davis, person:alex-bavelas, person:leon-festinger, person:morton-deutsch, person:ralph-white, person:donald-schon, person:david-cooperrider*, person:suresh-srivastva
 
-## Next: models and methods
+organization:institute-for-social-research, organization:od-network, organization:gestalt-institute-of-cleveland, organization:a-k-rice-institute, organization:taos-institute, organization:academy-of-management-odc-division, organization:isodc, organization:center-for-creative-leadership, organization:society-for-organizational-learning, organization:grubb-institute, organization:roffey-park, organization:esalen-institute, organization:human-systems-dynamics-institute, organization:survey-research-center
 
-model:managerial-grid, method:process-consultation, method:survey-feedback, method:future-search, method:open-space-technology, method:world-cafe, concept:dialogic-od
+concept:field-theory, concept:group-dynamics, concept:open-systems, concept:human-relations-movement, concept:laboratory-training, concept:planned-change, concept:change-agent, concept:client-system, concept:use-of-self, concept:here-and-now, concept:feedback, concept:organizational-learning, concept:organizational-culture, concept:organizational-climate, concept:organizational-effectiveness, concept:organizational-health, concept:resistance-to-change, concept:participation, concept:psychological-safety, concept:single-loop-learning, concept:espoused-theory-and-theory-in-use, concept:defensive-routines, concept:action-science, concept:diagnostic-od, concept:dialogic-od, concept:social-constructionism, concept:systems-thinking, concept:learning-organization, concept:organization-design, concept:high-performance-work-systems, concept:quality-of-work-life, concept:industrial-democracy, concept:autonomous-work-groups, concept:social-defenses, concept:group-relations, concept:basic-assumption-groups, concept:process-vs-content, concept:intervention, concept:organizational-diagnosis, concept:entry-and-contracting, concept:internal-and-external-consulting, concept:od-values, concept:od-ethics, concept:od-competencies, concept:turbulent-environments, concept:integration-of-individual-and-organization, concept:functional-roles-in-groups
+
+## Phase 2: Models
+
+model:open-systems-model, model:lippitt-watson-westley-phases, model:beckhard-harris-change-formula, model:organizational-transitions-model, model:kotter-eight-steps, model:bridges-transition-model, model:adkar, model:change-curve, model:greiner-growth-model, model:punctuated-equilibrium, model:galbraith-star-model, model:mckinsey-7s, model:leavitt-diamond, model:tpc-framework, model:competing-values-framework, model:denison-culture-model, model:hofstede-cultural-dimensions, model:cultural-web, model:tuckman-stages, model:johari-window, model:firo, model:gibb-trust-model, model:hackman-team-effectiveness, model:model-i-and-model-ii, model:ladder-of-inference, model:kolb-learning-cycle, model:five-disciplines, model:immunity-to-change, model:managerial-grid, model:likert-four-systems, model:maslow-hierarchy, model:herzberg-two-factor, model:job-characteristics-model, model:situational-leadership, model:tannenbaum-schmidt-continuum, model:contingency-theory, model:mintzberg-configurations, model:requisite-organization, model:stacey-matrix, model:cynefin, model:theory-u, model:complex-responsive-processes, model:generativity
+
+## Phase 3: Methods
+
+method:process-consultation, method:survey-feedback, method:team-building, method:role-negotiation, method:role-analysis, method:team-charter, method:after-action-review, method:third-party-peacemaking, method:organization-mirror, method:intergroup-conflict-resolution, method:confrontation-meeting, method:future-search, method:open-space-technology, method:world-cafe, method:appreciative-inquiry-summit, method:search-conference, method:real-time-strategic-change, method:whole-scale-change, method:conference-model, method:technology-of-participation, method:liberating-structures, method:art-of-hosting, method:sociotechnical-redesign, method:job-enrichment, method:self-managing-teams, method:action-learning, method:dialogue, method:sensing-interviews, method:focus-groups, method:360-degree-feedback, method:executive-coaching, method:responsibility-charting, method:organizational-network-analysis, method:large-group-interventions, method:merger-integration, method:culture-change, method:strategic-planning, method:participative-design, method:fishbowl, method:gestalt-od-practice, method:narrative-practice, method:communities-of-practice
+
+## Phase 4: Landmark studies
+
+study:hawthorne-studies, study:leadership-climates-experiments, study:food-habits-studies, study:harwood-studies, study:connecticut-workshop-1946, study:detroit-edison-survey-feedback, study:longwall-coal-mining-study, study:glacier-metal-project, study:ahmedabad-textile-experiments, study:nursing-social-defense-study, study:norwegian-industrial-democracy-project, study:esso-od-programs, study:trw-systems-od, study:topeka-pet-food-plant, study:volvo-kalmar, study:robbers-cave-experiment, study:project-aristotle
+
+## Phase 5: Defining works
+
+work:resolving-social-conflicts, work:field-theory-in-social-science, work:frontiers-in-group-dynamics, work:action-research-and-minority-problems, work:overcoming-resistance-to-change, work:the-human-side-of-enterprise, work:personality-and-organization, work:new-patterns-of-management, work:the-human-organization, work:the-managerial-grid, work:the-social-psychology-of-organizations, work:organization-and-environment, work:organization-development-strategies-and-models, work:organization-development-its-nature-origins-and-prospects, work:process-consultation, work:t-group-theory-and-laboratory-method, work:the-planning-of-change, work:the-dynamics-of-planned-change, work:organization-development-french-and-bell, work:organizational-learning-a-theory-of-action-perspective, work:organizational-transitions, work:flawless-consulting, work:organizational-culture-and-leadership, work:productive-workplaces, work:organizational-diagnosis-workbook, work:the-fifth-discipline, work:open-space-technology-a-users-guide, work:future-search, work:appreciative-inquiry-in-organizational-life, work:appreciative-inquiry-a-positive-revolution-in-change, work:organization-development-and-change, work:organization-change-theory-and-practice, work:dialogic-organization-development, work:revisioning-organization-development, work:unfreezing-change-as-three-steps, work:the-practical-theorist, work:humble-inquiry, work:helping, work:coercive-persuasion, work:the-reflective-practitioner, work:competing-by-design, work:experiences-in-groups, work:the-causal-texture-of-organizational-environments, work:longwall-method-of-coal-getting, work:functional-roles-of-group-members
+
+## Phase 6: Builders (1965 to 2000)
+
+person:w-warner-burke, person:george-litwin, person:wendell-french, person:cecil-bell, person:marvin-weisbord, person:sandra-janoff*, person:peter-block*, person:edwin-nevis, person:edith-whitfield-seashore, person:charles-seashore, person:david-kolb*, person:peter-senge*, person:william-torbert*, person:peter-vaill, person:harrison-owen, person:kathleen-dannemiller, person:robert-jacobs, person:juanita-brown*, person:david-isaacs*, person:jay-galbraith, person:david-nadler, person:michael-tushman*, person:paul-lawrence, person:jay-lorsch*, person:edward-lawler*, person:michael-beer*, person:larry-greiner, person:clayton-alderfer, person:j-richard-hackman, person:thomas-cummings*, person:christopher-worley*, person:robert-marshak*, person:geoffrey-bellman, person:roger-harrison, person:reg-revans, person:einar-thorsrud, person:ralph-kilmann*, person:noel-tichy*, person:william-pasmore*, person:richard-walton, person:reuben-harris, person:ronald-fry*, person:diana-whitney*, person:frank-barrett*, person:kenneth-gergen*, person:albert-cherns, person:hugh-murray
+
+## Phase 7: Programs
+
+program:pepperdine-msod, program:american-university-msod, program:bowling-green-modc, program:bowling-green-dodc, program:george-mason-odkm, program:roosevelt-maod, program:usf-msod, program:penn-organizational-dynamics, program:case-western-organizational-behavior-phd, program:columbia-tc-social-organizational-psychology, program:benedictine-phd-od, program:fielding-phd-od-change, program:sacred-heart-phd-odce, program:western-michigan-phd-ocl, program:hult-doctorate-organizational-change, program:sonoma-state-ma-od, program:webster-ma-odc, program:cabrini-phd-odc, program:ntl-certificate-programs, program:schulich-masters-certificate-odc
+
+## Phase 8: Adjacent figures
+
+person:john-kotter*, person:william-bridges, person:daryl-conner*, person:amy-edmondson*, person:robert-kegan*, person:otto-scharmer*, person:dave-snowden*, person:ralph-stacey, person:patricia-shaw*, person:glenda-eoyang*, person:kim-cameron*, person:robert-quinn*, person:geert-hofstede, person:bruce-tuckman, person:henry-mintzberg*, person:gervase-bushe*, person:allan-church*, person:peter-schein*, person:abraham-maslow, person:carl-rogers, person:john-dewey, person:ludwig-von-bertalanffy, person:norbert-wiener, person:melanie-klein, person:gregory-bateson, person:martin-buber, person:david-bohm, person:paulo-freire, person:jacob-moreno, person:frederick-taylor, person:max-weber, person:fritz-perls, person:laura-perls, person:frederick-herzberg, person:muzafer-sherif
+
+## Phase 9: History, debates, and practice
+
+concept:history-of-organization-development, concept:diagnostic-vs-dialogic-od, concept:od-and-change-management, concept:future-of-od-debate, concept:evidence-based-od, concept:od-and-power, concept:critiques-of-t-groups, concept:critiques-of-appreciative-inquiry, concept:origin-of-the-term-organization-development, concept:od-in-healthcare, concept:od-in-government, concept:od-in-nonprofits, concept:od-in-education, concept:od-in-technology-companies, concept:od-and-agile, concept:od-and-human-resources, concept:od-and-learning-and-development, concept:od-and-industrial-organizational-psychology, concept:od-careers, concept:od-certifications, concept:od-journals, concept:od-conferences, concept:global-od
+
+## Expansion steps (when fewer than 60 items remain)
+
+1. Add every subject that published entries name or link to but that has no entry and is not planned.
+2. Add faculty and notable graduates of OD programs with documented public contributions (living-person rules apply).
+3. Add award recipients from the OD Network and the Academy of Management ODC Division, and editors of OD journals.
+4. Add concepts that appear in at least two standard OD textbooks.
+5. Add classic books and papers cited three or more times across published entries.

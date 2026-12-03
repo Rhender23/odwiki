@@ -2,7 +2,7 @@
 
 Generated 2026-12-03 by `npm run links`. Do not edit by hand.
 
-Published entries: 25. Planned entries: 20. Links between entries: 164.
+Published entries: 25. Planned entries: 361. Links between entries: 164.
 
 ## Most-wanted pages
 

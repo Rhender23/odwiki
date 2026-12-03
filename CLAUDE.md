@@ -31,9 +31,16 @@ See `docs/architecture.md`. The system is modular on purpose: change one module 
 
 ## Entry workflow
 
-1. Pick the next planned entry (see `docs/content-plan.md`).
-2. Confirm it is not suppressed and does not already exist.
+1. Run `npm run links`. Choose entries by the rules in `docs/content-plan.md`: most-wanted pages in `docs/link-report.md` first, then the phases in order.
+2. Confirm each is not suppressed and does not already exist.
 3. Research from real, published sources.
 4. Write `content/<folder>/<slug>.md` following an existing entry of the same type.
-5. Set `status: published` only when it passes all checks. Set `review.status: automated`.
-6. Run checks and build. Fix every problem.
+5. Link generously: the first mention of any subject that is published or planned gets a `[[type:slug]]` link. Links to planned pages activate automatically when those pages are published.
+6. Set `status: published` only when it passes all checks. Set `review.status: automated`.
+7. Move built IDs to "Built" in `docs/content-plan.md`.
+8. Run `npm run links` again and fix every unlinked mention involving the new entries, in both directions, except in locked entries.
+9. Run checks and build. Fix every problem.
+
+## Linking runs
+
+A linking run writes no new entries. It runs `npm run links`, adds the links listed under "Unlinked mentions", strengthens weakly connected entries with sourced relations or `related` links where genuinely relevant, rechecks, and commits. It never edits locked entries and never adds a link that is not meaningful.

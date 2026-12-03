@@ -64,6 +64,14 @@ pages/*.md ─────┘
 
 Content checks run before every build and stop it on failure: `references`, `citations`, `summaries`, `quotes`, `suppressions`, plus schema validation in the loader. Site checks run on the built output with `npm run check:dist`: `internal-links`, `accessibility`.
 
+## Linking system
+
+The OD Wiki is a network, and it is built to keep getting denser:
+
+- **Backlinks.** `src/lib/graph.js` turns relation fields and every `[[link]]` in entry text into edges. Each page shows the pages that point to it, without editing that page.
+- **Planned links.** `src/lib/planned.js` reads planned IDs from `docs/content-plan.md`. Entries may link to a planned page before it exists; the link renders as plain text and becomes live when the page is published.
+- **Link report.** `npm run links` (`src/tools/link-report.js`) writes `docs/link-report.md`: most-wanted planned pages ranked by how many entries point to them, unlinked mentions, and weakly connected entries. Content runs build the most-wanted pages first; weekly linking runs fix the rest.
+
 ## Moderation hooks
 
 Every entry carries `review` (automated or human-reviewed, with a date) and `moderation` (`locked`, `locked_by`, `note`). Automation must never edit a locked entry. A future moderator dashboard reads and writes these same fields.
