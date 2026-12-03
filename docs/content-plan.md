@@ -63,6 +63,16 @@ The working queue for the OD Wiki: the full Organization Development universe, a
 - model:kotter-eight-steps
 - model:competing-values-framework
 
+## Phase 10: Directory (American focus, needs owner approval)
+
+The live listings the owner wants first: practitioners, firms, conferences, and programs. These need a listing type that does not exist yet. Automated runs may not add a new entry type (CLAUDE.md). Until the owner approves the type and its module, these items wait here. Each listing must be free to list, sourced to a public page, and current. Living people follow the living-persons rules. Never scrape a site that forbids it (LinkedIn, for example).
+
+Conferences: Academy of Management OD division meeting, OD Network annual conference, ISODC annual conference, NTL Institute events, ICA events, and the SIOP annual conference (OD sessions)
+
+Firms: list American OD and change consultancies once a source confirms each firm is active
+
+Programs: American OD and organizational psychology programs (for example, Pepperdine MSOD, Case Western Weatherhead OD programs, and George Washington University's OD program), each checked against the school's own catalog
+
 ## Skipped
 
 (none yet)

@@ -45,3 +45,12 @@ The voice of the OD Wiki is **approachable business formal**: the tone of a well
 - Use American spelling.
 - Dates: "1946", "the 1950s", "February 1947".
 - Numbers: spell out one to nine; use numerals for 10 and above.
+
+
+## American English
+
+All visible text uses American English: organization, center, behavior, program, color, analyze, labor, practice (noun and verb), license (noun and verb), judgment, and modeling. Use American dates (for example, December 3, 2026) and American names for institutions and credentials. Keep the spelling inside titles of works, organizations, and quotations exactly as published, even when it is British. Aliases may include a British spelling when people search for it, such as "Organisation Development" for OD.
+
+## Geographic focus
+
+For now, the wiki covers American programs, practitioners, firms, and conferences first. Non-American subjects stay in the plan and are built when the American core is complete, unless they are essential to the history of the field (for example, the Tavistock Institute).
