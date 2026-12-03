@@ -65,7 +65,7 @@ Ronald Lippitt connected Kurt Lewin's research on groups to the practice of help
 
 ## Career
 
-Lippitt worked with [[person:kurt-lewin|Kurt Lewin]] at the University of Iowa, where the two, with Ralph White, ran experiments on how different leadership styles shape group behavior [@lewin-lippitt-white-1939]. He later joined Lewin's Research Center for Group Dynamics at MIT. After Lewin's death in 1947, Lippitt was among the colleagues who moved the center to the University of Michigan in 1948 [@rcgd-history].
+Lippitt worked with [[person:kurt-lewin|Kurt Lewin]] at the University of Iowa, where the two, with [[person:ralph-white|Ralph White]], ran experiments on how different leadership styles shape group behavior [@lewin-lippitt-white-1939]. He later joined Lewin's Research Center for Group Dynamics at MIT. After Lewin's death in 1947, Lippitt was among the colleagues who moved the center to the University of Michigan in 1948 [@rcgd-history].
 
 ## Contributions
 

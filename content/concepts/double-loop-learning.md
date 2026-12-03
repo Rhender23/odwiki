@@ -12,7 +12,7 @@ updated: 2026-12-02
 review: { status: automated, last_reviewed: 2026-12-02, reviewer: automated }
 moderation: { locked: false }
 originators: [person:chris-argyris]
-related: [concept:action-research, concept:organization-development]
+related: [concept:action-research, concept:organization-development, concept:organizational-learning]
 same_as: [https://en.wikipedia.org/wiki/Double-loop_learning]
 fact_sources:
   originators: [argyris-1976, argyris-schon-1978]

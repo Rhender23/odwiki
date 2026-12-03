@@ -62,6 +62,21 @@ The working queue for the OD Wiki: the full Organization Development universe, a
 - model:johari-window
 - model:kotter-eight-steps
 - model:competing-values-framework
+- concept:group-dynamics
+- concept:resistance-to-change
+- concept:participation
+- concept:organizational-culture
+- concept:organizational-learning
+- concept:feedback
+- concept:human-relations-movement
+- concept:diagnostic-od
+- person:rensis-likert
+- person:warren-bennis
+- person:elton-mayo
+- person:floyd-mann
+- person:john-r-p-french
+- person:alfred-marrow
+- person:ralph-white
 
 ## Phase 10: Directory (needs owner approval)
 
@@ -81,11 +96,11 @@ Programs: OD and organizational development degree programs, each checked agains
 
 The most fundamental, most connected pages, in priority order. Build these first, top to bottom.
 
-concept:group-dynamics, concept:field-theory, concept:planned-change, concept:open-systems, concept:laboratory-training, concept:change-agent, concept:client-system, concept:intervention, concept:organizational-diagnosis, concept:entry-and-contracting, concept:od-values, concept:resistance-to-change, concept:participation, concept:organizational-culture, concept:organizational-learning, concept:feedback, concept:process-vs-content, concept:use-of-self, concept:here-and-now, concept:human-relations-movement, concept:systems-thinking, concept:learning-organization, concept:organization-design, concept:diagnostic-od, method:team-building, method:intergroup-conflict-resolution, method:confrontation-meeting, method:action-learning, method:large-group-interventions, model:open-systems-model, model:lippitt-watson-westley-phases, model:beckhard-harris-change-formula, model:managerial-grid, model:likert-four-systems, person:rensis-likert, person:warren-bennis, person:robert-blake, person:jane-mouton, person:herbert-shepard, person:fred-emery, person:wilfred-bion, person:mary-parker-follett, person:elton-mayo, person:dorwin-cartwright, person:robert-tannenbaum, person:donald-schon, person:david-cooperrider*, organization:institute-for-social-research, organization:od-network
+concept:field-theory, concept:planned-change, concept:open-systems, concept:laboratory-training, concept:change-agent, concept:client-system, concept:intervention, concept:organizational-diagnosis, concept:entry-and-contracting, concept:od-values, concept:process-vs-content, concept:use-of-self, concept:here-and-now, concept:systems-thinking, concept:learning-organization, concept:organization-design, method:team-building, method:intergroup-conflict-resolution, method:confrontation-meeting, method:action-learning, method:large-group-interventions, model:open-systems-model, model:lippitt-watson-westley-phases, model:beckhard-harris-change-formula, model:managerial-grid, model:likert-four-systems, person:robert-blake, person:jane-mouton, person:herbert-shepard, person:fred-emery, person:wilfred-bion, person:mary-parker-follett, person:dorwin-cartwright, person:robert-tannenbaum, person:donald-schon, person:david-cooperrider*, organization:institute-for-social-research, organization:od-network
 
 ## Phase 1: Founders and foundations
 
-person:floyd-mann, person:jack-gibb, person:john-r-p-french, person:alvin-zander, person:alfred-marrow, person:a-k-rice, person:eric-miller, person:elliott-jaques, person:isabel-menzies-lyth, person:sheldon-davis, person:alex-bavelas, person:leon-festinger, person:morton-deutsch, person:ralph-white, person:suresh-srivastva
+person:jack-gibb, person:alvin-zander, person:a-k-rice, person:eric-miller, person:elliott-jaques, person:isabel-menzies-lyth, person:sheldon-davis, person:alex-bavelas, person:leon-festinger, person:morton-deutsch, person:suresh-srivastva
 
 organization:gestalt-institute-of-cleveland, organization:a-k-rice-institute, organization:taos-institute, organization:academy-of-management-odc-division, organization:isodc, organization:center-for-creative-leadership, organization:society-for-organizational-learning, organization:grubb-institute, organization:roffey-park, organization:esalen-institute, organization:human-systems-dynamics-institute, organization:survey-research-center
 
@@ -93,7 +108,7 @@ concept:organizational-climate, concept:organizational-effectiveness, concept:or
 
 ## Phase 2: Models
 
-model:organizational-transitions-model, model:bridges-transition-model, model:adkar, model:change-curve, model:greiner-growth-model, model:punctuated-equilibrium, model:galbraith-star-model, model:mckinsey-7s, model:leavitt-diamond, model:tpc-framework, model:denison-culture-model, model:hofstede-cultural-dimensions, model:cultural-web, model:firo, model:gibb-trust-model, model:hackman-team-effectiveness, model:model-i-and-model-ii, model:ladder-of-inference, model:kolb-learning-cycle, model:five-disciplines, model:immunity-to-change, model:maslow-hierarchy, model:herzberg-two-factor, model:job-characteristics-model, model:situational-leadership, model:tannenbaum-schmidt-continuum, model:contingency-theory, model:mintzberg-configurations, model:requisite-organization, model:stacey-matrix, model:cynefin, model:theory-u, model:complex-responsive-processes, model:generativity
+model:organizational-transitions-model, model:bridges-transition-model, model:adkar, model:change-curve, model:greiner-growth-model, model:punctuated-equilibrium, model:galbraith-star-model, model:mckinsey-7s, model:leavitt-diamond, model:tpc-framework, model:denison-culture-model, model:hofstede-cultural-dimensions, model:cultural-web, model:firo, model:gibb-trust-model, model:bases-of-social-power, model:hackman-team-effectiveness, model:model-i-and-model-ii, model:ladder-of-inference, model:kolb-learning-cycle, model:five-disciplines, model:immunity-to-change, model:maslow-hierarchy, model:herzberg-two-factor, model:job-characteristics-model, model:situational-leadership, model:tannenbaum-schmidt-continuum, model:contingency-theory, model:mintzberg-configurations, model:requisite-organization, model:stacey-matrix, model:cynefin, model:theory-u, model:complex-responsive-processes, model:generativity
 
 ## Phase 3: Methods
 
@@ -101,7 +116,7 @@ method:role-negotiation, method:role-analysis, method:team-charter, method:after
 
 ## Phase 4: Landmark studies
 
-study:food-habits-studies, study:connecticut-workshop-1946, study:detroit-edison-survey-feedback, study:glacier-metal-project, study:ahmedabad-textile-experiments, study:nursing-social-defense-study, study:norwegian-industrial-democracy-project, study:esso-od-programs, study:trw-systems-od, study:topeka-pet-food-plant, study:volvo-kalmar, study:robbers-cave-experiment, study:project-aristotle
+study:food-habits-studies, study:connecticut-workshop-1946, study:detroit-edison-survey-feedback, study:weldon-study, study:glacier-metal-project, study:ahmedabad-textile-experiments, study:nursing-social-defense-study, study:norwegian-industrial-democracy-project, study:esso-od-programs, study:trw-systems-od, study:topeka-pet-food-plant, study:volvo-kalmar, study:robbers-cave-experiment, study:project-aristotle
 
 ## Phase 5: Defining works
 
@@ -109,7 +124,7 @@ work:resolving-social-conflicts, work:field-theory-in-social-science, work:front
 
 ## Phase 6: Builders (1965 to 2000)
 
-person:w-warner-burke, person:george-litwin, person:wendell-french, person:cecil-bell, person:marvin-weisbord, person:sandra-janoff*, person:peter-block*, person:edwin-nevis, person:edith-whitfield-seashore, person:charles-seashore, person:david-kolb*, person:peter-senge*, person:william-torbert*, person:peter-vaill, person:harrison-owen, person:kathleen-dannemiller, person:robert-jacobs, person:juanita-brown*, person:david-isaacs*, person:jay-galbraith, person:david-nadler, person:michael-tushman*, person:paul-lawrence, person:jay-lorsch*, person:edward-lawler*, person:michael-beer*, person:larry-greiner, person:clayton-alderfer, person:j-richard-hackman, person:thomas-cummings*, person:christopher-worley*, person:robert-marshak*, person:geoffrey-bellman, person:roger-harrison, person:reg-revans, person:einar-thorsrud, person:ralph-kilmann*, person:noel-tichy*, person:william-pasmore*, person:richard-walton, person:reuben-harris, person:ronald-fry*, person:diana-whitney*, person:frank-barrett*, person:kenneth-gergen*, person:albert-cherns, person:hugh-murray
+person:w-warner-burke, person:george-litwin, person:wendell-french, person:cecil-bell, person:marvin-weisbord, person:sandra-janoff*, person:peter-block*, person:edwin-nevis, person:edith-whitfield-seashore, person:charles-seashore, person:david-kolb*, person:peter-senge*, person:william-torbert*, person:peter-vaill, person:harrison-owen, person:kathleen-dannemiller, person:robert-jacobs, person:juanita-brown*, person:david-isaacs*, person:jay-galbraith, person:david-nadler, person:michael-tushman*, person:paul-lawrence, person:jay-lorsch*, person:edward-lawler*, person:michael-beer*, person:larry-greiner, person:clayton-alderfer, person:j-richard-hackman, person:thomas-cummings*, person:christopher-worley*, person:robert-marshak*, person:geoffrey-bellman, person:roger-harrison, person:reg-revans, person:einar-thorsrud, person:ralph-kilmann*, person:noel-tichy*, person:william-pasmore*, person:richard-walton, person:stanley-seashore, person:david-bowers, person:lester-coch, person:reuben-harris, person:ronald-fry*, person:diana-whitney*, person:frank-barrett*, person:kenneth-gergen*, person:albert-cherns, person:hugh-murray
 
 ## Phase 7: Programs
 

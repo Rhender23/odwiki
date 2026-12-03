@@ -14,7 +14,7 @@ moderation: { locked: false }
 originators: [person:kurt-lewin]
 introduced: 1946
 level: [individual, team]
-related: [organization:ntl-institute, concept:organization-development]
+related: [organization:ntl-institute, concept:organization-development, concept:group-dynamics, concept:feedback]
 same_as: [https://en.wikipedia.org/wiki/T-groups]
 fact_sources:
   originators: [highhouse-2002]

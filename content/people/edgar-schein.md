@@ -64,7 +64,7 @@ sources:
     verified: true
 ---
 
-Edgar Schein was one of the most influential figures in Organization Development. Over a career of more than six decades at the Massachusetts Institute of Technology, he wrote foundational work on organizational culture, the helping relationship between consultant and client, and how people and organizations learn and change [@mit-news-2023].
+Edgar Schein was one of the most influential figures in Organization Development. Over a career of more than six decades at the Massachusetts Institute of Technology, he wrote foundational work on [[concept:organizational-culture|organizational culture]], the helping relationship between consultant and client, and how people and organizations learn and change [@mit-news-2023].
 
 ## Early life and education
 

@@ -56,4 +56,4 @@ McGregor taught at the Massachusetts Institute of Technology, where he was a lea
 
 ## Influence and legacy
 
-McGregor's colleagues and students at MIT included several founders of Organization Development, and his ideas shaped the field's humanistic values. A 2000 retrospective by Gary Heil, Warren Bennis, and Deborah Stephens argued that his work remained relevant to modern organizations [@heil-bennis-stephens-2000].
+McGregor's colleagues and students at MIT included several founders of Organization Development, and his ideas shaped the field's humanistic values. A 2000 retrospective by Gary Heil, [[person:warren-bennis|Warren Bennis]], and Deborah Stephens argued that his work remained relevant to modern organizations [@heil-bennis-stephens-2000].

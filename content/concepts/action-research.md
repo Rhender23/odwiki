@@ -61,7 +61,7 @@ In OD practice, action research is usually described as a repeating cycle:
 
 1. **Problem identification.** A leader or group recognizes a problem or opportunity.
 2. **Data gathering and diagnosis.** The practitioner and members collect information about the situation.
-3. **Feedback.** The data is shared with the people who provided it, who help interpret it.
+3. **[[concept:feedback|Feedback]].** The data is shared with the people who provided it, who help interpret it.
 4. **Joint action planning.** Members and the practitioner decide what to change.
 5. **Action.** The plan is carried out.
 6. **Evaluation.** New data shows what changed, and the cycle begins again [@french-bell-1999].

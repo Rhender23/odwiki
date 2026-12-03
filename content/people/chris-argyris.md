@@ -15,7 +15,7 @@ died: 2013
 living: false
 roles: [Organizational theorist, James Bryant Conant Professor of Education and Organizational Behavior, Harvard University]
 known_for: [concept:double-loop-learning]
-related: [concept:organization-development, concept:action-research]
+related: [concept:organization-development, concept:action-research, concept:organizational-learning]
 same_as: [https://en.wikipedia.org/wiki/Chris_Argyris]
 fact_sources:
   died: [hgse-2013]

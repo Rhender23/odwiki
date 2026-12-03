@@ -70,7 +70,7 @@ Benne was a staff member of the 1946 Connecticut workshop led by [[person:kurt-l
 
 **Laboratory method.** With Bradford and Jack Gibb, Benne edited *T-Group Theory and Laboratory Method* (1964), the defining account of the method [@bradford-gibb-benne-1964].
 
-**Planned change.** With Warren Bennis and Robert Chin, Benne edited *The Planning of Change* (1961), an influential collection that framed change as a field of applied behavioral science [@bennis-benne-chin-1961].
+**Planned change.** With [[person:warren-bennis|Warren Bennis]] and Robert Chin, Benne edited *The Planning of Change* (1961), an influential collection that framed change as a field of applied behavioral science [@bennis-benne-chin-1961].
 
 ## Influence and legacy
 

@@ -48,7 +48,7 @@ W. Warner Burke and George Litwin published the model in 1992 in the *Journal of
 1. External environment
 2. Mission and strategy
 3. Leadership
-4. Organizational culture
+4. [[concept:organizational-culture|Organizational culture]]
 5. Structure
 6. Management practices
 7. Systems (policies and procedures)
