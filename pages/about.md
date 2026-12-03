@@ -1,28 +1,38 @@
 ---
 title: About the OD Wiki
-description: What the OD Wiki is, who publishes it, and the standard it holds.
+description: What the OD Wiki covers, how an entry is built, and who publishes it.
 updated: 2026-12-02
 ---
 
-The OD Wiki is the definitive reference on Organization Development (OD). It records the people who built the field, the ideas and models they developed, the methods in use today, and the institutions where that work took place.
+The OD Wiki is the reference work on Organization Development (OD): the field that applies behavioral science to how organizations function, learn, and change. It documents the field's people, ideas, models, methods, and institutions, and traces how they connect.
 
-## Who publishes it
+## The field it covers
 
-The OD Wiki is published by OWL (OD Wiki Lab). Inclusion in the OD Wiki is not an endorsement.
+Organization Development took shape in the United States in the 1940s and 1950s. Its roots lie in Kurt Lewin's research on group dynamics and action research, the laboratory training of the NTL Institute, survey feedback research at the University of Michigan, and the sociotechnical work of the Tavistock Institute in London. From these beginnings it grew into a discipline with its own theory, methods, professional associations, and degree programs.
 
-## What it covers
+## Sections
 
-The OD Wiki covers Organization Development. Each entry describes one person, concept, model, method, or organization. Every entry:
+| Section | What it documents |
+| --- | --- |
+| [People](/people/) | The founders, scholars, and practitioners who shaped the field |
+| [Concepts](/concepts/) | The ideas and terms that define OD |
+| [Models](/models/) | Frameworks for diagnosing and changing organizations |
+| [Methods](/methods/) | Interventions and practices used in OD work |
+| [Organizations](/organizations/) | Institutes, associations, and research centers in the field's history |
 
-- opens with a concise summary,
-- explains its subject in plain, professional language,
-- links each claim to a published source, and
-- shows when it was last updated and how it was reviewed.
+## How an entry is built
 
-## The standard
+Every entry follows the same structure:
 
-Every entry is held to the same rules: published sources for every claim, original writing rather than copied text, neutrality toward the people and methods described, and open correction when something is wrong. See [Editorial standards](/editorial-standards/) and [How the OD Wiki is made](/how-its-made/).
+- **Summary.** A concise statement of who or what the subject is and why it matters.
+- **At a glance.** Key facts, such as dates, originators, and affiliations, each tied to a source.
+- **Body.** The subject's origins, substance, use, and the critiques it has drawn.
+- **Connections.** Links to related people, ideas, and institutions.
+- **Sources.** A numbered list of the published works behind every claim, with DOIs where they exist.
+- **Record.** A permanent entry ID and the date the entry was last updated and reviewed.
 
-## Corrections
+Entries are written in original language. Quotations are limited to 25 words and attributed. An entry cannot be published unless every citation resolves to a listed source and every link resolves to another entry.
 
-If you find an error, email [editors@odwiki.org](mailto:editors@odwiki.org) with the page address and the correction. Read [Contributing](/contributing/) for how new pages are proposed.
+## Publisher
+
+The OD Wiki is published by OWL (OD Wiki Lab). Corrections and questions go to [editors@odwiki.org](mailto:editors@odwiki.org). Editorial rules are set out in [Editorial standards](/editorial-standards/) and [How the OD Wiki is made](/how-its-made/).
