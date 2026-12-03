@@ -4,8 +4,8 @@ The working queue for the OD Wiki: the full Organization Development universe, a
 
 ## How runs choose what to build
 
-1. Build **Phase 0: Core** first, top to bottom. These are the field's most fundamental and most connected pages.
-2. Run `npm run links`. After Core, build the **most-wanted pages** in `docs/link-report.md`. Ties are ranked by position in this plan, so fundamentals still come first.
+1. Run `npm run links`. Build every **most-wanted page** in `docs/link-report.md` first: pages that published entries already point to. Ties are ranked by position in this plan, so fundamentals come first. Clear this list before anything else.
+2. Then build **Phase 0: Core**, top to bottom. Keep new links to unbuilt pages to the ones that genuinely matter: each becomes a page the next run must build.
 3. Fill the rest of the batch from the phases below, top to bottom.
 4. Skip an item only if it cannot be sourced to standard. List it under "Skipped" with the reason.
 5. An item may be renamed (better slug or title) if sources show a more accurate name. Update its ID everywhere it appears in this file.

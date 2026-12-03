@@ -31,7 +31,7 @@ See `docs/architecture.md`. The system is modular on purpose: change one module 
 
 ## Entry workflow
 
-1. Run `npm run links`. Choose entries by the rules in `docs/content-plan.md`: Phase 0: Core first, top to bottom; then most-wanted pages in `docs/link-report.md`; then the phases in order.
+1. Run `npm run links`. Choose entries by the rules in `docs/content-plan.md`: every most-wanted page in `docs/link-report.md` first (pages already pointed to); then Phase 0: Core, top to bottom; then the phases in order.
 2. Confirm each is not suppressed and does not already exist.
 3. Research from real, published sources.
 4. Write `content/<folder>/<slug>.md` following an existing entry of the same type.
