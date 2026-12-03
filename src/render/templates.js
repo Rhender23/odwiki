@@ -6,6 +6,16 @@ import { linkList } from './components.js';
 const years = (a, b) => (a ? `${a}${b ? `–${b}` : ''}` : '');
 const list = (items) => (items.length ? `<ul>${items.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : '');
 
+// Every named person, linked when their entry is published (matched by relation ID or title).
+const people = (ctx, ids, names) => {
+  const linked = ids.map((id) => ctx.byId.get(id)).filter(Boolean);
+  const items = names.map((n) => {
+    const e = linked.find((x) => x.title === n || x.aliases.includes(n) || n.includes(x.title.split(' ').pop()));
+    return e ? `<li><a href="${e.url}">${esc(n)}</a></li>` : `<li>${esc(n)}</li>`;
+  });
+  return items.length ? `<ul>${items.join('')}</ul>` : '';
+};
+
 export const infoboxes = {
   person: (ctx, e) => ({
     title: 'At a glance',
@@ -57,7 +67,7 @@ export const infoboxes = {
     rows: [
       { label: 'Years', html: e.years ? esc(e.years) : '' },
       { label: 'Setting', html: e.setting ? esc(e.setting) : '' },
-      { label: 'Researchers', html: e.researchers.length ? linkList(ctx, e.researchers) : list(e.researcher_names) }
+      { label: 'Researchers', html: e.researcher_names.length ? people(ctx, e.researchers, e.researcher_names) : linkList(ctx, e.researchers) }
     ]
   }),
   work: (ctx, e) => ({
@@ -65,7 +75,7 @@ export const infoboxes = {
     rows: [
       { label: 'Type', html: esc(e.work_kind) },
       { label: 'Published', html: esc(String(e.published)) },
-      { label: 'Authors', html: e.authors.length ? linkList(ctx, e.authors) : list(e.author_names) },
+      { label: 'Authors', html: people(ctx, e.authors, e.author_names) },
       { label: 'Publisher', html: e.publisher_name ? esc(e.publisher_name) : '' }
     ]
   }),

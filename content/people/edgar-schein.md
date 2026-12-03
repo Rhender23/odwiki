@@ -78,7 +78,7 @@ Schein joined the MIT School of Industrial Management, later the MIT Sloan Schoo
 
 **Organizational culture.** Schein defined culture as the pattern of basic assumptions a group develops as it learns to cope with its environment and its internal relationships. His model of culture's three levels is among the most widely used in the field [@schein-1990]. See [[model:schein-culture-model]].
 
-**Process consultation.** In 1969 Schein described an approach in which the consultant helps clients see and improve their own processes, such as communication and decision-making, rather than acting as an expert who supplies answers. This became a core stance of OD consulting [@schein-1969].
+**[[method:process-consultation|Process consultation]].** In 1969 Schein described an approach in which the consultant helps clients see and improve their own processes, such as communication and decision-making, rather than acting as an expert who supplies answers. This became a core stance of OD consulting [@schein-1969].
 
 **Change and learning.** Schein extended [[person:kurt-lewin|Kurt Lewin]]'s change theory, describing unfreezing as a balance between the anxiety that motivates change and the psychological safety needed to learn [@schein-1996]. See [[model:lewins-change-model]].
 

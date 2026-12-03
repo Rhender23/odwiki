@@ -22,6 +22,8 @@ export function loadPlanned(root) {
 }
 
 // "person:john-r-p-french" -> "John R P French"
+const ACRONYMS = { od: 'OD', ai: 'AI', hr: 'HR', ntl: 'NTL', isodc: 'ISODC', odc: 'ODC', msod: 'MSOD', phd: 'PhD' };
+
 export function titleFromId(id) {
-  return id.split(':')[1].split('-').map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
+  return id.split(':')[1].split('-').map((w) => ACRONYMS[w] || w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
 }
