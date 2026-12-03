@@ -33,6 +33,12 @@ The voice of the OD Wiki is **approachable business formal**: the tone of a well
 - Include DOIs where they exist.
 - Where accounts differ, say so and cite each.
 
+## Citation needed
+
+- Cite only what you have read. A source supports a statement only when you opened the part that says it. Record what you read in `consulted`.
+- If a statement is worth keeping but you cannot find a source you can open, put `[citation needed]` right after it. The page shows the flag and asks readers for a source.
+- Never fill in a fact, date, or summary of a work from memory.
+
 ## Gaps
 
 - Write only what a source supports. Never fill a fact with an estimate or a guess.

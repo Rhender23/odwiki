@@ -2,7 +2,7 @@
 id: person:john-r-p-french
 title: John R. P. French Jr.
 slug: john-r-p-french
-summary: John R. P. French Jr. was an American social psychologist and a member of Kurt Lewin's circle. With Lester Coch he wrote the classic 1948 study of resistance to change and participation at Harwood. With Bertram Raven he defined five bases of social power. He spent his career at the University of Michigan.
+summary: John R. P. French Jr. was an American psychologist who worked with Kurt Lewin on research at Harwood. With Lester Coch he wrote a 1948 study of resistance to change and participation at Harwood. With Bertram Raven he defined five bases of social power. He was later a professor of psychology at the University of Michigan.
 aliases: [John French, John R. P. French]
 domains: [od]
 tags: [founder]
@@ -11,21 +11,23 @@ created: 2026-12-03
 updated: 2026-12-03
 review: { status: automated, last_reviewed: 2026-12-03, reviewer: automated }
 moderation: { locked: false }
-born: 1913
 died: 1995
 living: false
-roles: [Social psychologist, Professor of psychology]
+roles: [Psychologist, Professor of psychology]
 affiliations: [organization:research-center-for-group-dynamics, organization:institute-for-social-research]
 known_for: [study:harwood-studies, concept:resistance-to-change]
 studied_with: [person:kurt-lewin, person:alfred-marrow]
 related: [concept:participation, concept:group-dynamics]
 same_as: [https://en.wikipedia.org/wiki/John_R._P._French]
 fact_sources:
-  born: [umrecord-1995]
   died: [umrecord-1995]
   affiliations: [umrecord-1995]
-  known_for: [coch-french-1948]
-  studied_with: [burnes-2007]
+  known_for: [warrick-2023]
+  studied_with: [burnes-2019]
+gaps:
+  - item: Birth year
+    field: born
+    note: The University Record obituary (October 1995) gives his age at death as 82 but not his birth year, so it could be 1912 or 1913.
 sources:
   - id: umrecord-1995
     type: web
@@ -36,6 +38,7 @@ sources:
     url: https://record.umich.edu/articles/obituary-john-r_-p-french-jr
     accessed: 2026-12-03
     verified: true
+    consulted: full-text
   - id: coch-french-1948
     type: article
     authors: [Lester Coch, John R. P. French Jr.]
@@ -47,6 +50,7 @@ sources:
     pages: 512-532
     doi: 10.1177/001872674800100408
     verified: true
+    consulted: catalog-record
   - id: burnes-2007
     type: article
     authors: [Bernard Burnes]
@@ -58,6 +62,34 @@ sources:
     pages: 213-231
     doi: 10.1177/0021886306297004
     verified: true
+    consulted: abstract
+  - id: burnes-2019
+    type: article
+    authors: [Bernard Burnes]
+    year: 2019
+    title: "The Role of Alfred J Marrow and the Harwood Manufacturing Corporation in the Advancement of OD"
+    container: The Journal of Applied Behavioral Science
+    volume: "55"
+    issue: "4"
+    pages: 397-427
+    doi: 10.1177/0021886319865270
+    url: https://dspace.stir.ac.uk/bitstream/1893/29678/1/JABS%20-%20HarwoodV6.pdf
+    accessed: 2026-12-03
+    verified: true
+    consulted: full-text
+  - id: warrick-2023
+    type: article
+    authors: [D. D. Warrick]
+    year: 2023
+    title: "Revisiting Resistance to Change and How to Manage It: What Has Been Learned and What Organizations Need to Do"
+    container: Business Horizons
+    volume: "66"
+    pages: 433-441
+    doi: 10.1016/j.bushor.2022.09.001
+    url: https://eclass.aueb.gr/modules/document/file.php/ME180/Essential%20Reading/Warrick_2025_resistance.pdf
+    accessed: 2026-12-03
+    verified: true
+    consulted: full-text
   - id: french-raven-1959
     type: chapter
     authors: [John R. P. French Jr., Bertram Raven]
@@ -69,6 +101,7 @@ sources:
     url: https://cdn.isr.umich.edu/pubFiles/historicPublications/THEBASESOFSOCIALPOWER_1565_.PDF
     accessed: 2026-12-03
     verified: true
+    consulted: full-text
   - id: french-israel-as-1960
     type: article
     authors: [John R. P. French Jr., Joachim Israel, Dagfinn Ås]
@@ -80,26 +113,29 @@ sources:
     pages: 3-19
     doi: 10.1177/001872676001300101
     verified: true
+    consulted: catalog-record
 ---
 
-John R. P. French Jr. helped turn [[person:kurt-lewin|Kurt Lewin's]] ideas about groups into field experiments in real workplaces. His study of participation at the Harwood Manufacturing Company is one of the most cited studies in the history of [[concept:organization-development|Organization Development]] (OD) [@burnes-2007][@coch-french-1948].
+John R. P. French Jr. was a psychologist recruited by [[person:kurt-lewin|Kurt Lewin]] to help with research at the Harwood Manufacturing Corporation [@burnes-2019]. With Lester Coch, he studied how participation affects resistance to change at Harwood [@warrick-2023]. That research program is linked to the founding of [[concept:organization-development|Organization Development]] (OD) [@burnes-2007].
 
 ## Early life and education
 
-French was born in Boston. He studied at Antioch College and Black Mountain College and earned a PhD from Harvard University in 1940 [@umrecord-1995].
+French was a native of Boston. He studied at Antioch College and Black Mountain College and earned a PhD from Harvard University in 1940 [@umrecord-1995].
 
 ## Career
 
-French worked with Lewin and [[person:alfred-marrow|Alfred Marrow]] on the research program at Harwood's plant in Marion, Virginia [@burnes-2007]. He was one of the original program directors of the [[organization:research-center-for-group-dynamics|Research Center for Group Dynamics]] after it moved to the University of Michigan, and he later became professor of psychology there [@umrecord-1995]. He served as president of the Society for the Psychological Study of Social Issues. He died on October 14, 1995, at age 82 [@umrecord-1995].
+Lewin recruited first Alex Bavelas and later French to help with his work at Harwood [@burnes-2019]. French served as plant psychologist until he left after Lewin's death in 1947 [@burnes-2019]. He kept working with Harwood and [[person:alfred-marrow|Alfred Marrow]] as a consultant and an informal member of the management team. In 1958 he led a major participative reorganization of Harwood's plants in Marion, Virginia [@burnes-2019].
+
+French was one of the original program directors of the [[organization:research-center-for-group-dynamics|Research Center for Group Dynamics]], which moved to the [[organization:institute-for-social-research|Institute for Social Research]] in 1947. He later became professor of psychology at the University of Michigan [@umrecord-1995]. He also served as president of the Society for the Psychological Study of Social Issues. He died on October 14, 1995, at age 82 [@umrecord-1995].
 
 ## Contributions
 
-**Resistance to change.** With Lester Coch, French compared work groups that took part in planning a change in their jobs to different degrees. Groups that had no say showed lower output, more hostility, and higher turnover. Groups that participated recovered faster and then exceeded their earlier output [@coch-french-1948]. The paper made [[concept:resistance-to-change|resistance to change]] a standard idea in management and made [[concept:participation|participation]] its best-known remedy [@burnes-2007]. See [[study:harwood-studies|Harwood studies]].
+**Resistance to change.** With Lester Coch, French published "Overcoming Resistance to Change" in 1948 [@coch-french-1948]. Their study at Harwood, a pajama factory with over 500 production workers, compared ways of managing change in different groups [@warrick-2023]. They found that the degree of [[concept:participation|participation]] did the most to reduce [[concept:resistance-to-change|resistance to change]] [@warrick-2023]. See [[study:harwood-studies|Harwood studies]].
 
-**Testing participation.** With Joachim Israel and Dagfinn Ås, French repeated the approach in a Norwegian factory in 1960. The effects were weaker. The authors concluded that participation works when people see it as legitimate and the decisions as important [@french-israel-as-1960].
+**Testing participation.** In 1960, French, Joachim Israel, and Dagfinn Ås published an experiment on participation in a Norwegian factory [@french-israel-as-1960].
 
-**Bases of social power.** With Bertram Raven, French described five bases of social power: reward, coercive, legitimate, referent, and expert [@french-raven-1959]. The framework appeared in a volume edited by [[person:dorwin-cartwright|Dorwin Cartwright]].
+**Bases of social power.** With Bertram Raven, French described five bases of social power: reward, coercive, legitimate, referent, and expert. The paper appeared in *Studies in Social Power*, a 1959 volume edited by [[person:dorwin-cartwright|Dorwin Cartwright]] [@french-raven-1959].
 
 ## Influence and legacy
 
-French's work joined rigorous experiments to practical problems of work and change. Bernard Burnes describes the Harwood research, in which French played a central part, as the foundation of OD [@burnes-2007].
+Bernard Burnes argues that the first phase of the Harwood studies, from 1939 to 1947, laid the foundations of OD [@burnes-2007]. Burnes also names French as a long-standing Harwood collaborator [@burnes-2019].

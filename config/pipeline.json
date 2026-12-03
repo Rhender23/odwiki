@@ -6,6 +6,8 @@
     "summaries",
     "quotes",
     "gaps",
+    "style",
+    "analytics",
     "suppressions"
   ],
   "generators": [

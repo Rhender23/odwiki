@@ -21,7 +21,12 @@ export const source = z.object({
   doi: z.string().regex(/^10\.\d{4,9}\/\S+$/).optional(),
   url: z.string().url().optional(),
   accessed: isoDate.optional(),
-  verified: z.boolean().default(false)   // true once a check confirmed it exists and supports the claim
+  verified: z.boolean().default(false),  // true once a check confirmed it exists and supports the claim
+  // What the writer actually opened and read. Only what was read may support a claim.
+  // full-text: the whole work or page; abstract: the published abstract;
+  // excerpt: a quoted or previewed section; catalog-record: bibliographic data only
+  // (supports author, title, year, and publication facts, nothing more).
+  consulted: z.enum(['full-text', 'abstract', 'excerpt', 'catalog-record']).optional()
 }).strict();
 
 export const review = z.object({

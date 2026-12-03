@@ -62,7 +62,7 @@ pages/*.md ─────┘
 
 ## Checks
 
-Content checks run before every build and stop it on failure: `references`, `citations`, `summaries`, `quotes`, `gaps`, `suppressions`, plus schema validation in the loader. Site checks run on the built output with `npm run check:dist`: `internal-links`, `accessibility`.
+Content checks run before every build and stop it on failure: `references`, `citations`, `summaries`, `quotes`, `gaps`, `style`, `analytics`, `suppressions`, plus schema validation in the loader. Site checks run on the built output with `npm run check:dist`: `internal-links`, `accessibility`.
 
 ## Linking system
 
@@ -75,6 +75,18 @@ The OD Wiki is a network, and it is built to keep getting denser:
 ## Gaps
 
 Every entry type shares an optional `gaps` list (`src/schemas/common.js`): facts the entry should have but cannot yet source. `gapsSection` in `src/render/components.js` shows them on the page under "Not yet confirmed" with a link to send a source; `src/lib/serialize.js` includes them in machine outputs; the `gaps` check keeps them honest; and the link report lists every open gap.
+
+## Quality report
+
+`npm run audit` (`src/tools/quality-report.js`) writes `docs/quality-report.md`. It flags `[citation needed]` markers, gaps, uncited passages, sources cited in text that nobody recorded reading (`consulted`), unverified sources, long sentences, and stock phrases. The rules live in `src/lib/quality.js`, shared with the `style` check, which fails the build on stock phrases.
+
+## Directory
+
+The `listing` type (`content/directory/`) holds free, dated listings of conferences, networks, firms, and practitioners.
+
+## Analytics
+
+`analytics` in `config/site.json` turns on cookie-free Cloudflare Web Analytics. It widens the security policy for Cloudflare's beacon only, adds the beacon tag when a site token is set, and the `analytics` check requires the privacy page to disclose it.
 
 ## Moderation hooks
 

@@ -2,7 +2,7 @@
 id: concept:human-relations-movement
 title: Human relations movement
 slug: human-relations-movement
-summary: The human relations movement was a school of management thought, prominent from the 1930s to the 1950s, that stressed the social side of work, including informal groups, supervision, and morale. Linked above all to Elton Mayo and the Hawthorne studies, it was an important forerunner of Organization Development and has been widely critiqued.
+summary: The human relations movement was a school of management thought, developed at the Harvard Business School between the world wars, that stressed the social side of work, including informal groups and workers' ties to one another. Linked above all to Elton Mayo and the Hawthorne studies, it has been widely critiqued.
 aliases: [Human relations school, Human relations approach]
 domains: [od]
 tags: [history, foundations]
@@ -12,25 +12,36 @@ updated: 2026-12-03
 review: { status: automated, last_reviewed: 2026-12-03, reviewer: automated }
 moderation: { locked: false }
 originators: [person:elton-mayo]
-introduced: 1933
 related: [study:hawthorne-studies, concept:organization-development, model:theory-x-and-theory-y]
 same_as: [https://en.wikipedia.org/wiki/Human_relations_movement]
 fact_sources:
-  originators: [mayo-1933, oconnor-1999]
-  introduced: [mayo-1933]
+  originators: [oconnor-1999]
+gaps:
+  - item: Year the movement began
+    field: introduced
+    note: Sources read give only the period between World War I and the New Deal. Needs a history that dates the movement's start.
 sources:
-  - id: mayo-1933
-    type: book
-    authors: [Elton Mayo]
-    year: 1933
-    title: "The Human Problems of an Industrial Civilization"
-    publisher: Macmillan
-  - id: roethlisberger-dickson-1939
-    type: book
-    authors: [F. J. Roethlisberger, William J. Dickson]
-    year: 1939
-    title: "Management and the Worker"
-    publisher: Harvard University Press
+  - id: hbs-anewvision
+    type: web
+    authors: [Michel Anteby, Rakesh Khurana]
+    year: 2026
+    title: "A New Vision"
+    container: "The Human Relations Movement"
+    publisher: Baker Library Historical Collections, Harvard Business School
+    url: https://www.library.hbs.edu/hc/hawthorne/anewvision.html
+    accessed: 2026-12-03
+    verified: true
+    consulted: full-text
+  - id: britannica-mayo
+    type: web
+    authors: [Encyclopaedia Britannica]
+    year: 2026
+    title: "Elton Mayo"
+    publisher: Encyclopaedia Britannica
+    url: https://www.britannica.com/biography/Elton-Mayo
+    accessed: 2026-12-03
+    verified: true
+    consulted: full-text
   - id: oconnor-1999
     type: article
     authors: [Ellen S. O'Connor]
@@ -42,6 +53,7 @@ sources:
     pages: 117-131
     doi: 10.5465/amr.1999.1580444
     verified: true
+    consulted: abstract
   - id: bruce-nyland-2011
     type: article
     authors: [Kyle Bruce, Chris Nyland]
@@ -53,27 +65,30 @@ sources:
     pages: 383-405
     doi: 10.1177/0170840610397478
     verified: true
+    consulted: abstract
 ---
 
-The human relations movement shifted management attention from the mechanics of work to its social side. Its writers argued that workers' feelings, relationships, and group norms shape output as much as pay and physical conditions. Organization Development (OD) inherited this interest in people and groups, though it later added a stronger emphasis on participation and planned change.
+The human relations movement turned management attention to the social side of work. Research linked to it found that much of what workers valued was their association with others, not only economic reward [@hbs-anewvision]. [[concept:organization-development|Organization Development]] (OD) shares this interest in people and groups [citation needed].
 
 ## Origins
 
-The movement is most closely tied to the [[study:hawthorne-studies|Hawthorne studies]] at Western Electric and to a group of researchers at the Harvard Business School. [[person:elton-mayo|Elton Mayo]] interpreted the studies in *The Human Problems of an Industrial Civilization* (1933). He argued that industrial society had weakened social bonds and that managers should attend to workers' need for belonging [@mayo-1933]. Fritz Roethlisberger and William Dickson's full report, *Management and the Worker* (1939), described the factory as a social system with an informal organization of its own [@roethlisberger-dickson-1939].
+The movement is most closely tied to the [[study:hawthorne-studies|Hawthorne studies]] at Western Electric and to researchers at the Harvard Business School [@hbs-anewvision]. Ellen O'Connor describes its early development at the school under [[person:elton-mayo|Elton Mayo]] and Wallace Donham [@oconnor-1999]. Mayo ran research at Western Electric's Hawthorne Works in Chicago. In *The Human Problems of an Industrial Civilization* (1933), he linked the factory system to the larger society [@britannica-mayo]. His associates F. J. Roethlisberger and William J. Dickson summarized the results in *Management and the Worker* (1939) [@britannica-mayo].
 
 ## Core ideas
 
-- Work groups develop informal norms that can raise or restrict output.
-- Supervision and attention from management affect morale and performance.
-- Workers respond as members of groups, not only as individuals seeking pay.
-- Managers need social and listening skills, not only technical ones [@roethlisberger-dickson-1939][@mayo-1933].
+- Beneath the formal organization chart lies an informal organization, built from relationships and norms that grow over time [@hbs-anewvision].
+- Much of what workers find meaningful is their association with others, not only pay [@hbs-anewvision].
+- Workers may resist incentive plans that set them in competition with coworkers they value [@hbs-anewvision].
+- Productivity depends in part on the unity of small groups [@britannica-mayo].
 
 ## Influence on Organization Development
 
-The movement made the informal side of organizations, including group norms, supervision, and morale, a legitimate subject of management study [@roethlisberger-dickson-1939]. OD inherited this interest in people and groups. Later thinkers such as [[person:douglas-mcgregor|Douglas McGregor]] and the founders of [[concept:group-dynamics|group dynamics]] gave workers a more active role in shaping change than the human relations writers had.
+Michel Anteby and Rakesh Khurana describe the Hawthorne research as offering a new vision for management scholarship and organizational life [@hbs-anewvision]. OD inherited this interest in people and groups [citation needed]. Later thinkers such as [[person:douglas-mcgregor|Douglas McGregor]] and the founders of [[concept:group-dynamics|group dynamics]] gave workers a more active role in shaping change than the human relations writers had [citation needed].
 
 ## Limitations and critiques
 
-Ellen O'Connor traced how the Harvard Business School promoted human relations in the 1920s and 1930s. She argued that its leaders presented the approach as a way to preserve management control amid labor unrest, and that this shaped which ideas were emphasized [@oconnor-1999].
+O'Connor argued that Mayo and Donham won early success by presenting their work as answers to pressing problems. These were the social, economic, and political problems of the years between World War I and the New Deal [@oconnor-1999].
 
-Kyle Bruce and Chris Nyland argued that later accounts gave Mayo too much credit. They showed that many ideas credited to him had earlier roots in the work of other reformers, and that his version gave workers little real voice [@bruce-nyland-2011]. Critics also note that the original Hawthorne data have been reanalyzed many times, with differing conclusions. See [[study:hawthorne-studies|Hawthorne studies]].
+Kyle Bruce and Chris Nyland rejected the standard view of human relations as a humane answer to scientific management. They argued that it was a right-wing, undemocratic response to labor's demand for a voice in management decisions. In their account, it let business leaders keep authority over the workplace [@bruce-nyland-2011]. Anteby and Khurana also count the researchers' neglect of power among the studies' most troubling flaws [@hbs-anewvision].
+
+See [[study:hawthorne-studies|Hawthorne studies]].

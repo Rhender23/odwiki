@@ -2,7 +2,7 @@
 id: concept:resistance-to-change
 title: Resistance to change
 slug: resistance-to-change
-summary: Resistance to change describes the ways people and groups oppose, delay, or question an organizational change. The idea entered management through the 1948 Harwood study by Lester Coch and John R. P. French Jr. Later scholars questioned the concept and recast resistance as ambivalence, feedback, or a product of how change is led.
+summary: Resistance to change describes the ways people and groups oppose, delay, or question an organizational change. Kurt Lewin introduced the term as a systems concept. Later uses cast it as a problem of employees versus managers, and scholars have since recast resistance as ambivalence or as partly created by change agents.
 aliases: [Change resistance, Resistance]
 domains: [od]
 tags: [change, foundations]
@@ -11,25 +11,16 @@ created: 2026-12-03
 updated: 2026-12-03
 review: { status: automated, last_reviewed: 2026-12-03, reviewer: automated }
 moderation: { locked: false }
-originators: [person:john-r-p-french]
-introduced: 1948
+originators: [person:kurt-lewin]
 related: [study:harwood-studies, concept:participation, model:lewins-change-model, method:force-field-analysis, concept:group-dynamics]
 same_as: [https://en.wikipedia.org/wiki/Resistance_to_change]
 fact_sources:
-  originators: [coch-french-1948, dent-goldberg-1999]
-  introduced: [coch-french-1948, dent-goldberg-1999]
+  originators: [dent-goldberg-1999]
+gaps:
+  - item: Year the term was introduced
+    field: introduced
+    note: The Dent and Goldberg (1999) abstract credits Kurt Lewin with introducing the term but gives no year. Piderit (2000) and Desmond and Wilson (2018) do not date it. The full text of Coch and French (1948) was not opened.
 sources:
-  - id: coch-french-1948
-    type: article
-    authors: [Lester Coch, John R. P. French Jr.]
-    year: 1948
-    title: "Overcoming Resistance to Change"
-    container: Human Relations
-    volume: "1"
-    issue: "4"
-    pages: 512-532
-    doi: 10.1177/001872674800100408
-    verified: true
   - id: dent-goldberg-1999
     type: article
     authors: [Eric B. Dent, Susan Galloway Goldberg]
@@ -41,6 +32,7 @@ sources:
     pages: 25-41
     doi: 10.1177/0021886399351003
     verified: true
+    consulted: abstract
   - id: piderit-2000
     type: article
     authors: [Sandy Kristin Piderit]
@@ -51,7 +43,10 @@ sources:
     issue: "4"
     pages: 783-794
     doi: 10.5465/amr.2000.3707722
+    url: https://goal-lab.psych.umn.edu/orgpsych/readings/18.%20Organizational%20Change%20and%20Development/Piderit%20(2000).pdf
+    accessed: 2026-12-03
     verified: true
+    consulted: full-text
   - id: ford-ford-damelio-2008
     type: article
     authors: [Jeffrey D. Ford, Laurie W. Ford, Angelo D'Amelio]
@@ -63,30 +58,59 @@ sources:
     pages: 362-377
     doi: 10.5465/amr.2008.31193235
     verified: true
+    consulted: abstract
+  - id: desmond-wilson-2018
+    type: article
+    authors: [John Desmond, Fiona Wilson]
+    year: 2018
+    title: "Democracy and Worker Representation in the Management of Change: Lessons from Kurt Lewin and the Harwood Studies"
+    container: Human Relations
+    volume: "72"
+    issue: "11"
+    pages: 1805-1830
+    doi: 10.1177/0018726718812168
+    url: https://eprints.gla.ac.uk/176774/1/176774.pdf
+    accessed: 2026-12-03
+    verified: true
+    consulted: full-text
+  - id: coch-french-1948
+    type: article
+    authors: [Lester Coch, John R. P. French Jr.]
+    year: 1948
+    title: "Overcoming Resistance to Change"
+    container: Human Relations
+    volume: "1"
+    issue: "4"
+    pages: 512-532
+    doi: 10.1177/001872674800100408
+    verified: true
+    consulted: catalog-record
 ---
 
-Resistance to change is one of the most used, and most debated, ideas in [[concept:organization-development|Organization Development]] (OD). It names the behavior of people who oppose or slow a change, from open protest to quiet noncompliance. How practitioners understand it shapes how they plan and lead change.
+Resistance to change names the ways people oppose or slow a change. Eric Dent and Susan Galloway Goldberg called it one of the most widely accepted mental models that shape organizational behavior. They argued that this model gets in the way of putting change into effect [@dent-goldberg-1999]. Researchers have also defined resistance in inconsistent ways [@piderit-2000].
 
 ## Origins
 
-The phrase entered management writing through the [[study:harwood-studies|Harwood studies]]. Lester Coch and [[person:john-r-p-french|John R. P. French Jr.]] studied why garment workers reacted badly to changes in their jobs. Workers who had no say in a change showed lower output, more hostility, and higher turnover. Groups that took part in planning the change recovered faster and then exceeded their earlier output [@coch-french-1948].
+[[person:kurt-lewin|Kurt Lewin]] introduced the term as a systems concept. In his use, resistance was a force that affected managers and employees equally [@dent-goldberg-1999]. Sandy Kristin Piderit notes that Lewin framed resistance as a restraining force, much like a force in physics [@piderit-2000]. See [[method:force-field-analysis|force field analysis]].
 
-Coch and French located resistance in group forces, not in individual stubbornness. Their remedy was [[concept:participation|participation]]. The study drew on [[person:kurt-lewin|Kurt Lewin's]] [[concept:group-dynamics|group dynamics]] and his view of change as a shift in the forces holding a situation steady [@coch-french-1948]. That view also underlies [[method:force-field-analysis|force field analysis]].
+The [[study:harwood-studies|Harwood studies]], overseen by Lewin at a pajama factory, examined how workers responded to changes in their jobs [@desmond-wilson-2018]. Lester Coch and [[person:john-r-p-french|John R. P. French Jr.]] reported the best-known study in 1948 [@coch-french-1948]. A control group was told of a job change and a cut in piece rates. It restricted output, showed hostility toward its supervisor, and filed grievances. Three of its 18 members left within 40 days [@desmond-wilson-2018].
+
+Coch and French traced resistance to group feeling and the dynamics of subgroups. Their remedy was [[concept:participation|participation]] in designing the new jobs and setting rates [@desmond-wilson-2018]. When the remaining members of the control group later worked under full participation, they quickly reached the desired efficiency [@desmond-wilson-2018]. See [[concept:group-dynamics|group dynamics]].
 
 ## How the concept shifted
 
-Eric Dent and Susan Galloway Goldberg traced how the idea changed over five decades. They argued that textbooks came to treat resistance as a trait of employees, which the original study did not claim. People, they wrote, resist losses of status, pay, or comfort, not change as such. They suggested dropping the phrase in favor of more precise descriptions [@dent-goldberg-1999].
+Dent and Goldberg traced how the term became received truth. Later writers kept the term but not its context. They increasingly cast resistance as a psychological problem that set employees against managers [@dent-goldberg-1999]. Dent and Goldberg argued that letting go of the term would make way for more useful models of change. They closed by discussing alternatives [@dent-goldberg-1999].
 
-Sandy Kristin Piderit argued that responses to change are rarely simply for or against. People can hold mixed thoughts, feelings, and intentions about the same change. She proposed treating this ambivalence as normal and as a possible source of better decisions [@piderit-2000].
+Piderit argued that responses to change are rarely just for or against. She proposed viewing them as attitudes with cognitive, emotional, and intentional dimensions. Mixed, or ambivalent, responses are likely the most common first reaction [@piderit-2000]. Ambivalence can prompt dialogue and new ideas, though too much of it can be debilitating [@piderit-2000].
 
 ## Resistance as a relationship
 
-Jeffrey Ford, Laurie Ford, and Angelo D'Amelio argued that resistance is partly created by change agents. Broken agreements, poor communication, and dismissing objections can produce the resistance that leaders then blame on others. They also argued that resistance can help a change by surfacing problems and keeping a topic alive [@ford-ford-damelio-2008].
+Jeffrey Ford, Laurie Ford, and Angelo D'Amelio argued that change agents help create resistance through their own actions and inactions. They also proposed that resistance can be a resource for change [@ford-ford-damelio-2008].
 
 ## Use in practice
 
-OD practitioners typically treat resistance as information about the change and how it is being led. Common responses include involving people in planning, listening to objections, explaining the reasons for change, and addressing real losses [@coch-french-1948][@ford-ford-damelio-2008].
+Coch and French tested participation as a way to reduce resistance [@desmond-wilson-2018]. Piderit asked how the benefits of ambivalence can be balanced against the stress it places on people [@piderit-2000]. Ford and colleagues proposed how resistance might be restructured [@ford-ford-damelio-2008].
 
 ## Limitations and critiques
 
-Critics say the label can serve to dismiss legitimate concerns. Labeling people as resistant may protect leaders from examining their own plans [@dent-goldberg-1999][@ford-ford-damelio-2008].
+Ford and colleagues said the prevailing view tells a one-sided story that favors change agents. It treats resistance as an irrational reaction located in the people being changed [@ford-ford-damelio-2008]. Desmond and Wilson argued that the Harwood researchers framed resistance from management's point of view. They paid little attention to the union perspective [@desmond-wilson-2018].

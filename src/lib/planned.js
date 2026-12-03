@@ -4,8 +4,10 @@
 // next build, with no edit to the linking page.
 import fs from 'node:fs';
 import path from 'node:path';
+import { types } from '../schemas/types.js';
 
-export const ID_PATTERN = /\b(?:person|concept|model|method|organization|study|work|program):[a-z0-9]+(?:-[a-z0-9]+)*/g;
+// Built from the type registry, so a new type needs no change here.
+export const ID_PATTERN = new RegExp(`\\b(?:${Object.keys(types).join('|')}):[a-z0-9]+(?:-[a-z0-9]+)*`, 'g');
 
 export function loadPlanned(root) {
   const file = path.join(root, 'docs/content-plan.md');

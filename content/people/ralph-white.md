@@ -2,7 +2,7 @@
 id: person:ralph-white
 title: Ralph White
 slug: ralph-white
-summary: Ralph K. White was an American social psychologist who, with Kurt Lewin and Ronald Lippitt, conducted the 1930s experiments on democratic, autocratic, and laissez-faire leadership climates. These studies became a cornerstone of group dynamics and leadership research. He later became a leading scholar of the psychology of war and peace.
+summary: Ralph K. White was an American psychologist who, with Kurt Lewin and Ronald Lippitt, studied how authoritarian, democratic, and laissez-faire leadership affected groups of boys. He later studied the psychological causes of war and was known for distinguishing empathy from sympathy for adversaries.
 aliases: [Ralph K. White]
 domains: [od]
 tags: [founder]
@@ -14,7 +14,7 @@ moderation: { locked: false }
 born: 1907
 died: 2007
 living: false
-roles: [Social psychologist, Political psychologist]
+roles: [Psychologist]
 known_for: [study:leadership-climates-experiments]
 studied_with: [person:kurt-lewin, person:ronald-lippitt]
 related: [concept:group-dynamics]
@@ -22,8 +22,8 @@ same_as: []
 fact_sources:
   born: [wagner-2009]
   died: [wagner-2009, wesleyan-2013]
-  known_for: [lewin-lippitt-white-1939, white-lippitt-1960]
-  studied_with: [lewin-lippitt-white-1939, white-lippitt-1960]
+  known_for: [kihlstrom-2019]
+  studied_with: [kihlstrom-2019]
 sources:
   - id: wagner-2009
     type: article
@@ -36,6 +36,7 @@ sources:
     pages: "562"
     doi: 10.1037/a0016594
     verified: true
+    consulted: catalog-record
   - id: wesleyan-2013
     type: web
     authors: [Wesleyan University]
@@ -45,6 +46,7 @@ sources:
     url: https://classnotes.blogs.wesleyan.edu/tag/1929
     accessed: 2026-12-03
     verified: true
+    consulted: full-text
   - id: lewin-lippitt-white-1939
     type: article
     authors: [Kurt Lewin, Ronald Lippitt, Ralph K. White]
@@ -56,30 +58,45 @@ sources:
     pages: 269-299
     doi: 10.1080/00224545.1939.9713366
     verified: true
+    consulted: catalog-record
+  - id: kihlstrom-2019
+    type: chapter
+    authors: [John F. Kihlstrom]
+    year: 2019
+    title: "Lewin, Kurt"
+    container: Encyclopedia of Personality and Individual Differences (V. Zeigler-Hill and T. K. Shackelford, eds.)
+    publisher: Springer Nature
+    doi: 10.1007/978-3-319-28099-8_2206-1
+    url: https://ocf.berkeley.edu/~jfkihlstrom/PDFs/2010s/2019/Kihlstrom_Lewin_EPID2019.pdf
+    accessed: 2026-12-03
+    verified: true
+    consulted: full-text
   - id: white-lippitt-1960
     type: book
     authors: [Ralph K. White, Ronald Lippitt]
     year: 1960
     title: "Autocracy and Democracy: An Experimental Inquiry"
     publisher: Harper
+    verified: true
+    consulted: catalog-record
 ---
 
-Ralph White is best known in [[concept:organization-development|Organization Development]] (OD) as one of the three researchers behind the [[study:leadership-climates-experiments|leadership climates experiments]]. The studies showed that the way a group is led shapes its atmosphere, productivity, and aggression [@lewin-lippitt-white-1939].
+Ralph White is best known in [[concept:organization-development|Organization Development]] (OD) as one of the three researchers behind the [[study:leadership-climates-experiments|leadership climates experiments]] [@lewin-lippitt-white-1939]. John Kihlstrom calls the work a classic study of aggression as a function of leadership atmosphere [@kihlstrom-2019].
 
 ## Early life and education
 
-White graduated from Wesleyan University in 1929 with high distinction in psychology and later earned a PhD at Stanford University [@wesleyan-2013].
+White graduated from Wesleyan University with high distinction in psychology and later earned a PhD at Stanford University [@wesleyan-2013].
 
 ## Career
 
-In the late 1930s White worked with [[person:kurt-lewin|Kurt Lewin]] and [[person:ronald-lippitt|Ronald Lippitt]] at the University of Iowa on experiments with boys' clubs led in different styles [@lewin-lippitt-white-1939]. He taught at several universities and later held a series of positions in the federal government [@wesleyan-2013]. He died on December 25, 2007, at age 100 [@wesleyan-2013][@wagner-2009].
+With [[person:kurt-lewin|Kurt Lewin]] and [[person:ronald-lippitt|Ronald Lippitt]], White published the leadership study in 1939 [@lewin-lippitt-white-1939]. He taught at several universities before becoming a federal official, and he served in many roles in government [@wesleyan-2013]. He died on December 25, 2007, at age 100 [@wesleyan-2013].
 
 ## Contributions
 
-**Leadership climates.** White, Lewin, and Lippitt compared groups whose adult leaders acted in democratic, autocratic, or laissez-faire styles. Autocratic groups showed either high aggression or marked apathy. Democratic groups were friendlier and more cooperative [@lewin-lippitt-white-1939]. White and Lippitt later gave a full account of the research in *Autocracy and Democracy* (1960) [@white-lippitt-1960].
+**Leadership climates.** In the study, groups of boys each worked under an adult who used an authoritarian, democratic, or laissez-faire style. The authoritarian style led to higher levels of aggression. The laissez-faire style fell in between [@kihlstrom-2019]. White and Lippitt later published *Autocracy and Democracy* (1960) [@white-lippitt-1960].
 
-**Psychology of war and peace.** In later decades White studied how misperception and mutual fear lead nations into conflict. He distinguished empathy, understanding an adversary's point of view, from sympathy, sharing their feelings. He served as president of several professional groups, including Psychologists for Social Responsibility [@wesleyan-2013].
+**Psychology of war and peace.** White was among the first to analyze how psychological causes and misunderstandings can lead nations to war. He was best known for a theory that distinguishes empathy from sympathy for one's adversaries [@wesleyan-2013]. He was president of several professional groups, including Psychologists for Social Responsibility [@wesleyan-2013].
 
 ## Influence and legacy
 
-The leadership climates experiments helped establish [[concept:group-dynamics|group dynamics]] as a field and influenced later OD thinking about participation and leadership [@white-lippitt-1960]. His later work was among the first to analyze how misperception and misunderstanding can lead nations into war [@wesleyan-2013].
+The leadership climates experiments are often linked to the study of [[concept:group-dynamics|group dynamics]] and to later OD thinking about leadership. [citation needed]

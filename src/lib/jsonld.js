@@ -69,6 +69,14 @@ export function entryLd(ctx, e) {
     thing.author = a.length ? a : e.author_names.map((n) => ({ '@type': 'Person', name: n }));
     thing.datePublished = String(e.published);
     if (e.publisher_name) thing.publisher = { '@type': 'Organization', name: e.publisher_name };
+  } else if (e.type === 'listing') {
+    if (e.listing_kind === 'conference') thing['@type'] = 'EventSeries';
+    if (e.listing_kind === 'practitioner') thing['@type'] = 'Person';
+    thing.url = e.website;
+    if (e.location) thing.location = e.location;
+    const h = refs(e.hosts);
+    if (h.length) thing.organizer = h;
+    else if (e.host_name) thing.organizer = { '@type': 'Organization', name: e.host_name };
   } else if (e.type === 'program') {
     thing.provider = { '@type': 'EducationalOrganization', name: e.institution_name };
     thing.educationalCredentialAwarded = e.credential;

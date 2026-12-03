@@ -2,7 +2,7 @@
 // in src/render/templates/. Everything else (loading, validation, URLs,
 // indexes, bot outputs) picks it up automatically.
 import { z } from 'zod';
-import { base, entryId, year } from './common.js';
+import { base, entryId, year, isoDate } from './common.js';
 
 const relationList = z.array(entryId).default([]);
 
@@ -116,6 +116,28 @@ export const types = {
     }).strict(),
     relations: ['authors']
   },
+  // Directory listings: current, free listings of OD conferences, networks,
+  // firms, and practitioners. Approved by the owner on December 3, 2026.
+  // Listings are free to appear in; each rests on a public page checked on
+  // a stated date. Practitioner listings follow the living-persons policy.
+  listing: {
+    folder: 'directory',
+    label: 'Directory listing',
+    labelPlural: 'Directory',
+    jsonLd: 'Organization',
+    intro: 'Current Organization Development conferences, networks, firms, and practitioners. Listings are free. Each is checked against its own public page.',
+    schema: base.extend({
+      listing_kind: z.enum(['conference', 'network', 'firm', 'practitioner']),
+      website: z.string().url(),
+      location: z.string().optional(),
+      hosts: relationList,
+      host_name: z.string().optional(),
+      listing_status: z.enum(['active', 'inactive', 'unknown']).default('unknown'),
+      last_checked: isoDate,
+      fact_sources: z.record(z.string(), z.array(z.string())).default({})
+    }).strict(),
+    relations: ['hosts']
+  },
   program: {
     folder: 'programs',
     label: 'Program',
@@ -147,6 +169,7 @@ export const relationLabels = {
   founders: 'Founders',
   researchers: 'Researchers',
   authors: 'Authors',
+  hosts: 'Hosted by',
   related: 'Related entries'
 };
 

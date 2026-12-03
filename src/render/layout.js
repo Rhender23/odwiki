@@ -2,6 +2,14 @@
 import { escapeHtml as esc } from '../lib/markdown.js';
 import { types } from '../schemas/types.js';
 
+// Cloudflare Web Analytics beacon, only when a site token is configured.
+// (When Cloudflare injects the beacon automatically, no tag is needed.)
+function analyticsTag(ctx) {
+  const a = ctx.site.analytics;
+  if (!a?.enabled || !a.token) return '';
+  return `\n<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='${JSON.stringify({ token: a.token }).replace(/'/g, '')}'></script>`;
+}
+
 export function layout(ctx, { title, description = '', path, body, jsonLd = [], mdUrl = null, jsonUrl = null, type = 'website', noindex = false, searchable = true, current = '' }) {
   const s = ctx.site;
   const fullTitle = path === '/' ? `${s.name}: ${s.tagline}` : `${title} | ${s.name}`;
@@ -37,7 +45,7 @@ ${jsonUrl ? `<link rel="alternate" type="application/json" href="${jsonUrl}" tit
 <meta name="twitter:card" content="summary">
 ${noindex ? '<meta name="robots" content="noindex">' : ''}
 ${ld}
-<script src="/assets/site.js" defer></script>
+<script src="/assets/site.js" defer></script>${analyticsTag(ctx)}
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>

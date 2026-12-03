@@ -2,7 +2,7 @@
 id: concept:organizational-culture
 title: Organizational culture
 slug: organizational-culture
-summary: Organizational culture is the pattern of shared assumptions, values, and practices that shapes how members of an organization think and act. The concept became central to management research around 1980. In Organization Development, understanding and changing culture is a core task, guided by models such as Edgar Schein's three levels.
+summary: Organizational culture is the pattern of shared assumptions, values, and practices that shapes how members of an organization think and act. Research on the concept grew from the late 1970s. In Organization Development, understanding and changing culture is a core task, guided by models such as Edgar Schein's three levels.
 aliases: [Corporate culture, Company culture, Workplace culture, Organisational culture]
 domains: [od]
 tags: [culture, foundations]
@@ -24,7 +24,10 @@ sources:
     issue: "4"
     pages: 570-581
     doi: 10.2307/2392363
+    url: https://mail.tku.edu.tw/myday/teaching/992/SMS/S/992SMS_T1_Paper_20110326_On_Studying_Organizational_Cultures.pdf
+    accessed: 2026-12-03
     verified: true
+    consulted: full-text
   - id: smircich-1983
     type: article
     authors: [Linda Smircich]
@@ -36,6 +39,7 @@ sources:
     pages: 339-358
     doi: 10.2307/2392246
     verified: true
+    consulted: abstract
   - id: schein-1990
     type: article
     authors: [Edgar H. Schein]
@@ -46,33 +50,42 @@ sources:
     issue: "2"
     pages: 109-119
     doi: 10.1037/0003-066X.45.2.109
+    url: https://unispital-basel.ch/dam/jcr:22849927-9e79-44d9-8bd7-8e5c7d6800e6/Schein_Organisational_culture_1990.pdf
+    accessed: 2026-12-03
     verified: true
+    consulted: full-text
   - id: martin-1992
     type: book
     authors: [Joanne Martin]
     year: 1992
     title: "Cultures in Organizations: Three Perspectives"
     publisher: Oxford University Press
+    url: https://academic.oup.com/book/54563
+    accessed: 2026-12-03
+    verified: true
+    consulted: abstract
 ---
 
-Organizational culture refers to the shared, often unspoken ways of thinking and acting that develop in an organization over time. Culture shapes what people notice, what they treat as important, and how they respond to change. For this reason, [[concept:organization-development|Organization Development]] (OD) practitioners treat it as both a lens for diagnosis and a target of change [@schein-1990].
+Organizational culture refers to the shared, often unspoken ways of thinking and acting that develop in a group over time. [[person:edgar-schein|Edgar Schein]] described it as including the perceptions, language, and thought processes that a group comes to share [@schein-1990]. Schein named [[concept:organization-development|Organization Development]] (OD) as a field that helps organizations guide how they evolve [@schein-1990].
 
 ## Origins
 
-In 1979, Andrew Pettigrew urged organizational researchers to study culture. He drew on anthropology and pointed to symbols, language, ideology, beliefs, rituals, and myths as ways that organizations create shared meaning, especially at their founding [@pettigrew-1979]. Interest grew quickly in the early 1980s.
+In 1979, Andrew Pettigrew urged organizational researchers to use concepts from sociology and anthropology. He named symbol, language, ideology, belief, ritual, and myth as concepts that grow out of the idea of culture. He focused on how entrepreneurs create culture as they found new organizations [@pettigrew-1979].
 
-Linda Smircich identified two broad ways scholars used the idea. Some treated culture as something an organization *has*, a variable that managers might shape. Others treated culture as something an organization *is*, a lens for understanding organizational life as a whole [@smircich-1983].
+By 1990, Schein noted that the concept had received increasing attention. Interest grew in part as researchers asked why U.S. companies lagged their Japanese counterparts [@schein-1990].
+
+Linda Smircich examined what the concept of culture offers organizational analysis. She found it in five research themes: comparative management, corporate culture, organizational cognition, organizational symbolism, and unconscious processes. Researchers in these themes pursue different purposes and make different assumptions about culture and organization [@smircich-1983].
 
 ## How it works
 
-[[person:edgar-schein|Edgar Schein]] defined culture as a pattern of basic assumptions that a group learns as it solves problems of adapting to its environment and holding itself together. Assumptions that work well are taught to new members as the right way to see and act. He described culture at three levels: visible artifacts, espoused values, and underlying assumptions [@schein-1990]. See [[model:schein-culture-model|Schein's model of organizational culture]].
+Schein defined culture as a pattern of basic assumptions that a group develops as it learns to cope with problems. These problems involve adapting to its environment and holding itself together. Assumptions that work well are taught to new members as the correct way to perceive, think, and feel [@schein-1990]. He described culture at three levels: observable artifacts, values, and basic underlying assumptions [@schein-1990]. See [[model:schein-culture-model|Schein's model of organizational culture]].
 
-Joanne Martin argued that no single view captures culture. She described three perspectives. One sees culture as shared and consistent. A second sees it as divided into subcultures. A third sees it as ambiguous and always in flux [@martin-1992].
+Joanne Martin described three perspectives on culture. One sees members sharing a consensus of values and purpose. A second sees frequent conflict among groups, with limited consensus. A third sees much ambiguity, with consensus and conflict side by side [@martin-1992].
 
 ## Use in practice
 
-OD practitioners assess culture to understand why strategies and changes succeed or fail. Schein advised working with assumptions that support a change rather than trying to replace a whole culture at once [@schein-1990]. Diagnostic frameworks such as the [[model:competing-values-framework|Competing Values Framework]] and the [[model:burke-litwin-model|Burke–Litwin model]] treat culture as one part of a wider system.
+Schein noted that groups do not easily give up their basic assumptions. He described leaders helping members unlearn parts of a culture that no longer work. He saw replacing large numbers of people as a step for extreme cases [@schein-1990]. He also called for diagnosing cultures before a merger [@schein-1990]. Diagnostic frameworks such as the [[model:competing-values-framework|Competing Values Framework]] and the [[model:burke-litwin-model|Burke–Litwin model]] treat culture as one part of a wider system. [citation needed]
 
 ## Limitations and critiques
 
-Scholars disagree about whether culture can be managed. Treating it as a simple lever risks overlooking subcultures, conflict, and ambiguity [@smircich-1983][@martin-1992].
+Martin argued that organizations are best seen through all three perspectives, since each reveals a different kind of truth [@martin-1992]. Schein noted that an organization can contain many subcultures [@schein-1990]. Smircich argued that the strengths and limits of the culture concept must be judged within the assumptions each line of research makes [@smircich-1983].

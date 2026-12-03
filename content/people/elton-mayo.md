@@ -2,7 +2,7 @@
 id: person:elton-mayo
 title: Elton Mayo
 slug: elton-mayo
-summary: Elton Mayo was an Australian-born psychologist and Harvard Business School professor whose interpretation of the Hawthorne studies made him the leading figure of the human relations movement. His argument that work is a social activity shaped management thought and prepared the ground for Organization Development.
+summary: Elton Mayo was an Australian-born scholar and Harvard Business School professor of industrial research. His research at Western Electric's Hawthorne Works and his writing on industrial society made him a leading figure of the human relations school, which stressed the social side of work.
 aliases: [George Elton Mayo, G. Elton Mayo]
 domains: [od]
 tags: [forerunner, history]
@@ -14,31 +14,37 @@ moderation: { locked: false }
 born: 1880
 died: 1949
 living: false
-roles: [Psychologist, Professor of industrial research]
+roles: [Professor of industrial research]
 known_for: [study:hawthorne-studies, concept:human-relations-movement]
 related: [concept:organization-development]
 same_as: [https://en.wikipedia.org/wiki/Elton_Mayo]
 fact_sources:
-  born: [bourke-1986]
-  died: [bourke-1986]
-  known_for: [bourke-1986, mayo-1933, bruce-nyland-2011]
+  born: [mayo-hub, britannica-mayo]
+  died: [mayo-hub, britannica-mayo]
+  roles: [mayo-hub, britannica-mayo]
+  known_for: [britannica-mayo, mayo-hub, oconnor-1999]
 sources:
-  - id: bourke-1986
+  - id: mayo-hub
     type: web
-    authors: [Helen Bourke]
-    year: 1986
-    title: "Mayo, George Elton (1880–1949)"
-    container: Australian Dictionary of Biography, Volume 10
-    publisher: Melbourne University Press; National Centre of Biography, Australian National University
-    url: https://adb.anu.edu.au/biography/mayo-george-elton-7541
+    authors: [Oliver Mayo]
+    year: 2014
+    title: "George Elton Mayo"
+    container: SA History Hub
+    publisher: History Trust of South Australia
+    url: https://sahistoryhub.history.sa.gov.au/?p=18741
     accessed: 2026-12-03
     verified: true
-  - id: mayo-1933
-    type: book
-    authors: [Elton Mayo]
-    year: 1933
-    title: "The Human Problems of an Industrial Civilization"
-    publisher: Macmillan
+    consulted: full-text
+  - id: britannica-mayo
+    type: web
+    authors: [Encyclopaedia Britannica]
+    year: 2026
+    title: "Elton Mayo"
+    publisher: Encyclopaedia Britannica
+    url: https://www.britannica.com/biography/Elton-Mayo
+    accessed: 2026-12-03
+    verified: true
+    consulted: full-text
   - id: bruce-nyland-2011
     type: article
     authors: [Kyle Bruce, Chris Nyland]
@@ -50,6 +56,7 @@ sources:
     pages: 383-405
     doi: 10.1177/0170840610397478
     verified: true
+    consulted: abstract
   - id: oconnor-1999
     type: article
     authors: [Ellen S. O'Connor]
@@ -61,28 +68,31 @@ sources:
     pages: 117-131
     doi: 10.5465/amr.1999.1580444
     verified: true
+    consulted: abstract
 ---
 
-Elton Mayo is the name most closely tied to the [[concept:human-relations-movement|human relations movement]]. Through his writing on the [[study:hawthorne-studies|Hawthorne studies]], he argued that workers are social beings whose feelings and group ties shape their output. The claim helped turn management attention toward the social side of organizations [@mayo-1933][@bruce-nyland-2011].
+Elton Mayo is the name most closely tied to the [[concept:human-relations-movement|human relations movement]]. Ellen O'Connor describes him and Wallace Donham as the leaders of the Human Relations School's early development at the Harvard Business School [@oconnor-1999]. Mayo ran research at Western Electric's Hawthorne Works, known as the [[study:hawthorne-studies|Hawthorne studies]] [@britannica-mayo][@mayo-hub].
 
 ## Early life and education
 
-Mayo was born on December 26, 1880, in Adelaide, South Australia. He studied medicine in Adelaide, Edinburgh, and London before turning to philosophy and psychology, graduating from the University of Adelaide in 1910 [@bourke-1986].
+Mayo was born on December 26, 1880, in Adelaide, South Australia [@mayo-hub][@britannica-mayo]. He studied medicine in Adelaide, Edinburgh, and London but did not finish. He graduated from the University of Adelaide in 1911 with an honors BA [@mayo-hub].
 
 ## Career
 
-In 1911 Mayo became the foundation lecturer in mental and moral philosophy at the University of Queensland, and he held its first chair of philosophy from 1919 to 1923. He left Australia in 1922. With Rockefeller support, he studied labor turnover at a textile mill as a research associate at the Wharton School of the University of Pennsylvania [@bourke-1986].
+Mayo was the founding lecturer in logic, psychology, and ethics at the new University of Queensland. He was promoted to professor of philosophy in 1919 [@mayo-hub]. He left for the United States in 1922 and worked at the University of Pennsylvania [@mayo-hub]. Britannica dates his Pennsylvania years as 1923 to 1926 [@britannica-mayo].
 
-In 1926 Mayo joined the Harvard Business School as an associate professor, becoming professor of industrial research in 1929. He became involved in the studies at Western Electric's Hawthorne Works near Chicago [@bourke-1986]. He retired from Harvard in 1947, moved to England, and died in Guildford, Surrey, on September 1, 1949 [@bourke-1986].
+Mayo was appointed associate professor at Harvard in 1926 and professor of industrial research in 1929 [@mayo-hub]. Britannica gives his years as professor of industrial research at the Harvard Graduate School of Business Administration as 1926 to 1947 [@britannica-mayo]. He was asked to run experiments already under way at Western Electric's Hawthorne plant in Chicago [@mayo-hub]. Britannica dates the start of his research there to 1927 [@britannica-mayo].
+
+Mayo retired to England in 1947 [@mayo-hub]. Accounts of his death differ. One gives September 1, 1949, at Guildford, Surrey [@mayo-hub]. Another gives September 7, 1949, at Polesden Lacey, Surrey [@britannica-mayo].
 
 ## Contributions
 
-In *The Human Problems of an Industrial Civilization* (1933), Mayo used the Hawthorne findings to argue that industrial society had broken down traditional social ties. He held that managers should rebuild cooperation by attending to workers' social needs [@mayo-1933]. He developed the theme in *The Social Problems of an Industrial Civilization* (1945) [@bourke-1986].
+Mayo published *The Human Problems of an Industrial Civilization* in 1933 and *The Social Problems of an Industrial Civilization* in 1945 [@mayo-hub]. Britannica calls the 1933 book probably his most important. It says Mayo used it to link the factory system to the larger society [@britannica-mayo]. His associates F. J. Roethlisberger and William J. Dickson summarized the Hawthorne results in *Management and the Worker* (1939) [@britannica-mayo].
 
 ## Influence and legacy
 
-Mayo's writing gave the human relations movement its best-known voice and helped make the work group a subject of management study. This concern with people and groups is part of the background of Organization Development (OD) [@bruce-nyland-2011].
+Britannica describes Mayo as an early leader in industrial sociology. It credits him with stressing that productivity depends on the unity of small groups [@britannica-mayo]. This concern with people and groups is part of the background of Organization Development (OD) [citation needed].
 
 ## Assessment
 
-Mayo's reputation is contested. Ellen O'Connor argued that the Harvard Business School promoted his human relations program partly as a way to preserve management authority amid labor unrest [@oconnor-1999]. Kyle Bruce and Chris Nyland argued that later accounts deified Mayo. In their view, he received credit for ideas developed by others, while his own approach gave workers little real voice [@bruce-nyland-2011].
+O'Connor argued that Mayo and Donham won early success by presenting their work as answers to pressing problems. These were the social, economic, and political problems of the years between World War I and the New Deal [@oconnor-1999]. Kyle Bruce and Chris Nyland rejected the standard view of human relations as a humane answer to scientific management. They argued that Mayo and his allies built it to keep authority in the hands of business leaders. In their account, it was a response to labor's demand for a voice in management decisions [@bruce-nyland-2011].

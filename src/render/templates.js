@@ -63,6 +63,17 @@ export const infoboxes = {
       { label: 'Website', html: e.website ? `<a href="${esc(e.website)}" rel="noopener noreferrer">${esc(e.website.replace(/^https?:\/\//, ''))}</a>` : '' }
     ]
   }),
+  listing: (ctx, e) => ({
+    title: 'Listing details',
+    rows: [
+      { label: 'Kind', html: esc(e.listing_kind) },
+      { label: 'Hosted by', html: linkList(ctx, e.hosts) || (e.host_name ? esc(e.host_name) : '') },
+      { label: 'Location', html: e.location ? esc(e.location) : '' },
+      { label: 'Status', html: e.listing_status !== 'unknown' ? esc(e.listing_status) : 'Not confirmed' },
+      { label: 'Website', html: `<a href="${esc(e.website)}" rel="noopener noreferrer">${esc(e.website.replace(/^https?:\/\//, ''))}</a>` },
+      { label: 'Last checked', html: `<time datetime="${e.last_checked}">${esc(e.last_checked)}</time>` }
+    ]
+  }),
   study: (ctx, e) => ({
     title: 'At a glance',
     rows: [

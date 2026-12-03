@@ -1,5 +1,5 @@
 // Reusable page parts. Each returns an HTML string. Templates compose these.
-import { escapeHtml as esc, renderInline } from '../lib/markdown.js';
+import { escapeHtml as esc, renderInline, citationNeededCount } from '../lib/markdown.js';
 import { formatCitation, sourceLink } from '../lib/citation.js';
 import { lookup } from '../lib/stubs.js';
 
@@ -70,18 +70,19 @@ export function pageTools(ctx, e) {
   const subject = encodeURIComponent(`Correction: ${e.id}`);
   return `<section class="page-tools" aria-labelledby="tools-title"><h2 id="tools-title">This entry</h2><ul>
 <li><a href="mailto:${ctx.site.contact.corrections}?subject=${subject}">Report an error</a></li>
-${e.gaps?.length ? `<li><a href="#gaps-title">Help fill a gap</a></li>` : ''}
+${e.gaps?.length || citationNeededCount(e.body) ? `<li><a href="#gaps-title">Help fill a gap</a></li>` : ''}
 <li><a href="/opt-out-and-takedown/">Request removal</a></li>
 </ul></section>`;
 }
 
 // Gaps: what this entry does not yet know. Shown openly so people can help.
-export function gapsSection(ctx, e) {
-  if (!e.gaps?.length) return '';
+export function gapsSection(ctx, e, citationNeeded = 0) {
+  if (!e.gaps?.length && !citationNeeded) return '';
   const subject = encodeURIComponent(`Gap: ${e.id}`);
   const items = e.gaps.map((g) => `<li>${esc(g.item)}${g.note ? `<span class="gap-note"> ${esc(g.note)}</span>` : ''}</li>`).join('');
   return `<section class="gaps" data-pagefind-ignore aria-labelledby="gaps-title"><h2 id="gaps-title">Not yet confirmed</h2>
-<p>This entry leaves out the following because no published source has been found yet.</p>
-<ul>${items}</ul>
+${e.gaps?.length ? `<p>This entry leaves out the following because no published source has been found yet.</p>
+<ul>${items}</ul>` : ''}
+${citationNeeded ? `<p>${citationNeeded === 1 ? 'One statement on this page is' : `${citationNeeded} statements on this page are`} marked <em>citation needed</em>. They await a published source.</p>` : ''}
 <p>If you know a published source, <a href="mailto:${ctx.site.contact.corrections}?subject=${subject}">send it to the editors</a>. See <a href="/corrections/">Corrections</a>.</p></section>`;
 }

@@ -12,7 +12,8 @@
     "check": "node src/check.js",
     "check:dist": "node src/check.js --dist",
     "preview": "node src/preview.js",
-    "links": "node src/tools/link-report.js"
+    "links": "node src/tools/link-report.js",
+    "audit": "node src/tools/quality-report.js"
   },
   "repository": {
     "type": "git",

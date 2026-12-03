@@ -1,6 +1,7 @@
 // Markdown rendering with two OD Wiki extensions:
 //   [[person:kurt-lewin]] or [[person:kurt-lewin|Lewin]]  -> link to an entry
 //   [@source-id]                                         -> numbered citation
+//   [citation needed]                                    -> visible flag on an unsourced statement
 // Raw HTML in content is disabled for security.
 import MarkdownIt from 'markdown-it';
 import { titleFromId } from './planned.js';
@@ -18,6 +19,11 @@ md.renderer.rules.link_open = (tokens, idx, options, env, self) => {
 
 const ENTRY_LINK = /\[\[([a-z]+:[a-z0-9-]+)(?:\|([^\]]+))?\]\]/g;
 const CITE = /\[@([a-z0-9-]+)\]/g;
+export const CITATION_NEEDED = /\[citation needed\]/g;
+
+export function citationNeededCount(body) {
+  return [...body.matchAll(CITATION_NEEDED)].length;
+}
 
 // Returns citation order (source ids in order of first use).
 export function citationOrder(body) {
@@ -43,6 +49,7 @@ function preprocess(body, ctx, mode) {
     const n = order.indexOf(id) + 1;
     return mode === 'md' ? `[${n}]` : `@@CITE${n}@@`;
   });
+  out = out.replace(CITATION_NEEDED, mode === 'md' ? '[citation needed]' : '@@CN@@');
   return { text: out, order };
 }
 
@@ -51,6 +58,7 @@ export function renderHtml(body, ctx) {
   let html = md.render(text);
   html = html.replace(/@@CITE(\d+)@@/g, (_, n) =>
     `<sup class="cite"><a href="#source-${n}" id="cite-ref-${n}" aria-label="Source ${n}">${n}</a></sup>`);
+  html = html.replace(/@@CN@@/g, '<sup class="cn"><a href="#gaps-title">citation needed</a></sup>');
   return { html, order };
 }
 

@@ -2,7 +2,7 @@
 id: concept:diagnostic-od
 title: Diagnostic OD
 slug: diagnostic-od
-summary: Diagnostic OD is the classical form of Organization Development, in which a practitioner gathers data about an organization, compares it with a model of effective functioning, and uses the findings to plan change. Gervase Bushe and Robert Marshak named it in 2009 to contrast it with dialogic OD.
+summary: Diagnostic OD is the original form of Organization Development, in which a practitioner gathers valid data about an organization, compares it with a prescriptive model or desired future state, and uses the findings to guide change. Gervase Bushe and Robert Marshak named it in 2009 to contrast it with dialogic forms of OD.
 aliases: [Diagnostic Organization Development, Classical OD]
 domains: [od]
 tags: [practice, change]
@@ -30,6 +30,7 @@ sources:
     pages: 348-368
     doi: 10.1177/0021886309335070
     verified: true
+    consulted: full-text
   - id: weisbord-1976
     type: article
     authors: [Marvin R. Weisbord]
@@ -41,6 +42,7 @@ sources:
     pages: 430-447
     doi: 10.1177/105960117600100405
     verified: true
+    consulted: abstract
   - id: burke-litwin-1992
     type: article
     authors: [W. Warner Burke, George H. Litwin]
@@ -52,29 +54,31 @@ sources:
     pages: 523-545
     doi: 10.1177/014920639201800306
     verified: true
+    consulted: abstract
 ---
 
-Diagnostic OD describes the approach that shaped [[concept:organization-development|Organization Development]] (OD) from its beginnings through the late twentieth century. The practitioner studies the organization as it is, often with the help of a model, and the findings guide what changes to make. The label was coined to distinguish this approach from [[concept:dialogic-od|dialogic OD]] [@bushe-marshak-2009].
+Diagnostic OD is the name Gervase Bushe and Robert Marshak gave to the original form of [[concept:organization-development|Organization Development]] (OD). The practitioner gathers valid data about the organization and compares it with a prescriptive model or a desired future state. The findings guide what changes to make. The label contrasts this approach with [[concept:dialogic-od|dialogic OD]] [@bushe-marshak-2009].
 
 ## Origins
 
-[[person:gervase-bushe|Gervase Bushe]] and [[person:robert-marshak|Robert Marshak]] introduced the term in 2009. They traced diagnostic OD to [[person:kurt-lewin|Kurt Lewin]] and to [[concept:action-research|action research]], in which data collection and feedback precede action [@bushe-marshak-2009].
+[[person:gervase-bushe|Gervase Bushe]] and [[person:robert-marshak|Robert Marshak]] introduced the term in 2009. They tied diagnostic OD to [[person:kurt-lewin|Kurt Lewin]]'s view that research should come before change. They also tied it to [[concept:action-research|action research]] as a data-based change method [@bushe-marshak-2009].
 
 ## How it works
 
 Bushe and Marshak describe several premises of diagnostic OD:
 
-- An organization is an open system with an objective reality that can be studied.
-- Valid data, gathered with sound methods, should guide change.
-- Change is a planned, episodic process, often moving from a current state to a desired future state.
-- The practitioner stands somewhat apart from the system in order to assess it [@bushe-marshak-2009].
+- An organization is an open or living system.
+- There is an objective reality that can be studied.
+- Creating valid data is a core task, and the data guide change.
+- Change is episodic, linear, and goal oriented.
+- The consultant is a central actor in diagnosis and intervention [@bushe-marshak-2009].
 
-Practitioners use diagnostic models to decide where to look and what to compare. [[person:marvin-weisbord|Marvin Weisbord's]] [[model:six-box-model|six-box model]] directs attention to purposes, structure, relationships, rewards, leadership, and helpful mechanisms [@weisbord-1976]. The [[model:burke-litwin-model|Burke–Litwin model]] distinguishes transformational factors, such as mission and culture, from transactional ones, such as structure and systems [@burke-litwin-1992]. The [[model:congruence-model|congruence model]] is another widely used framework.
+Practitioners use diagnostic models as the standard against which they compare the organization [@bushe-marshak-2009]. [[person:marvin-weisbord|Marvin Weisbord's]] [[model:six-box-model|six-box model]] directs attention to purposes, structure, relationships, rewards, leadership, and helpful mechanisms [@weisbord-1976]. The [[model:burke-litwin-model|Burke–Litwin model]] distinguishes transformational factors, such as mission and culture, from transactional ones, such as structure and systems [@burke-litwin-1992]. The [[model:congruence-model|congruence model]] is another widely used framework [citation needed].
 
 ## Use in practice
 
-A typical diagnostic engagement follows the pattern of action research. The practitioner gathers data through interviews or surveys, analyzes it, feeds it back to the client, and plans action jointly with them [@bushe-marshak-2009]. This work is often called [[concept:organizational-diagnosis|organizational diagnosis]]. [[method:survey-feedback|Survey feedback]] is a classic diagnostic method.
+Bushe and Marshak note that virtually all OD textbooks describe data gathering as diagnosis (see [[concept:organizational-diagnosis|organizational diagnosis]]). They list [[method:survey-feedback|survey feedback]] among diagnostic methods, which support problem solving, choices, and action planning [@bushe-marshak-2009].
 
 ## Limitations and critiques
 
-Bushe and Marshak argued that diagnostic premises fit poorly with complex, fast-changing settings, where there may be no single objective picture to diagnose. They also stressed that diagnostic and dialogic practice share OD's humanistic values, and that many practitioners draw on both [@bushe-marshak-2009].
+Bushe and Marshak argued that rapid change can make data collection and diagnosis hard or beside the point. They linked diagnosis to the assumption of a single objective reality, which dialogic forms reject. They held that the newer forms keep OD's humanistic and democratic values. They also warned against mixing the two forms without knowing it [@bushe-marshak-2009].

@@ -2,7 +2,7 @@
 id: concept:group-dynamics
 title: Group dynamics
 slug: group-dynamics
-summary: Group dynamics is the study of how groups form, function, and change, and of the forces that shape behavior within them. Kurt Lewin named and founded the field in the 1940s. Its findings on participation, norms, and feedback became a scientific foundation of Organization Development.
+summary: Group dynamics is the study of how groups work and how they change. Kurt Lewin was the first psychologist to study it, and he founded the Research Center for Group Dynamics in 1945. It is one of the main elements of Lewin's planned approach to change, which lies at the core of Organization Development.
 aliases: [Group processes, Dynamics of groups]
 domains: [od]
 tags: [group-dynamics, foundations, history]
@@ -15,67 +15,78 @@ originators: [person:kurt-lewin]
 related: [concept:field-theory, organization:research-center-for-group-dynamics, method:t-groups, study:leadership-climates-experiments, model:tuckman-stages, concept:resistance-to-change]
 same_as: [https://en.wikipedia.org/wiki/Group_dynamics]
 fact_sources:
-  originators: [lewin-1947, burnes-cooke-2013]
+  originators: [burnes-2019, rcgd-history]
 sources:
-  - id: lewin-1947
+  - id: burnes-2019
     type: article
-    authors: [Kurt Lewin]
-    year: 1947
-    title: "Frontiers in Group Dynamics: Concept, Method and Reality in Social Science; Social Equilibria and Social Change"
-    container: Human Relations
-    volume: "1"
+    authors: [Bernard Burnes]
+    year: 2019
+    title: "The Origins of Lewin's Three-Step Model of Change"
+    container: The Journal of Applied Behavioral Science
+    volume: "56"
     issue: "1"
-    pages: 5-41
-    doi: 10.1177/001872674700100103
+    pages: 32-59
+    doi: 10.1177/0021886319892685
+    url: https://core.ac.uk/download/237669887.pdf
+    accessed: 2026-12-03
     verified: true
-  - id: cartwright-1951
+    consulted: full-text
+  - id: burnes-2004
     type: article
-    authors: [Dorwin Cartwright]
-    year: 1951
-    title: "Achieving Change in People: Some Applications of Group Dynamics Theory"
-    container: Human Relations
-    volume: "4"
-    issue: "4"
-    pages: 381-392
-    doi: 10.1177/001872675100400404
+    authors: [Bernard Burnes]
+    year: 2004
+    title: "Kurt Lewin and the Planned Approach to Change: A Re-appraisal"
+    container: Journal of Management Studies
+    volume: "41"
+    issue: "6"
+    pages: 977-1002
+    doi: 10.1111/j.1467-6486.2004.00463.x
     verified: true
-  - id: burnes-cooke-2013
-    type: article
-    authors: [Bernard Burnes, Bill Cooke]
-    year: 2013
-    title: "Kurt Lewin's Field Theory: A Review and Re-evaluation"
-    container: International Journal of Management Reviews
-    volume: "15"
-    issue: "4"
-    pages: 408-425
-    doi: 10.1111/j.1468-2370.2012.00348.x
+    consulted: abstract
+  - id: rcgd-history
+    type: web
+    authors: [Research Center for Group Dynamics]
+    year: 2026
+    title: "History"
+    publisher: Research Center for Group Dynamics, Institute for Social Research, University of Michigan
+    url: https://rcgd.isr.umich.edu/leadership-mission/history/
+    accessed: 2026-12-03
     verified: true
+    consulted: full-text
   - id: cartwright-zander-1953
     type: book
     authors: [Dorwin Cartwright, Alvin Zander]
     year: 1953
     title: "Group Dynamics: Research and Theory"
     publisher: Row, Peterson
+    verified: true
+    consulted: catalog-record
 ---
 
-Group dynamics is the scientific study of groups: how they develop, how members influence one another, and how groups resist or take on change. In [[concept:organization-development|Organization Development]] (OD), it supplies much of the evidence behind team building, participative change, and laboratory training [@burnes-cooke-2013].
+Group dynamics is the study of how groups work and how they change. Research in the field has covered group productivity, communication, membership, leadership, and relations between groups [@rcgd-history]. Bernard Burnes names group dynamics as one of the main elements of Lewin's planned approach to change [@burnes-2004]. He places Lewin's work at the core of [[concept:organization-development|Organization Development]] (OD) [@burnes-2019].
 
 ## Origins
 
-[[person:kurt-lewin|Kurt Lewin]] is generally credited with naming the field. He treated the group as a whole with its own forces, not just a collection of individuals. In 1945 he founded the [[organization:research-center-for-group-dynamics|Research Center for Group Dynamics]] at MIT to study these forces through experiments and field research [@burnes-cooke-2013]. His 1947 paper "Frontiers in Group Dynamics" set out the program. It argued that group life could be studied scientifically and that groups settle into quasi-stationary equilibria, which change when the forces around them shift [@lewin-1947].
+[[person:kurt-lewin|Kurt Lewin]] was the first psychologist to study group dynamics. He treated a group as a whole whose members share a common fate, not as a set of separate individuals [@burnes-2019]. In 1945 he founded the [[organization:research-center-for-group-dynamics|Research Center for Group Dynamics]] at MIT. After Lewin died in 1947, the center moved to the University of Michigan in 1948 [@rcgd-history].
 
-Earlier work by Lewin, [[person:ronald-lippitt|Ronald Lippitt]], and [[person:ralph-white|Ralph White]] on [[study:leadership-climates-experiments|leadership climates]] showed that the style of leadership changed the atmosphere and behavior of whole groups. Burnes and Cooke place group dynamics alongside [[concept:field-theory|field theory]], action research, and the three-step model as the four elements of Lewin's approach to change [@burnes-cooke-2013].
+In his 1947 paper "Frontiers in Group Dynamics," Lewin described group life as held in quasi-stationary equilibria. Opposing forces keep each such state at its level [@burnes-2019]. Earlier, Lewin and colleagues had run experiments comparing autocratic and democratic leadership [@burnes-2019]. See [[study:leadership-climates-experiments|leadership climates experiments]].
+
+Burnes lists four main elements of Lewin's planned approach to change. They are [[concept:field-theory|field theory]], group dynamics, action research, and the three-step model [@burnes-2004].
 
 ## How it works
 
-Group dynamics studies forces such as cohesion, norms, roles, leadership, communication, and decision making. A central finding for change work is that people's attitudes are anchored in the groups they belong to. [[person:dorwin-cartwright|Dorwin Cartwright]], Lewin's successor at the center, summarized the practical lessons in 1951. He argued that the group is both a target and a medium of change. Change is easier when members share a strong sense of belonging and see the need for change themselves [@cartwright-1951].
+Lewin saw social change as a group activity. Burnes notes that, for Lewin, changes in individuals would not last unless group norms and routines changed too [@burnes-2019]. Group dynamics became a key way to understand how a group would react to change. Lewin also wrote of an inner [[concept:resistance-to-change|resistance to change]] that must be overcome [@burnes-2019].
 
-Cartwright and [[person:alvin-zander|Alvin Zander]] collected the early research in *Group Dynamics: Research and Theory* (1953), which helped define the field for a generation [@cartwright-zander-1953].
+[[person:dorwin-cartwright|Dorwin Cartwright]] directed the center from 1948 to 1958. [[person:alvin-zander|Alvin Zander]] directed it from 1959 to 1978 [@rcgd-history]. Their book *Group Dynamics: Research and Theory* was first published in 1953 [@cartwright-zander-1953].
 
 ## Use in practice
 
-Group dynamics research gave rise to the [[method:t-groups|T-group]], in which participants learn about group behavior by studying their own group as it forms. It also underpins [[concept:participation|participation]] as a strategy for change and for reducing [[concept:resistance-to-change|resistance to change]] [@cartwright-1951]. Later models such as [[model:tuckman-stages|Tuckman's stages of group development]] built on the same tradition.
+Research at the center included work on improving how groups function, including [[method:t-groups|T-groups]] [@rcgd-history]. In Lewin's wider network, the [[organization:ntl-institute|National Training Laboratories]] focused on T-groups, while the center concentrated on group dynamics research [@burnes-2019].
+
+At the Harwood factory, output changes that work groups decided on together were sustained [@burnes-2019]. See [[concept:participation|participation]].
+
+Later models such as [[model:tuckman-stages|Tuckman's stages of group development]] built on the same tradition. [citation needed]
 
 ## Limitations and critiques
 
-Burnes and Cooke note that later scholars often reduced Lewin's work to simple formulas and lost its focus on whole groups and their context [@burnes-cooke-2013]. Much early research also used small, short-lived groups, which may not reflect long-standing work teams.
+Critics have argued that Lewin's approach to change assumed a stable state and suited only small-scale change. They also said it ignored power and politics and was top-down [@burnes-2004]. Burnes challenged these views and argued that the approach is still relevant [@burnes-2004]. He also argues that common accounts of [[model:lewins-change-model|Lewin's change model]] are simplified versions of his ideas [@burnes-2019].

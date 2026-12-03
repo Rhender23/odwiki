@@ -62,6 +62,9 @@ The working queue for the OD Wiki: the full Organization Development universe, a
 - model:johari-window
 - model:kotter-eight-steps
 - model:competing-values-framework
+- listing:aom-odc-division
+- listing:isodc
+- listing:cbodn
 - concept:group-dynamics
 - concept:resistance-to-change
 - concept:participation
@@ -78,15 +81,22 @@ The working queue for the OD Wiki: the full Organization Development universe, a
 - person:alfred-marrow
 - person:ralph-white
 
-## Phase 10: Directory (needs owner approval)
+## Phase 10: Directory
 
-The live listings the owner wants first: practitioners, firms, conferences, and programs. These need a listing type that does not exist yet. Automated runs may not add a new entry type (CLAUDE.md). Until the owner approves the type and its module, these items wait here. Each listing must be free to list, sourced to a public page, and current. Living people follow the living-persons rules. Never scrape a site that forbids it (LinkedIn, for example).
+Approved by the owner on December 3, 2026. Free listings of current OD conferences, networks, firms, and practitioners (type `listing`, folder `content/directory/`). Rules:
 
-Conferences: OD Network, ISODC, NTL Institute events, ICA events, and the Academy of Management OD division meeting
+- Listing is free. Never charge to be listed.
+- Each listing rests on the organization's own public page, read on the date in `last_checked`. Never list from memory or from a third-party roundup alone.
+- State dates as "as of" the check date. Record anything the public page does not say (founding year, next event, location) as a gap.
+- Set `listing_status: active` only when a current page shows current activity. Otherwise use `unknown` and add a gap.
+- Practitioners follow the living-persons policy: public professional facts only. Never scrape a site that forbids it (LinkedIn, for example).
+- Re-check every listing at least every six months and update `last_checked`.
 
-Firms: list American OD and change consultancies once a source confirms each firm is active
+Networks and conferences: listing:od-network, listing:ntl-institute-programs, listing:atd-orgdev-conference, listing:minnesota-od-network, listing:omaha-od-network
 
-Programs: OD and organizational development degree programs, each checked against the school's own catalog
+Firms: add American OD and change consultancies once their own site confirms each is active.
+
+Programs: degree and certificate programs are built as `program` entries (Phase 7), checked against each school's own catalog.
 
 ## Skipped
 
