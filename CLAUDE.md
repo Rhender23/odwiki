@@ -23,7 +23,7 @@ Any automated session working in this repository must follow these rules. They o
 
 ## Writing style
 
-Follow `docs/style-guide.md`: approachable business formal, short sentences, plain words, every claim cited. Use American English and American dates. Build the most foundational, most densely connected content first, regardless of country.
+Follow `docs/style-guide.md`: approachable business formal, short sentences, plain words, every claim cited. Use American English and American dates. Build foundational, densely connected content first.
 
 ## How the code is organized
 
