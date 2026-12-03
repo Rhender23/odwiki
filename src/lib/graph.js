@@ -1,5 +1,7 @@
 // Relationship graph. Turns relation fields into edges, fills in the reverse
 // direction (backlinks), and exposes the lineage data the bot layer publishes.
+import { entryLinks } from './markdown.js';
+
 const inverse = {
   influenced_by: 'influenced',
   influenced: 'influenced_by',
@@ -14,6 +16,7 @@ export function buildGraph(ctx) {
   };
 
   for (const e of ctx.entries) {
+    for (const target of entryLinks(e.body)) add(e.id, target, 'mentions');
     for (const rel of [...e.typeDef.relations, 'related']) {
       for (const target of e[rel] || []) {
         add(e.id, target, rel);

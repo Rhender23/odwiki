@@ -3,6 +3,7 @@
 //   [@source-id]                                         -> numbered citation
 // Raw HTML in content is disabled for security.
 import MarkdownIt from 'markdown-it';
+import { titleFromId } from './planned.js';
 
 const md = new MarkdownIt({ html: false, linkify: true, typographer: true });
 
@@ -32,7 +33,7 @@ function preprocess(body, ctx, mode) {
   const order = citationOrder(body);
   let out = body.replace(ENTRY_LINK, (_, id, label) => {
     const target = ctx.byId.get(id);
-    const text = label || (target ? target.title : id);
+    const text = label || (target ? target.title : titleFromId(id));
     if (!target) return text;
     return mode === 'md' ? `[${text}](${ctx.site.url}${target.url})` : `[${text}](${target.url})`;
   });

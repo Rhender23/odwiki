@@ -49,7 +49,7 @@ The NTL Institute grew out of the work of [[person:kurt-lewin|Kurt Lewin]] and h
 
 ## History
 
-After a 1946 workshop in Connecticut revealed the learning power of open feedback in groups, its organizers planned a summer laboratory for the following year. Lewin died in early 1947, before it took place. Leland Bradford, Kenneth Benne, and Ronald Lippitt went ahead, and the first National Training Laboratory in Group Development was held in Bethel, Maine, in the summer of 1947 [@highhouse-2002][@marrow-1969].
+After a 1946 workshop in Connecticut revealed the learning power of open feedback in groups, its organizers planned a summer laboratory for the following year. Lewin died in early 1947, before it took place. [[person:leland-bradford|Leland Bradford]], [[person:kenneth-benne|Kenneth Benne]], and [[person:ronald-lippitt|Ronald Lippitt]] went ahead, and the first National Training Laboratory in Group Development was held in Bethel, Maine, in the summer of 1947 [@highhouse-2002][@marrow-1969].
 
 The Bethel laboratories brought together educators, managers, community leaders, and researchers for several weeks of experiential learning. The [[method:t-groups|T-group]] became the core of the program [@bradford-gibb-benne-1964].
 

@@ -61,7 +61,7 @@ sources:
     publisher: University of Pennsylvania Press
 ---
 
-The Tavistock Institute of Human Relations brought together psychoanalysis, systems thinking, and field research to study how people work and live together. Its work gave Organization Development two of its major traditions: sociotechnical design and group relations.
+The Tavistock Institute of Human Relations brought together psychoanalysis, systems thinking, and field research to study how people work and live together. Its work gave [[concept:organization-development|Organization Development]] two of its major traditions: sociotechnical design and group relations.
 
 ## History
 
@@ -75,7 +75,7 @@ In the same year, the institute launched the journal *Human Relations*. It was f
 
 **Group relations and open systems.** The institute developed an approach that combined psychoanalytic ideas about groups with open systems thinking, later formalized by Eric Miller, A. K. Rice, and others [@tavistock-our-story].
 
-**Action research.** Tavistock projects in industry, health care, and public services combined research with practical change, and were documented in the institute's anthologies [@trist-murray-1990].
+**[[concept:action-research|Action research]].** Tavistock projects in industry, health care, and public services combined research with practical change, and were documented in the institute's anthologies [@trist-murray-1990].
 
 ## Current status
 

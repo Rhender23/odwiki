@@ -63,7 +63,7 @@ Trist was a founding member of the Tavistock Institute of Human Relations in Lon
 
 **Turbulent environments.** In 1965, Trist and Fred Emery described four types of organizational environments, from placid to "turbulent fields" in which change arises from the environment itself. They argued that organizations facing turbulence need new forms of cooperation and values to adapt [@emery-trist-1965].
 
-**Action research.** Trist's projects combined research with practical intervention, an approach collected in the Tavistock anthologies he co-edited [@trist-murray-1990].
+**[[concept:action-research|Action research]].** Trist's projects combined research with practical intervention, an approach collected in the Tavistock anthologies he co-edited [@trist-murray-1990].
 
 ## Influence and legacy
 

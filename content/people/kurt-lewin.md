@@ -71,13 +71,13 @@ Kurt Lewin was a psychologist whose research on how groups behave and change lai
 
 Lewin was born in 1890 in Mogilno, then part of Prussia. He studied and later taught at the University of Berlin, where he worked among the Gestalt psychologists, who emphasized studying wholes rather than isolated parts. He emigrated to the United States in 1933, after the Nazi rise to power, and held positions at Cornell University and the University of Iowa [@marrow-1969].
 
-In 1945 he founded the Research Center for Group Dynamics at the Massachusetts Institute of Technology. He died in February 1947, at age 56 [@marrow-1969][@burnes-2004].
+In 1945 he founded the [[organization:research-center-for-group-dynamics|Research Center for Group Dynamics]] at the Massachusetts Institute of Technology. He died in February 1947, at age 56 [@marrow-1969][@burnes-2004].
 
 ## Contributions
 
 **Field theory.** Lewin argued that behavior results from the interaction of a person and their environment, which he called the "life space." This view underlies his [[method:force-field-analysis|force field analysis]] [@burnes-2004].
 
-**Group dynamics.** With Ronald Lippitt and Ralph White, Lewin studied groups of children led in democratic, autocratic, and laissez-faire styles. The experiments found marked differences in group climate and aggression across the styles, and became classic studies of leadership [@lewin-lippitt-white-1939].
+**Group dynamics.** With [[person:ronald-lippitt|Ronald Lippitt]] and Ralph White, Lewin studied groups of children led in democratic, autocratic, and laissez-faire styles. The experiments found marked differences in group climate and aggression across the styles, and became classic studies of leadership [@lewin-lippitt-white-1939].
 
 **Action research.** In a 1946 paper, Lewin described research that combines inquiry with action, carried out in repeated cycles of planning, acting, and evaluating. This approach became the core method of OD [@lewin-1946]. See [[concept:action-research]].
 

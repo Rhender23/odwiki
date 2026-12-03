@@ -49,7 +49,7 @@ The T-group is a learning method in which a small group of people, usually witho
 
 ## Origins
 
-The T-group came out of a 1946 workshop in Connecticut on intergroup relations, run by [[person:kurt-lewin|Kurt Lewin]] and colleagues including Leland Bradford, Kenneth Benne, and Ronald Lippitt. Researchers met each evening to discuss their observations of the day's sessions. When some participants asked to sit in, they began responding to what was said about them. The staff found that this open discussion of the group's own behavior was a powerful way to learn [@highhouse-2002][@marrow-1969].
+The T-group came out of a 1946 workshop in Connecticut on intergroup relations, run by [[person:kurt-lewin|Kurt Lewin]] and colleagues including [[person:leland-bradford|Leland Bradford]], [[person:kenneth-benne|Kenneth Benne]], and [[person:ronald-lippitt|Ronald Lippitt]]. Researchers met each evening to discuss their observations of the day's sessions. When some participants asked to sit in, they began responding to what was said about them. The staff found that this open discussion of the group's own behavior was a powerful way to learn [@highhouse-2002][@marrow-1969].
 
 The following summer, in 1947, the organizers held the first laboratory in Bethel, Maine. This program grew into the [[organization:ntl-institute|NTL Institute]], and the T-group became its signature method [@highhouse-2002].
 

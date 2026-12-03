@@ -6,6 +6,7 @@ import path from 'node:path';
 import matter from 'gray-matter';
 import * as yaml from 'js-yaml';
 import { types } from '../schemas/types.js';
+import { loadPlanned } from './planned.js';
 
 export const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
 
@@ -68,8 +69,12 @@ export function loadContext({ includeDrafts = false } = {}) {
     !suppressions.includes(e.id) && (includeDrafts || e.status === 'published')
   );
 
+  const builtIds = new Set(entries.map((e) => e.id));
+  const planned = new Set([...loadPlanned(ROOT)].filter((id) => !builtIds.has(id) && !suppressions.includes(id)));
+
   return {
     root: ROOT,
+    planned,
     dist: path.join(ROOT, 'dist'),
     site,
     pipeline,

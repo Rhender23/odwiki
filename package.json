@@ -11,7 +11,8 @@
     "build": "node src/build.js && pagefind --site dist --output-subdir pagefind",
     "check": "node src/check.js",
     "check:dist": "node src/check.js --dist",
-    "preview": "node src/preview.js"
+    "preview": "node src/preview.js",
+    "links": "node src/tools/link-report.js"
   },
   "repository": {
     "type": "git",

@@ -71,7 +71,7 @@ sources:
     publisher: Basic Books
 ---
 
-The Research Center for Group Dynamics was the first research institute devoted to the scientific study of groups. Its work on group behavior, leadership, and change fed directly into the methods of Organization Development.
+The Research Center for Group Dynamics was the first research institute devoted to the scientific study of groups. Its work on group behavior, leadership, and change fed directly into the methods of [[concept:organization-development|Organization Development]].
 
 ## History
 

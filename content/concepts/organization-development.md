@@ -46,7 +46,7 @@ Organization Development is both a body of knowledge and a way of working. OD pr
 
 ## Definition
 
-Richard Beckhard offered one of the most widely cited early definitions. He described OD as a planned effort, spanning the whole organization and supported from the top, to improve the organization's effectiveness and health through deliberate interventions informed by behavioral science [@beckhard-1969]. Later definitions share three ideas: change is planned, it is grounded in data about the organization, and it relies on the participation of the people involved [@french-bell-1999].
+[[person:richard-beckhard|Richard Beckhard]] offered one of the most widely cited early definitions. He described OD as a planned effort, spanning the whole organization and supported from the top, to improve the organization's effectiveness and health through deliberate interventions informed by behavioral science [@beckhard-1969]. Later definitions share three ideas: change is planned, it is grounded in data about the organization, and it relies on the participation of the people involved [@french-bell-1999].
 
 ## Origins
 

@@ -15,7 +15,7 @@ export function entryData(ctx, e) {
   out.markdown_url = `${base}${e.mdUrl}`;
   out.type_label = e.typeDef.label;
   for (const rel of [...e.typeDef.relations, 'related']) {
-    out[rel] = (e[rel] || []).map((id) => ({ id, title: ctx.byId.get(id)?.title, url: `${base}${ctx.byId.get(id)?.url}` }));
+    out[rel] = (e[rel] || []).filter((id) => ctx.byId.has(id)).map((id) => ({ id, title: ctx.byId.get(id).title, url: `${base}${ctx.byId.get(id).url}` }));
   }
   out.sources = e.sources.map((s) => ({ ...s, citation: formatCitation(s).replace(/\*/g, ''), link: sourceLink(s) }));
   out.license = ctx.site.license.url;
@@ -36,7 +36,7 @@ export function entryMarkdown(ctx, e) {
   if (e.location) facts.push(`- Location: ${e.location}`);
   if (e.introduced) facts.push(`- Introduced: ${e.introduced}`);
   for (const rel of e.typeDef.relations) {
-    const ids = e[rel] || [];
+    const ids = (e[rel] || []).filter((id) => ctx.byId.has(id));
     if (ids.length) facts.push(`- ${relationLabels[rel]}: ${ids.map((id) => ctx.byId.get(id)?.title || id).join('; ')}`);
   }
   if (e.same_as.length) facts.push(`- Same as: ${e.same_as.join(' ; ')}`);

@@ -15,6 +15,7 @@ export function entryLink(ctx, id) {
 }
 
 export function linkList(ctx, ids) {
+  ids = ids.filter((id) => ctx.byId.has(id));
   if (!ids.length) return '';
   return `<ul>${ids.map((id) => `<li>${entryLink(ctx, id)}</li>`).join('')}</ul>`;
 }
