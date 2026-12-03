@@ -13,7 +13,7 @@ Email [editors@odwiki.org](mailto:editors@odwiki.org) from an address we can rea
 - the page address, and
 - whether you want the information corrected or removed.
 
-We aim to act on removal requests within five business days. Once an entry is removed at your request, it is added to a permanent suppression list so automated systems do not re-create it, even if the same information appears elsewhere. We do not publish the suppression list.
+Once an entry is removed at your request, it is added to a permanent suppression list so automated systems do not re-create it, even if the same information appears elsewhere. We do not publish the suppression list.
 
 Historical figures who have died may be corrected but are not removed, because they are part of the documented history of the field.
 

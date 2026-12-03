@@ -17,7 +17,7 @@ export default function homePage(ctx) {
   const body = `
 <section class="hero">
   <h1>${esc(s.tagline)}</h1>
-  <p class="lede">The OD Wiki is the definitive record of Organization Development: the people who built the field, the ideas and methods they created, and the institutions where that work happened. Every entry is sourced, reviewed, and kept current.</p>
+  <p class="lede">The OD Wiki is the definitive record of Organization Development: the people who built the field, the ideas and methods they created, and the institutions where that work happened. Every claim is linked to its source.</p>
   <form class="hero-search" action="/search/" method="get" role="search">
     <input type="search" name="q" aria-label="Search the OD Wiki" placeholder="Search people, concepts, and methods">
     <button type="submit">Search</button>

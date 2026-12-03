@@ -16,7 +16,7 @@ Anyone may report an error by email to [editors@odwiki.org](mailto:editors@odwik
 
 ## How contributions are reviewed
 
-Every proposed page or change must meet our [Editorial standards](/editorial-standards/) and pass the same automated checks as every other entry. Human moderators review contributions and have final authority over what is published.
+Every proposed page or change must meet our [Editorial standards](/editorial-standards/) and pass the same automated checks as every other entry. Human editors review contributions and have final authority over what is published.
 
 ## Automated contributions
 

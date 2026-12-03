@@ -8,7 +8,7 @@ The OD Wiki is the definitive reference on Organization Development (OD). It rec
 
 ## Who publishes it
 
-The OD Wiki is published by OWL (OD Wiki Lab). OWL does not sell consulting services and does not endorse any practitioner, program, or firm listed here.
+The OD Wiki is published by OWL (OD Wiki Lab). Inclusion in the OD Wiki is not an endorsement.
 
 ## What it covers
 

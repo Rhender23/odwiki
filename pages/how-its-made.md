@@ -4,7 +4,7 @@ description: How entries are researched, written, checked, and corrected, includ
 updated: 2026-12-02
 ---
 
-The OD Wiki is produced with the help of AI systems, under published rules and automated checks, with human moderators who can review and override any automated decision. We state this plainly because readers deserve to know how a reference is made.
+The OD Wiki is produced with the help of AI systems, under published rules and automated checks, with human editors who can override any automated decision. We state this plainly because readers deserve to know how a reference is made.
 
 ## How an entry is written
 
@@ -16,7 +16,7 @@ The OD Wiki is produced with the help of AI systems, under published rules and a
 
 ## Human oversight
 
-Human moderators can review any entry, correct it, and lock it. A locked entry cannot be changed by automated systems. Moderators can also override any automated decision, including a decision to publish, update, or decline a change.
+Human editors can correct or lock any entry. A locked entry cannot be changed by automated systems. Editors can also override any automated decision, including a decision to publish, update, or decline a change.
 
 ## Corrections
 

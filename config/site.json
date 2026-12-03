@@ -22,27 +22,76 @@
   "domains": {
     "od": "Organization Development"
   },
-  "activeDomains": ["od"],
+  "activeDomains": [
+    "od"
+  ],
   "nav": [
-    { "label": "People", "href": "/people/" },
-    { "label": "Concepts", "href": "/concepts/" },
-    { "label": "Models", "href": "/models/" },
-    { "label": "Methods", "href": "/methods/" },
-    { "label": "Organizations", "href": "/organizations/" },
-    { "label": "About", "href": "/about/" }
+    {
+      "label": "People",
+      "href": "/people/"
+    },
+    {
+      "label": "Concepts",
+      "href": "/concepts/"
+    },
+    {
+      "label": "Models",
+      "href": "/models/"
+    },
+    {
+      "label": "Methods",
+      "href": "/methods/"
+    },
+    {
+      "label": "Organizations",
+      "href": "/organizations/"
+    },
+    {
+      "label": "About",
+      "href": "/about/"
+    }
   ],
   "footerLinks": [
-    { "label": "About", "href": "/about/" },
-    { "label": "How the OD Wiki is made", "href": "/how-its-made/" },
-    { "label": "Editorial standards", "href": "/editorial-standards/" },
-    { "label": "Living persons policy", "href": "/living-persons/" },
-    { "label": "Contributing", "href": "/contributing/" },
-    { "label": "Corrections", "href": "/corrections/" },
-    { "label": "Opt-out and takedown", "href": "/opt-out-and-takedown/" },
-    { "label": "For machines", "href": "/for-machines/" },
-    { "label": "License", "href": "/license/" },
-    { "label": "Terms of use", "href": "/terms/" },
-    { "label": "Privacy", "href": "/privacy/" }
+    {
+      "label": "About",
+      "href": "/about/"
+    },
+    {
+      "label": "How the OD Wiki is made",
+      "href": "/how-its-made/"
+    },
+    {
+      "label": "Editorial standards",
+      "href": "/editorial-standards/"
+    },
+    {
+      "label": "Living persons policy",
+      "href": "/living-persons/"
+    },
+    {
+      "label": "Contributing",
+      "href": "/contributing/"
+    },
+    {
+      "label": "Corrections",
+      "href": "/corrections/"
+    },
+    {
+      "label": "Opt-out and takedown",
+      "href": "/opt-out-and-takedown/"
+    },
+    {
+      "label": "License",
+      "href": "/license/"
+    },
+    {
+      "label": "Terms of use",
+      "href": "/terms/"
+    },
+    {
+      "label": "Privacy",
+      "href": "/privacy/"
+    }
   ],
   "summaryMaxWords": 60,
   "minSourcesPerEntry": 2,

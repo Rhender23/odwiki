@@ -67,8 +67,6 @@ export function entryMeta(ctx, e) {
 export function pageTools(ctx, e) {
   const subject = encodeURIComponent(`Correction: ${e.id}`);
   return `<section class="page-tools" aria-labelledby="tools-title"><h2 id="tools-title">This entry</h2><ul>
-<li><a href="${e.mdUrl}">View as Markdown</a></li>
-<li><a href="/data/entries/${e.type}/${e.slug}.json">View as JSON</a></li>
 <li><a href="mailto:${ctx.site.contact.corrections}?subject=${subject}">Report an error</a></li>
 <li><a href="/opt-out-and-takedown/">Request removal</a></li>
 </ul></section>`;

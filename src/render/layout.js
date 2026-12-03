@@ -1,7 +1,7 @@
 // Page shell: head metadata, header, footer. Every HTML page passes through here.
 import { escapeHtml as esc } from '../lib/markdown.js';
 
-export function layout(ctx, { title, description = '', path, body, jsonLd = [], mdUrl = null, type = 'website', noindex = false, searchable = true, current = '' }) {
+export function layout(ctx, { title, description = '', path, body, jsonLd = [], mdUrl = null, jsonUrl = null, type = 'website', noindex = false, searchable = true, current = '' }) {
   const s = ctx.site;
   const fullTitle = path === '/' ? `${s.name}: ${s.tagline}` : `${title} | ${s.name}`;
   const canonical = `${s.url}${path}`;
@@ -19,6 +19,9 @@ export function layout(ctx, { title, description = '', path, body, jsonLd = [], 
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${canonical}">
 ${mdUrl ? `<link rel="alternate" type="text/markdown" href="${mdUrl}" title="Markdown version">` : ''}
+${jsonUrl ? `<link rel="alternate" type="application/json" href="${jsonUrl}" title="Structured data">` : ''}
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
 <link rel="alternate" type="application/feed+json" href="/feed.json" title="${esc(s.name)} updates">
 <link rel="alternate" type="application/atom+xml" href="/feed.xml" title="${esc(s.name)} updates">
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">

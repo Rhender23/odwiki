@@ -34,6 +34,7 @@ ${breadcrumb([{ label: 'Home', href: '/' }, { label: e.typeDef.labelPlural, href
       body,
       jsonLd: [entryLd(ctx, e)],
       mdUrl: e.mdUrl,
+      jsonUrl: `/data/entries/${e.type}/${e.slug}.json`,
       type: 'article',
       current: `/${e.typeDef.folder}/`
     }));
