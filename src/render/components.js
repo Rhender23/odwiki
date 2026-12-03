@@ -1,6 +1,7 @@
 // Reusable page parts. Each returns an HTML string. Templates compose these.
 import { escapeHtml as esc, renderInline } from '../lib/markdown.js';
 import { formatCitation, sourceLink } from '../lib/citation.js';
+import { lookup } from '../lib/stubs.js';
 
 export function breadcrumb(items) {
   const li = items.map((it, i) => i === items.length - 1
@@ -10,12 +11,12 @@ export function breadcrumb(items) {
 }
 
 export function entryLink(ctx, id) {
-  const e = ctx.byId.get(id);
+  const e = lookup(ctx, id);
   return e ? `<a href="${e.url}">${esc(e.title)}</a>` : esc(id);
 }
 
 export function linkList(ctx, ids) {
-  ids = ids.filter((id) => ctx.byId.has(id));
+  ids = ids.filter((id) => lookup(ctx, id));
   if (!ids.length) return '';
   return `<ul>${ids.map((id) => `<li>${entryLink(ctx, id)}</li>`).join('')}</ul>`;
 }

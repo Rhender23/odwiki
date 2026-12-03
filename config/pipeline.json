@@ -10,6 +10,7 @@
   "generators": [
     "static-assets",
     "entry-pages",
+    "stub-pages",
     "index-pages",
     "static-pages",
     "home-page",

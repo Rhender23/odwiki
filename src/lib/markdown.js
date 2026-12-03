@@ -4,6 +4,7 @@
 // Raw HTML in content is disabled for security.
 import MarkdownIt from 'markdown-it';
 import { titleFromId } from './planned.js';
+import { lookup } from './stubs.js';
 
 const md = new MarkdownIt({ html: false, linkify: true, typographer: true });
 
@@ -32,9 +33,10 @@ export function entryLinks(body) {
 function preprocess(body, ctx, mode) {
   const order = citationOrder(body);
   let out = body.replace(ENTRY_LINK, (_, id, label) => {
-    const target = ctx.byId.get(id);
+    const target = lookup(ctx, id);
     const text = label || (target ? target.title : titleFromId(id));
-    if (!target) return text;
+    // Machine-readable copies link only to published entries, never to placeholders.
+    if (!target || (target.stub && mode === 'md')) return text;
     return mode === 'md' ? `[${text}](${ctx.site.url}${target.url})` : `[${text}](${target.url})`;
   });
   out = out.replace(CITE, (_, id) => {

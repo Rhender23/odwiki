@@ -1,0 +1,20 @@
+// Placeholder pages for planned entries that published entries link to (see src/lib/stubs.js).
+import { layout } from '../render/layout.js';
+import { breadcrumb, linkList } from '../render/components.js';
+import { escapeHtml as esc } from '../lib/markdown.js';
+
+export default function stubPages(ctx) {
+  for (const s of ctx.stubs.values()) {
+    const body = `
+${breadcrumb([{ label: 'Home', href: '/' }, { label: s.typeDef.labelPlural, href: `/${s.typeDef.folder}/` }, { label: s.title }])}
+<article class="entry">
+  <div class="entry-body">
+    <span class="type-label">${esc(s.typeDef.label)}</span>
+    <h1>${esc(s.title)}</h1>
+    <p class="summary"><span class="summary-label">In progress</span>This entry is being researched and written. It will be published here once it meets the OD Wiki's sourcing standards.</p>
+    <section class="relations" aria-labelledby="mentioned-in"><h2 id="mentioned-in">Mentioned in</h2>${linkList(ctx, [...s.mentionedIn])}</section>
+  </div>
+</article>`;
+    ctx.write(s.url, layout(ctx, { title: `${s.title} (in progress)`, path: s.url, body, noindex: true, searchable: false, current: `/${s.typeDef.folder}/` }));
+  }
+}

@@ -82,3 +82,8 @@ Every entry carries `review` (automated or human-reviewed, with a date) and `mod
 - **A new machine output:** add `src/generators/<name>.js` exporting `default (ctx) => {}` and list it in `config/pipeline.json`.
 - **A new rule:** add `src/checks/<name>.js` returning a list of problems and list it in `config/pipeline.json`.
 - **A new domain** (for example, employee relations): add it to `config/site.json` under `domains`, then tag entries. URLs do not change.
+
+
+## Placeholder pages
+
+`src/lib/stubs.js` finds every planned entry that a published entry links to, and `src/generators/stub-pages.js` gives each one a placeholder page at its final URL. A placeholder makes no claims: it shows the name, an "In progress" note, and the entries that mention it. Placeholders are noindex and stay out of search, index pages, the sitemap, feeds, llms.txt, /data, and Markdown twins. Publishing the real entry replaces the placeholder automatically. Remove `stub-pages` from `config/pipeline.json` to switch placeholders off; links to planned pages then render as plain text.

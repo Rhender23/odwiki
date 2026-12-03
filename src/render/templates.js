@@ -2,15 +2,16 @@
 // template handles everything else. To change one type's page, edit its block.
 import { escapeHtml as esc } from '../lib/markdown.js';
 import { linkList } from './components.js';
+import { lookup } from '../lib/stubs.js';
 
 const years = (a, b) => (a ? `${a}${b ? `–${b}` : ''}` : '');
 const list = (items) => (items.length ? `<ul>${items.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : '');
 
 // Every named person, linked when their entry is published (matched by relation ID or title).
 const people = (ctx, ids, names) => {
-  const linked = ids.map((id) => ctx.byId.get(id)).filter(Boolean);
+  const linked = ids.map((id) => lookup(ctx, id)).filter(Boolean);
   const items = names.map((n) => {
-    const e = linked.find((x) => x.title === n || x.aliases.includes(n) || n.includes(x.title.split(' ').pop()));
+    const e = linked.find((x) => x.title === n || (x.aliases || []).includes(n) || n.includes(x.title.split(' ').pop()));
     return e ? `<li><a href="${e.url}">${esc(n)}</a></li>` : `<li>${esc(n)}</li>`;
   });
   return items.length ? `<ul>${items.join('')}</ul>` : '';

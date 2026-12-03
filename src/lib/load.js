@@ -7,6 +7,7 @@ import matter from 'gray-matter';
 import * as yaml from 'js-yaml';
 import { types } from '../schemas/types.js';
 import { loadPlanned } from './planned.js';
+import { buildStubs } from './stubs.js';
 
 export const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
 
@@ -72,7 +73,7 @@ export function loadContext({ includeDrafts = false } = {}) {
   const builtIds = new Set(entries.map((e) => e.id));
   const planned = new Set([...loadPlanned(ROOT)].filter((id) => !builtIds.has(id) && !suppressions.includes(id)));
 
-  return {
+  const ctx = {
     root: ROOT,
     planned,
     dist: path.join(ROOT, 'dist'),
@@ -84,6 +85,8 @@ export function loadContext({ includeDrafts = false } = {}) {
     byId: new Map(visible.map((e) => [e.id, e])),
     errors
   };
+  ctx.stubs = buildStubs(ctx);
+  return ctx;
 }
 
 export function loadStaticPages() {
