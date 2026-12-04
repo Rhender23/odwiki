@@ -1,5 +1,10 @@
 # OD Wiki: rules for automated work
 
+# TEMPORARY HOLD (December 3, 2026): READ FIRST
+
+New-entry runs are on hold while the research, write, and review workflow is built. If you are a scheduled content run, write no new entries, publish nothing, and make no commits. Report only that this hold is active. The hold ends when `docs/workflow.md` exists in this repository and this notice is removed. A linking-only run may continue.
+
+
 This repository builds **the OD Wiki** (odwiki.org), published by **OWL (OD Wiki Lab)**. The public product is "the OD Wiki". OWL is the lab behind it. Never call the site "OWL".
 
 Any automated session working in this repository must follow these rules. They override convenience.
