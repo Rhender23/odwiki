@@ -5,8 +5,11 @@ import { escapeHtml as esc } from '../lib/markdown.js';
 
 export default function stubPages(ctx) {
   for (const s of ctx.stubs.values()) {
+    // A section index exists only once an entry of that type is published.
+    const hasIndex = ctx.entries.some((e) => e.type === s.typeDef.type);
+    const section = hasIndex ? { label: s.typeDef.labelPlural, href: `/${s.typeDef.folder}/` } : { label: s.typeDef.labelPlural };
     const body = `
-${breadcrumb([{ label: 'Home', href: '/' }, { label: s.typeDef.labelPlural, href: `/${s.typeDef.folder}/` }, { label: s.title }])}
+${breadcrumb([{ label: 'Home', href: '/' }, section, { label: s.title }])}
 <article class="entry">
   <div class="entry-body">
     <span class="type-label">${esc(s.typeDef.label)}</span>
