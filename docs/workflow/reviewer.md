@@ -6,6 +6,10 @@ You edit only the review files in your task. Never edit an entry, a research fil
 
 For each entry in your task, open `content/<folder>/<slug>.md`, `research/<folder>/<slug>.md`, and the review file `reviews/<folder>/<slug>.md` (already created with verdict `pending`).
 
+## What fails an entry
+
+Fail an entry only for a factual or sourcing error: a claim the source does not say or contradicts, a sentence with no support in the ledger, a wrong name, date, or attribution, a source that does not exist or is described wrongly, or a definition that is circular or plainly wrong. Style, wording, jargon, tone, and "could be clearer" points are notes, not failures. Record them under Findings as notes. A summary fails only if it states something unsupported or is over 60 words.
+
 ## Checks
 
 1. **Claims.** For every row in the research file's `claims` ledger: open the source (use the source's URL or DOI from the entry's `sources`, or search for it), find the excerpt, and confirm it appears and supports the claim as stated in the entry. A claim fails if the text is not found, says something different, or says less than the entry says. Check at least 90% of the rows. Count rows checked in `claims_checked` and rows that failed in `claims_failed`.

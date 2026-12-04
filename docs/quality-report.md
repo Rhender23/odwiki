@@ -1,13 +1,13 @@
 # Quality report
 
-Generated 2026-12-03 by `npm run audit`. Do not edit by hand.
+Generated 2026-12-04 by `npm run audit`. Do not edit by hand.
 
-Entries: 58. With no flags: 1.
+Entries: 78. With no flags: 1.
 
 | Flag | Count |
 | --- | --- |
 | Citation needed | 12 |
-| Gaps | 28 |
+| Gaps | 122 |
 | Uncited passages | 19 |
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |
@@ -25,6 +25,14 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@burnes-2004] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: french-bell-1999 is not marked verified
 - Long sentences: 38 words: "Instead of studying a problem from the outside and then handing over r…"
+
+### `concept:autonomous-work-groups`
+
+- Gaps: Who coined the term "autonomous work group"
+- Gaps: Year the term was introduced
+- Gaps: Evaluations of the Volvo Kalmar and Uddevalla plants
+- Gaps: Meta-analytic evidence on outcomes
+- Gaps: Differences from quality circles and participative management
 
 ### `concept:diagnostic-od`
 
@@ -52,6 +60,12 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Citation needed: 3 statement(s) marked [citation needed]
 - Sources not confirmed by reading: [@nadler-1977] supports text, but only its catalog record was read
 
+### `concept:field-theory`
+
+- Gaps: Year the theory was introduced
+- Gaps: First use of the phrase "field theory" for Lewin's psychology
+- Gaps: Comparison with Bourdieu's field theory in sociology
+
 ### `concept:group-dynamics`
 
 - Citation needed: 1 statement(s) marked [citation needed]
@@ -61,6 +75,14 @@ How to clear a flag: find a published source you can open and read, cite it, and
 
 - Citation needed: 3 statement(s) marked [citation needed]
 - Gaps: Year the movement began
+
+### `concept:learning-organization`
+
+- Gaps: Who first used the phrase "learning organization"
+- Gaps: Year the concept was introduced
+- Gaps: Link between Forrester's system dynamics and Senge's systems thinking
+- Gaps: Meta-analytic evidence linking learning-organization measures to performance
+- Gaps: Original text of Pedler, Burgoyne and Boydell's The Learning Company
 
 ### `concept:organization-development`
 
@@ -73,6 +95,24 @@ How to clear a flag: find a published source you can open and read, cite it, and
 ### `concept:organizational-culture`
 
 - Citation needed: 1 statement(s) marked [citation needed]
+
+### `concept:organizational-diagnosis`
+
+- Gaps: Who coined the term and when it was first used
+- Gaps: Originators of the practice
+- Gaps: Who carried the medical term into organization studies
+- Gaps: Year of Harry Levinson's original Organizational Diagnosis
+- Gaps: Empirical evidence that diagnosis improves change outcomes
+
+### `concept:organizational-effectiveness`
+
+- Gaps: Who first used the phrase "organizational effectiveness"
+- Gaps: Whether the term was borrowed from another field
+- Gaps: Year the concept was introduced
+- Gaps: Campbell's 1977 survey of effectiveness criteria
+- Gaps: Population-ecology and "demise" critiques
+- Gaps: Meta-analytic evidence on effectiveness criteria or predictors
+- Gaps: Line between organizational effectiveness and organizational performance
 
 ### `concept:organizational-learning`
 
@@ -99,6 +139,14 @@ How to clear a flag: find a published source you can open and read, cite it, and
 
 - Gaps: Year the term was introduced
 - Sources not confirmed by reading: [@coch-french-1948] supports text, but only its catalog record was read
+
+### `concept:social-constructionism`
+
+- Gaps: Originator of the concept
+- Gaps: Year the concept was introduced
+- Gaps: Berger and Luckmann's own statement of the thesis
+- Gaps: Burr's definition
+- Gaps: Constructionist basis of appreciative inquiry in Cooperrider and Srivastva (1987)
 
 ### `concept:sociotechnical-systems`
 
@@ -226,6 +274,14 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@cummings-bridgman-brown-2016] supports text, but what was read is not recorded (set consulted)
 - Sources not confirmed by reading: [@burnes-2020] supports text, but what was read is not recorded (set consulted)
 
+### `model:likert-four-systems`
+
+- Gaps: Year the four systems were first published
+- Gaps: Structure and items of the Profile of Organizational Characteristics
+- Gaps: Findings of Butterfield and Farris (1974) on System 4 in Brazil
+- Gaps: Contingency-theory critiques of System 4
+- Gaps: Origin and meaning of "System 4T"
+
 ### `model:schein-culture-model`
 
 - Sources not confirmed by reading: [@schein-1990] supports text, but what was read is not recorded (set consulted)
@@ -255,6 +311,20 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@tuckman-1965] supports text, but what was read is not recorded (set consulted)
 - Sources not confirmed by reading: [@tuckman-jensen-1977] supports text, but what was read is not recorded (set consulted)
 
+### `organization:institute-for-social-research`
+
+- Gaps: Founders of the institute
+- Gaps: Current staff size and budget from the institute
+- Gaps: Independent history of ISR's role in organizational behavior and T-groups
+
+### `organization:isodc`
+
+- Gaps: Location of the society's headquarters
+- Gaps: Founding year of the Organization Development Institute
+- Gaps: Founding year of the Organization Development Journal
+- Gaps: Requirements for the RODC designation
+- Gaps: Independent assessment of the society
+
 ### `organization:ntl-institute`
 
 - Gaps: Whether the institute is active today, and its current location
@@ -275,6 +345,13 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@loveridge-willman-deery-2007] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: marrow-1969 is not marked verified
 
+### `organization:survey-research-center`
+
+- Gaps: Names of the six associates who came with Likert
+- Gaps: Year the Michigan election study began
+- Gaps: Current staff size and budget
+- Gaps: Independent history of the center
+
 ### `organization:tavistock-institute`
 
 - Uncited passages: No citation: "The Tavistock Institute of Human Relations brought together psychoanalysis, systems thinki…"
@@ -290,6 +367,14 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@marrow-1969] supports text, but only its catalog record was read
 - Sources not confirmed by reading: [@french-1979] supports text, but only its catalog record was read
 
+### `person:alvin-zander`
+
+- Gaps: Birth year and place
+- Gaps: Whether he is living, and death year if not
+- Gaps: Education and degrees
+- Gaps: Whether he worked with Lewin at Iowa before MIT
+- Gaps: Years on the Michigan faculty and year of retirement
+
 ### `person:chris-argyris`
 
 - Gaps: Birth year
@@ -301,6 +386,19 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@argyris-schon-1978] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: argyris-1957 is not marked verified
 - Unverified sources: argyris-schon-1978 is not marked verified
+
+### `person:donald-schon`
+
+- Gaps: Doctoral adviser at Harvard
+- Gaps: Years at the National Bureau of Standards and at OSTI
+- Gaps: First publication years of Displacement of Concepts and Technology and Change
+- Gaps: Original texts of published critiques of reflection-in-action
+
+### `person:dorwin-cartwright`
+
+- Gaps: Honors and awards
+- Gaps: Positions after the RCGD directorship and year of retirement
+- Gaps: Whether Lewin was a doctoral advisor or a postdoctoral mentor
 
 ### `person:douglas-mcgregor`
 
@@ -345,11 +443,43 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@mann-1957] supports text, but only its catalog record was read
 - Sources not confirmed by reading: [@mann-lippitt-1952] supports text, but only its catalog record was read
 
+### `person:gervase-bushe`
+
+- Gaps: Year of his PhD
+- Gaps: Years of his appointments at Simon Fraser University
+- Gaps: First edition of Clear Leadership
+- Gaps: Papers that won his two Douglas McGregor awards
+- Gaps: Published critiques of his work
+
+### `person:harrison-owen`
+
+- Gaps: Year H.H. Owen and Company was founded
+- Gaps: Place of the 1985 symposium where Open Space was first used
+- Gaps: Publication years of his books
+- Gaps: Evidence on Open Space outcomes
+
+### `person:herbert-shepard`
+
+- Gaps: Birth year
+- Gaps: Death year
+- Gaps: Birthplace
+- Gaps: Year of his MIT doctorate
+- Gaps: Years at Esso, Case Western, and Yale
+- Gaps: Neutral account of his role in the Esso Bayway work
+
 ### `person:john-r-p-french`
 
 - Gaps: Birth year
 - Sources not confirmed by reading: [@coch-french-1948] supports text, but only its catalog record was read
 - Sources not confirmed by reading: [@french-israel-as-1960] supports text, but only its catalog record was read
+
+### `person:juanita-brown`
+
+- Gaps: Birth year
+- Gaps: Field, institution, and year of her Ph.D.
+- Gaps: Her work before 1974, including her role in the farmworker movement
+- Gaps: Dates of her MIT and Institute for the Future affiliations
+- Gaps: Comparative evidence on World Café outcomes
 
 ### `person:kenneth-benne`
 
@@ -383,6 +513,13 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Unverified sources: bradford-gibb-benne-1964 is not marked verified
 - Unverified sources: marrow-1969 is not marked verified
 
+### `person:marvin-weisbord`
+
+- Gaps: Birthplace
+- Gaps: Year Productive Workplaces was first published
+- Gaps: Years at Block Petrella Associates and Block Petrella Weisbord
+- Gaps: Published critiques of the Six-Box Model and Future Search
+
 ### `person:ralph-white`
 
 - Citation needed: 1 statement(s) marked [citation needed]
@@ -409,6 +546,14 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Unverified sources: beckhard-harris-1977 is not marked verified
 - Long sentences: 44 words: "**Defining OD.** In *Organization Development: Strategies and Models* …"
 
+### `person:robert-marshak`
+
+- Gaps: Years of his degrees
+- Gaps: Dates and nature of his US government and US Army service
+- Gaps: Years of his board service and his term as Acting Editor of JABS
+- Gaps: First publication of his work on metaphors of change
+- Gaps: Published critiques of his work
+
 ### `person:ronald-lippitt`
 
 - Gaps: Birth year
@@ -419,6 +564,15 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@highhouse-2002] supports text, but what was read is not recorded (set consulted)
 - Sources not confirmed by reading: [@lippitt-watson-westley-1958] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: lippitt-watson-westley-1958 is not marked verified
+
+### `person:sandra-janoff`
+
+- Gaps: Birth year
+- Gaps: Field, institution, and year of her Ph.D.
+- Gaps: Career before Future Search
+- Gaps: Year the first edition of Future Search appeared
+- Gaps: Publication details of Lead More, Control Less
+- Gaps: Published evaluations of Future Search
 
 ### `person:warren-bennis`
 

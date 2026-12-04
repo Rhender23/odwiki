@@ -65,7 +65,7 @@ Most OD work shares a recognizable pattern:
 
 ## Diagnostic and dialogic OD
 
-In 2009, Gervase Bushe and Robert Marshak distinguished two broad forms of OD practice. [[concept:diagnostic-od|Diagnostic OD]] treats the organization as a system that can be objectively assessed and then changed. [[concept:dialogic-od|Dialogic OD]] treats organizations as shaped by the conversations and meanings of their members, and seeks change by changing those conversations. Methods such as [[method:appreciative-inquiry|Appreciative Inquiry]] are often placed in the dialogic group [@bushe-marshak-2009].
+In 2009, [[person:gervase-bushe|Gervase Bushe]] and [[person:robert-marshak|Robert Marshak]] distinguished two broad forms of OD practice. [[concept:diagnostic-od|Diagnostic OD]] treats the organization as a system that can be objectively assessed and then changed. [[concept:dialogic-od|Dialogic OD]] treats organizations as shaped by the conversations and meanings of their members, and seeks change by changing those conversations. Methods such as [[method:appreciative-inquiry|Appreciative Inquiry]] are often placed in the dialogic group [@bushe-marshak-2009].
 
 ## Limitations and critiques
 

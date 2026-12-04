@@ -94,7 +94,7 @@ Scott Highhouse traced the history of the T-group and its use in management deve
 
 ## Data feedback
 
-OD also uses feedback at the level of the organization. Gervase Bushe and Robert Marshak describe the classical approach as [[concept:action-research|action research]], a data-based change method. They list [[method:survey-feedback|survey feedback]] among the methods used to support problem solving and action planning [@bushe-marshak-2009]. David Nadler published *Feedback and Organization Development: Using Data-Based Methods* in 1977 [@nadler-1977]. Nadler argued that data feedback works by generating energy for change and by directing that energy toward specific problems [citation needed].
+OD also uses feedback at the level of the organization. [[person:gervase-bushe|Gervase Bushe]] and [[person:robert-marshak|Robert Marshak]] describe the classical approach as [[concept:action-research|action research]], a data-based change method. They list [[method:survey-feedback|survey feedback]] among the methods used to support problem solving and action planning [@bushe-marshak-2009]. David Nadler published *Feedback and Organization Development: Using Data-Based Methods* in 1977 [@nadler-1977]. Nadler argued that data feedback works by generating energy for change and by directing that energy toward specific problems [citation needed].
 
 ## Evidence on performance feedback
 

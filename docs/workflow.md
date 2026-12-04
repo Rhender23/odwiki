@@ -64,7 +64,7 @@ Finish with a short report: entries published; entries still in the workflow and
 ## Rules for working with sources
 
 - Use WebFetch for sources. The shell's `curl` is blocked for most sites.
-- Add `mailto=editors@odwiki.org` to every OpenAlex and Crossref request. It puts requests in their faster, polite pool.
+- Do not add a `mailto` parameter to OpenAlex or Crossref requests. The permission classifier blocks it. Space requests out instead.
 - One request at a time per site. Never run several fetches to the same host in parallel. If a site rate-limits you, wait 30 seconds with `sleep 30` and retry once, then move on to another source.
 - A claim rests only on text you opened. Record what you read as `full-text`, `abstract`, or `excerpt`.
 

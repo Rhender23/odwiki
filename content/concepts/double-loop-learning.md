@@ -56,7 +56,7 @@ Argyris used the example of a thermostat. A thermostat that turns the heat on wh
 
 ## Why it is rare
 
-Argyris and Donald Schön found that people's stated beliefs about how they act (espoused theories) often differ from the beliefs that actually guide their behavior (theories-in-use). Most people share a theory-in-use that values control, winning, and avoiding embarrassment. This produces defensive routines that keep assumptions hidden and block double-loop learning, even among highly capable professionals [@argyris-schon-1978].
+Argyris and [[person:donald-schon|Donald Schön]] found that people's stated beliefs about how they act (espoused theories) often differ from the beliefs that actually guide their behavior (theories-in-use). Most people share a theory-in-use that values control, winning, and avoiding embarrassment. This produces defensive routines that keep assumptions hidden and block double-loop learning, even among highly capable professionals [@argyris-schon-1978].
 
 ## Use in practice
 

@@ -37,11 +37,11 @@ sources:
     publisher: Addison-Wesley
 ---
 
-The Six-Box Model gives practitioners and managers a simple map for diagnosing what is going wrong in an organization. Marvin Weisbord designed it to be usable with or without a formal theory, and to help people see their organization as a whole [@weisbord-1976].
+The Six-Box Model gives practitioners and managers a simple map for diagnosing what is going wrong in an organization. [[person:marvin-weisbord|Marvin Weisbord]] designed it to be usable with or without a formal theory, and to help people see their organization as a whole [@weisbord-1976].
 
 ## Origins
 
-Weisbord introduced the model in a 1976 article titled "Organizational Diagnosis: Six Places to Look for Trouble With or Without a Theory," and developed it in a 1978 workbook [@weisbord-1976][@weisbord-1978].
+Weisbord introduced the model in a 1976 article titled "[[concept:organizational-diagnosis|Organizational Diagnosis]]: Six Places to Look for Trouble With or Without a Theory," and developed it in a 1978 workbook [@weisbord-1976][@weisbord-1978].
 
 ## The six boxes
 

@@ -81,7 +81,7 @@ Argyris was born and raised in New Jersey and served in the U.S. Army Signal Cor
 
 **Single-loop and double-loop learning.** Argyris distinguished learning that corrects errors within existing goals and assumptions (single-loop) from learning that questions those goals and assumptions themselves (double-loop) [@argyris-1976]. See [[concept:double-loop-learning]].
 
-**Theories of action.** With Donald Schön, Argyris showed that people's espoused theories, what they say guides their behavior, often differ from their theories-in-use, what actually guides it. Defensive routines keep this gap hidden and block organizational learning [@argyris-schon-1978].
+**Theories of action.** With [[person:donald-schon|Donald Schön]], Argyris showed that people's espoused theories, what they say guides their behavior, often differ from their theories-in-use, what actually guides it. Defensive routines keep this gap hidden and block organizational learning [@argyris-schon-1978].
 
 ## Influence and legacy
 

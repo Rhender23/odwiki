@@ -76,7 +76,7 @@ Many applications add a first step, sometimes called Define, to choose the topic
 
 ## When it is transformational
 
-Gervase Bushe and Aniq Kassam analyzed 20 published cases. They found that Appreciative Inquiry produced transformational change most often when it generated new knowledge or new ways of seeing, rather than simply focusing on the positive. Cases that relied on improvised, self-organized action after the summit also did better than those that followed a fixed implementation plan [@bushe-kassam-2005].
+[[person:gervase-bushe|Gervase Bushe]] and Aniq Kassam analyzed 20 published cases. They found that Appreciative Inquiry produced transformational change most often when it generated new knowledge or new ways of seeing, rather than simply focusing on the positive. Cases that relied on improvised, self-organized action after the summit also did better than those that followed a fixed implementation plan [@bushe-kassam-2005].
 
 ## Place in the field
 
