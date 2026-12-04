@@ -1,8 +1,8 @@
 # Link report
 
-Generated 2026-12-03 by `npm run links`. Do not edit by hand.
+Generated 2026-12-04 by `npm run links`. Do not edit by hand.
 
-Published entries: 58. Planned entries: 341. Links between entries: 442.
+Published entries: 58. Planned entries: 344. Links between entries: 442.
 
 ## Most-wanted pages
 

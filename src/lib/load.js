@@ -70,7 +70,8 @@ export function loadContext({ includeDrafts = false } = {}) {
     !suppressions.includes(e.id) && (includeDrafts || e.status === 'published')
   );
 
-  const builtIds = new Set(entries.map((e) => e.id));
+  // Drafts do not count as built: their IDs stay planned (and keep placeholder pages) until published.
+  const builtIds = new Set(visible.map((e) => e.id));
   const planned = new Set([...loadPlanned(ROOT)].filter((id) => !builtIds.has(id) && !suppressions.includes(id)));
 
   const ctx = {

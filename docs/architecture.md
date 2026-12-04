@@ -88,6 +88,10 @@ The `listing` type (`content/directory/`) holds free, dated listings of conferen
 
 `analytics` in `config/site.json` turns on cookie-free Cloudflare Web Analytics. It widens the security policy for Cloudflare's beacon only, adds the beacon tag when a site token is set, and the `analytics` check requires the privacy page to disclose it.
 
+## Workflow gate
+
+`src/workflow/` holds the research, write, and review pipeline: standards per entry kind, hashing, the publish gate, and the plan order. `src/checks/workflow.js` blocks any published, non-legacy, unlocked entry that lacks a complete research file in `research/` and a passing review in `reviews/` tied to the entry's content by hash. `src/tools/workflow.js` is the CLI (`npm run workflow`). Settings are in `config/workflow.json`. Entries listed in `config/legacy-entries.json` are exempt until reworked and graduated. See `docs/workflow.md`.
+
 ## Moderation hooks
 
 Every entry carries `review` (automated or human-reviewed, with a date) and `moderation` (`locked`, `locked_by`, `note`). Automation must never edit a locked entry. A future moderator dashboard reads and writes these same fields.

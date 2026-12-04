@@ -4,6 +4,8 @@ The working queue for the OD Wiki: the full Organization Development universe, a
 
 ## How runs choose what to build
 
+Runs do not choose by hand. `npm run workflow -- pick` applies the order below and returns the batch (see `docs/workflow.md`).
+
 1. Run `npm run links`. Build every **most-wanted page** in `docs/link-report.md` first: pages that published entries already point to. Ties are ranked by position in this plan, so fundamentals come first. Clear this list before anything else.
 2. Then build **Phase 0: Core**, top to bottom. Keep new links to unbuilt pages to the ones that genuinely matter: each becomes a page the next run must build.
 3. Fill the rest of the batch from the phases below, top to bottom.

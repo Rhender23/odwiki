@@ -11,7 +11,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { loadContext } from '../lib/load.js';
 import { buildGraph } from '../lib/graph.js';
-import { entryLinks } from '../lib/markdown.js';
+import { linksOf, mostWanted } from '../lib/wanted.js';
 import { titleFromId } from '../lib/planned.js';
 
 const MIN_LINKS = 2;
@@ -19,25 +19,8 @@ const MIN_LINKS = 2;
 const ctx = loadContext();
 buildGraph(ctx);
 
-const linksOf = (e) => new Set([
-  ...entryLinks(e.body),
-  ...e.typeDef.relations.flatMap((r) => e[r] || []),
-  ...e.related
-]);
-
-// 1. Most-wanted planned pages
-const wanted = new Map();
-for (const e of ctx.entries) {
-  for (const t of linksOf(e)) {
-    if (ctx.byId.has(t) || !ctx.planned.has(t)) continue;
-    if (!wanted.has(t)) wanted.set(t, new Set());
-    wanted.get(t).add(e.id);
-  }
-}
-// Ties break by position in docs/content-plan.md, which is ordered by how fundamental a page is.
-const planText = fs.readFileSync(path.join(process.cwd(), 'docs/content-plan.md'), 'utf8');
-const planPos = (id) => { const i = planText.indexOf(id + ','); return i < 0 ? planText.indexOf(id) : i; };
-const wantedRanked = [...wanted.entries()].sort((a, b) => b[1].size - a[1].size || planPos(a[0]) - planPos(b[0]));
+// 1. Most-wanted planned pages (shared logic in src/lib/wanted.js)
+const wantedRanked = mostWanted(ctx);
 
 // 2. Unlinked mentions
 const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');

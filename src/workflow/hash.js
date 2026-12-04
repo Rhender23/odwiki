@@ -1,0 +1,35 @@
+// Content fingerprints. A review is valid only for the exact entry and research
+// file it examined. Link markup and bookkeeping fields are left out of the
+// entry hash on purpose, so linking runs never invalidate a review.
+import crypto from 'node:crypto';
+
+const IGNORED = new Set([
+  'typeDef', 'file', 'url', 'mdUrl', 'type', 'body', 'status',
+  'related', 'updated', 'review', 'moderation', 'tags', 'same_as', 'domains', 'aliases'
+]);
+
+function stable(v) {
+  if (Array.isArray(v)) return `[${v.map(stable).join(',')}]`;
+  if (v && typeof v === 'object') return `{${Object.keys(v).sort().map((k) => `${JSON.stringify(k)}:${stable(v[k])}`).join(',')}}`;
+  return JSON.stringify(v);
+}
+
+export function normalizeBody(body) {
+  return body
+    .replace(/\[\[([a-z]+:[a-z0-9-]+)\|([^\]]+)\]\]/g, '$2')
+    .replace(/\[\[([a-z]+:[a-z0-9-]+)\]\]/g, '$1')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+const sha = (s) => crypto.createHash('sha256').update(s).digest('hex').slice(0, 16);
+
+export function entryHash(e) {
+  const facts = {};
+  for (const [k, v] of Object.entries(e)) if (!IGNORED.has(k)) facts[k] = v;
+  return sha(stable({ facts, body: normalizeBody(e.body) }));
+}
+
+export function textHash(raw) {
+  return sha(raw.replace(/\r\n/g, '\n').replace(/[ \t]+$/gm, '').trim());
+}

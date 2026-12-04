@@ -1,10 +1,5 @@
 # OD Wiki: rules for automated work
 
-# TEMPORARY HOLD (December 3, 2026): READ FIRST
-
-New-entry runs are on hold while the research, write, and review workflow is built. If you are a scheduled content run, write no new entries, publish nothing, and make no commits. Report only that this hold is active. The hold ends when `docs/workflow.md` exists in this repository and this notice is removed. A linking-only run may continue.
-
-
 This repository builds **the OD Wiki** (odwiki.org), published by **OWL (OD Wiki Lab)**. The public product is "the OD Wiki". OWL is the lab behind it. Never call the site "OWL".
 
 Any automated session working in this repository must follow these rules. They override convenience.
@@ -39,18 +34,14 @@ See `docs/architecture.md`. The system is modular on purpose: change one module 
 
 ## Entry workflow
 
-1. Run `npm run links`. Choose entries by the rules in `docs/content-plan.md`: every most-wanted page in `docs/link-report.md` first (pages already pointed to); then Phase 0: Core, top to bottom; then the phases in order.
-2. Confirm each is not suppressed and does not already exist.
-3. Research from real, published sources.
-4. Write `content/<folder>/<slug>.md` following an existing entry of the same type.
-5. Link generously: the first mention of any subject that is published or planned gets a `[[type:slug]]` link. Links to planned pages activate automatically when those pages are published.
-6. Record a gap for every expected fact you could not source (hard rule 9).
-7. Set `status: published` only when it passes all checks. Set `review.status: automated`.
-8. Move built IDs to "Built" in `docs/content-plan.md`.
-9. Run `npm run links` again and fix every unlinked mention involving the new entries, in both directions, except in locked entries.
-10. Check "Open gaps" in `docs/link-report.md`. Fill any gap in the entries you touched when a real source turns up, and remove that gap.
-11. Run `npm run audit`. Every new or edited entry must have zero uncited passages, zero long sentences, and zero sources cited in text without a `consulted` value of `full-text`, `abstract`, or `excerpt`. Clear each flag with a source you read, or mark the statement `[citation needed]`, or remove it. Report remaining flags.
-12. Run checks and build. Fix every problem.
+Every new or reworked entry follows `docs/workflow.md`: plan, scope, research, write, review, publish. Read it before starting. Rules that always apply:
+
+- Drafts are written with `status: draft`. Only `npm run workflow -- publish` makes a draft published, and only after a passing review.
+- Never edit a research or review file to pass the gate. Never change an entry after its review except link markup and `related`.
+- A reviewer never edits entries. The reviewer model must differ from the researcher model.
+- A linking run on a gated entry changes link markup and `related` only.
+- A fix round happens once. If the entry still fails, commit it as `status: draft` and report it.
+- Entries in `config/legacy-entries.json` are reworked through `npm run workflow -- pick --rework`.
 
 ## Purpose
 

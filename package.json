@@ -13,7 +13,8 @@
     "check:dist": "node src/check.js --dist",
     "preview": "node src/preview.js",
     "links": "node src/tools/link-report.js",
-    "audit": "node src/tools/quality-report.js"
+    "audit": "node src/tools/quality-report.js",
+    "workflow": "node src/tools/workflow.js"
   },
   "repository": {
     "type": "git",

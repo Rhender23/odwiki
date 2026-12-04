@@ -16,7 +16,7 @@ export async function runChecks(ctx, names) {
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const dist = process.argv.includes('--dist');
-  const ctx = loadContext();
+  const ctx = loadContext({ includeDrafts: process.argv.includes('--drafts') });
   ctx.pages = loadStaticPages();
   buildGraph(ctx);
   const names = dist ? ctx.pipeline.distChecks : ctx.pipeline.checks;

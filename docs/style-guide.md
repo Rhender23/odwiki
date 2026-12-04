@@ -33,6 +33,24 @@ The voice of the OD Wiki is **approachable business formal**: the tone of a well
 - Include DOIs where they exist.
 - Where accounts differ, say so and cite each.
 
+## Definitions and summaries
+
+The first sentence of every body defines the subject. It must pass five tests:
+
+1. Not circular: it does not use the term or its near-synonyms to explain itself.
+2. Not defined by causes or effects: it says what the thing is, not what produces it or what it produces.
+3. Positive: it says what the thing is, not only what it is not.
+4. Not too broad: it excludes neighboring things.
+5. Not too narrow: it covers every accepted use in the field.
+
+A good definition also names the kind of thing (concept, method, model), its level (individual, group, organization), and its essential features. State where the term is contested or has shifted in meaning, and how it differs from its nearest neighbors.
+
+The summary is under 60 words and approachable. It does three things: define the subject in plain words, say where it came from (who, when, which field), and say what it does in OD or what it is often confused with.
+
+Many OD terms were borrowed from physics, engineering, or biology: field, force, equilibrium, feedback, resistance. For such terms, give the original meaning, who carried it into the social sciences, and how its meaning changed. Say only what sources you read support. Do not assume a term is "everyday" language. Trace it.
+
+Full rules for research and review are in `docs/workflow.md`.
+
 ## Citation needed
 
 - Cite only what you have read. A source supports a statement only when you opened the part that says it. Record what you read in `consulted`.

@@ -1,0 +1,15 @@
+{
+  "_comment": "Settings for the plan, research, build, write, check workflow (docs/workflow.md). Change a value here; no code needs to change.",
+  "batchSize": 20,
+  "concurrency": 3,
+  "maxTopicsPerResearcher": 3,
+  "reviewCoverage": 0.9,
+  "models": {
+    "orchestrator": "sonnet",
+    "scoper": "sonnet",
+    "researcher": "opus",
+    "reviewer": "sonnet"
+  },
+  "contactEmail": "editors@odwiki.org",
+  "legacyFile": "config/legacy-entries.json"
+}

@@ -17,7 +17,7 @@ const LABEL = {
   'stock-phrase': 'Stock phrases'
 };
 
-const ctx = loadContext();
+const ctx = loadContext({ includeDrafts: process.argv.includes('--drafts') });
 const results = ctx.entries.map((e) => ({ e, flags: analyze(e) })).filter((r) => r.flags.length);
 const totals = Object.fromEntries(ORDER.map((k) => [k, 0]));
 for (const r of results) for (const f of r.flags) totals[f.kind]++;
