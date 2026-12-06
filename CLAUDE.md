@@ -37,7 +37,7 @@ See `docs/architecture.md`. The system is modular on purpose: change one module 
 Every new or reworked entry follows `docs/workflow.md`: plan, scope, research, write, review, publish. Read it before starting. Rules that always apply:
 
 - Drafts are written with `status: draft`. Only `npm run workflow -- publish` makes a draft published, and only after a passing review.
-- Never edit a research or review file to pass the gate. Never change an entry after its review except link markup and `related`.
+- Never edit a research or review file to pass the gate. Never change an entry after its review except link markup, `related`, and `gaps` (gap wording is display text and is not part of the reviewed facts; filling a gap means adding a real field, which does need review).
 - A reviewer never edits entries. The reviewer model must differ from the researcher model.
 - A linking run on a gated entry changes link markup and `related` only.
 - A fix round happens once. If the entry still fails, commit it as `status: draft` and report it.

@@ -4,7 +4,7 @@ round: 4
 verdict: pass
 reviewed: 2026-12-03
 reviewer_model: claude-sonnet-5-5
-entry_hash: fb0c32f2eb680e81
+entry_hash: d96226454e479771
 research_hash: 3db7f9e0930ecff6
 checks: { definition: pass, claims: pass, summary: pass, sources: pass, coverage: pass, filler: pass }
 claims_checked: 31

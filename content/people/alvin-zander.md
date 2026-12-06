@@ -24,7 +24,7 @@ gaps:
   - item: Birth year and place
     field: born
     note: Birth year not found. Birthplace not found. A University of Michigan Faculty History memoir may give them; that site could not be opened.
-  - item: Whether he is living, and death year if not
+  - item: Death year, if deceased
     field: died
     note: No source read confirms his death. Searched the University Record obituaries, ISR history pages, and web search for an obituary; none found. He was described as professor emeritus in 1997. Treated as living under the living-persons policy until a source settles it.
   - item: Education and degrees

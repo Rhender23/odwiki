@@ -1,11 +1,13 @@
 // Content fingerprints. A review is valid only for the exact entry and research
 // file it examined. Link markup and bookkeeping fields are left out of the
-// entry hash on purpose, so linking runs never invalidate a review.
+// entry hash on purpose, so linking runs never invalidate a review. Gaps are
+// left out too: they list what an entry does not state, and their wording is shown
+// on the page. A fact that fills a gap is a real field, which the hash still covers.
 import crypto from 'node:crypto';
 
 const IGNORED = new Set([
   'typeDef', 'file', 'url', 'mdUrl', 'type', 'body', 'status',
-  'related', 'updated', 'review', 'moderation', 'tags', 'same_as', 'domains', 'aliases'
+  'related', 'gaps', 'updated', 'review', 'moderation', 'tags', 'same_as', 'domains', 'aliases'
 ]);
 
 function stable(v) {
