@@ -79,10 +79,9 @@ ${e.gaps?.length || citationNeededCount(e.body) ? `<li><a href="#gaps-title">Hel
 export function gapsSection(ctx, e, citationNeeded = 0) {
   if (!e.gaps?.length && !citationNeeded) return '';
   const subject = encodeURIComponent(`Gap: ${e.id}`);
-  const items = e.gaps.map((g) => `<li>${esc(g.item)}${g.note ? `<span class="gap-note"> ${esc(g.note)}</span>` : ''}</li>`).join('');
+  const items = e.gaps.map((g) => `<li>${esc(g.item)}</li>`).join('');
   return `<section class="gaps" data-pagefind-ignore aria-labelledby="gaps-title"><h2 id="gaps-title">Not yet confirmed</h2>
-${e.gaps?.length ? `<p>This entry leaves out the following because no published source has been found yet.</p>
-<ul>${items}</ul>` : ''}
+${e.gaps?.length ? `<ul>${items}</ul>` : ''}
 ${citationNeeded ? `<p>${citationNeeded === 1 ? 'One statement on this page is' : `${citationNeeded} statements on this page are`} marked <em>citation needed</em>. They await a published source.</p>` : ''}
-<p>If you know a published source, <a href="mailto:${ctx.site.contact.corrections}?subject=${subject}">send it to the editors</a>. See <a href="/corrections/">Corrections</a>.</p></section>`;
+<p>Know a published source for any of these? <a href="mailto:${ctx.site.contact.corrections}?subject=${subject}">Send it to the editors</a>.</p></section>`;
 }
