@@ -1,10 +1,10 @@
 ---
 title: About the OD Wiki
 description: What the OD Wiki covers, how an entry is built, and who publishes it.
-updated: 2026-12-02
+updated: 2026-12-07
 ---
 
-The OD Wiki is the reference work on Organization Development (OD): the field that applies behavioral science to how organizations function, learn, and change. It documents the field's people, ideas, models, methods, and institutions, and traces how they connect.
+The OD Wiki is the reference work on Organization Development (OD): the field that applies behavioral science to how organizations function, learn, and change. It documents the field's people, ideas, models, methods, institutions, landmark studies, and key works, and traces how they connect. A directory lists current practitioners, firms, conferences, and programs.
 
 ## The field it covers
 
@@ -19,6 +19,10 @@ Organization Development took shape in the United States in the 1940s and 1950s.
 | [Models](/models/) | Frameworks for diagnosing and changing organizations |
 | [Methods](/methods/) | Interventions and practices used in OD work |
 | [Organizations](/organizations/) | Institutes, associations, and research centers in the field's history |
+| [Studies](/studies/) | Landmark research and cases that built the field's evidence |
+| [Works](/works/) | Books and papers that shaped the field |
+| [Programs](/programs/) | Degree and certificate programs in OD |
+| [Directory](/directory/) | Free listings of practitioners, firms, conferences, and programs, each from the organization's own public page |
 
 ## How an entry is built
 
