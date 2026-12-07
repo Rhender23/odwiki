@@ -63,7 +63,7 @@ The approach grew from research by [[person:eric-trist|Eric Trist]] and Ken Bamf
 ## Core ideas
 
 - **Joint optimization.** Designing only the technical system, then fitting people to it, produces worse results than designing both together [@trist-bamforth-1951].
-- **Open systems.** A work system exchanges with its environment and must adapt as that environment changes [@emery-trist-1965].
+- **[[concept:open-systems|Open systems]].** A work system exchanges with its environment and must adapt as that environment changes [@emery-trist-1965].
 - **Design principles.** Albert Cherns summarized the approach in nine principles, including minimal critical specification (specify no more than is essential), controlling variances close to their source, and designing information flows to reach the people who act on them [@cherns-1976].
 
 ## Use in practice

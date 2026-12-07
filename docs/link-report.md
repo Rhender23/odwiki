@@ -1,76 +1,89 @@
 # Link report
 
-Generated 2026-12-04 by `npm run links`. Do not edit by hand.
+Generated 2026-12-07 by `npm run links`. Do not edit by hand.
 
-Published entries: 78. Planned entries: 324. Links between entries: 707.
+Published entries: 93. Planned entries: 319. Links between entries: 868.
 
 ## Most-wanted pages
 
 Planned entries that published entries already link to, most-linked first. Content runs build these first.
 
-1. `method:large-group-interventions` (Large Group Interventions): linked from 3
-2. `person:leon-festinger` (Leon Festinger): linked from 3
-3. `person:stanley-seashore` (Stanley Seashore): linked from 3
-4. `concept:open-systems` (Open Systems): linked from 2
-5. `person:fred-emery` (Fred Emery): linked from 2
-6. `work:dialogic-organization-development` (Dialogic Organization Development): linked from 2
-7. `person:david-isaacs` (David Isaacs): linked from 2
-8. `person:robert-quinn` (Robert Quinn): linked from 2
-9. `person:bruce-tuckman` (Bruce Tuckman): linked from 2
-10. `concept:diagnostic-vs-dialogic-od` (Diagnostic Vs Dialogic OD): linked from 2
-11. `concept:gestalt-psychology` (Gestalt Psychology): linked from 1
-12. `concept:cybernetics` (Cybernetics): linked from 1
-13. `concept:systems-thinking` (Systems Thinking): linked from 1
-14. `person:robert-blake` (Robert Blake): linked from 1
-15. `person:jane-mouton` (Jane Mouton): linked from 1
-16. `organization:gestalt-institute-of-cleveland` (Gestalt Institute Of Cleveland): linked from 1
-17. `concept:organizational-climate` (Organizational Climate): linked from 1
-18. `concept:organizational-health` (Organizational Health): linked from 1
-19. `concept:industrial-democracy` (Industrial Democracy): linked from 1
-20. `concept:od-ethics` (OD Ethics): linked from 1
-21. `model:five-disciplines` (Five Disciplines): linked from 1
-22. `method:self-managing-teams` (Self Managing Teams): linked from 1
-23. `method:dialogue` (Dialogue): linked from 1
-24. `study:esso-od-programs` (Esso OD Programs): linked from 1
-25. `work:field-theory-in-social-science` (Field Theory In Social Science): linked from 1
-26. `work:organizational-learning-a-theory-of-action-perspective` (Organizational Learning A Theory Of Action Perspective): linked from 1
-27. `work:productive-workplaces` (Productive Workplaces): linked from 1
-28. `work:the-fifth-discipline` (The Fifth Discipline): linked from 1
-29. `work:open-space-technology-a-users-guide` (Open Space Technology A Users Guide): linked from 1
-30. `work:future-search` (Future Search): linked from 1
-31. `work:the-reflective-practitioner` (The Reflective Practitioner): linked from 1
+1. `method:large-group-interventions` (Large Group Interventions): linked from 4
+2. `person:fred-emery` (Fred Emery): linked from 4
+3. `study:esso-od-programs` (Esso OD Programs): linked from 3
+4. `concept:cybernetics` (Cybernetics): linked from 2
+5. `concept:systems-thinking` (Systems Thinking): linked from 2
+6. `model:managerial-grid` (Managerial Grid): linked from 2
+7. `concept:organizational-health` (Organizational Health): linked from 2
+8. `method:dialogue` (Dialogue): linked from 2
+9. `method:gestalt-od-practice` (Gestalt OD Practice): linked from 2
+10. `work:the-managerial-grid` (The Managerial Grid): linked from 2
+11. `work:revisioning-organization-development` (Revisioning Organization Development): linked from 2
+12. `person:kim-cameron` (Kim Cameron): linked from 2
+13. `person:fritz-perls` (Fritz Perls): linked from 2
+14. `concept:general-systems-theory` (General Systems Theory): linked from 1
+15. `concept:use-of-self` (Use Of Self): linked from 1
+16. `model:open-systems-model` (Open Systems Model): linked from 1
+17. `concept:quality-of-work-life` (Quality Of Work Life): linked from 1
+18. `concept:turbulent-environments` (Turbulent Environments): linked from 1
+19. `model:punctuated-equilibrium` (Punctuated Equilibrium): linked from 1
+20. `model:five-disciplines` (Five Disciplines): linked from 1
+21. `method:self-managing-teams` (Self Managing Teams): linked from 1
+22. `study:norwegian-industrial-democracy-project` (Norwegian Industrial Democracy Project): linked from 1
+23. `work:field-theory-in-social-science` (Field Theory In Social Science): linked from 1
+24. `work:the-social-psychology-of-organizations` (The Social Psychology Of Organizations): linked from 1
+25. `work:organizational-learning-a-theory-of-action-perspective` (Organizational Learning A Theory Of Action Perspective): linked from 1
+26. `work:productive-workplaces` (Productive Workplaces): linked from 1
+27. `work:the-fifth-discipline` (The Fifth Discipline): linked from 1
+28. `work:open-space-technology-a-users-guide` (Open Space Technology A Users Guide): linked from 1
+29. `work:future-search` (Future Search): linked from 1
+30. `work:the-reflective-practitioner` (The Reflective Practitioner): linked from 1
+31. `work:the-causal-texture-of-organizational-environments` (The Causal Texture Of Organizational Environments): linked from 1
 32. `person:w-warner-burke` (W Warner Burke): linked from 1
-33. `person:peter-senge` (Peter Senge): linked from 1
-34. `person:michael-beer` (Michael Beer): linked from 1
-35. `person:clayton-alderfer` (Clayton Alderfer): linked from 1
-36. `person:j-richard-hackman` (J Richard Hackman): linked from 1
-37. `person:thomas-cummings` (Thomas Cummings): linked from 1
-38. `person:kenneth-gergen` (Kenneth Gergen): linked from 1
-39. `person:john-kotter` (John Kotter): linked from 1
-40. `person:amy-edmondson` (Amy Edmondson): linked from 1
-41. `person:kim-cameron` (Kim Cameron): linked from 1
-42. `person:john-dewey` (John Dewey): linked from 1
-43. `person:frederick-taylor` (Frederick Taylor): linked from 1
+33. `person:george-litwin` (George Litwin): linked from 1
+34. `person:edwin-nevis` (Edwin Nevis): linked from 1
+35. `person:peter-senge` (Peter Senge): linked from 1
+36. `person:michael-beer` (Michael Beer): linked from 1
+37. `person:clayton-alderfer` (Clayton Alderfer): linked from 1
+38. `person:j-richard-hackman` (J Richard Hackman): linked from 1
+39. `person:thomas-cummings` (Thomas Cummings): linked from 1
+40. `person:einar-thorsrud` (Einar Thorsrud): linked from 1
+41. `person:kenneth-gergen` (Kenneth Gergen): linked from 1
+42. `person:john-kotter` (John Kotter): linked from 1
+43. `person:amy-edmondson` (Amy Edmondson): linked from 1
+44. `person:john-dewey` (John Dewey): linked from 1
+45. `person:ludwig-von-bertalanffy` (Ludwig Von Bertalanffy): linked from 1
+46. `person:frederick-taylor` (Frederick Taylor): linked from 1
+47. `person:laura-perls` (Laura Perls): linked from 1
+48. `concept:od-and-power` (OD And Power): linked from 1
 
 ## Unlinked mentions
 
 Entries that name another entry without linking to it. Linking runs add these links (never in locked entries).
 
-None.
+- `content/people/alfred-marrow.md` mentions "Stanley Seashore": link to `person:stanley-seashore`
+- `content/concepts/gestalt-psychology.md` mentions "Organization Development": link to `concept:organization-development`
+- `content/concepts/od-ethics.md` mentions "Gervase Bushe": link to `person:gervase-bushe`
+- `content/concepts/od-ethics.md` mentions "Robert Marshak": link to `person:robert-marshak`
+- `content/concepts/open-systems.md` mentions "Gervase Bushe": link to `person:gervase-bushe`
+- `content/concepts/open-systems.md` mentions "Robert Marshak": link to `person:robert-marshak`
+- `content/concepts/open-systems.md` mentions "Feedback": link to `concept:feedback`
+- `content/concepts/open-systems.md` mentions "Organization Development": link to `concept:organization-development`
+- `content/concepts/sociotechnical-systems.md` mentions "Open systems": link to `concept:open-systems`
+- `content/organizations/research-center-for-group-dynamics.md` mentions "Leon Festinger": link to `person:leon-festinger`
+- `content/works/dialogic-organization-development.md` mentions "Organization Development": link to `concept:organization-development`
 
 ## Weakly connected entries (fewer than 2 links in or out)
 
 - `person:harrison-owen`: 1 in, 2 out
-- `person:herbert-shepard`: 1 in, 6 out
-- `person:juanita-brown`: 1 in, 1 out
 - `person:richard-beckhard`: 2 in, 1 out
-- `concept:autonomous-work-groups`: 1 in, 3 out
-- `concept:organizational-effectiveness`: 1 in, 6 out
+- `concept:industrial-democracy`: 1 in, 5 out
+- `concept:od-ethics`: 1 in, 3 out
+- `concept:organizational-climate`: 1 in, 6 out
 - `model:johari-window`: 1 in, 2 out
 - `model:kotter-eight-steps`: 0 in, 2 out
-- `model:tuckman-stages`: 1 in, 3 out
 - `method:process-consultation`: 1 in, 3 out
-- `organization:isodc`: 1 in, 2 out
+- `organization:gestalt-institute-of-cleveland`: 1 in, 3 out
 - `study:longwall-coal-mining-study`: 0 in, 4 out
 - `listing:aom-odc-division`: 1 in, 1 out
 - `listing:cbodn`: 0 in, 1 out
@@ -81,11 +94,22 @@ None.
 Facts that entries leave out because no published source has been found yet. Each is shown on its page under "Not yet confirmed." Editors fill these with a source, then remove the gap.
 
 - `person:alvin-zander`: Birth year and place (Birth year not found. Birthplace not found. A University of Michigan Faculty History memoir may give them; that site could not be opened.)
-- `person:alvin-zander`: Whether he is living, and death year if not (No source read confirms his death. Searched the University Record obituaries, ISR history pages, and web search for an obituary; none found. He was described as professor emeritus in 1997. Treated as living under the living-persons policy until a source settles it.)
+- `person:alvin-zander`: Death year, if deceased (No source read confirms his death. Searched the University Record obituaries, ISR history pages, and web search for an obituary; none found. He was described as professor emeritus in 1997. Treated as living under the living-persons policy until a source settles it.)
 - `person:alvin-zander`: Education and degrees (No source opened names his degrees or schools.)
 - `person:alvin-zander`: Whether he worked with Lewin at Iowa before MIT (Sources opened place him with Lewin's group only at MIT.)
 - `person:alvin-zander`: Years on the Michigan faculty and year of retirement (Sources give only his RCGD directorship (1959 to 1978) and emeritus status by 1997.)
+- `person:bruce-tuckman`: Exact birth date and birthplace (SAGE gives only the birth year 1938. Wikipedia gives November 24, 1938, and two conflicting birthplaces, both uncited, so they were not used.)
+- `person:bruce-tuckman`: Place of death (The memorial tribute and SAGE page give the date or year only.)
+- `person:bruce-tuckman`: Dissertation title and doctoral advisor (The memorial names Robert Gagné as a major influence and says Tuckman was his research assistant, but does not call him the advisor.)
+- `person:bruce-tuckman`: Year he joined Ohio State University (SAGE says he joined after Florida State (1983 to 1998) without a year.)
+- `person:bruce-tuckman`: Title, author, and journal of the 2017 memorial tribute (The informahealthcare.com page showed none. Crossref and OpenAlex lookups of DOI 10.1080/00220973.2017.1236514 were blocked.)
 - `person:chris-argyris`: Birth year (Not yet added with a source.)
+- `person:david-isaacs`: Birth year (The Systems Thinker and Gurteen bios give no birth year.)
+- `person:david-isaacs`: Education, including degrees, schools, and years (Neither bio names his own schooling; they list only places he taught.)
+- `person:david-isaacs`: Years of his MIT Organizational Learning Center role (The Gurteen profile names the role without dates.)
+- `person:david-isaacs`: His role in the farmworker movement and other social movements (The World Café excerpt mentions early experience with social movements, including the farmworkers, without details.)
+- `person:david-isaacs`: Year the World Café Community Foundation was founded (Not stated in the sources opened.)
+- `person:david-isaacs`: Independent assessments of his work (Studies of the World Café method (Prewitt 2011; Löhr and colleagues 2020) were found but could not be opened.)
 - `person:donald-schon`: Doctoral adviser at Harvard (The MIT obituary and infed give the degree and the dissertation topic but not the adviser.)
 - `person:donald-schon`: Years at the National Bureau of Standards and at OSTI (The MIT obituary names both posts; exact start and end years were not confirmed in a quoted passage.)
 - `person:donald-schon`: First publication years of Displacement of Concepts and Technology and Change (Infed gives 1963 and 1967, but neither book or its catalog record was opened.)
@@ -114,6 +138,13 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `person:herbert-shepard`: Year of his MIT doctorate (The PDI tribute names the degree but not the year or dissertation.)
 - `person:herbert-shepard`: Years at Esso, Case Western, and Yale (Case Western's department page dates its first doctoral program to 1964 but does not name Shepard.)
 - `person:herbert-shepard`: Neutral account of his role in the Esso Bayway work (Blake and Mouton (1979) and the PDI tribute disagree. Histories by Bennis (1969) and French and Bell were not opened.)
+- `person:jane-mouton`: Exact birth date (Cai, Fink, and Walker give the year only. Wikipedia gives April 15, 1930, citing Contemporary Authors, which was not opened.)
+- `person:jane-mouton`: Place of death (No source opened names it.)
+- `person:jane-mouton`: Year of her Florida State degree (Cai, Fink, and Walker name the degree without a year. Wikipedia's 1951 is not confirmed.)
+- `person:jane-mouton`: Field and title of her doctoral dissertation, and her adviser (Only the 1957 University of Texas PhD is confirmed.)
+- `person:jane-mouton`: University of Texas faculty posts and their years (Wikipedia lists posts from 1953 to 1964; no source opened confirms them.)
+- `person:jane-mouton`: Whether and when she became president of Scientific Methods, Inc. (Sources opened confirm only the vice presidency. Wikipedia says president from 1982.)
+- `person:jane-mouton`: Her individual contributions, as distinct from joint work with Blake (All sources opened describe the work as joint.)
 - `person:john-r-p-french`: Birth year (The University Record obituary (October 1995) gives his age at death as 82 but not his birth year, so it could be 1912 or 1913.)
 - `person:juanita-brown`: Birth year (The bios read give no birth year.)
 - `person:juanita-brown`: Field, institution, and year of her Ph.D. (Bios give only "Ph.D." Fielding Graduate Institute is an unconfirmed lead.)
@@ -124,6 +155,10 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `person:kenneth-benne`: Death year (Not yet added with a source.)
 - `person:leland-bradford`: Birth year (Not yet added with a source.)
 - `person:leland-bradford`: Death year (Not yet added with a source.)
+- `person:leon-festinger`: Dissertation title and formal doctoral adviser (Schachter and Bayer say he worked and studied with Lewin at Iowa. Bayer also mentions a study supervised by Max Hertzman. Neither names his dissertation.)
+- `person:leon-festinger`: Students he trained (Schachter mentions a group of students in the vision work but names none.)
+- `person:leon-festinger`: What the 1954 date for dissonance theory refers to (The APA's 2019 volume dates the theory to 1954; the book appeared in 1957. No opened source explains the earlier date.)
+- `person:leon-festinger`: Replication record of the 1959 forced-compliance experiment (No replication study was opened.)
 - `person:marvin-weisbord`: Birthplace (The obituary says he grew up in the Wynnefield section of Philadelphia but does not name where he was born.)
 - `person:marvin-weisbord`: Year Productive Workplaces was first published (Only the 2012 anniversary edition's publisher text was read. It says 25 years had passed since the first edition but gives no year.)
 - `person:marvin-weisbord`: Years at Block Petrella Associates and Block Petrella Weisbord (The obituary and the 1976 article name the firms but give no dates.)
@@ -131,11 +166,21 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `person:rensis-likert`: Role in developing survey feedback (No opened source names Likert as a developer of survey feedback. His 1961 and 1967 books may say more; only their catalog records were read.)
 - `person:richard-beckhard`: Birth year (Not yet added with a source.)
 - `person:richard-beckhard`: Death year (Not yet added with a source.)
+- `person:robert-blake`: Dissertation title and doctoral adviser (The obituary and the NCMR tribute give the 1947 Texas PhD but not the dissertation or adviser.)
+- `person:robert-blake`: Whom he worked with at the Tavistock Clinic (Sources name the Clinic and the 1949 Fulbright only.)
+- `person:robert-blake`: Years of the Exxon study and the Bayway contract (The T+D memorial says the Exxon study ran 10 years; Blake (1979) gives a three-year Bayway contract. Neither gives dates.)
+- `person:robert-blake`: Titles of his 1991 and 1994 books (Cai, Fink, and Walker give the years only.)
+- `person:robert-blake`: Independent empirical tests of the Managerial Grid (Bernardin and Alvares (1976) and Larson, Hunt, and Osborn (1976) were not opened; a Scilit and an OpenAlex request were blocked.)
+- `person:robert-blake`: Consistent count of his publications (The T+D memorial and the NCMR tribute give different counts.)
 - `person:robert-marshak`: Years of his degrees (His American University profile lists a BA, an MPA, and a PhD but gives no years.)
 - `person:robert-marshak`: Dates and nature of his US government and US Army service (His profile and Wagner (2017) name the service but give no dates or posts.)
 - `person:robert-marshak`: Years of his board service and his term as Acting Editor of JABS (His profile names the NTL Institute and OD Network boards and the editorship without dates.)
 - `person:robert-marshak`: First publication of his work on metaphors of change (A 1993 article was named in the scope plan but was not found in OpenAlex.)
 - `person:robert-marshak`: Published critiques of his work (No critique that names him was opened. Only the abstract of Oswick (2013), on the turn to emergent OD, was read. A Bartunek commentary was planned but not found.)
+- `person:robert-quinn`: Birth year (Not stated on the Ross faculty page, the Center for Positive Organizations profile, or the 2015 CV. Living-person rules apply; only a public professional source should fill it.)
+- `person:robert-quinn`: Year he became professor emeritus (The 2015 CV lists him as active; Ross now lists him as emeritus without a date.)
+- `person:robert-quinn`: Dissertation title and doctoral advisor (The CV gives the degree, school, and year only.)
+- `person:robert-quinn`: When the framework was first called the Competing Values Framework (The 1983 article title speaks of a "competing values approach." No source read dates the later name.)
 - `person:ronald-lippitt`: Birth year (Not yet added with a source.)
 - `person:ronald-lippitt`: Death year (Not yet added with a source.)
 - `person:sandra-janoff`: Birth year (Publisher and author bios read give no birth year.)
@@ -144,6 +189,11 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `person:sandra-janoff`: Year the first edition of Future Search appeared (Only the third edition (2010) was read. The 2007 book cites a 2000 edition.)
 - `person:sandra-janoff`: Publication details of Lead More, Control Less (The Berrett-Koehler page lists an excerpt with this title but gives no date or format.)
 - `person:sandra-janoff`: Published evaluations of Future Search (Only Polanyi (2002) was read, and only its abstract. Bunker and Alban and other reviews were not opened.)
+- `person:stanley-seashore`: Undergraduate major (The University Record obituary says economics; his 1978 autobiography says political science with minors in economics and history.)
+- `person:stanley-seashore`: Year he joined the Institute for Social Research staff (The obituary says 1953, after his Ph.D.; the autobiography says Likert asked him to stay on at the institute, implying an earlier start.)
+- `person:stanley-seashore`: Doctoral advisor (Neither the obituary nor the autobiography names one.)
+- `person:stanley-seashore`: Years he led ISR's organizational research group and chaired the Organizational Psychology Program (The autobiography gives roles without dates.)
+- `person:stanley-seashore`: Honors and awards (None named in the obituary or autobiography.)
 - `person:warren-bennis`: Ideas or methods he is best known for (Sources read do not tie him to psychological safety. The Edmondson and Lei (2014) abstract names no early authors. Needs the full text of Schein and Bennis (1965) or of a review that cites it.)
 - `person:warren-bennis`: Who influenced his work (Thinkers50 says he studied under Douglas McGregor but does not describe McGregor's influence.)
 - `person:warren-bennis`: Whether he studied or trained with Herbert Shepard and Edgar Schein (Sources read confirm only that he co-wrote works with them.)
@@ -152,15 +202,45 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `concept:autonomous-work-groups`: Evaluations of the Volvo Kalmar and Uddevalla plants (Planned in the scope but not found in the sources opened.)
 - `concept:autonomous-work-groups`: Meta-analytic evidence on outcomes (No meta-analysis was opened. The evidence here is one field comparison and one quasi-experiment.)
 - `concept:autonomous-work-groups`: Differences from quality circles and participative management (No source opened compares them.)
+- `concept:diagnostic-vs-dialogic-od`: Marshak's own account of how the labels were chosen (Only Bushe's 2011 blog account was found.)
+- `concept:diagnostic-vs-dialogic-od`: Design and setting of the Hastings and Schwarz (2022) case study (The article could not be opened (bot checks on mirror sites). Its figures here come from Oswick and Oswick (2022).)
+- `concept:diagnostic-vs-dialogic-od`: The eight premises of the dialogic mindset set out in 2014 (Only the abstract of Bushe and Marshak's 2014 chapter in Research in Organizational Change and Development was read.)
 - `concept:field-theory`: Year the theory was introduced (The papers read date from 1940 to 1944. Lewin's books of 1935 and 1936 were not opened.)
 - `concept:field-theory`: First use of the phrase "field theory" for Lewin's psychology (No source opened says who first used the phrase or when.)
 - `concept:field-theory`: Comparison with Bourdieu's field theory in sociology (No source opened compares the two.)
+- `concept:gestalt-psychology`: First use of the name "Gestalt psychology" (No source opened says who first used the name or when.)
+- `concept:gestalt-psychology`: Founding year of the journal Psychologische Forschung (The Gale entry on Wertheimer lists volume 1 under 1922. No other opened source gives a year.)
+- `concept:gestalt-psychology`: Koffka's own wording of the whole-and-parts dictum (Kihlstrom gives "greater than"; Dewey's Psych Web gives "other than," citing Heider (1977). Koffka's 1935 Principles of Gestalt Psychology was not opened.)
+- `concept:gestalt-psychology`: Links to Brentano, Husserl, and Mach (Named as possible roots in the scope plan; no opened source discusses them.)
 - `concept:human-relations-movement`: Year the movement began (Sources read give only the period between World War I and the New Deal. Needs a history that dates the movement's start.)
+- `concept:industrial-democracy`: Whether the term was used before 1897 (Herzog (Stanford Encyclopedia of Philosophy, 2026) says the Webbs introduced the term in 1897. No source read confirms or rules out earlier uses, so the Webbs are not entered as originators.)
+- `concept:industrial-democracy`: Emery and Thorsrud's definition of industrial democracy (Form and Content in Industrial Democracy (1969). Only the publisher description and table of contents were read.)
+- `concept:industrial-democracy`: Start and end dates of the Norwegian Industrial Democracy Project (Trist (1981) dates the trigger to 1962 and the Hunsfoss experiment to 1964 but gives no formal start or end date in the part read.)
+- `concept:industrial-democracy`: Date German co-determination was introduced (Herzog describes co-determination and the steel and mining model but gives no dates in the parts read.)
+- `concept:industrial-democracy`: Guild socialism and G. D. H. Cole's version of the idea (In the scope plan; no source opened.)
+- `concept:industrial-democracy`: Meta-analytic evidence on workplace democracy (None opened. Herzog reports Levine and Tyson (1990); Jäger et al. (2021) is a single natural experiment.)
 - `concept:learning-organization`: Who first used the phrase "learning organization" (Sources read credit Senge with popularizing the term in 1990 and trace related ideas to Schön (1971) and Pedler, Burgoyne and Boydell (1991). None names a coiner.)
 - `concept:learning-organization`: Year the concept was introduced (Depends on the first use of the phrase, which no source read settles.)
 - `concept:learning-organization`: Link between Forrester's system dynamics and Senge's systems thinking (Planned in the scope but not found in any source opened.)
 - `concept:learning-organization`: Meta-analytic evidence linking learning-organization measures to performance (None opened. Yang, Watkins and Marsick (2004) list organizational performance outcomes among their validity evidence, but only the abstract was read and it gives no effect sizes.)
 - `concept:learning-organization`: Original text of Pedler, Burgoyne and Boydell's The Learning Company (Their definition is quoted here through Smith on infed. The book was not opened.)
+- `concept:od-ethics`: Earliest use of the term "OD ethics" (Walton and Warwick's 1973 JABS article titled "The Ethics of Organization Development" appeared in search results but could not be opened. Earliest dated sources read are Connor (1977) and White and Wooten (1983).)
+- `concept:od-ethics`: Originator of the concept (No source opened credits one person or group with introducing OD ethics as a concept.)
+- `concept:od-ethics`: Year the concept was introduced (No source opened dates the concept.)
+- `concept:od-ethics`: Year drafting of the International OD Code of Ethics began (The PNODN reprint's notes mention 1981 in a garbled sentence ("was being in 1981") that does not say what happened that year.)
+- `concept:od-ethics`: The five categories of ethical dilemmas named by White and Wooten (1983) (Only the abstract was read; it gives the count, not the categories.)
+- `concept:od-ethics`: Authors and revision history of the OD Institute code (The ISODC history page was not opened in this run. Gellermann, Frankel, and Ladenson (1990, Jossey-Bass) was seen only as a catalog record.)
+- `concept:od-ethics`: Current OD Network ethics guidance (No OD Network ethics page was found or opened.)
+- `concept:open-systems`: Year Bertalanffy first published the open-system concept (His 1950 Science article (DOI 10.1126/science.111.2872.23) is confirmed only by a catalog record; earlier German papers were not opened.)
+- `concept:open-systems`: Katz and Kahn's own list of the characteristics of open systems (The Social Psychology of Organizations (1966) was not opened; only secondary accounts were read.)
+- `concept:open-systems`: Critiques of the organism analogy in organization theory (Burrell and Morgan (1979) and similar works were not opened.)
+- `concept:open-systems`: Use of the concept by Miller and Rice and the Tavistock group (Not found in the sources opened.)
+- `concept:organizational-climate`: Who first used the phrase "organizational climate" (SAGE International Encyclopedia of Organization Studies (2008) says the term was coined in 1939 after the Lewin studies; Schneider et al. (2017) say the 1939 term was "social climate." No source read names the first user of the exact phrase. Argyris (1958) is a lead but no text was opened.)
+- `concept:organizational-climate`: Year the term "organizational climate" was introduced (Depends on the first use, which the sources read do not settle. Ostroff et al. (2013) say climate was formally introduced in the 1960s but give no single year.)
+- `concept:organizational-climate`: Forehand and Gilmer's 1964 definition of climate (Psychological Bulletin 62(6), 361-382, DOI 10.1037/h0045960. Only a catalog record and a 2002 reprint page were found.)
+- `concept:organizational-climate`: Litwin and Stringer's 1968 definition and dimensions of climate (Motivation and Organizational Climate (Harvard, 1968). Only library catalog records were found.)
+- `concept:organizational-climate`: James and Jones's 1974 review of climate research (Psychological Bulletin 81(12), 1096-1112, DOI 10.1037/h0037511. Catalog record only; their distinction is reported through Schneider et al. (2017) and James et al. (1977).)
+- `concept:organizational-climate`: How Organization Development practice uses climate surveys (No source read describes climate surveys in OD survey feedback or diagnosis.)
 - `concept:organizational-diagnosis`: Who coined the term and when it was first used (No source opened names a coiner or first use. An OpenAlex title search finds the phrase in titles from 1968 on, but catalog records do not establish first use.)
 - `concept:organizational-diagnosis`: Originators of the practice (No source opened credits anyone with originating organizational diagnosis.)
 - `concept:organizational-diagnosis`: Who carried the medical term into organization studies (The publisher description of Levinson (2002) uses medical language (symptoms, an ailing organization), but no source opened traces the borrowing.)
@@ -186,6 +266,11 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `model:likert-four-systems`: Findings of Butterfield and Farris (1974) on System 4 in Brazil (Journal of Applied Psychology, doi 10.1037/h0035835. No abstract or full text could be opened.)
 - `model:likert-four-systems`: Contingency-theory critiques of System 4 (Searches did not find an opened source applying contingency theory (such as Fiedler or Vroom) to System 4.)
 - `model:likert-four-systems`: Origin and meaning of "System 4T" (Named as an alias in planning notes; no opened source defines it.)
+- `organization:gestalt-institute-of-cleveland`: Full list of founders (The institute names only the teachers whose students founded it. Wikipedia names Nevis and Zinker as founders. No incorporation record was opened.)
+- `organization:gestalt-institute-of-cleveland`: Nonprofit or tax status (The institute's Our Story and What Is Gestalt pages do not state it.)
+- `organization:gestalt-institute-of-cleveland`: Start year of the Organization and Systems Development program (The institute gives 1966 for organizational training in general; Nakamura (2012) gives 1977 for intensive Gestalt OD training. Neither names the OSD program's first year.)
+- `organization:gestalt-institute-of-cleveland`: Role of Sonia March Nevis at the institute (Named in the scope plan; no opened source describes her role at GIC.)
+- `organization:gestalt-institute-of-cleveland`: Independent assessment of the institute's OD work (Gestalt Review and other journals were not reachable; Nakamura (2012) is descriptive.)
 - `organization:institute-for-social-research`: Founders of the institute (ISR formed by merger. ISR's pages call Likert a co-founder of the Survey Research Center and Angus Campbell an SRC and ISR co-founder, but no opened source names the founders of ISR as such.)
 - `organization:institute-for-social-research`: Current staff size and budget from the institute (Wikipedia gives more than 300 scientists; ISR's own About page gives no figures.)
 - `organization:institute-for-social-research`: Independent history of ISR's role in organizational behavior and T-groups (The claim rests on ISR's own history page. Frantilla, Social Science in the Public Interest (1998), may help but could not be opened.)
@@ -199,6 +284,10 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `organization:survey-research-center`: Year the Michigan election study began (ISR's history lists the Michigan Election Studies under 1948; the SRC page read gives 1952 for the time series. The first year was not confirmed from an excerpt.)
 - `organization:survey-research-center`: Current staff size and budget (SRC's home and history pages give no figures.)
 - `organization:survey-research-center`: Independent history of the center (Converse, Survey Research in the United States (1987), could not be opened.)
+- `work:dialogic-organization-development`: Exact publication date and page count (Berrett-Koehler's page gives May 4, 2015; Penguin Random House gives May 26, 2015 and 456 pages; McKergow's review gives 496 pages.)
+- `work:dialogic-organization-development`: Authors of chapters 4 through 17 (The O'Reilly contents preview shows authors only for Part I and chapter 3.)
+- `work:dialogic-organization-development`: The editors' account in the book of how dialogic change works (Chapter 1 was not opened; only the contents, the publisher's description, and the opening of chapter 2 were read.)
+- `work:dialogic-organization-development`: Critical reviews of the book (Searched for book reviews; only McKergow's sympathetic review was found.)
 - `listing:cbodn`: Year the network was founded (Not stated on the network's website.)
 - `listing:isodc`: Whether the society plans a conference for 2026 or 2027 (The society's events page listed no upcoming events on December 3, 2026.)
 - `listing:isodc`: Location of the society's headquarters (Not stated on the society's website.)

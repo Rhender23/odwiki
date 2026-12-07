@@ -102,6 +102,21 @@ Runs do not choose by hand. `npm run workflow -- pick` applies the order below a
 - organization:survey-research-center
 - person:donald-schon
 - model:likert-four-systems
+- person:bruce-tuckman
+- person:david-isaacs
+- person:jane-mouton
+- person:leon-festinger
+- person:robert-blake
+- person:robert-quinn
+- person:stanley-seashore
+- concept:diagnostic-vs-dialogic-od
+- concept:gestalt-psychology
+- concept:industrial-democracy
+- concept:od-ethics
+- concept:open-systems
+- concept:organizational-climate
+- organization:gestalt-institute-of-cleveland
+- work:dialogic-organization-development
 
 ## Phase 10: Directory
 
@@ -128,14 +143,14 @@ Programs: degree and certificate programs are built as `program` entries (Phase 
 
 The most fundamental, most connected pages, in priority order. Build these first, top to bottom.
 
-, concept:gestalt-psychology, concept:cybernetics, concept:general-systems-theory, concept:planned-change, concept:open-systems, concept:laboratory-training, concept:change-agent, concept:client-system, concept:intervention, concept:entry-and-contracting, concept:od-values, concept:process-vs-content, concept:use-of-self, concept:here-and-now, concept:systems-thinking, concept:organization-design, method:team-building, method:intergroup-conflict-resolution, method:confrontation-meeting, method:action-learning, method:large-group-interventions, model:open-systems-model, model:lippitt-watson-westley-phases, model:beckhard-harris-change-formula, model:managerial-grid, person:robert-blake, person:jane-mouton, person:fred-emery, person:wilfred-bion, person:mary-parker-follett, person:robert-tannenbaum, person:david-cooperrider*, organization:od-network
+, concept:cybernetics, concept:general-systems-theory, concept:planned-change, concept:laboratory-training, concept:change-agent, concept:client-system, concept:intervention, concept:entry-and-contracting, concept:od-values, concept:process-vs-content, concept:use-of-self, concept:here-and-now, concept:systems-thinking, concept:organization-design, method:team-building, method:intergroup-conflict-resolution, method:confrontation-meeting, method:action-learning, method:large-group-interventions, model:open-systems-model, model:lippitt-watson-westley-phases, model:beckhard-harris-change-formula, model:managerial-grid, person:fred-emery, person:wilfred-bion, person:mary-parker-follett, person:robert-tannenbaum, person:david-cooperrider*, organization:od-network
 
 ## Phase 1: Founders and foundations
 
-person:jack-gibb, person:a-k-rice, person:eric-miller, person:elliott-jaques, person:isabel-menzies-lyth, person:sheldon-davis, person:alex-bavelas, person:leon-festinger, person:morton-deutsch, person:suresh-srivastva
+person:jack-gibb, person:a-k-rice, person:eric-miller, person:elliott-jaques, person:isabel-menzies-lyth, person:sheldon-davis, person:alex-bavelas, person:morton-deutsch, person:suresh-srivastva
 
-organization:gestalt-institute-of-cleveland, organization:a-k-rice-institute, organization:taos-institute, organization:academy-of-management-odc-division, organization:center-for-creative-leadership, organization:society-for-organizational-learning, organization:grubb-institute, organization:roffey-park, organization:esalen-institute, organization:human-systems-dynamics-institute
-concept:organizational-climate, concept:organizational-health, concept:single-loop-learning, concept:espoused-theory-and-theory-in-use, concept:defensive-routines, concept:action-science, concept:high-performance-work-systems, concept:quality-of-work-life, concept:industrial-democracy, concept:social-defenses, concept:group-relations, concept:basic-assumption-groups, concept:internal-and-external-consulting, concept:od-ethics, concept:od-competencies, concept:turbulent-environments, concept:integration-of-individual-and-organization, concept:functional-roles-in-groups
+, organization:a-k-rice-institute, organization:taos-institute, organization:academy-of-management-odc-division, organization:center-for-creative-leadership, organization:society-for-organizational-learning, organization:grubb-institute, organization:roffey-park, organization:esalen-institute, organization:human-systems-dynamics-institute
+, concept:organizational-health, concept:single-loop-learning, concept:espoused-theory-and-theory-in-use, concept:defensive-routines, concept:action-science, concept:high-performance-work-systems, concept:quality-of-work-life, concept:social-defenses, concept:group-relations, concept:basic-assumption-groups, concept:internal-and-external-consulting, concept:od-competencies, concept:turbulent-environments, concept:integration-of-individual-and-organization, concept:functional-roles-in-groups
 
 ## Phase 2: Models
 
@@ -151,11 +166,11 @@ study:food-habits-studies, study:connecticut-workshop-1946, study:detroit-edison
 
 ## Phase 5: Defining works
 
-work:resolving-social-conflicts, work:field-theory-in-social-science, work:frontiers-in-group-dynamics, work:action-research-and-minority-problems, work:overcoming-resistance-to-change, work:the-human-side-of-enterprise, work:personality-and-organization, work:new-patterns-of-management, work:the-human-organization, work:the-managerial-grid, work:the-social-psychology-of-organizations, work:organization-and-environment, work:organization-development-strategies-and-models, work:organization-development-its-nature-origins-and-prospects, work:process-consultation, work:t-group-theory-and-laboratory-method, work:the-planning-of-change, work:the-dynamics-of-planned-change, work:organization-development-french-and-bell, work:organizational-learning-a-theory-of-action-perspective, work:organizational-transitions, work:flawless-consulting, work:organizational-culture-and-leadership, work:productive-workplaces, work:organizational-diagnosis-workbook, work:the-fifth-discipline, work:open-space-technology-a-users-guide, work:future-search, work:appreciative-inquiry-in-organizational-life, work:appreciative-inquiry-a-positive-revolution-in-change, work:organization-development-and-change, work:organization-change-theory-and-practice, work:dialogic-organization-development, work:revisioning-organization-development, work:unfreezing-change-as-three-steps, work:the-practical-theorist, work:humble-inquiry, work:helping, work:coercive-persuasion, work:the-reflective-practitioner, work:competing-by-design, work:experiences-in-groups, work:the-causal-texture-of-organizational-environments, work:longwall-method-of-coal-getting, work:functional-roles-of-group-members
+work:resolving-social-conflicts, work:field-theory-in-social-science, work:frontiers-in-group-dynamics, work:action-research-and-minority-problems, work:overcoming-resistance-to-change, work:the-human-side-of-enterprise, work:personality-and-organization, work:new-patterns-of-management, work:the-human-organization, work:the-managerial-grid, work:the-social-psychology-of-organizations, work:organization-and-environment, work:organization-development-strategies-and-models, work:organization-development-its-nature-origins-and-prospects, work:process-consultation, work:t-group-theory-and-laboratory-method, work:the-planning-of-change, work:the-dynamics-of-planned-change, work:organization-development-french-and-bell, work:organizational-learning-a-theory-of-action-perspective, work:organizational-transitions, work:flawless-consulting, work:organizational-culture-and-leadership, work:productive-workplaces, work:organizational-diagnosis-workbook, work:the-fifth-discipline, work:open-space-technology-a-users-guide, work:future-search, work:appreciative-inquiry-in-organizational-life, work:appreciative-inquiry-a-positive-revolution-in-change, work:organization-development-and-change, work:organization-change-theory-and-practice, work:revisioning-organization-development, work:unfreezing-change-as-three-steps, work:the-practical-theorist, work:humble-inquiry, work:helping, work:coercive-persuasion, work:the-reflective-practitioner, work:competing-by-design, work:experiences-in-groups, work:the-causal-texture-of-organizational-environments, work:longwall-method-of-coal-getting, work:functional-roles-of-group-members
 
 ## Phase 6: Builders (1965 to 2000)
 
-person:w-warner-burke, person:george-litwin, person:wendell-french, person:cecil-bell, person:peter-block*, person:edwin-nevis, person:edith-whitfield-seashore, person:charles-seashore, person:david-kolb*, person:peter-senge*, person:william-torbert*, person:peter-vaill, person:kathleen-dannemiller, person:robert-jacobs, person:david-isaacs*, person:jay-galbraith, person:david-nadler, person:michael-tushman*, person:paul-lawrence, person:jay-lorsch*, person:edward-lawler*, person:michael-beer*, person:larry-greiner, person:clayton-alderfer, person:j-richard-hackman, person:thomas-cummings*, person:christopher-worley*, person:geoffrey-bellman, person:roger-harrison, person:reg-revans, person:einar-thorsrud, person:ralph-kilmann*, person:noel-tichy*, person:william-pasmore*, person:richard-walton, person:stanley-seashore, person:david-bowers, person:lester-coch, person:reuben-harris, person:ronald-fry*, person:diana-whitney*, person:frank-barrett*, person:kenneth-gergen*, person:albert-cherns, person:hugh-murray
+person:w-warner-burke, person:george-litwin, person:wendell-french, person:cecil-bell, person:peter-block*, person:edwin-nevis, person:edith-whitfield-seashore, person:charles-seashore, person:david-kolb*, person:peter-senge*, person:william-torbert*, person:peter-vaill, person:kathleen-dannemiller, person:robert-jacobs, person:jay-galbraith, person:david-nadler, person:michael-tushman*, person:paul-lawrence, person:jay-lorsch*, person:edward-lawler*, person:michael-beer*, person:larry-greiner, person:clayton-alderfer, person:j-richard-hackman, person:thomas-cummings*, person:christopher-worley*, person:geoffrey-bellman, person:roger-harrison, person:reg-revans, person:einar-thorsrud, person:ralph-kilmann*, person:noel-tichy*, person:william-pasmore*, person:richard-walton, person:david-bowers, person:lester-coch, person:reuben-harris, person:ronald-fry*, person:diana-whitney*, person:frank-barrett*, person:kenneth-gergen*, person:albert-cherns, person:hugh-murray
 
 ## Phase 7: Programs
 
@@ -163,11 +178,20 @@ program:pepperdine-msod, program:american-university-msod, program:bowling-green
 
 ## Phase 8: Adjacent figures
 
-person:john-kotter*, person:william-bridges, person:daryl-conner*, person:amy-edmondson*, person:robert-kegan*, person:otto-scharmer*, person:dave-snowden*, person:ralph-stacey, person:patricia-shaw*, person:glenda-eoyang*, person:kim-cameron*, person:robert-quinn*, person:geert-hofstede, person:bruce-tuckman, person:henry-mintzberg*, person:allan-church*, person:peter-schein*, person:abraham-maslow, person:carl-rogers, person:john-dewey, person:ludwig-von-bertalanffy, person:norbert-wiener, person:melanie-klein, person:gregory-bateson, person:martin-buber, person:david-bohm, person:paulo-freire, person:jacob-moreno, person:frederick-taylor, person:max-weber, person:fritz-perls, person:laura-perls, person:frederick-herzberg, person:muzafer-sherif
+person:john-kotter*, person:william-bridges, person:daryl-conner*, person:amy-edmondson*, person:robert-kegan*, person:otto-scharmer*, person:dave-snowden*, person:ralph-stacey, person:patricia-shaw*, person:glenda-eoyang*, person:kim-cameron*, person:geert-hofstede, person:henry-mintzberg*, person:allan-church*, person:peter-schein*, person:abraham-maslow, person:carl-rogers, person:john-dewey, person:ludwig-von-bertalanffy, person:norbert-wiener, person:melanie-klein, person:gregory-bateson, person:martin-buber, person:david-bohm, person:paulo-freire, person:jacob-moreno, person:frederick-taylor, person:max-weber, person:fritz-perls, person:laura-perls, person:frederick-herzberg, person:muzafer-sherif
 
 ## Phase 9: History, debates, and practice
 
-concept:history-of-organization-development, concept:diagnostic-vs-dialogic-od, concept:od-and-change-management, concept:future-of-od-debate, concept:evidence-based-od, concept:od-and-power, concept:critiques-of-t-groups, concept:critiques-of-appreciative-inquiry, concept:origin-of-the-term-organization-development, concept:od-in-healthcare, concept:od-in-government, concept:od-in-nonprofits, concept:od-in-education, concept:od-in-technology-companies, concept:od-and-agile, concept:od-and-human-resources, concept:od-and-learning-and-development, concept:od-and-industrial-organizational-psychology, concept:od-careers, concept:od-certifications, concept:od-journals, concept:od-conferences, concept:global-od
+concept:history-of-organization-development, concept:od-and-change-management, concept:future-of-od-debate, concept:evidence-based-od, concept:od-and-power, concept:critiques-of-t-groups, concept:critiques-of-appreciative-inquiry, concept:origin-of-the-term-organization-development, concept:od-in-healthcare, concept:od-in-government, concept:od-in-nonprofits, concept:od-in-education, concept:od-in-technology-companies, concept:od-and-agile, concept:od-and-human-resources, concept:od-and-learning-and-development, concept:od-and-industrial-organizational-psychology, concept:od-careers, concept:od-certifications, concept:od-journals, concept:od-conferences, concept:global-od
+
+## Phase 11: Case studies (owner direction, December 7, 2026)
+
+Expand case studies in two ways.
+
+1. **Landmark cases as entries.** Documented OD interventions, field experiments, and projects, built as `study` entries after Phase 4, which already lists 14. A case entry states the setting, the intervention, what was measured, what happened, and what critics say, all from sources read. Candidates below are topic names only; each must be confirmed to exist and be sourced before it is built.
+2. **Cases and outcomes on method and model pages.** Each method and model entry gets a short "Cases and outcomes" section that lists documented uses, each citing a study entry or a source read. Add the section when an entry is built or reworked, never as a separate sweep over published pages.
+
+Candidates: study:rushton-mining-experiment, study:volvo-uddevalla, study:general-motors-tarrytown, study:lordstown-assembly-plant, study:scanlon-plan-cases, study:quality-of-working-life-programs, study:menninger-foundation-od-projects, study:national-training-laboratory-bethel-1947, study:sears-change-program, study:procter-and-gamble-work-systems
 
 ## Expansion steps (when fewer than 60 items remain)
 

@@ -1,13 +1,13 @@
 # Quality report
 
-Generated 2026-12-04 by `npm run audit`. Do not edit by hand.
+Generated 2026-12-07 by `npm run audit`. Do not edit by hand.
 
-Entries: 78. With no flags: 1.
+Entries: 93. With no flags: 1.
 
 | Flag | Count |
 | --- | --- |
 | Citation needed | 12 |
-| Gaps | 122 |
+| Gaps | 198 |
 | Uncited passages | 19 |
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |
@@ -38,6 +38,12 @@ How to clear a flag: find a published source you can open and read, cite it, and
 
 - Citation needed: 1 statement(s) marked [citation needed]
 
+### `concept:diagnostic-vs-dialogic-od`
+
+- Gaps: Marshak's own account of how the labels were chosen
+- Gaps: Design and setting of the Hastings and Schwarz (2022) case study
+- Gaps: The eight premises of the dialogic mindset set out in 2014
+
 ### `concept:dialogic-od`
 
 - Uncited passages: No citation: "| Diagnostic OD | Dialogic OD | | --- | --- | | Organizations are systems that can be obje…"
@@ -66,6 +72,13 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: First use of the phrase "field theory" for Lewin's psychology
 - Gaps: Comparison with Bourdieu's field theory in sociology
 
+### `concept:gestalt-psychology`
+
+- Gaps: First use of the name "Gestalt psychology"
+- Gaps: Founding year of the journal Psychologische Forschung
+- Gaps: Koffka's own wording of the whole-and-parts dictum
+- Gaps: Links to Brentano, Husserl, and Mach
+
 ### `concept:group-dynamics`
 
 - Citation needed: 1 statement(s) marked [citation needed]
@@ -76,6 +89,15 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Citation needed: 3 statement(s) marked [citation needed]
 - Gaps: Year the movement began
 
+### `concept:industrial-democracy`
+
+- Gaps: Whether the term was used before 1897
+- Gaps: Emery and Thorsrud's definition of industrial democracy
+- Gaps: Start and end dates of the Norwegian Industrial Democracy Project
+- Gaps: Date German co-determination was introduced
+- Gaps: Guild socialism and G. D. H. Cole's version of the idea
+- Gaps: Meta-analytic evidence on workplace democracy
+
 ### `concept:learning-organization`
 
 - Gaps: Who first used the phrase "learning organization"
@@ -84,6 +106,23 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Meta-analytic evidence linking learning-organization measures to performance
 - Gaps: Original text of Pedler, Burgoyne and Boydell's The Learning Company
 
+### `concept:od-ethics`
+
+- Gaps: Earliest use of the term "OD ethics"
+- Gaps: Originator of the concept
+- Gaps: Year the concept was introduced
+- Gaps: Year drafting of the International OD Code of Ethics began
+- Gaps: The five categories of ethical dilemmas named by White and Wooten (1983)
+- Gaps: Authors and revision history of the OD Institute code
+- Gaps: Current OD Network ethics guidance
+
+### `concept:open-systems`
+
+- Gaps: Year Bertalanffy first published the open-system concept
+- Gaps: Katz and Kahn's own list of the characteristics of open systems
+- Gaps: Critiques of the organism analogy in organization theory
+- Gaps: Use of the concept by Miller and Rice and the Tavistock group
+
 ### `concept:organization-development`
 
 - Sources not confirmed by reading: [@french-bell-1999] supports text, but what was read is not recorded (set consulted)
@@ -91,6 +130,15 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@bushe-marshak-2009] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: beckhard-1969 is not marked verified
 - Unverified sources: french-bell-1999 is not marked verified
+
+### `concept:organizational-climate`
+
+- Gaps: Who first used the phrase "organizational climate"
+- Gaps: Year the term "organizational climate" was introduced
+- Gaps: Forehand and Gilmer's 1964 definition of climate
+- Gaps: Litwin and Stringer's 1968 definition and dimensions of climate
+- Gaps: James and Jones's 1974 review of climate research
+- Gaps: How Organization Development practice uses climate surveys
 
 ### `concept:organizational-culture`
 
@@ -311,6 +359,14 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@tuckman-1965] supports text, but what was read is not recorded (set consulted)
 - Sources not confirmed by reading: [@tuckman-jensen-1977] supports text, but what was read is not recorded (set consulted)
 
+### `organization:gestalt-institute-of-cleveland`
+
+- Gaps: Full list of founders
+- Gaps: Nonprofit or tax status
+- Gaps: Start year of the Organization and Systems Development program
+- Gaps: Role of Sonia March Nevis at the institute
+- Gaps: Independent assessment of the institute's OD work
+
 ### `organization:institute-for-social-research`
 
 - Gaps: Founders of the institute
@@ -370,10 +426,18 @@ How to clear a flag: find a published source you can open and read, cite it, and
 ### `person:alvin-zander`
 
 - Gaps: Birth year and place
-- Gaps: Whether he is living, and death year if not
+- Gaps: Death year, if deceased
 - Gaps: Education and degrees
 - Gaps: Whether he worked with Lewin at Iowa before MIT
 - Gaps: Years on the Michigan faculty and year of retirement
+
+### `person:bruce-tuckman`
+
+- Gaps: Exact birth date and birthplace
+- Gaps: Place of death
+- Gaps: Dissertation title and doctoral advisor
+- Gaps: Year he joined Ohio State University
+- Gaps: Title, author, and journal of the 2017 memorial tribute
 
 ### `person:chris-argyris`
 
@@ -386,6 +450,15 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@argyris-schon-1978] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: argyris-1957 is not marked verified
 - Unverified sources: argyris-schon-1978 is not marked verified
+
+### `person:david-isaacs`
+
+- Gaps: Birth year
+- Gaps: Education, including degrees, schools, and years
+- Gaps: Years of his MIT Organizational Learning Center role
+- Gaps: His role in the farmworker movement and other social movements
+- Gaps: Year the World Café Community Foundation was founded
+- Gaps: Independent assessments of his work
 
 ### `person:donald-schon`
 
@@ -467,6 +540,16 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Years at Esso, Case Western, and Yale
 - Gaps: Neutral account of his role in the Esso Bayway work
 
+### `person:jane-mouton`
+
+- Gaps: Exact birth date
+- Gaps: Place of death
+- Gaps: Year of her Florida State degree
+- Gaps: Field and title of her doctoral dissertation, and her adviser
+- Gaps: University of Texas faculty posts and their years
+- Gaps: Whether and when she became president of Scientific Methods, Inc.
+- Gaps: Her individual contributions, as distinct from joint work with Blake
+
 ### `person:john-r-p-french`
 
 - Gaps: Birth year
@@ -513,6 +596,13 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Unverified sources: bradford-gibb-benne-1964 is not marked verified
 - Unverified sources: marrow-1969 is not marked verified
 
+### `person:leon-festinger`
+
+- Gaps: Dissertation title and formal doctoral adviser
+- Gaps: Students he trained
+- Gaps: What the 1954 date for dissonance theory refers to
+- Gaps: Replication record of the 1959 forced-compliance experiment
+
 ### `person:marvin-weisbord`
 
 - Gaps: Birthplace
@@ -546,6 +636,15 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Unverified sources: beckhard-harris-1977 is not marked verified
 - Long sentences: 44 words: "**Defining OD.** In *Organization Development: Strategies and Models* …"
 
+### `person:robert-blake`
+
+- Gaps: Dissertation title and doctoral adviser
+- Gaps: Whom he worked with at the Tavistock Clinic
+- Gaps: Years of the Exxon study and the Bayway contract
+- Gaps: Titles of his 1991 and 1994 books
+- Gaps: Independent empirical tests of the Managerial Grid
+- Gaps: Consistent count of his publications
+
 ### `person:robert-marshak`
 
 - Gaps: Years of his degrees
@@ -553,6 +652,13 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Years of his board service and his term as Acting Editor of JABS
 - Gaps: First publication of his work on metaphors of change
 - Gaps: Published critiques of his work
+
+### `person:robert-quinn`
+
+- Gaps: Birth year
+- Gaps: Year he became professor emeritus
+- Gaps: Dissertation title and doctoral advisor
+- Gaps: When the framework was first called the Competing Values Framework
 
 ### `person:ronald-lippitt`
 
@@ -573,6 +679,14 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Year the first edition of Future Search appeared
 - Gaps: Publication details of Lead More, Control Less
 - Gaps: Published evaluations of Future Search
+
+### `person:stanley-seashore`
+
+- Gaps: Undergraduate major
+- Gaps: Year he joined the Institute for Social Research staff
+- Gaps: Doctoral advisor
+- Gaps: Years he led ISR's organizational research group and chaired the Organizational Psychology Program
+- Gaps: Honors and awards
 
 ### `person:warren-bennis`
 
@@ -613,3 +727,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@trist-murray-1990] supports text, but what was read is not recorded (set consulted)
 - Sources not confirmed by reading: [@cherns-1976] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: trist-murray-1990 is not marked verified
+
+### `work:dialogic-organization-development`
+
+- Gaps: Exact publication date and page count
+- Gaps: Authors of chapters 4 through 17
+- Gaps: The editors' account in the book of how dialogic change works
+- Gaps: Critical reviews of the book
