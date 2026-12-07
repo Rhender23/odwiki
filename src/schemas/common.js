@@ -10,7 +10,8 @@ export const year = z.number().int().min(1500).max(2100);
 export const source = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/),
   type: z.enum(['book', 'article', 'chapter', 'web', 'report', 'archive', 'dataset']),
-  authors: z.array(z.string().min(1)).min(1),
+  authors: z.array(z.string().min(1)).default([]),
+  editors: z.array(z.string().min(1)).default([]),   // for edited works with no named author; do not write "(ed.)" in authors
   year: year,
   title: z.string().min(1),
   container: z.string().optional(),      // journal or edited volume
@@ -27,7 +28,7 @@ export const source = z.object({
   // excerpt: a quoted or previewed section; catalog-record: bibliographic data only
   // (supports author, title, year, and publication facts, nothing more).
   consulted: z.enum(['full-text', 'abstract', 'excerpt', 'catalog-record']).optional()
-}).strict();
+}).strict().refine((s) => s.authors.length + s.editors.length > 0, 'a source needs at least one author or editor');
 
 export const review = z.object({
   status: z.enum(['automated', 'human-reviewed']).default('automated'),

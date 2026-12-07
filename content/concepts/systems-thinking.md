@@ -90,7 +90,7 @@ sources:
     consulted: abstract
   - id: ieos-gst
     type: chapter
-    authors: [Stewart R. Clegg (ed.), James R. Bailey (ed.)]
+    editors: [Stewart R. Clegg, James R. Bailey]
     year: 2008
     title: "General Systems Theory"
     container: International Encyclopedia of Organization Studies

@@ -29,6 +29,13 @@ const sha = (s) => crypto.createHash('sha256').update(s).digest('hex').slice(0, 
 export function entryHash(e) {
   const facts = {};
   for (const [k, v] of Object.entries(e)) if (!IGNORED.has(k)) facts[k] = v;
+  // An empty editors list is the schema default; leaving it out keeps reviews made before the field existed valid.
+  if (Array.isArray(facts.sources)) {
+    facts.sources = facts.sources.map((s) => {
+      if (s && Array.isArray(s.editors) && s.editors.length === 0) { const { editors, ...rest } = s; return rest; }
+      return s;
+    });
+  }
   return sha(stable({ facts, body: normalizeBody(e.body) }));
 }
 

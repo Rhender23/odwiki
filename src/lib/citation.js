@@ -2,7 +2,9 @@
 // Change citation style here only.
 
 export function formatCitation(s) {
-  const authors = s.authors.length > 3 ? `${s.authors[0]} et al.` : s.authors.join(', ');
+  const names = s.authors.length ? s.authors : s.editors;
+  let authors = names.length > 3 ? `${names[0]} et al.` : names.join(', ');
+  if (!s.authors.length) authors += names.length > 1 ? ' (Eds.)' : ' (Ed.)';
   const parts = [`${authors} (${s.year}).`];
   if (s.type === 'book') {
     parts.push(`*${s.title}*.`);
@@ -32,6 +34,7 @@ export function sourceJsonLd(s) {
     '@type': type,
     name: s.title,
     author: s.authors.map((a) => ({ '@type': 'Person', name: a })),
+    ...(s.authors.length ? {} : { editor: s.editors.map((a) => ({ '@type': 'Person', name: a })) }),
     datePublished: String(s.year)
   };
   if (s.container) obj.isPartOf = { '@type': 'CreativeWork', name: s.container };

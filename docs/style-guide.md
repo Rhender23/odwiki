@@ -82,3 +82,7 @@ Full rules for research and review are in `docs/workflow.md`.
 
 All visible text uses American English: organization, center, behavior, program, color, analyze, labor, practice (noun and verb), license (noun and verb), judgment, and modeling. Use American dates (for example, December 3, 2026) and American names for institutions and credentials. Keep the spelling inside titles of works, organizations, and quotations exactly as published, even when it is British. Aliases may include a British spelling when people search for it, such as "Organisation Development" for OD.
 
+
+## Sources with editors
+
+For an edited volume or encyclopedia with no named author, list the editors in the source's `editors` field and leave `authors` empty. Never write "(ed.)" inside `authors`. A source needs at least one author or editor.
