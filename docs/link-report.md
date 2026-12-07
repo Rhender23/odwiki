@@ -2,7 +2,7 @@
 
 Generated 2026-12-07 by `npm run links`. Do not edit by hand.
 
-Published entries: 95. Planned entries: 317. Links between entries: 915.
+Published entries: 95. Planned entries: 317. Links between entries: 917.
 
 ## Most-wanted pages
 
@@ -64,8 +64,6 @@ Planned entries that published entries already link to, most-linked first. Conte
 Entries that name another entry without linking to it. Linking runs add these links (never in locked entries).
 
 - `content/concepts/organizational-effectiveness.md` mentions "Lewin": link to `person:kurt-lewin`
-- `content/methods/large-group-interventions.md` mentions "Organization Development": link to `concept:organization-development`
-- `content/methods/large-group-interventions.md` mentions "Tavistock Institute": link to `organization:tavistock-institute`
 
 ## Weakly connected entries (fewer than 2 links in or out)
 
