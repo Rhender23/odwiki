@@ -117,6 +117,8 @@ Runs do not choose by hand. `npm run workflow -- pick` applies the order below a
 - concept:organizational-climate
 - organization:gestalt-institute-of-cleveland
 - work:dialogic-organization-development
+- concept:organizational-health
+- method:large-group-interventions
 
 ## Phase 10: Directory
 
@@ -143,14 +145,14 @@ Programs: degree and certificate programs are built as `program` entries (Phase 
 
 The most fundamental, most connected pages, in priority order. Build these first, top to bottom.
 
-, concept:cybernetics, concept:general-systems-theory, concept:planned-change, concept:laboratory-training, concept:change-agent, concept:client-system, concept:intervention, concept:entry-and-contracting, concept:od-values, concept:process-vs-content, concept:use-of-self, concept:here-and-now, concept:systems-thinking, concept:organization-design, method:team-building, method:intergroup-conflict-resolution, method:confrontation-meeting, method:action-learning, method:large-group-interventions, model:open-systems-model, model:lippitt-watson-westley-phases, model:beckhard-harris-change-formula, model:managerial-grid, person:fred-emery, person:wilfred-bion, person:mary-parker-follett, person:robert-tannenbaum, person:david-cooperrider*, organization:od-network
+, concept:cybernetics, concept:general-systems-theory, concept:planned-change, concept:laboratory-training, concept:change-agent, concept:client-system, concept:intervention, concept:entry-and-contracting, concept:od-values, concept:process-vs-content, concept:use-of-self, concept:here-and-now, concept:systems-thinking, concept:organization-design, method:team-building, method:intergroup-conflict-resolution, method:confrontation-meeting, method:action-learning, model:open-systems-model, model:lippitt-watson-westley-phases, model:beckhard-harris-change-formula, model:managerial-grid, person:fred-emery, person:wilfred-bion, person:mary-parker-follett, person:robert-tannenbaum, person:david-cooperrider*, organization:od-network
 
 ## Phase 1: Founders and foundations
 
 person:jack-gibb, person:a-k-rice, person:eric-miller, person:elliott-jaques, person:isabel-menzies-lyth, person:sheldon-davis, person:alex-bavelas, person:morton-deutsch, person:suresh-srivastva
 
 , organization:a-k-rice-institute, organization:taos-institute, organization:academy-of-management-odc-division, organization:center-for-creative-leadership, organization:society-for-organizational-learning, organization:grubb-institute, organization:roffey-park, organization:esalen-institute, organization:human-systems-dynamics-institute
-, concept:organizational-health, concept:single-loop-learning, concept:espoused-theory-and-theory-in-use, concept:defensive-routines, concept:action-science, concept:high-performance-work-systems, concept:quality-of-work-life, concept:social-defenses, concept:group-relations, concept:basic-assumption-groups, concept:internal-and-external-consulting, concept:od-competencies, concept:turbulent-environments, concept:integration-of-individual-and-organization, concept:functional-roles-in-groups
+, concept:single-loop-learning, concept:espoused-theory-and-theory-in-use, concept:defensive-routines, concept:action-science, concept:high-performance-work-systems, concept:quality-of-work-life, concept:social-defenses, concept:group-relations, concept:basic-assumption-groups, concept:internal-and-external-consulting, concept:od-competencies, concept:turbulent-environments, concept:integration-of-individual-and-organization, concept:functional-roles-in-groups
 
 ## Phase 2: Models
 

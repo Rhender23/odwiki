@@ -2,7 +2,7 @@
 id: person:fred-emery
 title: Fred Emery
 slug: fred-emery
-summary: Fred Emery was an Australian social scientist. He worked with Eric Trist at the Tavistock Institute in London, then at the Australian National University. He helped build sociotechnical systems theory, which designs the social and technical sides of work together. With Trist he described "turbulent" environments in 1965. He also developed participative design.
+summary: Fred Emery was an Australian social scientist. He worked at the Tavistock Institute in London, where he joined Eric Trist, and later at the Australian National University. He helped build sociotechnical systems theory, which designs the social and technical sides of work together. With Trist he described "turbulent" environments in 1965. He also developed participative design.
 aliases: [Frederick Edmund Emery, F. E. Emery, Fred E. Emery]
 domains: [od]
 tags: [founder, sociotechnical, large-group]
@@ -93,7 +93,7 @@ sources:
     consulted: abstract
 ---
 
-Frederick Edmund (Fred) Emery (1925–1997) was an Australian social scientist [@crombie-1997]. He worked with [[person:eric-trist|Eric Trist]] at the [[organization:tavistock-institute|Tavistock Institute of Human Relations]] in London and later at the Australian National University (ANU) [@crombie-1997]. He helped develop [[concept:sociotechnical-systems|sociotechnical systems]] theory [@trist-1981]. With Trist he wrote "The Causal Texture of Organizational Environments" (1965) [@emery-1980].
+Frederick Edmund (Fred) Emery (1925–1997) was an Australian social scientist [@crombie-1997]. He joined [[person:eric-trist|Eric Trist]] at the [[organization:tavistock-institute|Tavistock Institute of Human Relations]] in London in 1958 [@crombie-1997]. He was later a senior research fellow at the Australian National University (ANU) [@crombie-1997]. He helped develop [[concept:sociotechnical-systems|sociotechnical systems]] theory [@trist-1981]. With Trist he wrote "The Causal Texture of Organizational Environments" (1965) [@emery-1980].
 
 ## Early life and education
 

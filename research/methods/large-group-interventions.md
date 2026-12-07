@@ -5,7 +5,7 @@ living: false
 status: complete
 researcher_model: claude-opus-5-5
 researched: 2026-12-07
-working_definition: "Large-group interventions are a family of Organization Development methods that bring representatives of a whole system, internal and external stakeholders together, into one place, usually for a facilitated event of a few days, to explore shared issues, seek common ground, and plan or decide on change."
+working_definition: "Large-group interventions are a family of Organization Development methods that bring representatives of a whole system, internal and external stakeholders together, into one place, often for a facilitated event of a few days, to explore shared issues, seek common ground, and plan or decide on change."
 definition_tests: { not_circular: pass, not_defined_by_effects_or_causes: pass, says_what_it_is_not_only_what_it_is_not: pass, not_too_broad: pass, not_too_narrow: pass }
 searches:
   - { where: web search, query: "Bunker Alban 1992 \"large group intervention\" \"new social innovation\" Journal of Applied Behavioral Science special issue", note: "Found the Bunker entry in the SAGE Encyclopedia of Management Theory (opened; only the introduction is visible) and Bartunek, Balogun and Do (2011) on core.ac.uk (opened in full). The 1992 JABS special issue itself was not found in open form." }
@@ -46,7 +46,7 @@ claims:
   - { claim: "Bunker and Alban's categories include methods for proactively creating the future and methods for systemwide work design.", source: bartunek-2011, location: "Table 1", excerpt: "Examples of Large Group methods for proactively creating the future ... Examples of Large Group methods for Systemwide Work Design", read: full-text }
   - { claim: "Table 1's examples include the Search Conference, Future Search, the Appreciative Inquiry Summit, Participative Design, Open Space Technology, and the World Café.", source: bartunek-2011, location: "Table 1", excerpt: "Open Space Technology (Owen, 2008) ... The World Café (Brown & Isaacs, 2005)", read: full-text }
   - { claim: "Bartunek and colleagues call them whole-systems approaches to organizational change.", source: bartunek-2011, location: "introduction (page not recorded)", excerpt: "'whole systems' approaches to organizational change", read: full-text }
-  - { claim: "They work through short bursts of change in facilitated events of two to three days.", source: bartunek-2011, location: "page not recorded", excerpt: "'short bursts' of major change within facilitated by two to three day events", read: full-text }
+  - { claim: "Many are designed as short, facilitated events of two to three days.", source: bartunek-2011, location: "p. 11", excerpt: "Many Large Group Interventions are designed in ways that assume 'short bursts' of major change within facilitated by two to three day events", read: full-text }
   - { claim: "The average Future Search conference has about 60 to 80 people.", source: bartunek-2011, location: "p. 19", excerpt: "The average size of Future Search conferences is approximately 60–80 people.", read: full-text }
   - { claim: "Whole-Scale Change can handle thousands of participants at once.", source: bartunek-2011, location: "p. 26", excerpt: "can handle 1000s of participants at once.", read: full-text }
   - { claim: "From the perspective of designers and participants, these interventions often succeed.", source: bartunek-2011, location: "p. 27", excerpt: "these interventions often succeed", read: full-text }
@@ -84,10 +84,10 @@ Queries: "Bunker Alban large group interventions 1997"; "large group interventio
 - **Bunker and Alban (1997), as quoted by Bartunek and colleagues:** "methods for involving the whole system, internal and external, in [a planned] change process" [bartunek-2011]. Kind: a set of methods. Level: the whole system, including outside stakeholders. Essential features: whole-system involvement and a planned change process. Stable across their later work.
 - **Bunker and Alban (2006):** the methods bring together "the system," meaning all the concerned parties or stakeholders, in one place [bunker-alban-2006]. Kind: methods. Level: organizations and communities. Adds co-location ("in one place"). They now call the family "large group methods" [bunker-alban-2006].
 - **Bunker (2013):** a group of OD methods for participative change in organizations and communities, which bring representatives of the whole system together to discuss issues, seek common ground, and decide [bunker-2013]. Kind: OD methods. Adds "representatives," participation, common ground, and decisions. The stated premise, that voice builds support for change, is a theory of effect, not part of the definition.
-- **Bartunek, Balogun and Do (2011):** "whole systems" approaches to organizational change, working through short bursts of change in facilitated events of two to three days [bartunek-2011]. Kind: approaches to change. Adds the time-bounded event.
+- **Bartunek, Balogun and Do (2011):** "whole systems" approaches to organizational change, many of them designed around short bursts of change in facilitated events of two to three days [bartunek-2011, p. 11]. Kind: approaches to change. Adds the time-bounded event.
 - **Merrelyn Emery (1994):** does not define the family, but rejects the view that any large-group participative method is a search conference and says the search conference works best with about 35 people [m-emery-1994]. This implies size alone does not define the family and that its members differ in theory.
 
-Working definition: Large-group interventions are a family of Organization Development methods that bring representatives of a whole system, internal and external stakeholders together, into one place, usually for a facilitated event of a few days, to explore shared issues, seek common ground, and plan or decide on change.
+Working definition: Large-group interventions are a family of Organization Development methods that bring representatives of a whole system, internal and external stakeholders together, into one place, often for a facilitated event of a few days, to explore shared issues, seek common ground, and plan or decide on change.
 
 Tests. Not circular: it does not use "large group" or "intervention" to explain itself. Not defined by effects or causes: the support-for-change premise is left out. Positive: it names the kind (a family of OD methods) and its features. Not too broad: it excludes town halls and focus groups, which do not seat the whole system to plan together, and team building, which works within one group. Not too narrow: it covers planning methods (future search, search conference), work-design methods, and conversation methods such as the World Café, and it sets no fixed size, because sizes range from about 35 [m-emery-1994] to thousands [bartunek-2011].
 
@@ -109,7 +109,7 @@ Bunker and Alban divide the history into three periods: invention and early deve
 
 ## Scope and boundaries
 
-The methods apply to organizations and communities [bunker-2013] [bunker-alban-2006]. Size varies widely: Future Search conferences average about 60 to 80 people, and Whole-Scale Change can handle thousands at once [bartunek-2011]. Merrelyn Emery says the search conference works best with about 35 [m-emery-1994]. Events are usually two to three days [bartunek-2011] [mcdonald-2009]. The family does not include meetings that only inform people; its methods seat representatives of the whole system to discuss and decide [bunker-2013].
+The methods apply to organizations and communities [bunker-2013] [bunker-alban-2006]. Size varies widely: Future Search conferences average about 60 to 80 people, and Whole-Scale Change can handle thousands at once [bartunek-2011]. Merrelyn Emery says the search conference works best with about 35 [m-emery-1994]. Many are designed as short, facilitated events of two to three days [bartunek-2011]; the future search network recommends a three-day schedule [mcdonald-2009]. The family does not include meetings that only inform people; its methods seat representatives of the whole system to discuss and decide [bunker-2013].
 
 ## Neighboring concepts
 
@@ -121,7 +121,7 @@ The methods belong to open-systems thinking, from Emery and Trist and from Katz 
 
 ## Mechanism, measurement, and practice
 
-The mechanism, as stated by proponents, is participation: bringing the whole system together to discuss issues, find common ground, and decide [bunker-2013] [bunker-alban-2006]. Bunker and Alban trace the use of small groups within a larger framework to NTL trainers; no source opened states it as a general feature of all methods [bunker-alban-2006]. Events are facilitated and short, about two to three days [bartunek-2011]. Not found: no validated measure of a large-group intervention or its outcomes was found in the sources opened.
+The mechanism, as stated by proponents, is participation: bringing the whole system together to discuss issues, find common ground, and decide [bunker-2013] [bunker-alban-2006]. Bunker and Alban trace the use of small groups within a larger framework to NTL trainers; no source opened states it as a general feature of all methods [bunker-alban-2006]. Many are designed as short, facilitated events of two to three days [bartunek-2011]. Not found: no validated measure of a large-group intervention or its outcomes was found in the sources opened.
 
 ## Evidence
 
@@ -155,7 +155,7 @@ Evidence: proponents' accounts are favorable [bunker-alban-2006] [bunker-2013], 
 
 ## Procedure
 
-Procedures vary by method. For the future search conference, McDonald and colleagues say the events begin with visions and use them to guide proposals for action, and that the network recommends a three-day schedule [mcdonald-2009]. Their account moves through the past, present trends, ideal future scenarios, common ground, and action planning (WebFetch summary; only the three-day and visions sentences were captured verbatim, so only these are used). Bartunek and colleagues describe facilitated events of two to three days [bartunek-2011].
+Procedures vary by method. For the future search conference, McDonald and colleagues say the events begin with visions and use them to guide proposals for action, and that the network recommends a three-day schedule [mcdonald-2009]. Their account moves through the past, present trends, ideal future scenarios, common ground, and action planning (WebFetch summary; only the three-day and visions sentences were captured verbatim, so only these are used). Bartunek and colleagues say many are designed as facilitated events of two to three days [bartunek-2011].
 
 ## Conditions and ethics
 

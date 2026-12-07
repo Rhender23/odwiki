@@ -2,12 +2,12 @@
 
 Generated 2026-12-07 by `npm run audit`. Do not edit by hand.
 
-Entries: 93. With no flags: 1.
+Entries: 95. With no flags: 1.
 
 | Flag | Count |
 | --- | --- |
 | Citation needed | 12 |
-| Gaps | 198 |
+| Gaps | 209 |
 | Uncited passages | 19 |
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |
@@ -162,6 +162,15 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Meta-analytic evidence on effectiveness criteria or predictors
 - Gaps: Line between organizational effectiveness and organizational performance
 
+### `concept:organizational-health`
+
+- Gaps: Who first used the term "organizational health"
+- Gaps: Year the concept was introduced
+- Gaps: Bennis's 1962 paper on organization health
+- Gaps: Miles's 1965 chapter on organizational health, in his own words
+- Gaps: Peer-reviewed evidence for a general measure of organizational health
+- Gaps: How organizational health differs from organizational climate
+
 ### `concept:organizational-learning`
 
 - Citation needed: 1 statement(s) marked [citation needed]
@@ -235,6 +244,14 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@bunker-alban-1997] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: weisbord-janoff-1995 is not marked verified
 - Unverified sources: bunker-alban-1997 is not marked verified
+
+### `method:large-group-interventions`
+
+- Gaps: Who first used the term "large group intervention," and when
+- Gaps: Originators of the family as a whole
+- Gaps: Controlled or comparative evidence on outcomes
+- Gaps: How the methods differ from town halls, focus groups, and team building
+- Gaps: Ethical issues such as consent and who is invited
 
 ### `method:open-space-technology`
 

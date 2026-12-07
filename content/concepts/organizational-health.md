@@ -6,7 +6,7 @@ summary: Organizational health is the overall condition of an organization, seen
 aliases: [Organisational health, Healthy organization, Organization health]
 domains: [od]
 tags: [theory, foundations, measurement]
-status: draft
+status: published
 created: 2026-12-07
 updated: 2026-12-07
 review: { status: automated, last_reviewed: 2026-12-07, reviewer: automated }
@@ -64,6 +64,8 @@ sources:
     issue: "11"
     pages: 56-76
     doi: 10.26803/ijlter.17.11.5
+    url: https://mail.ijlter.org/index.php/ijlter/article/download/1220/pdf
+    accessed: 2026-12-07
     verified: true
     consulted: full-text
   - id: olmstead-1972

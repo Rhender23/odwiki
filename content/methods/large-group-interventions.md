@@ -2,11 +2,11 @@
 id: method:large-group-interventions
 title: Large-group interventions
 slug: large-group-interventions
-summary: Large-group interventions are a family of methods that bring people from every part of a system together in one place, often for two or three days, to plan or decide on change. Barbara Bunker and Billie Alban described and compared twelve of them in 1997. One of them, the search conference, dates from 1959.
+summary: Large-group interventions are a family of methods that bring people from every part of a system together in one place to plan or decide on change. Many are designed as short, facilitated events of two to three days. Barbara Bunker and Billie Alban described and compared twelve of them in 1997. One of them, the search conference, dates from 1959.
 aliases: [Large group interventions, Large group methods, Large-group methods, Whole-system methods, Whole systems approaches, Large-scale interventions, LGIs]
 domains: [od]
 tags: [large-group, whole-system, participation]
-status: draft
+status: published
 created: 2026-12-07
 updated: 2026-12-07
 review: { status: automated, last_reviewed: 2026-12-07, reviewer: automated }
@@ -14,7 +14,8 @@ moderation: { locked: false }
 level: [whole-system]
 related: [method:future-search, method:search-conference, method:open-space-technology, method:world-cafe, method:whole-scale-change, concept:open-systems, concept:dialogic-od, person:fred-emery, person:eric-trist, person:marvin-weisbord, person:ronald-lippitt, organization:ntl-institute]
 same_as: []
-fact_sources: {}
+fact_sources:
+  level: [bunker-2013, bunker-alban-2006]
 gaps:
   - item: Who first used the term "large group intervention," and when
     field: introduced
@@ -85,7 +86,7 @@ sources:
     consulted: excerpt
 ---
 
-Large-group interventions are a family of Organization Development methods. Each brings representatives of a whole system together to discuss shared issues, seek common ground, and decide on change [@bunker-2013]. Barbara Bunker and Billie Alban defined them as methods for involving the whole system, inside and outside the organization, in a planned change process [@bartunek-2011]. The people gather in one place [@bunker-alban-2006]. The events are usually facilitated and last two to three days [@bartunek-2011]. By 2011 there were more than 60 types [@bartunek-2011].
+Large-group interventions are a family of Organization Development methods. Each brings representatives of a whole system together to discuss shared issues, seek common ground, and decide on change [@bunker-2013]. Barbara Bunker and Billie Alban defined them as methods for involving the whole system, inside and outside the organization, in a planned change process [@bartunek-2011]. The people gather in one place [@bunker-alban-2006]. Many are designed as short, facilitated events of two to three days [@bartunek-2011]. By 2011 there were more than 60 types [@bartunek-2011].
 
 ## Origins
 
@@ -103,7 +104,7 @@ Bartunek and colleagues add the view of organizations as [[concept:open-systems|
 
 **Premise.** The core idea is participation. People who take part in the discussion and decisions are thought more likely to support and sustain the change [@bunker-2013].
 
-**Format.** Events are facilitated and short, about two to three days [@bartunek-2011].
+**Format.** Many are designed as short, facilitated events of two to three days [@bartunek-2011].
 
 **Size.** Size varies widely. The average Future Search conference has about 60 to 80 people [@bartunek-2011]. [[method:whole-scale-change|Whole-Scale Change]] can handle thousands at once [@bartunek-2011]. Merrelyn Emery says the search conference works best with about 35 people [@m-emery-1994].
 
