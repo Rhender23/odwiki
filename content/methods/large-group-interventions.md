@@ -86,7 +86,7 @@ sources:
     consulted: excerpt
 ---
 
-Large-group interventions are a family of Organization Development methods. Each brings representatives of a whole system together to discuss shared issues, seek common ground, and decide on change [@bunker-2013]. Barbara Bunker and Billie Alban defined them as methods for involving the whole system, inside and outside the organization, in a planned change process [@bartunek-2011]. The people gather in one place [@bunker-alban-2006]. Many are designed as short, facilitated events of two to three days [@bartunek-2011]. By 2011 there were more than 60 types [@bartunek-2011].
+Large-group interventions are a family of [[concept:organization-development|Organization Development]] methods. Each brings representatives of a whole system together to discuss shared issues, seek common ground, and decide on change [@bunker-2013]. Barbara Bunker and Billie Alban defined them as methods for involving the whole system, inside and outside the organization, in a planned change process [@bartunek-2011]. The people gather in one place [@bunker-alban-2006]. Many are designed as short, facilitated events of two to three days [@bartunek-2011]. By 2011 there were more than 60 types [@bartunek-2011].
 
 ## Origins
 
@@ -96,7 +96,7 @@ Large-group interventions are a family of Organization Development methods. Each
 
 Bartunek and colleagues add the view of organizations as [[concept:open-systems|open systems]], from Emery and Trist and from Katz and Kahn [@bartunek-2011]. They describe [[person:kurt-lewin|Kurt Lewin]] as considered a founder of OD [@bartunek-2011]. In their account, the strands came together in the 1980s with [[person:marvin-weisbord|Marvin Weisbord]]'s 1987 work [@bartunek-2011]. A fourth, dialogic strand has shaped more recent methods [@bartunek-2011]. See [[concept:dialogic-od|dialogic OD]].
 
-**The search conference.** Trist and Emery developed the [[method:search-conference|search conference]] at the Tavistock Institute in 1959. It was the forerunner of the [[method:future-search|future search]] conference [@mcdonald-2009]. Merrelyn Emery also dates its invention to 1959 [@m-emery-1994].
+**The search conference.** Trist and Emery developed the [[method:search-conference|search conference]] at the [[organization:tavistock-institute|Tavistock Institute]] in 1959. It was the forerunner of the [[method:future-search|future search]] conference [@mcdonald-2009]. Merrelyn Emery also dates its invention to 1959 [@m-emery-1994].
 
 **Growth.** Bunker and Alban say the idea that change must involve the whole system had been growing for some 40 years [@bunker-alban-2006]. Earlier efforts were limited by a lack of methods for bringing all stakeholders together [@bunker-alban-2006]. They split the history into three periods [@bunker-alban-2006]. Invention and early development ran from the 1980s to 1993, and adoption from 1993 to 1997 [@bunker-alban-2006]. In 1997 they described and compared twelve methods [@bunker-alban-2006]. In March 2005 they edited a special issue of the *Journal of Applied Behavioral Science* on these methods [@bunker-alban-2006].
 
