@@ -133,7 +133,7 @@ Approved by the owner on December 3, 2026. Free listings of current OD conferenc
 
 Networks and conferences: listing:od-network, listing:ntl-institute-programs, listing:atd-orgdev-conference, listing:minnesota-od-network, listing:omaha-od-network
 
-Firms: add American OD and change consultancies once their own site confirms each is active.
+Firms and consultancies: add OD and change consultancies once their own site confirms each is active.
 
 Programs: degree and certificate programs are built as `program` entries (Phase 7), checked against each school's own catalog.
 
