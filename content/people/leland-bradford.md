@@ -60,7 +60,7 @@ Leland Bradford built the institution that carried laboratory training from an e
 
 Bradford was an adult educator working with the National Education Association when he joined [[person:kurt-lewin|Kurt Lewin]], [[person:ronald-lippitt|Ronald Lippitt]], and [[person:kenneth-benne|Kenneth Benne]] on the 1946 Connecticut workshop on intergroup relations [@highhouse-2002]. The workshop's evening feedback sessions revealed how much participants could learn by examining their own group's behavior [@marrow-1969].
 
-After Lewin's death in early 1947, Bradford, Lippitt, and Benne went ahead with a summer laboratory in Bethel, Maine. That program became the National Training Laboratory in Group Development, later the [[organization:ntl-institute|NTL Institute]], and Bradford directed it for many years [@highhouse-2002].
+After Lewin's death in early 1947, Bradford, Lippitt, and Benne went ahead with a summer laboratory in Bethel, Maine. That program became the [[study:national-training-laboratory-bethel-1947|National Training Laboratory in Group Development]], later the [[organization:ntl-institute|NTL Institute]], and Bradford directed it for many years [@highhouse-2002].
 
 ## Contributions
 

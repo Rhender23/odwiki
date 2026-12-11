@@ -1,13 +1,13 @@
 # Quality report
 
-Generated 2026-12-07 by `npm run audit`. Do not edit by hand.
+Generated 2026-12-11 by `npm run audit`. Do not edit by hand.
 
-Entries: 95. With no flags: 1.
+Entries: 113. With no flags: 1.
 
 | Flag | Count |
 | --- | --- |
 | Citation needed | 12 |
-| Gaps | 209 |
+| Gaps | 300 |
 | Uncited passages | 19 |
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |
@@ -33,6 +33,14 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Evaluations of the Volvo Kalmar and Uddevalla plants
 - Gaps: Meta-analytic evidence on outcomes
 - Gaps: Differences from quality circles and participative management
+
+### `concept:cybernetics`
+
+- Gaps: Whether Wiener knew of Ampère's earlier use of the word
+- Gaps: Published critiques of management cybernetics and the Viable System Model
+- Gaps: Direct influence of cybernetics on early Organization Development practice
+- Gaps: Independent empirical tests of the Viable System Model
+- Gaps: Year of the National Physical Laboratory symposium where Beer presented his paper
 
 ### `concept:diagnostic-od`
 
@@ -71,6 +79,12 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Year the theory was introduced
 - Gaps: First use of the phrase "field theory" for Lewin's psychology
 - Gaps: Comparison with Bourdieu's field theory in sociology
+
+### `concept:general-systems-theory`
+
+- Gaps: Year of Bertalanffy's first published statement of general system theory
+- Gaps: Lilienfeld's critique of systems theory
+- Gaps: Direct influence of general systems theory on early Organization Development
 
 ### `concept:gestalt-psychology`
 
@@ -192,6 +206,14 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@schein-1996] supports text, but what was read is not recorded (set consulted)
 - Long sentences: 36 words: "In a study of work teams in a manufacturing company, she found that ps…"
 
+### `concept:quality-of-work-life`
+
+- Gaps: Who coined the term and its first known use
+- Gaps: Year the term was introduced
+- Gaps: Walton's own statement of his eight criteria
+- Gaps: Contents of Davis and Cherns, The Quality of Working Life (1975)
+- Gaps: Outcome evidence across QWL programs
+
 ### `concept:resistance-to-change`
 
 - Gaps: Year the term was introduced
@@ -212,6 +234,29 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@cherns-1976] supports text, but what was read is not recorded (set consulted)
 - Long sentences: 40 words: "- **Design principles.** Albert Cherns summarized the approach in nine…"
 
+### `concept:systems-thinking`
+
+- Gaps: First known use of the phrase "systems thinking"
+- Gaps: Senge's own definition of systems thinking
+- Gaps: Content of Flood's critique of Senge
+- Gaps: Studies of the effects of systems thinking in organizations
+
+### `concept:turbulent-environments`
+
+- Gaps: Emery and Trist's own definition of the turbulent field
+- Gaps: Origin of the term "causal texture"
+- Gaps: Whether "turbulent" was borrowed from physics
+- Gaps: Measures of environmental turbulence and empirical tests of the typology
+- Gaps: How the concept differs from environmental uncertainty, contingency theory, and VUCA
+
+### `concept:use-of-self`
+
+- Gaps: Who first used the term "use of self," and when
+- Gaps: Originator of the concept in OD
+- Gaps: Release year of the Global Use of Self research report
+- Gaps: Evidence linking use of self to client outcomes
+- Gaps: How use of self differs from emotional intelligence, reflective practice, and countertransference
+
 ### `listing:cbodn`
 
 - Gaps: Year the network was founded
@@ -229,6 +274,14 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@bushe-marshak-2009] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: cooperrider-srivastva-1987 is not marked verified
 - Unverified sources: cooperrider-whitney-2005 is not marked verified
+
+### `method:dialogue`
+
+- Gaps: Originator of the method and the year it was introduced
+- Gaps: Founding year of the MIT Dialogue Project
+- Gaps: Controlled or comparative evidence on outcomes
+- Gaps: How dialogue differs from deliberation, Appreciative Inquiry, and the World Café
+- Gaps: Ethical guidance for dialogue groups, such as consent and power
 
 ### `method:force-field-analysis`
 
@@ -268,6 +321,13 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@lambrechts-2009] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: schein-1969 is not marked verified
 - Unverified sources: schein-1999 is not marked verified
+
+### `method:search-conference`
+
+- Gaps: Year of the first search conference
+- Gaps: Origin of the name "search conference"
+- Gaps: Independent evaluations of search conference outcomes
+- Gaps: Place, length, and participants of the Bristol/Siddeley conference
 
 ### `method:survey-feedback`
 
@@ -314,6 +374,13 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@nadler-tushman-1997] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: nadler-tushman-1997 is not marked verified
 
+### `model:five-disciplines`
+
+- Gaps: Thinkers and traditions Senge drew on for the model
+- Gaps: A validated measure of the five disciplines
+- Gaps: Changes made in the 2006 second edition
+- Gaps: Content of Robert Flood's critique of the model
+
 ### `model:johari-window`
 
 - Uncited passages: No citation: "The model is drawn as a window with four panes, formed by two questions: is something know…"
@@ -346,6 +413,16 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Findings of Butterfield and Farris (1974) on System 4 in Brazil
 - Gaps: Contingency-theory critiques of System 4
 - Gaps: Origin and meaning of "System 4T"
+
+### `model:managerial-grid`
+
+- Gaps: Year the model was first called the Leadership Grid
+- Gaps: Who chose the name "grid" and why
+- Gaps: Names of the two styles added in later versions
+- Gaps: Changes made in the 1978 and 1985 editions
+- Gaps: Instrument used to place managers on the Grid, and its reliability and validity
+- Gaps: Independent empirical tests of the Grid
+- Gaps: Findings of Blake, Mouton, Barnes, and Greiner (1964) in Harvard Business Review
 
 ### `model:schein-culture-model`
 
@@ -533,6 +610,21 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@mann-1957] supports text, but only its catalog record was read
 - Sources not confirmed by reading: [@mann-lippitt-1952] supports text, but only its catalog record was read
 
+### `person:fred-emery`
+
+- Gaps: Earned degrees, with institutions and years
+- Gaps: Year he joined the Tavistock Institute
+- Gaps: Years of his appointment at Melbourne University
+- Gaps: Contents of his 1959 monograph, Form and Content in Industrial Democracy (1969), and Participative Design (1974)
+- Gaps: Independent assessments and critiques of his work
+
+### `person:fritz-perls`
+
+- Gaps: Year of his assistantship with Kurt Goldstein
+- Gaps: Place of first publication of Ego, Hunger and Aggression
+- Gaps: Publication year of his autobiography, In and Out the Garbage Pail
+- Gaps: His direct contact with OD practitioners other than Richard Wallen
+
 ### `person:gervase-bushe`
 
 - Gaps: Year of his PhD
@@ -593,6 +685,14 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Unverified sources: bennis-benne-chin-1961 is not marked verified
 - Unverified sources: bradford-gibb-benne-1964 is not marked verified
 - Long sentences: 46 words: "**Functional roles in groups.** In 1948, Benne and Paul Sheats classif…"
+
+### `person:kim-cameron`
+
+- Gaps: Birth year and place
+- Gaps: Year of the first edition of Diagnosing and Changing Organizational Culture
+- Gaps: Year the Center for Positive Organizations was founded
+- Gaps: Years of his deanship at the Weatherhead School of Management
+- Gaps: Published critiques of the competing values framework or his culture instrument
 
 ### `person:kurt-lewin`
 
@@ -715,6 +815,16 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@bennis-shepard-1956] supports text, but only its catalog record was read
 - Sources not confirmed by reading: [@schein-bennis-1965] supports text, but only its catalog record was read
 
+### `study:esso-od-programs`
+
+- Gaps: Years of the Baton Rouge, Bayway, Baytown, and Lago programs
+- Gaps: Who in the company sponsored the programs
+- Gaps: Measured results at each site
+- Gaps: Contents of the 1960 report on the action research program in Esso Standard Oil Company
+- Gaps: Independent evaluation of the programs
+- Gaps: Whether the Managerial Grid was developed in these programs
+- Gaps: Whether the Humble Oil field research was part of these programs
+
 ### `study:harwood-studies`
 
 - Sources not confirmed by reading: [@burnes-2007] supports text, but what was read is not recorded (set consulted)
@@ -745,9 +855,44 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@cherns-1976] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: trist-murray-1990 is not marked verified
 
+### `study:national-training-laboratory-bethel-1947`
+
+- Gaps: Exact dates and length of the 1947 session
+- Gaps: Number and backgrounds of the 1947 participants
+- Gaps: Full staff and research observers of the 1947 session
+- Gaps: How the 1947 training groups were run
+- Gaps: When the name T-group came into use
+- Gaps: Sponsors of the 1947 laboratory
+- Gaps: Sponsor of the 1946 Connecticut workshop
+- Gaps: Results the staff reported from the 1947 session
+
+### `study:volvo-uddevalla`
+
+- Gaps: Role of the union in the plant's design
+- Gaps: Employee turnover and absence at the plant
+- Gaps: A single productivity series on one measurement basis
+- Gaps: Womack, Jones, and Roos's own statement on Uddevalla
+- Gaps: Who led the plant's design team at Volvo
+
 ### `work:dialogic-organization-development`
 
 - Gaps: Exact publication date and page count
 - Gaps: Authors of chapters 4 through 17
 - Gaps: The editors' account in the book of how dialogic change works
 - Gaps: Critical reviews of the book
+
+### `work:revisioning-organization-development`
+
+- Gaps: Arguments of the commentaries published with the article
+- Gaps: Independent measures of the article's influence
+- Gaps: Published critiques that reject the article's distinction
+
+### `work:the-managerial-grid`
+
+- Gaps: Page count of the first printing
+- Gaps: Table of contents and the authors' stated purpose
+- Gaps: Contemporary reviews of the book
+- Gaps: Later editions and what changed in each
+- Gaps: Sales of the 1964 book and the number of languages it was published in
+- Gaps: Independent empirical tests of the book's Grid hypotheses
+- Gaps: Name and location of the 2,400-person plant in the book's experiment

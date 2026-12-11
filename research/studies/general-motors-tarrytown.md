@@ -1,0 +1,120 @@
+---
+id: study:general-motors-tarrytown
+kind: study
+living: false
+status: complete
+researcher_model: claude-opus-5-5
+researched: 2026-12-11
+searches:
+  - { where: web search, query: "Guest \"Quality of Work Life—Learning from Tarrytown\" Harvard Business Review 1979", note: "Found a 1982 Sage article (fetch failed, then blocked on a mirror), a 1980 Training and Development Journal page (no Tarrytown content; not used), and a TR News article on Tarrytown (opened)." }
+  - { where: web search, query: "Tarrytown General Motors plant \"quality of work life\" UAW 1970s Guest", note: "Opened a 1979 Harvard Crimson interview with Irving Bluestone (does not name Tarrytown; not used) and the TR News article." }
+  - { where: web search, query: "hbr.org 1979 \"Tarrytown\" Robert H. Guest quality of work life learning", note: "Opened Walton (1985), which names Tarrytown. Opened a 2022 Human Relations article and a McMaster thesis (access denied); neither used." }
+  - { where: web search, query: "\"Learning from Tarrytown\"", note: "Only pages about the village of Tarrytown. The Guest article itself was not found online." }
+  - { where: web search, query: "North Tarrytown Assembly General Motors plant closed 1996 Sleepy Hollow", note: "Opened the Wikipedia article and a GM Authority history for the closure date." }
+  - { where: web search, query: "\"Tarrytown\" \"quality of work\" General Motors absenteeism grievances 1978 program results Guest Harvard Business Review", note: "Opened the National Research Council (1982) chapter that quotes Guest (1979, p. 78). The book's reference list page was blocked; not used." }
+  - { where: web search, query: "Tarrytown QWL critique union \"quality of work life\" General Motors skeptic Parker Slaughter Tarrytown", note: "Opened Kochan, Katz, and Mower (1984), which names Tarrytown, and a Jacobin memorial of Mike Parker (paywalled; no Tarrytown; not used)." }
+  - { where: web search, query: "\"Tarrytown\" GM \"QWL\" program later problems 1980s layoffs quality ratings showcase plant closed despite", note: "Opened Katz, Kochan, and Keefe (1987; no Tarrytown in the text read; not used), a Government of Canada archive notice (no content), and an MIT course paper on Saturn (no Tarrytown; not used)." }
+  - { where: web search, query: "Katz \"Shifting Gears\" Tarrytown QWL General Motors quality of working life program limits evidence", note: "Opened the RePEc record of Katz, Kochan, and Gobeille (1983) for its abstract." }
+  - { where: web search, query: "Guest, R. H. (1979). Quality of work life—learning from Tarrytown. Harvard Business Review, 57(4)", note: "Sought the full citation of the Guest article. The Wikipedia page on quality of working life was blocked. Not settled." }
+  - { where: web search, query: "\"Robert H. Guest\" Tarrytown", note: "Only hotel and village pages. Not settled." }
+  - { where: web search, query: "\"TR News\" number 95 1981 Transportation Research Board \"Human Side of Work\" Pauley", note: "Opened the TRID record for the date and issue of the TR News article." }
+  - { where: web search, query: "trist 1981 evolution of socio-technical systems archive.org", note: "Opened Trist (1981) from a search result; no Tarrytown mention and no Guest (1979) reference. Not used." }
+sources_read:
+  - { id: pauley-1981, tier: secondary, read: full-text, note: "Rhoda Pauley, Human Side of Work, TR News (Transportation Research News) no. 95, July 1981, pp. 11-13 (date and pages from the TRID record). A short trade-magazine overview of workplace experiments, not peer reviewed. Its Tarrytown account is favorable and gives no sources for it. OCR text." }
+  - { id: walton-1985, tier: secondary, read: full-text, note: "Richard E. Walton, From Control to Commitment in the Workplace, Harvard Business Review, March 1985, read as a copy reposted on a third-party site. Walton was a proponent of commitment-based work systems, so he reports Tarrytown as a success. Names Tarrytown in one sentence." }
+  - { id: kochan-katz-mower-1984, tier: secondary, read: excerpt, critical: true, note: "Thomas A. Kochan, Harry C. Katz, and Nancy R. Mower, Worker Participation and American Unions: Threat or Opportunity?, W. E. Upjohn Institute, 1984. Read pp. 6-7 and 84-86 through the fetch tool. Industrial relations scholars; hedges the Tarrytown claims ('heralded', 'apparently') and notes that many early programs faded." }
+  - { id: nrc-1982, tier: secondary, read: excerpt, note: "National Research Council, The Competitive Status of the U.S. Auto Industry (National Academy Press, 1982), doi 10.17226/291. Read the chapter 'Jobs and People,' pp. 109-121, on the NAP OpenBook site. A committee report. Its Tarrytown passage rests on Guest (1979, p. 78)." }
+  - { id: shareef-1989, tier: secondary, read: excerpt, note: "Reginald A. T. Shareef, Assessing Organizational Change: Quality of Work Life Interventions in the United States Postal Service, PhD dissertation, Virginia Polytechnic Institute and State University, 1989. Read pp. 12 and 49-53, which summarize and quote Guest (1979). OCR is garbled, so figures that OCR damaged (the head count) are not used. Every Tarrytown figure here is Guest's, reported by Shareef." }
+  - { id: bluestone-1977, tier: primary, read: full-text, note: "Irving Bluestone, Creating a New World of Work, International Labour Review 115(1), January-February 1977, pp. 1-10. Bluestone was a UAW vice-president who helped negotiate the 1973 GM letter; an insider's account of the national program under which local projects were run. It does not name Tarrytown, so it is used only for the national framework." }
+  - { id: katz-kochan-gobeille-1983, tier: secondary, read: abstract, critical: true, note: "Harry C. Katz, Thomas A. Kochan, and Kenneth R. Gobeille, Industrial Relations Performance, Economic Performance, and QWL Programs: An Interplant Analysis, ILR Review 37(1), 1983, pp. 3-17. Abstract read on RePEc. Quantitative study of 18 plants in one GM division; the abstract does not name Tarrytown, so it is used only for evidence on GM QWL programs in general." }
+  - { id: wikipedia-north-tarrytown, tier: tertiary, read: full-text, note: "Wikipedia, North Tarrytown Assembly. Cites the New York Times (June 27, 1996) and GM Authority for the closure. Used for location and closure only." }
+  - { id: gm-authority-2015, tier: tertiary, read: full-text, note: "GM Authority staff, A Look Back At GM's North Tarrytown (Sleepy Hollow) Assembly Plant, January 2, 2015. An automotive news blog; no sources given. Used for closure month and the number of workers dismissed." }
+claims:
+  - { claim: "A long-term effort began in the early 1970s at a GM assembly plant in Tarrytown, New York, which was in serious trouble.", source: pauley-1981, location: "p. 12", excerpt: "One long-term effort began in the early 1970s at an assembly plant in Tarrytown, New York, which was in serious trouble.", read: full-text }
+  - { claim: "The plant had deep hostility between management and the union, frequent strikes, and very high absenteeism.", source: pauley-1981, location: "p. 12", excerpt: "There was deep-seated hostility between management and the union, frequent strikes, extremely high rates of absenteeism,", read: full-text }
+  - { claim: "Many feared GM would shut the plant down.", source: pauley-1981, location: "p. 12", excerpt: "The plant was in such bad shape that many feared GM would shut it down.", read: full-text }
+  - { claim: "Change began when the truck assembly line was moved to another plant.", source: pauley-1981, location: "p. 12", excerpt: "Change began when the truck assembly line was moved to another plant", read: full-text }
+  - { claim: "For the first time, hourly employees were asked to comment on proposed changes, and other departments then began asking for employee input.", source: pauley-1981, location: "p. 12", excerpt: "For the first time, hourly employees were asked to comment on proposed changes that were posted.", read: full-text }
+  - { claim: "By 1973 the union local and plant management agreed to launch a formal quality-of-working-life program and brought in a third party to help train supervisors and hourly employees.", source: pauley-1981, location: "p. 12", excerpt: "By 1973, the union local and the plant management agreed to launch a formal quality-of-working-life program", read: full-text }
+  - { claim: "The program and the plant survived temporary layoffs in 1974.", source: pauley-1981, location: "p. 12", excerpt: "Despite temporary layoffs in 1974, the program-and the plant-survived and thrived.", read: full-text }
+  - { claim: "In 1981 Pauley wrote that Tarrytown had not had a strike or work stoppage in eight years.", source: pauley-1981, location: "p. 12", excerpt: "Today, participation is a way of life at Tarrytown, which has not had a strike or work stoppage in 8 years.", read: full-text }
+  - { claim: "The plant was selected as a pilot plant to build a new model.", source: pauley-1981, location: "p. 12", excerpt: "it was selected as a pilot plant to build a new model", read: full-text }
+  - { claim: "Pauley reported some 66 GM plants with ongoing projects.", source: pauley-1981, location: "p. 12", excerpt: "There are now some 66 GM plants with ongoing projects.", read: full-text }
+  - { claim: "Shareef described the Tarrytown plant as one of GM's most troubled in 1970.", source: shareef-1989, location: "p. 50", excerpt: "The General Motors' plant at Tarrytown, N.Y. was one of the company's most troubled in 1970.", read: excerpt }
+  - { claim: "In a passage Shareef quotes, Guest wrote that employees saw their foremen as insensitive dictators.", source: shareef-1989, location: "p. 51 (quoting Guest 1979, p. 77)", excerpt: "Employees saw their foremen as insensitive dictators.", read: excerpt }
+  - { claim: "Shareef reports, in his own sentence without a Guest citation, that by 1977 the entire plant was involved in participative decision-making.", source: shareef-1989, location: "p. 52", excerpt: "Finally, by 1977 the entire plant ... was involved in participative decision-making.", read: excerpt }
+  - { claim: "Shareef reports, from Guest, that absenteeism went from 7.25 percent to between 2 and 3 percent.", source: shareef-1989, location: "p. 52", excerpt: "It reports that absenteeism went from 7-l/4% to between 2% and 3%.", read: excerpt }
+  - { claim: "Shareef reports, from Guest, that in December 1978 there were 32 grievances on the docket, against upwards of 2,000 filed seven years earlier.", source: shareef-1989, location: "p. 52", excerpt: "there were only 32 grievances on the docket. Seven years earlier there had been upwards of 2,000 grievances filed.", read: excerpt }
+  - { claim: "Shareef describes the QWL program as costing $1.6 million.", source: shareef-1989, location: "p. 52", excerpt: "some substantial results from the $1.6 million QWL program.", read: excerpt }
+  - { claim: "Shareef wrote that Guest's study did not promise bottom-line results from the QWL effort.", source: shareef-1989, location: "p. 12", excerpt: "Professor Guest's study at the Tarrytown, N.Y. plant did not promise 'bottom line' results from the QWL effort.", read: excerpt }
+  - { claim: "Shareef wrote that the approach, after Tarrytown and Lordstown, became a prototype for introducing QWL, which he called the Guest Model.", source: shareef-1989, location: "p. 50", excerpt: "the 'Guest Model' has become a prototype for introducing QWL to organizational life.", read: excerpt }
+  - { claim: "At Tarrytown, two production supervisors asked why workers were not involved in planning a trim-department relocation.", source: nrc-1982, location: "p. 117", excerpt: "An example from GM's Tarrytown plant--a relocation of trim departments--illustrates the point:", read: excerpt }
+  - { claim: "The NRC report quotes a passage from Guest (1979, p. 78) saying the workers made hundreds of suggestions, many of which were adopted.", source: nrc-1982, location: "p. 117", excerpt: "They made hundreds of suggestions and we adopted many of them.", read: excerpt }
+  - { claim: "The NRC report said the Tarrytown experience showed that considerable progress had been made.", source: nrc-1982, location: "p. 118", excerpt: "as the Tarrytown experience illustrates, considerable progress has been made.", read: excerpt }
+  - { claim: "Walton wrote that the dramatic turnaround at Tarrytown in the mid-1970s stimulated in part local managers and union officials to sponsor QWL or employee involvement activities.", source: walton-1985, location: "section on unions", excerpt: "Stimulated in part by the dramatic turnaround at GM's Tarrytown assembly plant in the mid 1970s", read: full-text }
+  - { claim: "Walton wrote that after GM saw the potential of its joint QWL program with the UAW, it signed a neutrality clause in 1976.", source: walton-1985, location: "section on unions", excerpt: "After General Motors saw the potential of its joint QWL program with the UAW, it signed a neutrality clause (in 1976).", read: full-text }
+  - { claim: "Kochan, Katz, and Mower list the GM Tarrytown plant among the most frequently discussed early QWL experiments, with Rushton.", source: kochan-katz-mower-1984, location: "p. 6", excerpt: "The most frequently discussed experiments occurred in the Rushton Mining Company, General Motors Tarrytown plant", read: excerpt }
+  - { claim: "Kochan, Katz, and Mower wrote that many highly visible early programs faded away by the late 1970s.", source: kochan-katz-mower-1984, location: "p. 7", excerpt: "faded away by the latter part of the 1970s", read: excerpt }
+  - { claim: "Kochan, Katz, and Mower wrote that the Tarrytown QWL program was heralded as reducing absentee and grievance rates and improving worker attitudes.", source: kochan-katz-mower-1984, location: "p. 85", excerpt: "Later, the QWL program at the GM-Tarrytown assembly plant was heralded as successfully reducing absentee rates", read: excerpt }
+  - { claim: "They added that in some GM plants, such as Tarrytown, there apparently were continuing successes.", source: kochan-katz-mower-1984, location: "pp. 85-86", excerpt: "In some other GM plants, such as Tarrytown, there apparently are continuing successes.", read: excerpt }
+  - { claim: "The 1973 GM-UAW national agreement included a letter of understanding on quality of work life.", source: kochan-katz-mower-1984, location: "pp. 84-85", excerpt: "the desirability of mutual effort to improve the quality of work life for the employees", read: excerpt }
+  - { claim: "In the 1973 national negotiations the UAW proposed a joint effort on quality of worklife, and GM sent a letter agreeing.", source: bluestone-1977, location: "pp. 5-8", excerpt: "In concluding the negotiations, General Motors sent the UAW a letter confirming its agreement to this idea.", read: full-text }
+  - { claim: "A UAW-GM National Committee to Improve the Quality of Worklife was set up to develop joint experiments and projects.", source: bluestone-1977, location: "pp. 5-8", excerpt: "A UAW-GM National Committee to Improve the Quality of Worklife was established", read: full-text }
+  - { claim: "Bluestone wrote that the national committee left local projects to local management and the local union.", source: bluestone-1977, location: "pp. 5-8", excerpt: "joint experiments and projects in this field with a view to enhancing worker participation", read: full-text }
+  - { claim: "A study of 18 plants in one GM division from 1970 to 1979 found limited support for the idea that QWL efforts improve industrial relations and economic performance.", source: katz-kochan-gobeille-1983, location: "abstract", excerpt: "limited support for the hypothesis that quality-of-working-life efforts improve both kinds of performance.", read: abstract }
+  - { claim: "The plant was in North Tarrytown, New York, now known as Sleepy Hollow, on the Hudson River.", source: wikipedia-north-tarrytown, location: "lead", excerpt: "was an automobile factory in North Tarrytown, New York, United States, now known as Sleepy Hollow", read: full-text }
+  - { claim: "The plant closed in 1996, and minivan production moved to Doraville Assembly in Georgia.", source: wikipedia-north-tarrytown, location: "History", excerpt: "In 1996, the plant was closed, and production of minivans was moved to Doraville Assembly in Georgia.", read: full-text }
+  - { claim: "GM shut the plant in June 1996 and dismissed its 2,100 workers.", source: gm-authority-2015, location: "body", excerpt: "which prompted GM to shutter the plant in June 1996.", read: full-text }
+---
+
+
+## Scope plan
+
+What it is: the quality of work life and employee involvement program at the General Motors assembly plant in Tarrytown, New York, begun in the early 1970s with the UAW; field: OD and labor-management cooperation. Confirm existence, dates, and outcomes first.
+
+Leads (unverified unless noted): Robert Guest, "Quality of Work Life: Learning from Tarrytown," Harvard Business Review, 1979 (title recalled; one search result list did not confirm it); Guest's later writings; a Sage article on Tarrytown and QWL in my search results, unopened; Kochan, Katz, and McKersie, "The Transformation of American Industrial Relations" (1986); Katz on Tarrytown in ILR Review (unverified).
+
+Needed: setting (grievances, absenteeism, a plant at risk of closing), intervention (joint union-management QWL committee, training, supervisor role changes), measures (grievances, discipline, absenteeism, quality ratings), what happened, how it ended (plant closed 1996, unverified), and critics, such as union skeptics and academics who doubt the program caused the gains.
+
+Neighbors: GM Saturn, NUMMI, Quality of Work Life programs, Scanlon plans.
+
+Aliases: GM Tarrytown, Tarrytown plant, Tarrytown QWL.
+
+Queries: Guest "Tarrytown" Harvard Business Review 1979; "Tarrytown" "quality of work life" UAW; Kochan Katz McKersie Tarrytown; Katz "Shifting Gears" Tarrytown; Crossref and OpenAlex for Guest 1979; Cornell ILR archive; Tarrytown plant closure history.
+
+## Design and setting
+
+The plant was a General Motors (GM) automobile factory in North Tarrytown, New York, now Sleepy Hollow, on the Hudson River (wikipedia-north-tarrytown). Pauley (1981, p. 12) describes a long-term effort that began there in the early 1970s, when the plant was in serious trouble: deep hostility between management and the union, frequent strikes, and very high absenteeism, so that many feared GM would close it. Shareef (1989, p. 50) calls it one of GM's most troubled plants in 1970, and quotes Guest (1979, p. 77) that employees saw their foremen as insensitive dictators (p. 51). Per Pauley, change began when the truck assembly line moved to another plant, and hourly employees were asked for the first time to comment on posted changes. By 1973 the union local and plant management agreed to launch a formal quality-of-working-life (QWL) program, and brought in a third party to help train supervisors and hourly employees (pauley-1981). The NRC report (1982, p. 117) describes a trim-department relocation where two production supervisors asked why workers had not been involved in the planning. Shareef reports, in a sentence that carries no Guest citation, that by 1977 the whole plant was involved in participative decision-making (p. 52); the head count in the OCR text is damaged and is not used. The local program sat inside a national framework: in the 1973 national negotiations the UAW proposed joint effort on quality of worklife, GM agreed by letter, and a UAW-GM National Committee to Improve the Quality of Worklife was set up, leaving local projects to local management and the local union (bluestone-1977; kochan-katz-mower-1984, pp. 84-85).
+
+## Findings
+
+The reported results come from Guest's 1979 account, which was not opened; they are known here through Shareef (1989) and the NRC report (1982). Shareef reports from Guest that absenteeism fell from 7.25 percent to between 2 and 3 percent, and that in December 1978 there were 32 grievances on the docket, against upwards of 2,000 seven years earlier; he gives the cost of the program as $1.6 million (shareef-1989, p. 52). The NRC report quotes a passage from Guest (1979, p. 78) saying the workers made hundreds of suggestions on the trim relocation and many were adopted (nrc-1982, p. 117). Pauley (1981) reports that the program and plant survived temporary layoffs in 1974, that the plant had not had a strike or work stoppage in eight years, and that it was selected as a pilot plant for a new model. Kochan, Katz, and Mower (1984, p. 85) write that the program was "heralded" as reducing absentee and grievance rates and improving worker attitudes; they do not give their own data.
+
+## Context
+
+The early 1970s saw visible QWL experiments; Kochan, Katz, and Mower (1984, p. 6) list GM Tarrytown with the Rushton mine as the most frequently discussed. GM and the UAW agreed to QWL in their 1973 national contract (bluestone-1977; kochan-katz-mower-1984). By 1981 Pauley counted some 66 GM plants with ongoing projects. Walton (1985) wrote that the mid-1970s turnaround at Tarrytown stimulated, in part, local managers and union officials elsewhere to sponsor QWL or employee involvement activities, and that after GM saw the potential of its joint QWL program with the UAW it signed a neutrality clause in 1976. The plant itself closed in June 1996, and GM dismissed its 2,100 workers; minivan production moved to Doraville, Georgia (gm-authority-2015; wikipedia-north-tarrytown). No opened source links the closure to the QWL program.
+
+## Replications and critiques
+
+No formal replication of Tarrytown was found. Kochan, Katz, and Mower (1984) hedge the claims: the program was "heralded" as a success, and there "apparently" were continuing successes (pp. 85-86); they add that many highly visible early programs faded by the late 1970s (p. 7). A quantitative study of 18 plants in one GM division from 1970 to 1979 found strong links between industrial relations and economic performance but only limited support for the idea that QWL efforts improve both (katz-kochan-gobeille-1983, abstract). That abstract does not name Tarrytown, so it bears on GM's QWL programs in general, not on this plant. Shareef (1989, p. 12) notes that Guest's study did not promise bottom-line results from the QWL effort. Every Tarrytown figure found here traces to Guest's own account; no independent evaluation was opened. Not found: union-side critiques that name Tarrytown (a 1982 Sage article could not be opened).
+
+## Significance
+
+Tarrytown became one of the best-known QWL cases. Kochan, Katz, and Mower (1984) list it among the most frequently discussed experiments of the early 1970s. Walton (1985) cites its turnaround as one stimulus for union-management cooperation. The NRC report (1982, p. 118) used it to argue that considerable progress had been made. Shareef (1989, p. 50) calls the approach used at Tarrytown and later at Lordstown the "Guest Model," a prototype for introducing QWL.
+
+## Open questions
+
+- Full citation of Guest's 1979 article (title, journal, volume, pages). The NRC report and Shareef cite it as Guest (1979) with page numbers 77-85, but no reference list was opened.
+- Guest's full name and role at the plant (the opened sources say only "Professor Guest" and "Dr. Guest").
+- Who the third-party consultant or trainer was.
+- The number of employees involved (Shareef's figure is OCR-damaged).
+- The year the program ended, and whether it lasted until the plant closed in 1996.
+- Union-side critiques that name Tarrytown.
+- Name of the new model the plant was chosen to pilot.
+
+## Proposed links and relations
+
+- concept:quality-of-work-life (pauley-1981; kochan-katz-mower-1984) — planned page.
+- concept:participation (shareef-1989: participative decision-making).
+- study:rushton-mining-experiment (kochan-katz-mower-1984 lists both as the most discussed early experiments).
+- concept:industrial-democracy — no opened source makes the link; not proposed.

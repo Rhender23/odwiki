@@ -119,6 +119,24 @@ Runs do not choose by hand. `npm run workflow -- pick` applies the order below a
 - work:dialogic-organization-development
 - concept:organizational-health
 - method:large-group-interventions
+- person:fred-emery
+- person:fritz-perls
+- person:kim-cameron
+- concept:cybernetics
+- concept:general-systems-theory
+- concept:quality-of-work-life
+- concept:systems-thinking
+- concept:turbulent-environments
+- concept:use-of-self
+- model:five-disciplines
+- model:managerial-grid
+- method:dialogue
+- method:search-conference
+- study:esso-od-programs
+- study:national-training-laboratory-bethel-1947
+- study:volvo-uddevalla
+- work:revisioning-organization-development
+- work:the-managerial-grid
 
 ## Phase 10: Directory
 
@@ -145,30 +163,30 @@ Programs: degree and certificate programs are built as `program` entries (Phase 
 
 The most fundamental, most connected pages, in priority order. Build these first, top to bottom.
 
-, concept:cybernetics, concept:general-systems-theory, concept:planned-change, concept:laboratory-training, concept:change-agent, concept:client-system, concept:intervention, concept:entry-and-contracting, concept:od-values, concept:process-vs-content, concept:use-of-self, concept:here-and-now, concept:systems-thinking, concept:organization-design, method:team-building, method:intergroup-conflict-resolution, method:confrontation-meeting, method:action-learning, model:open-systems-model, model:lippitt-watson-westley-phases, model:beckhard-harris-change-formula, model:managerial-grid, person:fred-emery, person:wilfred-bion, person:mary-parker-follett, person:robert-tannenbaum, person:david-cooperrider*, organization:od-network
+, concept:planned-change, concept:laboratory-training, concept:change-agent, concept:client-system, concept:intervention, concept:entry-and-contracting, concept:od-values, concept:process-vs-content, concept:here-and-now, concept:organization-design, method:team-building, method:intergroup-conflict-resolution, method:confrontation-meeting, method:action-learning, model:open-systems-model, model:lippitt-watson-westley-phases, model:beckhard-harris-change-formula, person:wilfred-bion, person:mary-parker-follett, person:robert-tannenbaum, person:david-cooperrider*, organization:od-network
 
 ## Phase 1: Founders and foundations
 
 person:jack-gibb, person:a-k-rice, person:eric-miller, person:elliott-jaques, person:isabel-menzies-lyth, person:sheldon-davis, person:alex-bavelas, person:morton-deutsch, person:suresh-srivastva
 
 , organization:a-k-rice-institute, organization:taos-institute, organization:academy-of-management-odc-division, organization:center-for-creative-leadership, organization:society-for-organizational-learning, organization:grubb-institute, organization:roffey-park, organization:esalen-institute, organization:human-systems-dynamics-institute
-, concept:single-loop-learning, concept:espoused-theory-and-theory-in-use, concept:defensive-routines, concept:action-science, concept:high-performance-work-systems, concept:quality-of-work-life, concept:social-defenses, concept:group-relations, concept:basic-assumption-groups, concept:internal-and-external-consulting, concept:od-competencies, concept:turbulent-environments, concept:integration-of-individual-and-organization, concept:functional-roles-in-groups
+, concept:single-loop-learning, concept:espoused-theory-and-theory-in-use, concept:defensive-routines, concept:action-science, concept:high-performance-work-systems, concept:social-defenses, concept:group-relations, concept:basic-assumption-groups, concept:internal-and-external-consulting, concept:od-competencies, concept:integration-of-individual-and-organization, concept:functional-roles-in-groups
 
 ## Phase 2: Models
 
-model:organizational-transitions-model, model:bridges-transition-model, model:adkar, model:change-curve, model:greiner-growth-model, model:punctuated-equilibrium, model:galbraith-star-model, model:mckinsey-7s, model:leavitt-diamond, model:tpc-framework, model:denison-culture-model, model:hofstede-cultural-dimensions, model:cultural-web, model:firo, model:gibb-trust-model, model:bases-of-social-power, model:hackman-team-effectiveness, model:model-i-and-model-ii, model:ladder-of-inference, model:kolb-learning-cycle, model:five-disciplines, model:immunity-to-change, model:maslow-hierarchy, model:herzberg-two-factor, model:job-characteristics-model, model:situational-leadership, model:tannenbaum-schmidt-continuum, model:contingency-theory, model:mintzberg-configurations, model:requisite-organization, model:stacey-matrix, model:cynefin, model:theory-u, model:complex-responsive-processes, model:generativity
+model:organizational-transitions-model, model:bridges-transition-model, model:adkar, model:change-curve, model:greiner-growth-model, model:punctuated-equilibrium, model:galbraith-star-model, model:mckinsey-7s, model:leavitt-diamond, model:tpc-framework, model:denison-culture-model, model:hofstede-cultural-dimensions, model:cultural-web, model:firo, model:gibb-trust-model, model:bases-of-social-power, model:hackman-team-effectiveness, model:model-i-and-model-ii, model:ladder-of-inference, model:kolb-learning-cycle, model:immunity-to-change, model:maslow-hierarchy, model:herzberg-two-factor, model:job-characteristics-model, model:situational-leadership, model:tannenbaum-schmidt-continuum, model:contingency-theory, model:mintzberg-configurations, model:requisite-organization, model:stacey-matrix, model:cynefin, model:theory-u, model:complex-responsive-processes, model:generativity
 
 ## Phase 3: Methods
 
-method:role-negotiation, method:role-analysis, method:team-charter, method:after-action-review, method:third-party-peacemaking, method:organization-mirror, method:appreciative-inquiry-summit, method:search-conference, method:real-time-strategic-change, method:whole-scale-change, method:conference-model, method:technology-of-participation, method:liberating-structures, method:art-of-hosting, method:sociotechnical-redesign, method:job-enrichment, method:self-managing-teams, method:dialogue, method:sensing-interviews, method:focus-groups, method:360-degree-feedback, method:executive-coaching, method:responsibility-charting, method:organizational-network-analysis, method:merger-integration, method:culture-change, method:strategic-planning, method:participative-design, method:fishbowl, method:gestalt-od-practice, method:narrative-practice, method:communities-of-practice
+method:role-negotiation, method:role-analysis, method:team-charter, method:after-action-review, method:third-party-peacemaking, method:organization-mirror, method:appreciative-inquiry-summit, method:real-time-strategic-change, method:whole-scale-change, method:conference-model, method:technology-of-participation, method:liberating-structures, method:art-of-hosting, method:sociotechnical-redesign, method:job-enrichment, method:self-managing-teams, method:sensing-interviews, method:focus-groups, method:360-degree-feedback, method:executive-coaching, method:responsibility-charting, method:organizational-network-analysis, method:merger-integration, method:culture-change, method:strategic-planning, method:participative-design, method:fishbowl, method:gestalt-od-practice, method:narrative-practice, method:communities-of-practice
 
 ## Phase 4: Landmark studies
 
-study:food-habits-studies, study:connecticut-workshop-1946, study:detroit-edison-survey-feedback, study:weldon-study, study:glacier-metal-project, study:ahmedabad-textile-experiments, study:nursing-social-defense-study, study:norwegian-industrial-democracy-project, study:esso-od-programs, study:trw-systems-od, study:topeka-pet-food-plant, study:volvo-kalmar, study:robbers-cave-experiment, study:project-aristotle
+study:food-habits-studies, study:connecticut-workshop-1946, study:detroit-edison-survey-feedback, study:weldon-study, study:glacier-metal-project, study:ahmedabad-textile-experiments, study:nursing-social-defense-study, study:norwegian-industrial-democracy-project, study:trw-systems-od, study:topeka-pet-food-plant, study:volvo-kalmar, study:robbers-cave-experiment, study:project-aristotle
 
 ## Phase 5: Defining works
 
-work:resolving-social-conflicts, work:field-theory-in-social-science, work:frontiers-in-group-dynamics, work:action-research-and-minority-problems, work:overcoming-resistance-to-change, work:the-human-side-of-enterprise, work:personality-and-organization, work:new-patterns-of-management, work:the-human-organization, work:the-managerial-grid, work:the-social-psychology-of-organizations, work:organization-and-environment, work:organization-development-strategies-and-models, work:organization-development-its-nature-origins-and-prospects, work:process-consultation, work:t-group-theory-and-laboratory-method, work:the-planning-of-change, work:the-dynamics-of-planned-change, work:organization-development-french-and-bell, work:organizational-learning-a-theory-of-action-perspective, work:organizational-transitions, work:flawless-consulting, work:organizational-culture-and-leadership, work:productive-workplaces, work:organizational-diagnosis-workbook, work:the-fifth-discipline, work:open-space-technology-a-users-guide, work:future-search, work:appreciative-inquiry-in-organizational-life, work:appreciative-inquiry-a-positive-revolution-in-change, work:organization-development-and-change, work:organization-change-theory-and-practice, work:revisioning-organization-development, work:unfreezing-change-as-three-steps, work:the-practical-theorist, work:humble-inquiry, work:helping, work:coercive-persuasion, work:the-reflective-practitioner, work:competing-by-design, work:experiences-in-groups, work:the-causal-texture-of-organizational-environments, work:longwall-method-of-coal-getting, work:functional-roles-of-group-members
+work:resolving-social-conflicts, work:field-theory-in-social-science, work:frontiers-in-group-dynamics, work:action-research-and-minority-problems, work:overcoming-resistance-to-change, work:the-human-side-of-enterprise, work:personality-and-organization, work:new-patterns-of-management, work:the-human-organization, work:the-social-psychology-of-organizations, work:organization-and-environment, work:organization-development-strategies-and-models, work:organization-development-its-nature-origins-and-prospects, work:process-consultation, work:t-group-theory-and-laboratory-method, work:the-planning-of-change, work:the-dynamics-of-planned-change, work:organization-development-french-and-bell, work:organizational-learning-a-theory-of-action-perspective, work:organizational-transitions, work:flawless-consulting, work:organizational-culture-and-leadership, work:productive-workplaces, work:organizational-diagnosis-workbook, work:the-fifth-discipline, work:open-space-technology-a-users-guide, work:future-search, work:appreciative-inquiry-in-organizational-life, work:appreciative-inquiry-a-positive-revolution-in-change, work:organization-development-and-change, work:organization-change-theory-and-practice, work:unfreezing-change-as-three-steps, work:the-practical-theorist, work:humble-inquiry, work:helping, work:coercive-persuasion, work:the-reflective-practitioner, work:competing-by-design, work:experiences-in-groups, work:the-causal-texture-of-organizational-environments, work:longwall-method-of-coal-getting, work:functional-roles-of-group-members
 
 ## Phase 6: Builders (1965 to 2000)
 
@@ -180,7 +198,7 @@ program:pepperdine-msod, program:american-university-msod, program:bowling-green
 
 ## Phase 8: Adjacent figures
 
-person:john-kotter*, person:william-bridges, person:daryl-conner*, person:amy-edmondson*, person:robert-kegan*, person:otto-scharmer*, person:dave-snowden*, person:ralph-stacey, person:patricia-shaw*, person:glenda-eoyang*, person:kim-cameron*, person:geert-hofstede, person:henry-mintzberg*, person:allan-church*, person:peter-schein*, person:abraham-maslow, person:carl-rogers, person:john-dewey, person:ludwig-von-bertalanffy, person:norbert-wiener, person:melanie-klein, person:gregory-bateson, person:martin-buber, person:david-bohm, person:paulo-freire, person:jacob-moreno, person:frederick-taylor, person:max-weber, person:fritz-perls, person:laura-perls, person:frederick-herzberg, person:muzafer-sherif
+person:john-kotter*, person:william-bridges, person:daryl-conner*, person:amy-edmondson*, person:robert-kegan*, person:otto-scharmer*, person:dave-snowden*, person:ralph-stacey, person:patricia-shaw*, person:glenda-eoyang*, person:geert-hofstede, person:henry-mintzberg*, person:allan-church*, person:peter-schein*, person:abraham-maslow, person:carl-rogers, person:john-dewey, person:ludwig-von-bertalanffy, person:norbert-wiener, person:melanie-klein, person:gregory-bateson, person:martin-buber, person:david-bohm, person:paulo-freire, person:jacob-moreno, person:frederick-taylor, person:max-weber, person:laura-perls, person:frederick-herzberg, person:muzafer-sherif
 
 ## Phase 9: History, debates, and practice
 
@@ -193,7 +211,7 @@ Expand case studies in two ways.
 1. **Landmark cases as entries.** Documented OD interventions, field experiments, and projects, built as `study` entries after Phase 4, which already lists 14. A case entry states the setting, the intervention, what was measured, what happened, and what critics say, all from sources read. Candidates below are topic names only; each must be confirmed to exist and be sourced before it is built.
 2. **Cases and outcomes on method and model pages.** Each method and model entry gets a short "Cases and outcomes" section that lists documented uses, each citing a study entry or a source read. Add the section when an entry is built or reworked, never as a separate sweep over published pages.
 
-Candidates: study:rushton-mining-experiment, study:volvo-uddevalla, study:general-motors-tarrytown, study:lordstown-assembly-plant, study:scanlon-plan-cases, study:quality-of-working-life-programs, study:menninger-foundation-od-projects, study:national-training-laboratory-bethel-1947, study:sears-change-program, study:procter-and-gamble-work-systems
+Candidates: study:rushton-mining-experiment, study:general-motors-tarrytown, study:lordstown-assembly-plant, study:scanlon-plan-cases, study:quality-of-working-life-programs, study:menninger-foundation-od-projects, study:sears-change-program, study:procter-and-gamble-work-systems
 
 ## Expansion steps (when fewer than 60 items remain)
 

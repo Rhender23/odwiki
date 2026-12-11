@@ -52,7 +52,7 @@ The Competing Values Framework captures a basic tension in organizations: the qu
 
 ## The four culture types
 
-Kim Cameron and Robert Quinn later applied the framework to organizational culture, naming the four quadrants:
+[[person:kim-cameron|Kim Cameron]] and Robert Quinn later applied the framework to organizational culture, naming the four quadrants:
 
 | | Internal focus | External focus |
 | --- | --- | --- |

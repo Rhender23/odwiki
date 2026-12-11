@@ -68,7 +68,7 @@ Trist was a founding member of the Tavistock Institute of Human Relations in Lon
 
 **Sociotechnical systems.** With Ken Bamforth, a former miner, Trist studied the introduction of the longwall method in British coal mining. The new method broke up small, self-regulating work groups and spread tasks across shifts, which led to stress, absenteeism, and lower output. Where mines kept autonomous, multiskilled groups, results were better. The study, published in 1951, showed that a work system must be designed as a joint social and technical system [@trist-bamforth-1951]. See [[concept:sociotechnical-systems]].
 
-**Turbulent environments.** In 1965, Trist and Fred Emery described four types of organizational environments, from placid to "turbulent fields" in which change arises from the environment itself. They argued that organizations facing turbulence need new forms of cooperation and values to adapt [@emery-trist-1965].
+**[[concept:turbulent-environments|Turbulent environments]].** In 1965, Trist and [[person:fred-emery|Fred Emery]] described four types of organizational environments, from placid to "turbulent fields" in which change arises from the environment itself. They argued that organizations facing turbulence need new forms of cooperation and values to adapt [@emery-trist-1965].
 
 **[[concept:action-research|Action research]].** Trist's projects combined research with practical intervention, an approach collected in the Tavistock anthologies he co-edited [@trist-murray-1990].
 
