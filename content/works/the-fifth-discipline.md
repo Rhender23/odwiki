@@ -2,14 +2,14 @@
 id: work:the-fifth-discipline
 title: "The Fifth Discipline: The Art and Practice of the Learning Organization"
 slug: the-fifth-discipline
-summary: The Fifth Discipline is a 1990 book by Peter Senge, then an instructor at MIT. It sets out five disciplines for building learning organizations, places where people keep expanding their capacity to create the results they want. Its cornerstone is systems thinking, seeing interrelationships rather than straight chains of cause and effect. It popularized the learning organization.
+summary: The Fifth Discipline is a 1990 book by Peter Senge, then an instructor at MIT. It sets out five disciplines for building learning organizations, where people keep expanding their capacity to create the results they want. Its cornerstone is systems thinking, seeing interrelationships rather than straight chains of cause and effect. Through it Senge popularized learning organizations.
 aliases: [Fifth Discipline, Senge 1990, The Fifth Discipline (book)]
 domains: [od]
 tags: [book, learning, systems, foundations]
-status: draft
+status: published
 created: 2026-12-15
 updated: 2026-12-16
-review: { status: automated, last_reviewed: 2026-12-15, reviewer: automated }
+review: { status: automated, last_reviewed: 2026-12-16, reviewer: automated }
 moderation: { locked: false }
 work_kind: book
 authors: [person:peter-senge]
@@ -125,7 +125,7 @@ sources:
     consulted: full-text
 ---
 
-*The Fifth Discipline: The Art and Practice of the Learning Organization* is a book by [[person:peter-senge|Peter Senge]] about [[concept:learning-organization|learning organizations]]. Senge argues that five new "component technologies," or disciplines, are gradually converging to make such organizations possible [@senge-2006] [@garvin-1993]. He defines learning organizations as places "where people continually expand their capacity to create the results they truly desire" [@senge-2006]. Mark Smith calls [[concept:systems-thinking|systems thinking]] the conceptual cornerstone of Senge's approach [@smith-2001]. Doubleday published the book in 1990 [@fisher-2005]. Lawrence Fisher reported in 2005 that it had sold 2 million copies worldwide [@fisher-2005].
+*The Fifth Discipline: The Art and Practice of the Learning Organization* is a book by [[person:peter-senge|Peter Senge]] about [[concept:learning-organization|learning organizations]]. Senge argues that five new "component technologies" are gradually converging to innovate learning organizations [@senge-2006]. He defines learning organizations as organizations "where people continually expand their capacity to create the results they truly desire" [@senge-2006]. Mark Smith calls [[concept:systems-thinking|systems thinking]] the conceptual cornerstone of Senge's approach [@smith-2001]. Doubleday published the book in 1990 [@fisher-2005]. Lawrence Fisher reported in 2005 that it had sold 2 million copies worldwide [@fisher-2005].
 
 ## Background
 
@@ -135,38 +135,38 @@ Forrester's understanding of complex systems came partly from designing servomec
 
 The Society for Organizational Learning was founded as an MIT research center in 1991, as the Center for Organizational Learning [@mit-news-1998]. In 1998 Senge was its chairman [@mit-news-1998]. See [[organization:society-for-organizational-learning|Society for Organizational Learning]].
 
-Smith describes Senge as very heavily dependent on the work of the physicist [[person:david-bohm|David Bohm]] [@smith-2001].
+Smith finds that the notion of [[method:dialogue|dialogue]] running through the book is very heavily dependent on the work of the physicist [[person:david-bohm|David Bohm]] [@smith-2001].
 
 ## Argument
 
-**Fragmentation.** The book opens with a diagnosis. From an early age, Senge writes, people are taught to break problems apart and to fragment the world [@senge-2006]. He borrows Bohm's image: putting the pieces back together is like trying to reassemble a broken mirror to see a true reflection [@senge-2006]. The book offers tools for destroying the illusion that the world is made of separate, unrelated forces [@senge-2006].
+**Fragmentation.** The book opens with a diagnosis. From an early age, Senge writes, people are taught to break problems apart and to fragment the world [@senge-2006]. He compares putting the pieces back together to trying to reassemble the fragments of a broken mirror to see a true reflection [@senge-2006]. The book offers tools for destroying the illusion that the world is made of separate, unrelated forces [@senge-2006].
 
-**Disciplines as component technologies.** Senge frames his program in engineering terms, as diverse "component technologies" that come together [@senge-2006]. His example is the DC-3 airliner, which for the first time brought together five critical component technologies into a successful ensemble [@senge-2006]. In the same way, he argues, five new component technologies are gradually converging to innovate learning organizations [@senge-2006]. Garvin noted that Senge called his disciplines "component technologies" [@garvin-1993].
+**Disciplines as component technologies.** Senge's example of diverse "component technologies" coming together is the DC-3, which for the first time brought together five critical component technologies into a successful ensemble [@senge-2006]. In the same way, he argues, five new component technologies are gradually converging to innovate learning organizations [@senge-2006]. Garvin wrote that Senge suggested the use of five "component technologies" [@garvin-1993].
 
 **The five disciplines.** The [[model:five-disciplines|five disciplines]] are covered in their own entry. In brief:
 
 - **Systems thinking.** Senge compares it to understanding a rainstorm, which is possible only by contemplating the whole, not any one part of the pattern [@senge-2006].
 - **Personal mastery.** The discipline of continually clarifying and deepening one's personal vision [@senge-2006].
-- **Mental models.** Here Senge draws on Arie de Geus's idea of institutional learning, the process by which management teams change their shared mental models of the company [@senge-2006].
+- **Mental models.** Here Senge cites institutional learning, the process by which management teams change their shared mental models of the company [@senge-2006].
 - **Building shared vision.** The capacity to hold a shared picture of the future people seek to create [@senge-2006].
-- **Team learning.** Smith ties it to [[method:dialogue|dialogue]], the capacity of team members to suspend assumptions and genuinely think together [@smith-2001].
+- **Team learning.** Smith writes that it starts with dialogue, the capacity of team members to suspend assumptions and genuinely think together [@smith-2001].
 
 **Creative tension.** Smith notes that, in Senge's account, leaders have to create and manage creative tension [@smith-2001].
 
-**Learning disabilities.** Thomas Supel's review lists, among the learning disabilities Senge describes, the myth of the management team [@supel-1993]. Fisher reports that the book also captured several system archetypes [@fisher-2005].
+**The myth of the management team.** Thomas Supel's review discusses what it calls the myth of the management team, drawn from Senge's observations of teams in business [@supel-1993].
 
 ## Reception
 
-Supel, writing in 1993 for the Federal Reserve Bank of Minneapolis, said that what is new in the book is the concept of learning organizations [@supel-1993]. He described systems thinking as a shift of mind to see interrelationships rather than linear cause-effect chains [@supel-1993]. He judged that the odds of the book enduring seem quite high [@supel-1993].
+Supel, writing in 1993 for the Federal Reserve Bank of Minneapolis, wrote that Senge argues what is new is the concept of learning organizations [@supel-1993]. He described the essence of systems thinking as a shift of mind to see interrelationships rather than linear cause-effect chains [@supel-1993]. He judged that the odds of the book enduring as a substantive organization paradigm seem quite high [@supel-1993].
 
-Garvin wrote in the *Harvard Business Review* that Senge popularized learning organizations through the book [@garvin-1993]. Senge's MIT Sloan profile reports that the *Harvard Business Review* later named it one of the seminal management books of the previous 75 years [@mit-sloan-senge]. Fisher writes that the book is far easier to read than anything Forrester wrote [@fisher-2005]. For the wider field of how organizations learn, see [[concept:organizational-learning|organizational learning]].
+Garvin wrote in the *Harvard Business Review* that Senge popularized learning organizations through the book [@garvin-1993]. Senge's MIT Sloan profile reports that the *Harvard Business Review* named it one of the seminal management books of the last 75 years [@mit-sloan-senge]. Fisher writes that the book is far easier to read than anything Forrester wrote [@fisher-2005]. For the wider field of how organizations learn, see [[concept:organizational-learning|organizational learning]].
 
 ## Critique
 
-**Thin evidence.** Supel faulted the absence of data on a representative set of firms that were not learning organizations [@supel-1993].
+**Thin evidence.** Supel wrote that a firm conclusion was hard to draw without data for a representative set of non-learning firms [@supel-1993].
 
 **Too abstract.** Garvin judged that discussions of learning organizations had often been reverential and utopian [@garvin-1993]. Their recommendations, he wrote, were far too abstract [@garvin-1993].
 
-**Systems thinking without simulation.** The book separates system dynamics, which requires building and testing computer simulations, from systems thinking, which works through conversation. Forrester himself rejects that distinction [@fisher-2005]. Senge said his mentor's concern was justified. He argued that introducing systems thinking to people who may never study system dynamics still has value [@fisher-2005].
+**Systems thinking without simulation.** Fisher writes that the book distinguishes system dynamics from systems thinking, which draws people into conversation about systemic situations. Forrester himself rejects that distinction [@fisher-2005]. Senge said his mentor's concern was justified. He argued that introducing systems thinking to people who may never go on to system dynamics still has value [@fisher-2005].
 
 **Politics and practice.** Smith finds no consideration in Senge's account of social justice, democracy, or exclusion [@smith-2001]. Raymond Caldwell argues that Senge did not define the social practices that would realize the learning organization's utopian ideals [@caldwell-2012].

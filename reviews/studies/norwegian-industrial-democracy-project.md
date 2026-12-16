@@ -1,31 +1,23 @@
 ---
 id: study:norwegian-industrial-democracy-project
-round: 2
-verdict: fail
+round: 3
+verdict: pass
 reviewed: 2026-12-16
 reviewer_model: claude-sonnet-5-5
-entry_hash: 8b68743c4a145b19
+entry_hash: d8b48c94824b0401
 research_hash: 2957f50aab79d028
-checks: { definition: pass, claims: pass, summary: pass, sources: pass, coverage: fail, filler: pass }
-claims_checked: 50
+checks: { definition: pass, claims: pass, summary: pass, sources: pass, coverage: pass, filler: pass }
+claims_checked: 52
 claims_failed: 0
 ---
 
 ## Findings
 
-**Coverage (fail).** Sentences with no ledger row or with an unsupported detail:
-- "Thoralf Qvale, a program researcher, argues..." The ledger row and the abstract support only the argument. The abstract lists Qvale at the Work Research Institutes and does not say he took part in the program; "program researcher" is unsupported.
-- "And research should be tied to real experiments." No ledger row (Palshaugen says research should be linked to such experiments; "real" is added).
-- "Each experiment was meant to serve as a diffusion node." No ledger row; the rows only define the term. Gustavsen does support it in context.
-- "The program carried forward ideas from the Tavistock's British coal-mining research." The ledger row says only that the sociotechnical concept arose with the first British coal field project; "carried forward" is an inference.
-- Lead sentence "It became a founding case for industrial democracy and sociotechnical systems design in OD" cited to Klemsdal has no ledger row. Also "where work groups took over decisions about their own jobs": Klemsdal describes semi-autonomous groups, not that wording.
-
-**Claims (pass).** 50 of 52 rows checked, 0 failed (two Emery 2016 rows, increased productivity and discovery of the two design principles, were not rechecked). Verified: Trist 1981 (all 14 rows, including 1962 demand, 1976 law, 500 to 1,000 Swedish projects, Hunsfos 1964 and nine-step model, "invited" the Tavistock); Qvale 1976 abstract (4); Palshaugen (8); Klemsdal (8); Gustavsen (7, four sites by type, communication as mechanism); Finnestrand (5); Qvale 2011 abstract (1); Emery 2016 (nine-step, 1971 aircraft factory, 1977 law).
-
-**Definition (pass).** First sentence says what it is: an action research program in Norwegian industry, with start date and sponsors. Not circular.
-
-**Summary (pass).** 56 words; defines, dates, names the people, says what it influenced.
-
-**Sources (pass).** All eight exist; `consulted` (excerpt/abstract/full-text) matches the research file.
-
-**Filler (pass).** No back-office talk in body or gap items (the `note` fields are editor-only).
+- Claims: all 52 ledger rows checked, none failed. Trist 1981 (archive.org text): 1962 workers' control demand, Thorsrud as director who invited the Tavistock, planning committee of the two confederations joined by Emery and Trist, key stakeholders principle, workers' directors had no effect on alienation or performance, direct participation proposal, paper and pulp and metal working chosen, four experiments and three sustained, encapsulation (Herbst 1976), diffusion hypothesis wrong, Sweden 500-1,000 projects by 1973, 1976 law, nine-step model from the Hunsfos experiment begun in 1964, sociotechnical concept from British coal mining. Qvale 1976 abstract (SAGE): action research started in Norwegian industry in 1962, joint sponsorship of the two confederations, blocked by company and union bureaucracy, ideas made subject of legislation and bureaucratic control. Pålshaugen (OsloMet, Norwegian): 1962 joint committee, Phase A on board representation (Norway, England, Germany, Yugoslavia), Phase B in 1964 in four firms, goal of productivity and democratization, slower spread than expected, Samarbeidsforsøkene, "forskerstyrt". Klemsdal et al. (pp. 2-6): 1964 start, partner list, diffusion phases into the 1970s, joint optimization, minimal critical specification, 1977 Working Environment Act, responsible autonomy as a control strategy under labor process theory. Gustavsen 2002 (PDF pp. 25-31): four site types, labor market parties first out, barriers, dropped design criteria, sites as resources, communication as mechanism. Finnestrand 2025: LO/N.A.F. support, limited dissemination, Levin's anchoring and ownership point, Levin's funding quote, Elden's three generations. M. Emery 2016 (pp. 7, 9, 11): productivity and costs, design principles, nine-step method never reused, aircraft factory 1971, 1977 law. Qvale 2011 abstract: Hunsfos line to the Grenland project after 2000.
+- Note: Finnestrand says the limited spread "may be attributed" to weak anchoring and ownership; the entry writes that Levin "traced this to" it. A little firmer than the source; style note, not a failure.
+- Note: Trist dates the Norwegian law to 1976 and Klemsdal and M. Emery to 1977; the entry reports the discrepancy openly.
+- Coverage: every factual sentence and the researchers, researcher_names and setting fields trace to ledger rows and fact_sources. Gaps are phrased as plain claims.
+- Definition: study entry; the opening sentence says what the program was (an action research program in Norwegian industry), who sponsored it and when it began.
+- Summary: 53 words; supported by Qvale, Pålshaugen, Trist and Klemsdal.
+- Sources: all nine exist and are described accurately; consulted values match the research file (Qvale 1976 and 2011 abstract only).
+- Filler: none; no back-office talk in visible text.

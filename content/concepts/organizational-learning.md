@@ -93,7 +93,7 @@ Researchers describe the process in different ways:
 
 ## Use in practice
 
-Argyris later argued that common patterns of behavior produce defensive routines that block double-loop learning. Behavior based on valid information and shared control, he held, supports it [@smith-2001]. Smith links Argyris's work to [[concept:action-research|action research]] and action science [@smith-2001]. Research on [[concept:psychological-safety|psychological safety]] adds that people must feel safe to raise problems before a group can learn from them. [citation needed] Smith contrasts Argyris and Schön with Peter Senge's writing on the [[concept:learning-organization|learning organization]], which gives more weight to systems and structures [@smith-2001].
+Argyris later argued that common patterns of behavior produce defensive routines that block double-loop learning. Behavior based on valid information and shared control, he held, supports it [@smith-2001]. Smith links Argyris's work to [[concept:action-research|action research]] and action science [@smith-2001]. Research on [[concept:psychological-safety|psychological safety]] adds that people must feel safe to raise problems before a group can learn from them. [citation needed] Smith contrasts Argyris and Schön with [[person:peter-senge|Peter Senge]]'s writing on the [[concept:learning-organization|learning organization]], which gives more weight to systems and structures [@smith-2001].
 
 ## Limitations and critiques
 

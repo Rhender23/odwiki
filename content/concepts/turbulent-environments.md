@@ -115,7 +115,7 @@ A turbulent environment, or turbulent field, is the fourth type of organizationa
 
 Emery and Trist presented their paper to the International Congress of Psychology in Washington in 1963 [@emery-1980]. It appeared as "The Causal Texture of Organizational Environments" in *Human Relations* in 1965 [@emery-1980]. Emery recalled that the two authors were dumbfounded by the total lack of reaction at the congress [@emery-1980].
 
-Emery tied the paper to the further development of the [[concept:open-systems|open system]] thinking of von Bertalanffy [@emery-1980]. He also credited inspiration from Wynne's analysis of the evolution of the Western Front [@emery-1980]. Merrelyn Emery writes that the paper completed the open system model by conceptualizing the environment in which systems exist [@m-emery-2026].
+Emery tied the paper to the further development of the [[concept:open-systems|open system]] thinking of von [[person:ludwig-von-bertalanffy|Bertalanffy]] [@emery-1980]. He also credited inspiration from Wynne's analysis of the evolution of the Western Front [@emery-1980]. Merrelyn Emery writes that the paper completed the open system model by conceptualizing the environment in which systems exist [@m-emery-2026].
 
 Emery wrote that by the late 1960s very many analysts sensed that their social ground was moving in turbulent ways [@emery-1980].
 

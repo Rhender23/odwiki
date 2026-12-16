@@ -2,11 +2,11 @@
 id: organization:esalen-institute
 title: Esalen Institute
 slug: esalen-institute
-summary: The Esalen Institute is a nonprofit retreat center in Big Sur, California, founded by Michael Murphy and Dick Price in 1962. It played a key role in the human potential movement and became known for encounter groups. Will Schutz, an encounter group leader there, traced the encounter group to the T-group (T for training) of the National Training Laboratories.
+summary: The Esalen Institute is a nonprofit retreat center in Big Sur, California, founded by Michael Murphy and Dick Price in 1962. It played a key role in the human potential movement and used encounter groups. Will Schutz, an encounter group leader there, traced the encounter group to the T-group (T for training) of the National Training Laboratories.
 aliases: [Esalen, Esalen Institute of Big Sur]
 domains: [od]
 tags: [institution, history, human-potential]
-status: draft
+status: published
 created: 2026-12-16
 updated: 2026-12-16
 review: { status: automated, last_reviewed: 2026-12-16, reviewer: automated }
@@ -91,7 +91,7 @@ sources:
     consulted: abstract
 ---
 
-The Esalen Institute is a nonprofit retreat center and intentional community in Big Sur, California [@wikipedia-esalen]. It describes itself as a holistic learning and retreat center [@esalen-our-story]. Michael Murphy and Dick Price founded it in 1962 [@wikipedia-esalen]. Esalen calls them young Stanford graduates [@esalen-our-story]. The institute played a key role in the Human Potential Movement from the 1960s [@wikipedia-esalen]. It became known for encounter groups and a focus on the mind-body connection [@wikipedia-esalen]. Will Schutz, a well-known encounter group leader who came to live at Esalen, traced the encounter group to the [[method:t-groups|T-group]] [@wikipedia-esalen] [@batista-2018].
+The Esalen Institute is a nonprofit retreat center and intentional community in Big Sur, California [@wikipedia-esalen]. It describes itself as a holistic learning and retreat center [@esalen-our-story]. Michael Murphy and Dick Price founded it in 1962 [@wikipedia-esalen]. Esalen calls them young Stanford graduates [@esalen-our-story]. The institute played a key role in the Human Potential Movement from the 1960s [@wikipedia-esalen]. Its programs used encounter groups and focused on the mind-body connection [@wikipedia-esalen]. Murphy recruited Will Schutz, a well-known encounter group leader, to live at Esalen [@wikipedia-esalen]. Schutz traced the encounter group to the [[method:t-groups|T-group]] [@batista-2018].
 
 ## History
 
@@ -109,14 +109,14 @@ The Esalen Institute is a nonprofit retreat center and intentional community in 
 
 **Gestalt work.** Price built on what Perls taught him to create a "Gestalt Awareness" process [@wikipedia-esalen].
 
-**Encounter groups.** Esalen became known for its use of encounter groups [@wikipedia-esalen]. In a 1971 book quoted by Ed Batista, Schutz traced it to the T-group that the [[organization:ntl-institute|National Training Laboratories]] began in 1947 [@batista-2018]. Before Esalen, Schutz had developed FIRO, a system for classifying how people orient toward others [@esalen-will-schutz]. After leaving, he wrote *The Human Element*, described as a guide to enhanced performance and improved organizations [@esalen-will-schutz].
+**Encounter groups.** Encounter groups were part of Esalen's program [@wikipedia-esalen]. In a 1971 book quoted by Ed Batista, Schutz traced it to the T-group that the [[organization:ntl-institute|National Training Laboratories]] began in 1947 [@batista-2018]. Before Esalen, Schutz had developed FIRO, a system for classifying how people orient toward others [@esalen-will-schutz]. After leaving, he wrote *The Human Element*, described as a guide to enhanced performance and improved organizations [@esalen-will-schutz].
 
 ## Influence
 
 **The human potential movement.** Esalen calls itself the birthplace of the Human Potential Movement [@esalen-our-story]. Marion Goldman notes that before the early 1960s, practices such as yoga and meditation were atypical options for most people outside the upper class [@goldman-2020]. She credits Esalen with paving the way for Americans to explore spirituality outside established denominations [@goldman-2020].
 
-**Critiques.** Goldman argues that relationships at the institute produced persistent inequalities, especially of gender [@goldman-2020]. Christopher Lasch held that humanistic techniques encourage narcissistic or self-obsessive thoughts and behaviors [@wikipedia-esalen]. Grogan has described Perls's practice at Esalen as ethically questionable [@wikipedia-esalen]. Batista notes that some later encounter-group programs put intense pressure on members to recruit additional participants [@batista-2018].
+**Critiques.** Goldman argues that persistent, almost accidental inequalities arose at the institute. She examines them to show how gender is central to religion [@goldman-2020]. Christopher Lasch held that humanistic techniques encourage narcissistic or self-obsessive thoughts and behaviors [@wikipedia-esalen]. Grogan wrote that Perls's practice at Esalen had been ethically questionable [@wikipedia-esalen].
 
-**Imitators and decline.** Richert reports that by 1971 Esalen was the model for more than 90 similar centers, known informally as "Little Esalens" [@richert-2017]. Most lasted less than a decade [@richert-2017]. He says the human potential movement's glitzier and unconventional features have largely been relegated to fads [@richert-2017].
+**Imitators and decline.** Richert reports that by 1971 Esalen was the model for more than 90 similar centers, known informally as "Little Esalens" [@richert-2017]. Most lasted less than a decade [@richert-2017]. He says the human potential movement's glitzier and unconventional features have largely been relegated to fads of the 1960s and 1970s [@richert-2017].
 
 **Current status.** Esalen describes itself as a 501(c)(3) nonprofit, tax-exempt organization [@esalen-our-story].

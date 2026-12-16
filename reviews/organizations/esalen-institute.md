@@ -1,21 +1,21 @@
 ---
 id: organization:esalen-institute
-round: 2
-verdict: fail
+round: 3
+verdict: pass
 reviewed: 2026-12-16
 reviewer_model: claude-sonnet-5-5
-entry_hash: 98216631c25169e6
-research_hash: cf5de49413d871b3
-checks: { definition: pass, claims: fail, summary: pass, sources: pass, coverage: pass, filler: pass }
-claims_checked: 46
-claims_failed: 1
+entry_hash: aca3043ffb17b9b0
+research_hash: bb0006877a0834ca
+checks: { definition: pass, claims: pass, summary: pass, sources: pass, coverage: pass, filler: pass }
+claims_checked: 43
+claims_failed: 0
 ---
 
 ## Findings
 
-- **Claims: FAIL (1 of 46 failed; all rows checked).** Entry sentence: "Goldman argues that relationships at the institute produced persistent inequalities, especially of gender." The Goldman (2020) abstract says the people, narratives, and relationships at the Institute "produced persistent, almost accidental inequalities", which the book uses to illuminate how gender is central to religion and spirituality. It does not say the inequalities were especially of gender. The entry says more than the source. Fix: drop "especially of gender" or say she uses them to show how gender is central to religion.
-- **Verified rows.** Wikipedia: founding 1962, nonprofit retreat center in Big Sur, Slates Hot Springs, Esselen name, 1963 incorporation, Watts January 1962, The Human Potentiality, key role in the Human Potential Movement, Perls 1964 five-year residency, Price's Gestalt Awareness, Murphy recruiting Schutz, encounter groups and mind-body focus, 1979 exchange program, Price's 1985 death, 1998 baths, 2012 executives, February 12, 2017 slides, Lasch, Grogan. Esalen Our Story: 1962, young Stanford graduates, Esselen land, birthplace, holistic learning and retreat center, mission sentence, 501(c)(3); no CEO named (matches the gap). Schutz memorial: 1967 arrival, FIRO before Esalen, The Human Element written after leaving. Richert 2017: all seven rows (two Stanford graduates, human potentialities, Maslow, Rogers, Perls teaching Gestalt, 90 Little Esalens, fads). Batista 2018: Schutz 1971 quote on the T-group of 1947, and the recruitment-pressure line. Goldman: the other abstract rows match.
-- **Coverage note (not failure).** The lead sentence cites wikipedia-esalen next to batista-2018 for Schutz tracing the encounter group to the T-group; Wikipedia says nothing about T-groups. Batista supports it; the Wikipedia citation could be dropped.
-- **Definition and summary.** Summary is under 60 words, plain, says what it is, founders, and the OD link via Schutz and the T-group. Entry text defines Esalen as a nonprofit retreat center and intentional community in Big Sur.
-- **Sources.** All six exist and are described accurately; `consulted` values match (Goldman abstract only).
-- **Filler.** None found; no back-office talk in visible text. Gap items are plain claims.
+- Claims: 43 of 44 ledger rows checked against Esalen's Our Story and Schutz pages, Wikipedia, Richert (The Psychologist), Batista (quoting Schutz 1971 for the T-group origin; NTL, 1947), and Goldman's abstract via OpenAlex. All rows used in the entry were found and support it, including FIRO "before Esalen" and The Human Element "after leaving" (Friedberg). 0 failed. The one unchecked row is the ledger claim that Goldman calls Esalen "a retreat center in Big Sur"; the OpenAlex text reads "retreat for spiritual and personal growth", but the entry does not use that row, so it is a research-file discrepancy only.
+- Coverage: every factual sentence traces to a ledger row; founded, org_status, and location are in fact_sources. Note: `website` is not listed in fact_sources.
+- Definition: an organization entry; the opening sentence says what it is (nonprofit retreat center and intentional community in Big Sur) and where, which Wikipedia supports.
+- Summary: 57 words, within limit and supported. Note: "human potential movement" and "encounter groups" are not explained, and the summary gives more space to Schutz than to Esalen's role in OD.
+- Sources: all six exist and are described accurately. Goldman is consulted: abstract, and the entry only uses abstract claims. Wikipedia is tertiary but used only for dated facts it states.
+- Filler: no stock phrases or back-office talk in visible text. Note: the sentence that Murphy recruited Will Schutz appears twice (opening paragraph and "The 1960s"); one copy could go.

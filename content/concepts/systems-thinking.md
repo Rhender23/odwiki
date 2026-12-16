@@ -106,7 +106,7 @@ Systems thinking is a family of approaches to reasoning about and acting on real
 
 ## Origins
 
-**Rival origins.** Derek Cabrera, Laura Colosi, and Claire Lobdell write that alternative origins proposed for systems thinking include von Bertalanffy, Aristotle, Lao Tsu, or multiple waves [@cabrera-2008]. See [[concept:general-systems-theory|general systems theory]].
+**Rival origins.** Derek Cabrera, Laura Colosi, and Claire Lobdell write that alternative origins proposed for systems thinking include von [[person:ludwig-von-bertalanffy|Bertalanffy]], Aristotle, Lao Tsu, or multiple waves [@cabrera-2008]. See [[concept:general-systems-theory|general systems theory]].
 
 **Hard approaches.** Peter Checkland contrasted his own methodology with the hard systems engineering approach [@checkland-1999]. He placed systems engineering, RAND systems analysis, and classical operational research among the hard approaches [@checkland-1999].
 

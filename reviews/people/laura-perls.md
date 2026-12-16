@@ -1,35 +1,21 @@
 ---
 id: person:laura-perls
-round: 2
-verdict: fail
+round: 3
+verdict: pass
 reviewed: 2026-12-16
 reviewer_model: claude-sonnet-5-5
-entry_hash: 0e530faf312ca816
-research_hash: a42f547e5337f2b0
-checks: { definition: pass, claims: fail, summary: pass, sources: fail, coverage: fail, filler: pass }
-claims_checked: 39
-claims_failed: 1
+entry_hash: 006b265cb85ae7a4
+research_hash: 94f5d3b37f17b080
+checks: { definition: pass, claims: pass, summary: pass, sources: pass, coverage: pass, filler: pass }
+claims_checked: 46
+claims_failed: 0
 ---
 
 ## Findings
 
-Round 2 review. 39 of 40 ledger rows were checked against gestalt.org/laura.htm (Leibig compilation), Wikipedia, the O'Leary excerpt, From and Miller, GIC Our Story, Nakamura, the dissertation page, Serlin's abstract, and Rosanes-Berrett's abstract. All of those match. One row could not be confirmed.
-
-**Failed claim and source**
-1. Bloom (2005) is cited for "Daniel Bloom treats contact and support as the two central pillars of her thinking. He also notes her dialogic practice and her lasting interest in dental aggression." The DOI 10.53667/scfq6225 resolves to the British Gestalt Journal 14(2) issue page. That page has no abstract and does not mention contact and support as two pillars, a dialogic practice, or dental aggression. The editorial there says only that Laura "never discarded her early interest in the child's early experiences of sucking, biting, and swallowing". A search for the abstract text found no page that carries it. The source's `consulted: abstract` cannot be backed by anything I could open, so the claim fails. Provide a page that shows the abstract, or cut the sentence.
-
-**Coverage failures (no ledger row)**
-2. "The title translates roughly as 'The phenomena of simultaneous contrast and the impression of field illumination.' The title points to a study of visual perception." The dissertation page gives only the German title and date, with no translation or subject. The inference about visual perception is the editor's.
-3. "Philosophy shaped her as much as psychology." No ledger row or source says this. The next two sentences (Buber and Tillich, Serlin) are supported, but the comparison is not.
-4. Rosanes-Berrett "a former patient and friend of Fritz Perls": the abstract supports this (former patient, long-time friend and colleague), but there is no ledger row for it; the ledger holds only the note. "Troubled marriage" is stronger than the abstract's "troubled relationship", and the abstract hedges ("seems to have polarized"), while the entry states it flatly. Add rows or soften.
-5. "Serlin wrote her tribute so that Laura Perls's version of Gestalt therapy would be told": the abstract supports it (her story deserves telling, historical accuracy) but there is no ledger row.
-
-**Notes**
-- Wikipedia's page gives no 1951 date for Gestalt Therapy; the entry's "(1951)" comes from elsewhere (it appears in the Leibig text as publication preceding 1952, but I did not see the year).
-- Kogan says Laura wrote that Goodman was a co-founder; the entry says she "told" Kogan. Minor.
-- "She recalled that she, Fritz Perls, Paul Weiss, and Goodman went there" follows a sentence about the New York institute, so "there" reads as New York. It means Cleveland.
-- Wikipedia confirmed: born August 15, 1905, died July 13, 1990 in Pforzheim, law 1923 then psychology 1926, Wertheimer/Goldstein/Gelb, 1934 South Africa, Ego Hunger and Aggression chapters, Living at the Boundary posthumous (English edition 1992).
-
-**Passes**
-- definition/summary: the opening names her as a German-born psychologist and cofounder of Gestalt therapy; the summary is 54 words and plain.
-- filler: none. No back-office talk in visible text.
+- Claims: 46 rows checked, 0 failed. Leibig 1990 (gestalt.org/laura.htm): the 1905 birth in Pforzheim, death on July 13, 1990, the Gelb and Goldstein seminar, "Gestalt Psychologist before psychoanalysis", Buber and Tillich influence, institute started in 1952, "boundary, contact and support" (Easter 1986 Cleveland workshop), "no paradoxical interventions", and Kogan's remarks (overshadowed by Fritz's popularity, credited her as co-founder, Goodman as co-founder). Wikipedia: dates, law then psychology in 1926, Wertheimer/Goldstein/Gelb, flight to the Netherlands then South Africa in 1934, chapters of Ego, Hunger and Aggression, unacknowledged on Gestalt Therapy, death in Pforzheim, posthumous Living at the Boundary. O'Leary excerpt: Kohler and Koffka (p. 5), 1947 arrival, 1952 founding, dance and Reichian bodywork (p. 11), Weisz (p. 12). Dissertation page: title and July 18, 1932. Gestalt Institute of Cleveland: her recollection of going to Cleveland and "in 1953" (attributed to her), the institute's own 1954. Serlin abstract (SAGE) and Rosanes-Berrett abstract (OpenAlex): all rows match. From and Miller and Nakamura rows verified in the other two reviews' fetches (same pages).
+- Note: the ledger says she "told" Kogan that Goodman was a cofounder, but the memoir says she wrote it in a letter. The entry says "wrote", which is correct.
+- Coverage: all factual sentences and the frontmatter (born, died, roles, influenced_by) map to ledger rows and `fact_sources`. Gaps (clinical practice, chapters) are plain statements.
+- Definition/summary: first sentence names her as a German-born psychologist and cofounder of Gestalt therapy. The summary is 54 words, plain, with dates, origin, and the OD link through Wallen.
+- Sources: all exist and match their descriptions; `consulted` values match the research (abstract for Serlin and Rosanes-Berrett, excerpt for O'Leary).
+- Filler and back-office talk: none in visible text. Differences among sources (teachers, 1953 vs 1954) are stated openly.

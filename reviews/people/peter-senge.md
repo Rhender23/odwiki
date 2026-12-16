@@ -1,25 +1,23 @@
 ---
 id: person:peter-senge
-round: 2
-verdict: fail
+round: 3
+verdict: pass
 reviewed: 2026-12-16
 reviewer_model: claude-sonnet-5-5
-entry_hash: 93550b05ecfc9197
-research_hash: 9d3fc864c400b83a
-checks: { definition: pass, claims: fail, summary: pass, sources: pass, coverage: pass, filler: pass }
-claims_checked: 37
-claims_failed: 1
+entry_hash: 60409baed8505a6f
+research_hash: 2d257e4543b1ef49
+checks: { definition: pass, claims: pass, summary: pass, sources: pass, coverage: pass, filler: pass }
+claims_checked: 39
+claims_failed: 0
 ---
 
 ## Findings
 
-**Claims: fail.** The sentence "Smith describes Senge as very heavily dependent on the work of the physicist David Bohm" (ledger row: "Smith describes Senge as very heavily dependent on the physicist David Bohm") says more than the source. I opened the infed page. The words "very heavily dependent on the work of the physicist, David Bohm" describe what Senge's notion of dialogue in The Fifth Discipline depends on, not Senge or his approach as a whole. The entry drops that limit. Fix: say that Smith finds Senge's notion of dialogue very heavily dependent on Bohm's work. Check that `influenced_by: person:david-bohm` is worded to match.
-
-Other checks:
-- Claims: the other 36 of 37 rows matched. MIT Sloan page (title, founding chair of SoL, Academy for Systemic Change cofounder, shared understanding, degrees, fieldbooks/Presence/Necessary Revolution, two million copies, HBR 75 years, 24 people); Senge 2016 (Principles of Systems class, National Economic Model team, spring 1978, learned from how Jay was, personal and shared vision, ten-years title); Fisher 2005 (bestsellers, Doubleday 1990, instructor, system dynamics definition, distinction Forrester rejects, concern justified, high ground, impatient); MIT News 1998 (1991 research center, Center for Organizational Learning, AT&T and IBM, chairman and senior lecturer); SSIR 2015 (catalyzes collective leadership, reactive problem solving to co-creating, author note); Garvin (popularized, component technologies, reverential and utopian, far too abstract); Smith (cornerstone, no social justice consideration); Caldwell abstract via OpenAlex.
-- Coverage: every other factual sentence traces to a ledger row. The `gaps` item (academic posts 1978-1990) is a plain claim and its note stays off the page. Frontmatter fact_sources match.
-- Definition: not applicable to a person entry; the page states what Senge does and has done.
-- Summary: pass. 51 words, plain language, all statements supported (Forrester ten years, 1990 book, SoL founding chair, system leaders).
-- Sources: pass. All eight exist and are described accurately; `consulted` matches the research file (Caldwell abstract only, used only for the stated abstract claim).
-- Filler: pass. No back-office talk in visible text.
-- Living persons: pass. Only professional facts; no birth year, family, health, finances, contact details, or photo.
+- Claims: all 39 ledger rows checked against the live sources (MIT Sloan profile, Senge 2016, Fisher 2005, Smith 2001, MIT News 1998, Senge/Hamilton/Kania 2015, Garvin 1993, Caldwell via OpenAlex). Each excerpt was found and supports the sentence as written. Fisher attributes the "high ground" and "grew impatient" remarks to Senge, as the entry says. Garvin's "reverential and utopian" refers to scholars writing on learning organizations, which the entry does not contradict. 0 failed.
+- Coverage: every factual sentence and every frontmatter fact (roles, affiliations, known_for, influenced_by) traces to a ledger row and to fact_sources. The gap (MIT posts 1978-1990) is real and worded as a plain claim.
+- Definition: not applicable to a person entry; the opening sentence states who he is and his current post, correctly.
+- Summary: 52 words, plain, no unsupported claim ("system leaders... catalyze collective leadership" matches the 2015 article). Note: "learning organizations" is not explained in the summary.
+- Sources: all eight exist and are described accurately. Consulted values match the research file (Caldwell is abstract only and is used only for a claim the abstract makes).
+- Filler: none. No back-office wording in visible text.
+- Living-person check (pages/living-persons.md): only public professional facts, each sourced. No birth year, family, health, finances, contact details, or photo.
+- Notes (not failures): the MIT Sloan page says "three related fieldbooks: Presence, and The Necessary Revolution" but names only two; the entry repeats that phrasing, which reads oddly. The research ledger's Caldwell excerpt omits "of learning" from "social practices of learning"; the entry's paraphrase is still supported. Garvin credits Senge with popularizing the idea in the book, so "known_for" model:five-disciplines rests only on Garvin's mention of five component technologies.

@@ -120,7 +120,7 @@ sources:
     consulted: full-text
 ---
 
-The five disciplines is a model from *The Fifth Discipline*, [[person:peter-senge|Peter Senge]]'s account of the [[concept:learning-organization|learning organization]] [@flood-1998]. Each discipline is a series of principles and practices that people study, master, and integrate into their lives [@smith-2001]. The five are personal mastery, mental models, shared vision, team learning, and [[concept:systems-thinking|systems thinking]] [@flood-1998]. Systems thinking is the discipline that integrates the other four [@flood-1998]. Senge set out the model in *The Fifth Discipline: The Art and Practice of the Learning Organization*, published in 1990 [@mit-sloan-senge]. David Garvin wrote that the book popularized learning organizations [@garvin-1993].
+The five disciplines is a model from *The Fifth Discipline*, [[person:peter-senge|Peter Senge]]'s account of the [[concept:learning-organization|learning organization]] [@flood-1998]. Each discipline is a series of principles and practices that people study, master, and integrate into their lives [@smith-2001]. The five are personal mastery, mental models, shared vision, team learning, and [[concept:systems-thinking|systems thinking]] [@flood-1998]. Systems thinking is the discipline that integrates the other four [@flood-1998]. Senge set out the model in *[[work:the-fifth-discipline|The Fifth Discipline: The Art and Practice of the Learning Organization]]*, published in 1990 [@mit-sloan-senge]. David Garvin wrote that the book popularized learning organizations [@garvin-1993].
 
 ## Origins
 

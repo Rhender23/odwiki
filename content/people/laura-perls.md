@@ -6,10 +6,10 @@ summary: Laura Perls (1905–1990) was a German-born psychologist who cofounded 
 aliases: [Lore Perls, Lore Posner, Laura Posner Perls]
 domains: [od]
 tags: [gestalt, psychotherapy, influence]
-status: draft
+status: published
 created: 2026-12-15
-updated: 2026-12-15
-review: { status: automated, last_reviewed: 2026-12-15, reviewer: automated }
+updated: 2026-12-16
+review: { status: automated, last_reviewed: 2026-12-16, reviewer: automated }
 moderation: { locked: false }
 living: false
 born: 1905
@@ -29,7 +29,6 @@ fact_sources:
   influenced_by: [leibig-1990, serlin-1992]
 gaps:
   - item: Her work as a practicing psychotherapist
-    field: roles
     note: Leibig and O'Leary describe her teaching and the institute but no ledger row states her clinical practice in so many words; the role was removed from roles in the fix round.
   - item: Which chapters of Ego, Hunger and Aggression she wrote
     note: Only Wikipedia states that she wrote several chapters. No opened source lists them.
@@ -100,18 +99,6 @@ sources:
     doi: 10.1177/0022167892323005
     verified: true
     consulted: abstract
-  - id: bloom-2005
-    type: article
-    authors: [Daniel J. Bloom]
-    year: 2005
-    title: "A Centennial Celebration of Laura Perls: The Aesthetic of Commitment"
-    container: British Gestalt Journal
-    volume: "14"
-    issue: "2"
-    pages: 81-90
-    doi: 10.53667/scfq6225
-    verified: true
-    consulted: abstract
   - id: rosanes-berrett-1993
     type: article
     authors: [Marilyn B. Rosanes-Berrett]
@@ -152,34 +139,34 @@ Laura Perls was a German-born psychologist who cofounded Gestalt therapy with [[
 
 ## Early life and education
 
-Wikipedia says she began studying law in Frankfurt by 1923 and switched to psychology and philosophy in 1926 [@wikipedia-laura-perls]. Sources differ on which Gestalt psychologists taught her. Wikipedia names Max Wertheimer, Kurt Goldstein, and Adhemar Gelb, and says Gelb supervised her doctorate [@wikipedia-laura-perls]. O'Leary names Wolfgang Kohler and Kurt Koffka [@oleary-2013]. In her own words, she attended a joint seminar given by Gelb and Goldstein [@leibig-1990].
+Wikipedia says she began studying law in Frankfurt by 1923 and switched to psychology and philosophy in 1926 [@wikipedia-laura-perls]. Sources differ on which Gestalt psychologists taught her. Wikipedia names Max Wertheimer, Kurt Goldstein, and Adhemar Gelb, and says Gelb supervised her doctorate [@wikipedia-laura-perls]. O'Leary names the Gestalt psychologists Kohler and Koffka [@oleary-2013]. In her own words, she attended a joint seminar given by Gelb and Goldstein [@leibig-1990].
 
-Her 1932 dissertation was titled *Die Erscheinungen des simultanen Kontrastes und der Eindruck der Feldbeleuchtung* [@gestalt-org-dissertation]. The title translates roughly as "The phenomena of simultaneous contrast and the impression of field illumination." The title points to a study of visual perception. She later said, "I was a Gestalt Psychologist before I got into psychoanalysis" [@leibig-1990].
+Her dissertation, dated July 18, 1932, was titled *Die Erscheinungen des simultanen Kontrastes und der Eindruck der Feldbeleuchtung* [@gestalt-org-dissertation]. She later said, "I was a Gestalt Psychologist before I got into psychoanalysis" [@leibig-1990].
 
-Philosophy shaped her as much as psychology. She said Buber and Tillich influenced her more than any psychologist or psychoanalyst [@leibig-1990]. Ilene Serlin adds that she was a dancer and a concert pianist [@serlin-1992].
+She said Buber and Tillich influenced her more than any psychologist or psychoanalyst [@leibig-1990]. Ilene Serlin adds that she was a dancer and a concert pianist [@serlin-1992].
 
 ## Career
 
 Wikipedia says the Perlses fled Germany for the Netherlands and moved on to South Africa in 1934 [@wikipedia-laura-perls]. In the autumn of 1947 she joined Fritz Perls in New York with their two children [@oleary-2013].
 
-In New York, Fritz, Laura, and Goodman founded the New York Institute for Gestalt Therapy in 1952 [@oleary-2013]. She also dated the start to 1952 [@leibig-1990]. When Fritz traveled, he left the institutes in the care of Laura, Goodman, and a colleague named Weisz [@oleary-2013]. Isadore From and Michael Vincent Miller write that the New York institute continued to flourish under her stewardship [@phg-introductions].
+In New York, Fritz, Laura, and Goodman founded the New York Institute for Gestalt Therapy in 1952 [@oleary-2013]. She also dated the start to 1952 [@leibig-1990]. When Fritz traveled, he left the institutes in the care of Laura, Goodman, and Weisz [@oleary-2013]. Isadore From and Michael Vincent Miller write that the training institute the Perlses founded continued to flourish under her stewardship [@phg-introductions].
 
-She recalled that she, Fritz Perls, Paul Weiss, and Goodman went there more or less regularly [@gic-our-story]. She dated the start of the Cleveland Institute for Gestalt Therapy to 1953 [@gic-our-story]. The institute's own history gives 1954 [@gic-our-story]. See [[organization:gestalt-institute-of-cleveland|Gestalt Institute of Cleveland]].
+She recalled that she, Fritz Perls, Paul Weiss, and Goodman went to Cleveland more or less regularly [@gic-our-story]. She dated the start of the Cleveland Institute for Gestalt Therapy to 1953 [@gic-our-story]. The institute's own history gives 1954 [@gic-our-story]. See [[organization:gestalt-institute-of-cleveland|Gestalt Institute of Cleveland]].
 
 ## Contributions
 
-**Authorship.** Wikipedia says she wrote several chapters of *Ego, Hunger and Aggression* almost entirely herself, though the book names Fritz as sole author [@wikipedia-laura-perls]. It also says she went unacknowledged as a contributor to *Gestalt Therapy* (1951) [@wikipedia-laura-perls]. Her only solo book, *Living at the Boundary*, appeared in English after her death [@wikipedia-laura-perls].
+**Authorship.** Wikipedia says she wrote several chapters of *Ego, Hunger and Aggression* almost entirely herself, though the book names Fritz as sole author [@wikipedia-laura-perls]. It also says she went unacknowledged as a contributor to *Gestalt Therapy* [@wikipedia-laura-perls]. Her only solo book, *Living at the Boundary*, appeared in English after her death [@wikipedia-laura-perls].
 
-**Contact and support.** In a 1986 workshop she named boundary, contact, and support as the most important concepts [@leibig-1990]. From and Miller describe the contact boundary as the place where self and environment meet and become involved with each other [@phg-introductions]. Daniel Bloom treats contact and support as the two central pillars of her thinking [@bloom-2005]. He also notes her dialogic practice and her lasting interest in dental aggression [@bloom-2005].
+**Contact and support.** In a 1986 workshop she named boundary, contact, and support as the most important concepts [@leibig-1990]. From and Miller describe the contact boundary as the place where self and environment meet and become involved with each other [@phg-introductions].
 
-**An existential therapy.** Serlin says she wanted to name the emerging approach "existential therapy" [@serlin-1992]. Serlin contrasts her stress on support with Fritz Perls's emphasis on action and confrontation [@serlin-1992]. Her practice also drew on her lifelong work in modern dance and Reichian bodywork [@oleary-2013]. She held that "there are no paradoxical interventions in Gestalt therapy" [@leibig-1990].
+**An existential therapy.** Serlin says she wanted to name the emerging approach "existential therapy" [@serlin-1992]. Serlin contrasts her stress on support with Fritz Perls's emphasis on action and confrontation [@serlin-1992]. O'Leary says their New York work drew on her lifelong experience in modern dance and Reichian bodywork [@oleary-2013]. She held that "there are no paradoxical interventions in Gestalt therapy" [@leibig-1990].
 
 ## Influence and legacy
 
-Kazuhiko Nakamura reports that Richard Wallen, a student of [[person:kurt-lewin|Kurt Lewin]] and a member of [[organization:ntl-institute|NTL]], trained in Gestalt therapy in Cleveland with Fritz Perls, Laura Perls, and Goodman [@nakamura-2012]. [[person:edwin-nevis|Edwin Nevis]] credits Wallen with joining Gestalt therapy and [[concept:organization-development|Organization Development]] (OD) [@nakamura-2012]. Nakamura describes the result, [[method:gestalt-od-practice|Gestalt OD practice]], as a blend of Gestalt therapy, OD, and general systems theory, with awareness at its core [@nakamura-2012]. Gestalt therapy itself had made the present moment, the [[concept:here-and-now|here and now]], its central method [@phg-introductions].
+Kazuhiko Nakamura reports that Richard Wallen, a student of [[person:kurt-lewin|Kurt Lewin]] and a member of [[organization:ntl-institute|NTL]], was one of those who trained in Gestalt therapy in Cleveland with Fritz Perls, Laura Perls, and Goodman [@nakamura-2012]. [[person:edwin-nevis|Edwin Nevis]] credits Wallen with joining Gestalt therapy and [[concept:organization-development|Organization Development]] (OD) [@nakamura-2012]. Nakamura describes [[method:gestalt-od-practice|Gestalt OD practice]] as a blend of Gestalt therapy, OD, and general systems theory, with awareness at its core [@nakamura-2012]. From and Miller write that *Gestalt Therapy* introduced the present moment, the [[concept:here-and-now|here and now]], as "the most effective therapeutic methodology" [@phg-introductions].
 
 ## Assessment
 
-Jerry Kogan wrote that her contributions were largely overshadowed by Fritz's popularity [@leibig-1990]. Kogan credited her as a cofounder of Gestalt therapy [@leibig-1990]. She, in turn, told Kogan that Goodman was also a cofounder, without whom there would be no theory of Gestalt therapy [@leibig-1990]. Serlin wrote her tribute so that Laura Perls's version of Gestalt therapy would be told [@serlin-1992].
+Jerry Kogan wrote that her contributions were largely overshadowed by Fritz's popularity [@leibig-1990]. Kogan credited her as a cofounder of Gestalt therapy [@leibig-1990]. Kogan reports that she, in turn, wrote that Goodman was also a cofounder, without whom there would be no theory of Gestalt therapy [@leibig-1990]. Serlin wrote that it is important to tell her story, and that her version of Gestalt therapy should be told for historical accuracy [@serlin-1992].
 
-Not everyone accepts that account. Marilyn Rosanes-Berrett, a former patient and friend of Fritz Perls, describes a troubled marriage that polarized the two founders' followers [@rosanes-berrett-1993]. She believes Laura and her followers misrepresented and devalued Fritz's contributions [@rosanes-berrett-1993].
+Not everyone accepts that account. Marilyn Rosanes-Berrett, a former patient and long-time friend and colleague of Fritz Perls, describes a troubled relationship between Laura and Fritz [@rosanes-berrett-1993]. In her view, it seems to have polarized their followers [@rosanes-berrett-1993]. She believes Laura and her followers misrepresented and devalued Fritz's contributions [@rosanes-berrett-1993].

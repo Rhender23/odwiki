@@ -62,6 +62,10 @@ claims:
   - { claim: "Nakamura describes use of self as the consultant using their own here-and-now experience as an instrument of change.", source: nakamura-2012, location: "p. 106", excerpt: "(translated) using the consultant's own here-and-now experience as an instrument of change", read: full-text }
   - { claim: "Leszcz distinguishes the interpersonal group model from Weissman's interpersonal therapy, which is non-here-and-now.", source: leszcz-2011, location: "interview", excerpt: "which is non-here-and-now", read: full-text }
   - { claim: "Kihlstrom says Lewin defined the life space as the totality of the person and the environment.", source: kihlstrom-2019, location: "p. 1", excerpt: "the totality of the person (P) and the environment (E)", read: full-text }
+  - { claim: "Leszcz points to the background at National Training Laboratories and Kurt Lewin's original work.", source: leszcz-2011, location: "interview (Leszcz's turn)", excerpt: "I'm sure you're familiar with the background at National Training Laboratories, the original work by Kurt Lewin", read: full-text }
+  - { claim: "Leszcz says those were training groups in which people were given feedback in the moment.", source: leszcz-2011, location: "interview (Leszcz's turn beginning 'Yes, they were training groups')", excerpt: "where people were given feedback in the moment, rather than a focus on the transmission of content material", read: full-text }
+  - { claim: "Leszcz says the group becomes a social microcosm, an opportunity for people to learn about their interpersonal underpinnings.", source: leszcz-2011, location: "interview (Leszcz's turn)", excerpt: "The group becomes a social microcosm: an opportunity for people to learn about the interpersonal underpinnings", read: full-text }
+  - { claim: "Leszcz calls making things come alive in the here and now the most important skill a group leader can develop.", source: leszcz-2011, location: "interview", excerpt: "making things come alive in the here-and-now is, I think, the most important skill a group leader can develop.", read: full-text }
 ---
 
 ## Scope plan

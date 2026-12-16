@@ -2,14 +2,14 @@
 id: concept:here-and-now
 title: Here and now
 slug: here-and-now
-summary: The here and now is the practice of attending to what people are doing and feeling together in the moment, not to stories about the past or other places. By 1964, T-group writers set it against the "there and then." Gestalt therapy also used it. In Organization Development (OD), it guides feedback and Gestalt consulting. It differs from Lewin's contemporaneity.
+summary: The here and now is the practice of attending to what people are doing and feeling together in the moment, not to stories about the past. By 1964, T-group writers set it against the "there and then." Gestalt therapy also used it. T-group feedback draws on it. In Organization Development (OD), Gestalt consultants use their own here-and-now experience.
 aliases: [Here-and-now, Here and now focus, The now, Present-centeredness, Here-and-now principle]
 domains: [od]
 tags: [foundations, groups, gestalt, practice]
-status: draft
+status: published
 created: 2026-12-15
-updated: 2026-12-15
-review: { status: automated, last_reviewed: 2026-12-15, reviewer: automated }
+updated: 2026-12-16
+review: { status: automated, last_reviewed: 2026-12-16, reviewer: automated }
 moderation: { locked: false }
 originators: []
 related: [method:t-groups, concept:field-theory, person:kurt-lewin, person:fritz-perls, method:gestalt-od-practice, concept:use-of-self, concept:feedback, organization:ntl-institute, concept:gestalt-psychology]
@@ -19,6 +19,8 @@ gaps:
   - item: Who first used "here and now" as a term for group work, and when
     field: introduced
     note: T-group writers used it by 1964 and Yalom traces it in therapy to Fritz Perls. No source read names a first user or date.
+  - item: Whether the T-group use of the term came from Lewin's principle of contemporaneity
+    note: No opened source links the two or contrasts them directly. The entry presents them side by side only.
 sources:
   - id: woodruff-1969
     type: report
@@ -149,34 +151,34 @@ sources:
     consulted: full-text
 ---
 
-The here and now is a working principle of group, therapy, and consulting practice. It directs attention to the behavior, feelings, and relations occurring among the people present during the session itself. Its opposite is the "there and then": reports of past events or situations elsewhere [@woodruff-1969]. In [[method:t-groups|T-group]] writing of the 1960s, it meant a focus on the immediate experiences of participants [@woodruff-1969]. Campbell and Dunnette described here-and-now behavior as behavior shown in the group, not behavior about past experiences or future problems [@woodruff-1969]. In [[concept:organization-development|Organization Development]] (OD), it is the basis of [[concept:feedback|feedback]] in laboratory training and a constant emphasis of [[method:gestalt-od-practice|Gestalt consulting]] [@delbecq-1970] [@stevenson-gestalt-consulting].
+The here and now is a working principle of group, therapy, and consulting practice. It directs attention to the behavior, feelings, and relations occurring among the people present during the session itself. Its opposite is the "there and then," which focuses on participants' prior experiences [@woodruff-1969]. In [[method:t-groups|T-group]] writing of the 1960s, it meant a focus on the immediate experiences of participants [@woodruff-1969]. Campbell and Dunnette described here-and-now behavior as behavior shown in the group, not behavior about past experiences or future problems [@woodruff-1969]. In T-groups, [[concept:feedback|feedback]] is based on the here-and-now behavior of members [@delbecq-1970]. In the Gestalt approach to consulting, the emphasis is consistently on the here and now [@stevenson-gestalt-consulting]. In [[method:gestalt-od-practice|Gestalt]] [[concept:organization-development|Organization Development]] (OD), Kazuhiko Nakamura writes, the consultant uses their own here-and-now experience as an instrument of change [@nakamura-2012].
 
 ## Origins
 
-**An everyday phrase.** In ordinary English, "the here and now" simply means the present time. Merriam-Webster dates its first known use to 1829 [@merriam-webster-here-and-now]. By 1964, T-group writers used it in a narrower sense [@woodruff-1969].
+**An everyday phrase.** In ordinary English, "the here and now" means the present time. Merriam-Webster dates its first known use to 1829 [@merriam-webster-here-and-now].
 
-**The T-group.** Ed Batista traces the first T-group to a 1946 workshop that [[person:kurt-lewin|Kurt Lewin]] ran in Bridgeport, Connecticut [@batista-2018]. Some participants overheard the staff debriefing and asked to join the discussion [@batista-2018]. Batista calls this essentially the first T-group, in which members and staff learned from each other in real time [@batista-2018]. Molyn Leszcz ties the later group-therapy use to the T-groups of [[organization:ntl-institute|NTL]] and Lewin's work in the late 1940s [@leszcz-2011]. That work, he says, gave people feedback "in the moment" [@leszcz-2011].
+**The T-group.** Ed Batista traces the first T-group to a 1946 workshop led by [[person:kurt-lewin|Kurt Lewin]] in Bridgeport, Connecticut [@batista-2018]. Some participants overheard the staff debriefing and asked to join the discussion [@batista-2018]. Batista calls this essentially the first T-group, in which members and staff learned from each other in real time [@batista-2018]. In a 2011 interview, Molyn Leszcz pointed to the background at National Training Laboratories ([[organization:ntl-institute|NTL]]) and the original work of Lewin [@leszcz-2011]. Those training groups, he said, gave people feedback "in the moment" [@leszcz-2011].
 
-**Lewin's contemporaneity.** Lewin's [[concept:field-theory|field theory]] holds a related idea, the principle of contemporaneity. It states that the only determinants of behavior at a given time are the properties of the field at that same time [@lewin-1951]. Lewin's field, or life space, is the totality of the person and the environment [@kihlstrom-2019]. Jean Neumann's Tavistock page quotes Lewin putting it simply: only present conditions can explain present experience and behavior [@neumann-tavistock]. In John Kihlstrom's account, the past matters to Lewin only as one link in a chain of causes [@kihlstrom-2019]. Lewin had joined the emerging school of [[concept:gestalt-psychology|Gestalt psychology]] [@kihlstrom-2019]. Contemporaneity is a claim about what causes behavior. The here and now is a rule about where to look.
+**Lewin's contemporaneity.** Lewin's [[concept:field-theory|field theory]] includes a principle of contemporaneity. It states that the only determinants of behavior at a given time are the properties of the field at that same time [@lewin-1951]. Jean Neumann's Tavistock page quotes Lewin: only present conditions can explain present experience and behavior [@neumann-tavistock]. Lewin had joined the emerging school of [[concept:gestalt-psychology|Gestalt psychology]] [@kihlstrom-2019].
 
-**Gestalt therapy.** A second line runs through Gestalt therapy. In an interview, Victor Yalom remarked that the term had been used loosely and often from [[person:fritz-perls|Fritz Perls]] onward [@leszcz-2011]. Isadore From and Michael Vincent Miller write that the founding text by Perls, Ralph Hefferline, and Paul Goodman introduced the present moment as "the most effective therapeutic methodology" [@phg-introductions]. Arnold Beisser's theory of change rests on the same focus. In his account, the Gestalt therapist asks the client simply to be what he is at the moment [@beisser-1970]. Change, he argued, comes when a person becomes what they are, not when they try to become what they are not [@beisser-1970].
+**Gestalt therapy.** A second line runs through Gestalt therapy. In an interview, Victor Yalom remarked that the term had been "bandied around a lot" from [[person:fritz-perls|Fritz Perls]] onward [@leszcz-2011]. Isadore From and Michael Vincent Miller write that the founding text by Perls, Ralph Hefferline, and Paul Goodman introduced the present moment as "the most effective therapeutic methodology" [@phg-introductions]. Arnold Beisser wrote that the Gestalt therapist asks the patient simply to be what he is at the moment [@beisser-1970]. Change, he argued, comes when a person becomes what they are, not when they try to become what they are not [@beisser-1970].
 
 ## How it works
 
-**From story to experience.** Leszcz describes the move as shifting from people telling their stories to talking about the experience of telling them [@leszcz-2011]. The group then becomes a "social microcosm," in which members' usual ways of relating appear live [@leszcz-2011].
+**From story to experience.** Leszcz describes the move as shifting from people telling their stories to talking about the experience of telling them [@leszcz-2011]. The group then becomes a "social microcosm," an opportunity for people to learn about their interpersonal underpinnings [@leszcz-2011].
 
 **Feedback.** In T-groups, feedback is based on the here-and-now behavior of members in an anxious, nondirective setting [@delbecq-1970].
 
-**The consultant's own experience.** In Gestalt OD, the consultant's emphasis stays on the here and now [@stevenson-gestalt-consulting]. The processes the consultant tracks change from moment to moment [@nakamura-2012]. The consultant also uses their own here-and-now experience as an instrument of change [@nakamura-2012]. This links the here and now to [[concept:use-of-self|use of self]].
+**The consultant's own experience.** In the Gestalt approach to consulting, the emphasis is consistently on the here and now [@stevenson-gestalt-consulting]. Nakamura notes that the processes Gestalt OD attends to change from moment to moment [@nakamura-2012]. He describes [[concept:use-of-self|use of self]] as the consultant using their own here-and-now experience as an instrument of change [@nakamura-2012].
 
 ## Use in practice
 
-Leszcz calls working in the here and now the most important skill a group leader can develop [@leszcz-2011]. He also calls it "the most challenging aspect of the work" [@leszcz-2011]. He sets it apart from interpersonal therapies that do not work in the here and now [@leszcz-2011]. In OD, the principle runs through laboratory training [@delbecq-1970] and Gestalt consulting [@stevenson-gestalt-consulting].
+Leszcz calls making things come alive in the here and now the most important skill a group leader can develop [@leszcz-2011]. He also calls it "the most challenging aspect of the work" [@leszcz-2011]. He sets his interpersonal group model apart from Weissman's interpersonal therapy, which he calls non-here-and-now [@leszcz-2011].
 
 ## Limitations and critiques
 
 **Risk.** Writing in 1970, Andre Delbecq recorded critics who called sensitivity training "dangerous pseudo-psychotherapy" [@delbecq-1970]. He warned that personal-development labs carry higher anxiety and a greater risk of psychological failure [@delbecq-1970]. He also noted their similarity to psychotherapy [@delbecq-1970].
 
-**Transfer.** Delbecq found the payoffs more evident in reactive than in proactive behavior [@delbecq-1970]. He cited negative findings and problems carrying learning from stranger labs back into organizations [@delbecq-1970].
+**Transfer.** Delbecq found the payoffs more evident in reactive than in proactive behavior [@delbecq-1970]. He cited negative findings and transferability problems [@delbecq-1970].
 
-**From method to slogan.** From and Miller argue that the Gestalt method was misread. They say the present moment was offered as a therapeutic method, "not as the best way of life" [@phg-introductions]. Later, they say, its use became an imperative to live in the here and now [@phg-introductions]. Gestalt therapy, they write, was stripped of its theory and debased into slogans for living [@phg-introductions].
+**From method to slogan.** From and Miller say the present moment was offered as a therapeutic method, "not as the best way of life" [@phg-introductions]. Its use as a tool in therapy, they say, became an imperative to live in the here and now [@phg-introductions]. They write that popularized Gestalt therapy was stripped of its theoretical context and debased into slogans for living [@phg-introductions].

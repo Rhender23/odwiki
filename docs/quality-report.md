@@ -2,12 +2,12 @@
 
 Generated 2026-12-16 by `npm run audit`. Do not edit by hand.
 
-Entries: 123. With no flags: 2.
+Entries: 133. With no flags: 5.
 
 | Flag | Count |
 | --- | --- |
 | Citation needed | 12 |
-| Gaps | 312 |
+| Gaps | 325 |
 | Uncited passages | 19 |
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |
@@ -97,6 +97,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 
 - Citation needed: 1 statement(s) marked [citation needed]
 - Sources not confirmed by reading: [@cartwright-zander-1953] supports text, but only its catalog record was read
+
+### `concept:here-and-now`
+
+- Gaps: Who first used "here and now" as a term for group work, and when
+- Gaps: Whether the T-group use of the term came from Lewin's principle of contemporaneity
 
 ### `concept:human-relations-movement`
 
@@ -298,6 +303,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Unverified sources: weisbord-janoff-1995 is not marked verified
 - Unverified sources: bunker-alban-1997 is not marked verified
 
+### `method:gestalt-od-practice`
+
+- Gaps: Year Gestalt OD emerged as a distinct approach
+- Gaps: Who first described the cycle of experience
+
 ### `method:large-group-interventions`
 
 - Gaps: Who first used the term "large group intervention," and when
@@ -313,6 +323,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Unverified sources: owen-2008 is not marked verified
 - Unverified sources: bunker-alban-1997 is not marked verified
 - Long sentences: 51 words: "Owen summarized the spirit of the method in a short set of principles:…"
+
+### `method:participative-design`
+
+- Gaps: Independent evaluations of participative design outcomes
 
 ### `method:process-consultation`
 
@@ -473,6 +487,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 
 - Sources not confirmed by reading: [@tuckman-1965] supports text, but what was read is not recorded (set consulted)
 - Sources not confirmed by reading: [@tuckman-jensen-1977] supports text, but what was read is not recorded (set consulted)
+
+### `organization:esalen-institute`
+
+- Gaps: Direct influence on Organization Development practice
+- Gaps: Current chief executive
 
 ### `organization:gestalt-institute-of-cleveland`
 
@@ -729,6 +748,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@lewin-1946] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: marrow-1969 is not marked verified
 
+### `person:laura-perls`
+
+- Gaps: Her work as a practicing psychotherapist
+- Gaps: Which chapters of Ego, Hunger and Aggression she wrote
+
 ### `person:leland-bradford`
 
 - Gaps: Birth year
@@ -753,6 +777,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Year Productive Workplaces was first published
 - Gaps: Years at Block Petrella Associates and Block Petrella Weisbord
 - Gaps: Published critiques of the Six-Box Model and Future Search
+
+### `person:peter-senge`
+
+- Gaps: Academic posts at MIT between 1978 and 1990
 
 ### `person:ralph-white`
 
@@ -892,6 +920,12 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Sponsors of the 1947 laboratory
 - Gaps: Sponsor of the 1946 Connecticut workshop
 - Gaps: Results the staff reported from the 1947 session
+
+### `study:norwegian-industrial-democracy-project`
+
+- Gaps: Names of the wire drawing, mechanical assembly, and fertilizer sites
+- Gaps: Measured productivity and job results at each site
+- Gaps: Year the program ended
 
 ### `study:volvo-uddevalla`
 

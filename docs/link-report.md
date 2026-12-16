@@ -2,64 +2,58 @@
 
 Generated 2026-12-16 by `npm run links`. Do not edit by hand.
 
-Published entries: 123. Planned entries: 289. Links between entries: 1318.
+Published entries: 133. Planned entries: 279. Links between entries: 1545.
 
 ## Most-wanted pages
 
 Planned entries that published entries already link to, most-linked first. Content runs build these first.
 
-1. `person:ludwig-von-bertalanffy` (Ludwig Von Bertalanffy): linked from 7
-2. `method:participative-design` (Participative Design): linked from 5
-3. `method:gestalt-od-practice` (Gestalt OD Practice): linked from 5
-4. `person:peter-senge` (Peter Senge): linked from 4
-5. `concept:here-and-now` (Here And Now): linked from 2
-6. `work:the-fifth-discipline` (The Fifth Discipline): linked from 2
-7. `person:j-richard-hackman` (J Richard Hackman): linked from 2
-8. `person:einar-thorsrud` (Einar Thorsrud): linked from 2
-9. `person:laura-perls` (Laura Perls): linked from 2
-10. `concept:planned-change` (Planned Change): linked from 1
-11. `model:beckhard-harris-change-formula` (Beckhard Harris Change Formula): linked from 1
-12. `person:david-cooperrider` (David Cooperrider): linked from 1
-13. `organization:od-network` (OD Network): linked from 1
-14. `organization:esalen-institute` (Esalen Institute): linked from 1
-15. `model:hackman-team-effectiveness` (Hackman Team Effectiveness): linked from 1
-16. `model:job-characteristics-model` (Job Characteristics Model): linked from 1
-17. `model:contingency-theory` (Contingency Theory): linked from 1
-18. `method:real-time-strategic-change` (Real Time Strategic Change): linked from 1
-19. `study:ahmedabad-textile-experiments` (Ahmedabad Textile Experiments): linked from 1
-20. `study:norwegian-industrial-democracy-project` (Norwegian Industrial Democracy Project): linked from 1
-21. `work:resolving-social-conflicts` (Resolving Social Conflicts): linked from 1
-22. `work:frontiers-in-group-dynamics` (Frontiers In Group Dynamics): linked from 1
-23. `work:organizational-learning-a-theory-of-action-perspective` (Organizational Learning A Theory Of Action Perspective): linked from 1
-24. `work:productive-workplaces` (Productive Workplaces): linked from 1
-25. `work:open-space-technology-a-users-guide` (Open Space Technology A Users Guide): linked from 1
-26. `work:future-search` (Future Search): linked from 1
-27. `work:unfreezing-change-as-three-steps` (Unfreezing Change As Three Steps): linked from 1
-28. `work:the-reflective-practitioner` (The Reflective Practitioner): linked from 1
-29. `person:w-warner-burke` (W Warner Burke): linked from 1
-30. `person:george-litwin` (George Litwin): linked from 1
-31. `person:edith-whitfield-seashore` (Edith Whitfield Seashore): linked from 1
-32. `person:charles-seashore` (Charles Seashore): linked from 1
-33. `person:kathleen-dannemiller` (Kathleen Dannemiller): linked from 1
-34. `person:robert-jacobs` (Robert Jacobs): linked from 1
-35. `person:michael-tushman` (Michael Tushman): linked from 1
-36. `person:michael-beer` (Michael Beer): linked from 1
-37. `person:clayton-alderfer` (Clayton Alderfer): linked from 1
-38. `person:thomas-cummings` (Thomas Cummings): linked from 1
-39. `person:richard-walton` (Richard Walton): linked from 1
-40. `person:diana-whitney` (Diana Whitney): linked from 1
-41. `person:kenneth-gergen` (Kenneth Gergen): linked from 1
-42. `person:john-kotter` (John Kotter): linked from 1
-43. `person:amy-edmondson` (Amy Edmondson): linked from 1
-44. `person:abraham-maslow` (Abraham Maslow): linked from 1
-45. `person:john-dewey` (John Dewey): linked from 1
-46. `person:norbert-wiener` (Norbert Wiener): linked from 1
-47. `person:gregory-bateson` (Gregory Bateson): linked from 1
-48. `person:david-bohm` (David Bohm): linked from 1
-49. `person:frederick-taylor` (Frederick Taylor): linked from 1
-50. `concept:od-and-power` (OD And Power): linked from 1
-51. `concept:critiques-of-appreciative-inquiry` (Critiques Of Appreciative Inquiry): linked from 1
-52. `study:rushton-mining-experiment` (Rushton Mining Experiment): linked from 1
+1. `person:david-bohm` (David Bohm): linked from 3
+2. `organization:society-for-organizational-learning` (Society For Organizational Learning): linked from 2
+3. `person:j-richard-hackman` (J Richard Hackman): linked from 2
+4. `person:abraham-maslow` (Abraham Maslow): linked from 2
+5. `concept:planned-change` (Planned Change): linked from 1
+6. `model:beckhard-harris-change-formula` (Beckhard Harris Change Formula): linked from 1
+7. `person:david-cooperrider` (David Cooperrider): linked from 1
+8. `organization:od-network` (OD Network): linked from 1
+9. `model:hackman-team-effectiveness` (Hackman Team Effectiveness): linked from 1
+10. `model:job-characteristics-model` (Job Characteristics Model): linked from 1
+11. `model:contingency-theory` (Contingency Theory): linked from 1
+12. `method:real-time-strategic-change` (Real Time Strategic Change): linked from 1
+13. `method:job-enrichment` (Job Enrichment): linked from 1
+14. `study:ahmedabad-textile-experiments` (Ahmedabad Textile Experiments): linked from 1
+15. `work:resolving-social-conflicts` (Resolving Social Conflicts): linked from 1
+16. `work:frontiers-in-group-dynamics` (Frontiers In Group Dynamics): linked from 1
+17. `work:organizational-learning-a-theory-of-action-perspective` (Organizational Learning A Theory Of Action Perspective): linked from 1
+18. `work:productive-workplaces` (Productive Workplaces): linked from 1
+19. `work:open-space-technology-a-users-guide` (Open Space Technology A Users Guide): linked from 1
+20. `work:future-search` (Future Search): linked from 1
+21. `work:unfreezing-change-as-three-steps` (Unfreezing Change As Three Steps): linked from 1
+22. `work:the-reflective-practitioner` (The Reflective Practitioner): linked from 1
+23. `person:w-warner-burke` (W Warner Burke): linked from 1
+24. `person:george-litwin` (George Litwin): linked from 1
+25. `person:edith-whitfield-seashore` (Edith Whitfield Seashore): linked from 1
+26. `person:charles-seashore` (Charles Seashore): linked from 1
+27. `person:kathleen-dannemiller` (Kathleen Dannemiller): linked from 1
+28. `person:robert-jacobs` (Robert Jacobs): linked from 1
+29. `person:michael-tushman` (Michael Tushman): linked from 1
+30. `person:michael-beer` (Michael Beer): linked from 1
+31. `person:clayton-alderfer` (Clayton Alderfer): linked from 1
+32. `person:thomas-cummings` (Thomas Cummings): linked from 1
+33. `person:richard-walton` (Richard Walton): linked from 1
+34. `person:diana-whitney` (Diana Whitney): linked from 1
+35. `person:kenneth-gergen` (Kenneth Gergen): linked from 1
+36. `person:john-kotter` (John Kotter): linked from 1
+37. `person:amy-edmondson` (Amy Edmondson): linked from 1
+38. `person:carl-rogers` (Carl Rogers): linked from 1
+39. `person:john-dewey` (John Dewey): linked from 1
+40. `person:norbert-wiener` (Norbert Wiener): linked from 1
+41. `person:gregory-bateson` (Gregory Bateson): linked from 1
+42. `person:martin-buber` (Martin Buber): linked from 1
+43. `person:frederick-taylor` (Frederick Taylor): linked from 1
+44. `concept:od-and-power` (OD And Power): linked from 1
+45. `concept:critiques-of-appreciative-inquiry` (Critiques Of Appreciative Inquiry): linked from 1
+46. `study:rushton-mining-experiment` (Rushton Mining Experiment): linked from 1
 
 ## Unlinked mentions
 
@@ -71,6 +65,7 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `content/methods/appreciative-inquiry-summit.md` mentions "Dialogue": link to `method:dialogue`
 - `content/methods/dialogue.md` mentions "search": link to `method:search-conference`
 - `content/methods/future-search.md` mentions "search": link to `method:search-conference`
+- `content/methods/gestalt-od-practice.md` mentions "Resistance": link to `concept:resistance-to-change`
 
 ## Weakly connected entries (fewer than 2 links in or out)
 
@@ -80,10 +75,9 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `model:johari-window`: 1 in, 2 out
 - `model:kotter-eight-steps`: 0 in, 2 out
 - `model:punctuated-equilibrium`: 1 in, 1 out
-- `method:process-consultation`: 1 in, 3 out
-- `method:self-managing-teams`: 1 in, 6 out
 - `method:whole-scale-change`: 1 in, 10 out
-- `study:longwall-coal-mining-study`: 0 in, 4 out
+- `organization:esalen-institute`: 1 in, 4 out
+- `study:longwall-coal-mining-study`: 1 in, 4 out
 - `study:volvo-uddevalla`: 1 in, 5 out
 - `listing:aom-odc-division`: 1 in, 1 out
 - `listing:cbodn`: 0 in, 1 out
@@ -170,6 +164,8 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `person:kim-cameron`: Year the Center for Positive Organizations was founded (The center's page names him a co-founder but gives no year.)
 - `person:kim-cameron`: Years of his deanship at the Weatherhead School of Management (The CV dates his time at Weatherhead (1998-2001) but does not state his rank or dean years.)
 - `person:kim-cameron`: Published critiques of the competing values framework or his culture instrument (None opened. Fineman (2006) critiques the positive turn in organizational theory but its abstract does not name Cameron.)
+- `person:laura-perls`: Her work as a practicing psychotherapist (Leibig and O'Leary describe her teaching and the institute but no ledger row states her clinical practice in so many words; the role was removed from roles in the fix round.)
+- `person:laura-perls`: Which chapters of Ego, Hunger and Aggression she wrote (Only Wikipedia states that she wrote several chapters. No opened source lists them.)
 - `person:leland-bradford`: Birth year (Not yet added with a source.)
 - `person:leland-bradford`: Death year (Not yet added with a source.)
 - `person:leon-festinger`: Dissertation title and formal doctoral adviser (Schachter and Bayer say he worked and studied with Lewin at Iowa. Bayer also mentions a study supervised by Max Hertzman. Neither names his dissertation.)
@@ -180,6 +176,7 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `person:marvin-weisbord`: Year Productive Workplaces was first published (Only the 2012 anniversary edition's publisher text was read. It says 25 years had passed since the first edition but gives no year.)
 - `person:marvin-weisbord`: Years at Block Petrella Associates and Block Petrella Weisbord (The obituary and the 1976 article name the firms but give no dates.)
 - `person:marvin-weisbord`: Published critiques of the Six-Box Model and Future Search (Goldberg (2017) discusses limits of his legacy, but only the abstract was read. Burke and Bunker and Alban were planned but not opened.)
+- `person:peter-senge`: Academic posts at MIT between 1978 and 1990 (Senge (2016) covers his years on Forrester's team; Fisher (2005) calls him an MIT instructor in 1990. No source read gives his titles or dates in between, or when he became senior lecturer.)
 - `person:rensis-likert`: Role in developing survey feedback (No opened source names Likert as a developer of survey feedback. His 1961 and 1967 books may say more; only their catalog records were read.)
 - `person:richard-beckhard`: Birth year (Not yet added with a source.)
 - `person:richard-beckhard`: Death year (Not yet added with a source.)
@@ -237,6 +234,8 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `concept:gestalt-psychology`: Founding year of the journal Psychologische Forschung (The Gale entry on Wertheimer lists volume 1 under 1922. No other opened source gives a year.)
 - `concept:gestalt-psychology`: Koffka's own wording of the whole-and-parts dictum (Kihlstrom gives "greater than"; Dewey's Psych Web gives "other than," citing Heider (1977). Koffka's 1935 Principles of Gestalt Psychology was not opened.)
 - `concept:gestalt-psychology`: Links to Brentano, Husserl, and Mach (Named as possible roots in the scope plan; no opened source discusses them.)
+- `concept:here-and-now`: Who first used "here and now" as a term for group work, and when (T-group writers used it by 1964 and Yalom traces it in therapy to Fritz Perls. No source read names a first user or date.)
+- `concept:here-and-now`: Whether the T-group use of the term came from Lewin's principle of contemporaneity (No opened source links the two or contrasts them directly. The entry presents them side by side only.)
 - `concept:human-relations-movement`: Year the movement began (Sources read give only the period between World War I and the New Deal. Needs a history that dates the movement's start.)
 - `concept:industrial-democracy`: Whether the term was used before 1897 (Herzog (Stanford Encyclopedia of Philosophy, 2026) says the Webbs introduced the term in 1897. No source read confirms or rules out earlier uses, so the Webbs are not entered as originators.)
 - `concept:industrial-democracy`: Emery and Thorsrud's definition of industrial democracy (Form and Content in Industrial Democracy (1969). Only the publisher description and table of contents were read.)
@@ -336,17 +335,22 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `method:dialogue`: Controlled or comparative evidence on outcomes (Opened sources give practitioner accounts and one transcript study of how learning happens. No outcome study was found.)
 - `method:dialogue`: How dialogue differs from deliberation, Appreciative Inquiry, and the World Café (No opened source compares them.)
 - `method:dialogue`: Ethical guidance for dialogue groups, such as consent and power (No opened source sets out ethical rules or a power critique of the method.)
+- `method:gestalt-od-practice`: Year Gestalt OD emerged as a distinct approach (Sources mark stages (Wallen's Cleveland work in the 1950s, institute programs from 1966, Nevis's book in 1987) but none names a starting year.)
+- `method:gestalt-od-practice`: Who first described the cycle of experience (Nevis (1987) and Nakamura (2012) use it; neither opened source names its originator.)
 - `method:large-group-interventions`: Who first used the term "large group intervention," and when (Bunker and Alban's 1997 book carries the title, but a 1992 JABS special issue they edited was seen only as a catalog record. No source opened names the first use.)
 - `method:large-group-interventions`: Originators of the family as a whole (Sources name originators of single methods and the people who catalogued the family, but no single originator.)
 - `method:large-group-interventions`: Controlled or comparative evidence on outcomes (Bartunek, Balogun and Do (2011) report mostly practitioner and case evidence. No meta-analysis was found.)
 - `method:large-group-interventions`: How the methods differ from town halls, focus groups, and team building (No source opened compares them directly.)
 - `method:large-group-interventions`: Ethical issues such as consent and who is invited (Not discussed in the sources opened.)
+- `method:participative-design`: Independent evaluations of participative design outcomes (Opened sources are case reports by the method's developers. Searched OpenAlex and the web for controlled or independent studies of the Participative Design Workshop; none found.)
 - `method:search-conference`: Year of the first search conference (Merrelyn Emery dates it to 1959 (1994, 2016); Oels (2002) gives 1960, the year of the Emery and Trist report. No opened source settles which is correct.)
 - `method:search-conference`: Origin of the name "search conference" (No opened source says who coined the name or when it first appeared in print.)
 - `method:search-conference`: Independent evaluations of search conference outcomes (Opened sources rest on the developers' own cases or evaluate future search. A 1997 Emerald article on search conferences could not be opened.)
 - `method:search-conference`: Place, length, and participants of the Bristol/Siddeley conference (Opened sources say only that it served the merger of two aero-engine companies.)
 - `method:self-managing-teams`: First use of the term "self-managing team" (Trist (1981) uses "autonomous groups" for 1949; Hackman (1976) uses "self-managing work groups" and credits sociotechnical theorists. Searched OpenAlex and the web for an earlier first use; none confirmed.)
 - `method:whole-scale-change`: Year the name Whole-Scale Change was adopted (Dannemiller Tyson Associates (2010, p. 5) give the sequence of names (Ford early 1980s, Boeing early 1990s, then United Airlines) but no year for "Whole-Scale." Bartunek et al. (2011) give none either.)
+- `organization:esalen-institute`: Direct influence on Organization Development practice (Batista (2018) links encounter groups to the NTL T-group, and Schutz later wrote on organizations, but no opened source assesses Esalen's effect on OD practitioners. Kripal (2007) and Anderson (1983) were not reachable.)
+- `organization:esalen-institute`: Current chief executive (Esalen's Our Story page and Wikipedia were opened; neither names the current leader.)
 - `organization:gestalt-institute-of-cleveland`: Full list of founders (The institute names only the teachers whose students founded it. Wikipedia names Nevis and Zinker as founders. No incorporation record was opened.)
 - `organization:gestalt-institute-of-cleveland`: Nonprofit or tax status (The institute's Our Story and What Is Gestalt pages do not state it.)
 - `organization:gestalt-institute-of-cleveland`: Start year of the Organization and Systems Development program (The institute gives 1966 for organizational training in general; Nakamura (2012) gives 1977 for intensive Gestalt OD training. Neither names the OSD program's first year.)
@@ -380,6 +384,9 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `study:national-training-laboratory-bethel-1947`: Sponsors of the 1947 laboratory (Smith (2001) says Lewin and his associates got funding from the Office of Naval Research but gives no source. A Gibb report on DTIC shows ONR contracts with NTL from 1953 on, not 1947. No opened source names other sponsors.)
 - `study:national-training-laboratory-bethel-1947`: Sponsor of the 1946 Connecticut workshop (NTL's page, Time (1970), and Smith (2001) name the Connecticut Interracial Commission; Blake (1995) names the American Council on Christians and Jews.)
 - `study:national-training-laboratory-bethel-1947`: Results the staff reported from the 1947 session (Bradford, Gibb, and Benne (1964) and Marrow (1969) could not be opened.)
+- `study:norwegian-industrial-democracy-project`: Names of the wire drawing, mechanical assembly, and fertilizer sites (Gustavsen (2002) names the four sites only by type. Trist (1981) names Hunsfos as the second experiment. Searched for Christiania Spigerverk, Nobø, and Norsk Hydro; no opened source ties them to the program.)
+- `study:norwegian-industrial-democracy-project`: Measured productivity and job results at each site (Opened sources give only summary judgments. Emery and Thorsrud's 1976 report, Democracy at Work, was found only as a catalog record.)
+- `study:norwegian-industrial-democracy-project`: Year the program ended (Klemsdal et al. (2017) say the diffusion phases lasted well into the 1970s but give no end date.)
 - `study:volvo-uddevalla`: Role of the union in the plant's design (The opened chapters did not give quotable statements on union agreements or labor-market conditions.)
 - `study:volvo-uddevalla`: Employee turnover and absence at the plant (Not found in the parts of Sandberg (1994) read.)
 - `study:volvo-uddevalla`: A single productivity series on one measurement basis (Berggren gives 36 hours per car for late October 1992; Sandberg gives 32.8 work-hours for October 1992. The sources do not reconcile the two.)
