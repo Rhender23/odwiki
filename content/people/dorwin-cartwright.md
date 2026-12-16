@@ -142,7 +142,7 @@ Cartwright spent 31 years at Michigan. His research covered the sources of socia
 
 ## Contributions
 
-**Editing Lewin.** Cartwright edited Lewin's *Field Theory in Social Science*, published in 1951 [@lewin-1951]. He signed its preface at Ann Arbor in June 1950. The book gathered Lewin's theoretical papers on [[concept:field-theory|field theory]] [@lewin-1951].
+**Editing Lewin.** Cartwright edited Lewin's *[[work:field-theory-in-social-science|Field Theory in Social Science]]*, published in 1951 [@lewin-1951]. He signed its preface at Ann Arbor in June 1950. The book gathered Lewin's theoretical papers on [[concept:field-theory|field theory]] [@lewin-1951].
 
 **Group dynamics.** With Zander, Cartwright edited *Group Dynamics: Research and Theory*, published by Row, Peterson in 1953 [@whyte-1954]. Forsyth and Burnette's history of group research draws on the 1968 edition of this book for its account of the field's roots [@forsyth-burnette-2005]. They also cite Cartwright's 1968 work on group cohesion [@forsyth-burnette-2005].
 

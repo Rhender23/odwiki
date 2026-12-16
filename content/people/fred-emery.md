@@ -119,7 +119,7 @@ Emery was a senior research fellow at the Australian National University (ANU) f
 
 **Industrial democracy in Norway.** Crombie writes that the theory was field-tested on a national scale in Norway, in partnership with [[person:einar-thorsrud|Einar Thorsrud]] [@crombie-1997]. See [[concept:industrial-democracy|industrial democracy]].
 
-**Turbulent environments.** Emery and Trist presented "The Causal Texture of Organizational Environments" to the International Congress of Psychology in Washington in 1963 [@emery-1980]. The paper distinguished four levels of environment by their causal texturing [@emery-1980]. It labeled the fourth a [[concept:turbulent-environments|turbulent environment]] [@emery-1980].
+**Turbulent environments.** Emery and Trist presented "[[work:the-causal-texture-of-organizational-environments|The Causal Texture of Organizational Environments]]" to the International Congress of Psychology in Washington in 1963 [@emery-1980]. The paper distinguished four levels of environment by their causal texturing [@emery-1980]. It labeled the fourth a [[concept:turbulent-environments|turbulent environment]] [@emery-1980].
 
 **Search conference and participative design.** Merrelyn Emery dates the first [[method:search-conference|search conference]] to 1959, when it was used to merge two very different aero-engine companies [@m-emery-2016]. Trist cited Emery and Emery (1978) for the method [@trist-1981]. Merrelyn Emery writes that Fred Emery first tried [[method:participative-design|participative design]] at a government aircraft factory in 1971 [@m-emery-2016].
 

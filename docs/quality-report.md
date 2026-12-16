@@ -1,13 +1,13 @@
 # Quality report
 
-Generated 2026-12-11 by `npm run audit`. Do not edit by hand.
+Generated 2026-12-16 by `npm run audit`. Do not edit by hand.
 
-Entries: 113. With no flags: 1.
+Entries: 123. With no flags: 2.
 
 | Flag | Count |
 | --- | --- |
 | Citation needed | 12 |
-| Gaps | 300 |
+| Gaps | 312 |
 | Uncited passages | 19 |
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |
@@ -329,6 +329,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Independent evaluations of search conference outcomes
 - Gaps: Place, length, and participants of the Bristol/Siddeley conference
 
+### `method:self-managing-teams`
+
+- Gaps: First use of the term "self-managing team"
+
 ### `method:survey-feedback`
 
 - Sources not confirmed by reading: [@nadler-1977] supports text, but what was read is not recorded (set consulted)
@@ -344,6 +348,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@marrow-1969] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: bradford-gibb-benne-1964 is not marked verified
 - Unverified sources: marrow-1969 is not marked verified
+
+### `method:whole-scale-change`
+
+- Gaps: Year the name Whole-Scale Change was adopted
 
 ### `method:world-cafe`
 
@@ -424,6 +432,15 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Independent empirical tests of the Grid
 - Gaps: Findings of Blake, Mouton, Barnes, and Greiner (1964) in Harvard Business Review
 
+### `model:open-systems-model`
+
+- Gaps: Year the open-system concept was first applied to organizations
+
+### `model:punctuated-equilibrium`
+
+- Gaps: Year the model was first applied to organizations
+- Gaps: Main features of Tushman and Romanelli's 1985 metamorphosis model
+
 ### `model:schein-culture-model`
 
 - Sources not confirmed by reading: [@schein-1990] supports text, but what was read is not recorded (set consulted)
@@ -431,6 +448,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@martin-1992] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: schein-schein-2017 is not marked verified
 - Unverified sources: martin-1992 is not marked verified
+
+### `model:situational-leadership`
+
+- Gaps: A meta-analysis of the model's predictions
 
 ### `model:six-box-model`
 
@@ -586,6 +607,12 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@schein-1996] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: schein-1969 is not marked verified
 - Long sentences: 37 words: "Over a career of more than six decades at the Massachusetts Institute …"
+
+### `person:edwin-nevis`
+
+- Gaps: Who trained him in Gestalt therapy
+- Gaps: Years and fields of his degrees
+- Gaps: Published critiques of his consulting model
 
 ### `person:elton-mayo`
 
@@ -881,11 +908,19 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: The editors' account in the book of how dialogic change works
 - Gaps: Critical reviews of the book
 
+### `work:field-theory-in-social-science`
+
+- Gaps: Publisher and page count of the 1951 first edition
+
 ### `work:revisioning-organization-development`
 
 - Gaps: Arguments of the commentaries published with the article
 - Gaps: Independent measures of the article's influence
 - Gaps: Published critiques that reject the article's distinction
+
+### `work:the-causal-texture-of-organizational-environments`
+
+- Gaps: Empirical tests of the four environment types
 
 ### `work:the-managerial-grid`
 
@@ -896,3 +931,7 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Sales of the 1964 book and the number of languages it was published in
 - Gaps: Independent empirical tests of the book's Grid hypotheses
 - Gaps: Name and location of the 2,400-person plant in the book's experiment
+
+### `work:the-social-psychology-of-organizations`
+
+- Gaps: Changes made in the 1978 second edition

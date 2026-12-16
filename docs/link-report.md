@@ -1,57 +1,65 @@
 # Link report
 
-Generated 2026-12-11 by `npm run links`. Do not edit by hand.
+Generated 2026-12-16 by `npm run links`. Do not edit by hand.
 
-Published entries: 113. Planned entries: 299. Links between entries: 1161.
+Published entries: 123. Planned entries: 289. Links between entries: 1318.
 
 ## Most-wanted pages
 
 Planned entries that published entries already link to, most-linked first. Content runs build these first.
 
-1. `method:gestalt-od-practice` (Gestalt OD Practice): linked from 4
-2. `person:peter-senge` (Peter Senge): linked from 4
-3. `method:participative-design` (Participative Design): linked from 3
-4. `person:edwin-nevis` (Edwin Nevis): linked from 3
-5. `person:ludwig-von-bertalanffy` (Ludwig Von Bertalanffy): linked from 3
-6. `concept:here-and-now` (Here And Now): linked from 2
-7. `model:situational-leadership` (Situational Leadership): linked from 2
-8. `work:the-fifth-discipline` (The Fifth Discipline): linked from 2
-9. `work:the-causal-texture-of-organizational-environments` (The Causal Texture Of Organizational Environments): linked from 2
-10. `person:einar-thorsrud` (Einar Thorsrud): linked from 2
-11. `person:laura-perls` (Laura Perls): linked from 2
-12. `model:open-systems-model` (Open Systems Model): linked from 1
-13. `organization:esalen-institute` (Esalen Institute): linked from 1
-14. `model:punctuated-equilibrium` (Punctuated Equilibrium): linked from 1
-15. `method:appreciative-inquiry-summit` (Appreciative Inquiry Summit): linked from 1
-16. `method:whole-scale-change` (Whole Scale Change): linked from 1
-17. `method:self-managing-teams` (Self Managing Teams): linked from 1
-18. `study:norwegian-industrial-democracy-project` (Norwegian Industrial Democracy Project): linked from 1
-19. `work:field-theory-in-social-science` (Field Theory In Social Science): linked from 1
-20. `work:the-social-psychology-of-organizations` (The Social Psychology Of Organizations): linked from 1
-21. `work:organizational-learning-a-theory-of-action-perspective` (Organizational Learning A Theory Of Action Perspective): linked from 1
-22. `work:productive-workplaces` (Productive Workplaces): linked from 1
-23. `work:open-space-technology-a-users-guide` (Open Space Technology A Users Guide): linked from 1
-24. `work:future-search` (Future Search): linked from 1
-25. `work:the-reflective-practitioner` (The Reflective Practitioner): linked from 1
-26. `person:w-warner-burke` (W Warner Burke): linked from 1
-27. `person:george-litwin` (George Litwin): linked from 1
-28. `person:edith-whitfield-seashore` (Edith Whitfield Seashore): linked from 1
-29. `person:charles-seashore` (Charles Seashore): linked from 1
-30. `person:michael-beer` (Michael Beer): linked from 1
-31. `person:clayton-alderfer` (Clayton Alderfer): linked from 1
-32. `person:j-richard-hackman` (J Richard Hackman): linked from 1
-33. `person:thomas-cummings` (Thomas Cummings): linked from 1
-34. `person:richard-walton` (Richard Walton): linked from 1
-35. `person:kenneth-gergen` (Kenneth Gergen): linked from 1
-36. `person:john-kotter` (John Kotter): linked from 1
-37. `person:amy-edmondson` (Amy Edmondson): linked from 1
-38. `person:john-dewey` (John Dewey): linked from 1
-39. `person:norbert-wiener` (Norbert Wiener): linked from 1
-40. `person:gregory-bateson` (Gregory Bateson): linked from 1
-41. `person:david-bohm` (David Bohm): linked from 1
-42. `person:frederick-taylor` (Frederick Taylor): linked from 1
-43. `concept:od-and-power` (OD And Power): linked from 1
-44. `study:rushton-mining-experiment` (Rushton Mining Experiment): linked from 1
+1. `person:ludwig-von-bertalanffy` (Ludwig Von Bertalanffy): linked from 7
+2. `method:participative-design` (Participative Design): linked from 5
+3. `method:gestalt-od-practice` (Gestalt OD Practice): linked from 5
+4. `person:peter-senge` (Peter Senge): linked from 4
+5. `concept:here-and-now` (Here And Now): linked from 2
+6. `work:the-fifth-discipline` (The Fifth Discipline): linked from 2
+7. `person:j-richard-hackman` (J Richard Hackman): linked from 2
+8. `person:einar-thorsrud` (Einar Thorsrud): linked from 2
+9. `person:laura-perls` (Laura Perls): linked from 2
+10. `concept:planned-change` (Planned Change): linked from 1
+11. `model:beckhard-harris-change-formula` (Beckhard Harris Change Formula): linked from 1
+12. `person:david-cooperrider` (David Cooperrider): linked from 1
+13. `organization:od-network` (OD Network): linked from 1
+14. `organization:esalen-institute` (Esalen Institute): linked from 1
+15. `model:hackman-team-effectiveness` (Hackman Team Effectiveness): linked from 1
+16. `model:job-characteristics-model` (Job Characteristics Model): linked from 1
+17. `model:contingency-theory` (Contingency Theory): linked from 1
+18. `method:real-time-strategic-change` (Real Time Strategic Change): linked from 1
+19. `study:ahmedabad-textile-experiments` (Ahmedabad Textile Experiments): linked from 1
+20. `study:norwegian-industrial-democracy-project` (Norwegian Industrial Democracy Project): linked from 1
+21. `work:resolving-social-conflicts` (Resolving Social Conflicts): linked from 1
+22. `work:frontiers-in-group-dynamics` (Frontiers In Group Dynamics): linked from 1
+23. `work:organizational-learning-a-theory-of-action-perspective` (Organizational Learning A Theory Of Action Perspective): linked from 1
+24. `work:productive-workplaces` (Productive Workplaces): linked from 1
+25. `work:open-space-technology-a-users-guide` (Open Space Technology A Users Guide): linked from 1
+26. `work:future-search` (Future Search): linked from 1
+27. `work:unfreezing-change-as-three-steps` (Unfreezing Change As Three Steps): linked from 1
+28. `work:the-reflective-practitioner` (The Reflective Practitioner): linked from 1
+29. `person:w-warner-burke` (W Warner Burke): linked from 1
+30. `person:george-litwin` (George Litwin): linked from 1
+31. `person:edith-whitfield-seashore` (Edith Whitfield Seashore): linked from 1
+32. `person:charles-seashore` (Charles Seashore): linked from 1
+33. `person:kathleen-dannemiller` (Kathleen Dannemiller): linked from 1
+34. `person:robert-jacobs` (Robert Jacobs): linked from 1
+35. `person:michael-tushman` (Michael Tushman): linked from 1
+36. `person:michael-beer` (Michael Beer): linked from 1
+37. `person:clayton-alderfer` (Clayton Alderfer): linked from 1
+38. `person:thomas-cummings` (Thomas Cummings): linked from 1
+39. `person:richard-walton` (Richard Walton): linked from 1
+40. `person:diana-whitney` (Diana Whitney): linked from 1
+41. `person:kenneth-gergen` (Kenneth Gergen): linked from 1
+42. `person:john-kotter` (John Kotter): linked from 1
+43. `person:amy-edmondson` (Amy Edmondson): linked from 1
+44. `person:abraham-maslow` (Abraham Maslow): linked from 1
+45. `person:john-dewey` (John Dewey): linked from 1
+46. `person:norbert-wiener` (Norbert Wiener): linked from 1
+47. `person:gregory-bateson` (Gregory Bateson): linked from 1
+48. `person:david-bohm` (David Bohm): linked from 1
+49. `person:frederick-taylor` (Frederick Taylor): linked from 1
+50. `concept:od-and-power` (OD And Power): linked from 1
+51. `concept:critiques-of-appreciative-inquiry` (Critiques Of Appreciative Inquiry): linked from 1
+52. `study:rushton-mining-experiment` (Rushton Mining Experiment): linked from 1
 
 ## Unlinked mentions
 
@@ -59,18 +67,22 @@ Entries that name another entry without linking to it. Linking runs add these li
 
 - `content/concepts/organizational-effectiveness.md` mentions "Lewin": link to `person:kurt-lewin`
 - `content/concepts/organizational-effectiveness.md` mentions "search": link to `method:search-conference`
+- `content/models/situational-leadership.md` mentions "The Managerial Grid": link to `work:the-managerial-grid`
+- `content/methods/appreciative-inquiry-summit.md` mentions "Dialogue": link to `method:dialogue`
 - `content/methods/dialogue.md` mentions "search": link to `method:search-conference`
 - `content/methods/future-search.md` mentions "search": link to `method:search-conference`
 
 ## Weakly connected entries (fewer than 2 links in or out)
 
 - `person:harrison-owen`: 1 in, 3 out
-- `person:richard-beckhard`: 3 in, 1 out
+- `person:richard-beckhard`: 4 in, 1 out
 - `concept:od-ethics`: 1 in, 5 out
-- `concept:use-of-self`: 1 in, 4 out
 - `model:johari-window`: 1 in, 2 out
 - `model:kotter-eight-steps`: 0 in, 2 out
+- `model:punctuated-equilibrium`: 1 in, 1 out
 - `method:process-consultation`: 1 in, 3 out
+- `method:self-managing-teams`: 1 in, 6 out
+- `method:whole-scale-change`: 1 in, 10 out
 - `study:longwall-coal-mining-study`: 0 in, 4 out
 - `study:volvo-uddevalla`: 1 in, 5 out
 - `listing:aom-odc-division`: 1 in, 1 out
@@ -107,6 +119,9 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `person:dorwin-cartwright`: Whether Lewin was a doctoral advisor or a postdoctoral mentor (Wikipedia lists Lewin and Edwin Boring as doctoral advisors. The obituary describes only postdoctoral work with Lewin at Iowa.)
 - `person:douglas-mcgregor`: Birth year (Not yet added with a source.)
 - `person:douglas-mcgregor`: Death year (Not yet added with a source.)
+- `person:edwin-nevis`: Who trained him in Gestalt therapy (Wikipedia, Nakamura (2012), the Routledge bio, and the Italian CV page name no teachers. Nakamura names Richard Wallen as the first to join Gestalt therapy and OD but does not say he taught Nevis.)
+- `person:edwin-nevis`: Years and fields of his degrees (Wikipedia names the three institutions only. The Cape Cod Times and Cape Codder obituaries (June 2011) were not reachable.)
+- `person:edwin-nevis`: Published critiques of his consulting model (Nakamura (2012) notes the 1987 book gives few techniques; no fuller critique was found.)
 - `person:eric-trist`: Birth year (Not yet added with a source.)
 - `person:eric-trist`: Death year (Not yet added with a source.)
 - `person:floyd-mann`: Birth year (Searched university obituaries and the Institute for Social Research archives without success.)
@@ -312,6 +327,10 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `model:managerial-grid`: Instrument used to place managers on the Grid, and its reliability and validity (No opened source describes the measure. Look for Grid seminar materials and psychometric studies.)
 - `model:managerial-grid`: Independent empirical tests of the Grid (Bernardin and Alvares (1976), ASQ 21(1), DOI 10.2307/2391879, appears to test Grid hypotheses. In the fix round its scilit record showed no abstract, and no other copy or abstract could be opened, so its findings are not used.)
 - `model:managerial-grid`: Findings of Blake, Mouton, Barnes, and Greiner (1964) in Harvard Business Review (No open copy or abstract was found. Cai, Fink, and Walker summarize it only through Malloy (1998).)
+- `model:open-systems-model`: Year the open-system concept was first applied to organizations (Trist (1981) dates Tavistock use to the early 1950s and quotes Emery (1959); Katz and Kahn published in 1966. No source settles a first date.)
+- `model:punctuated-equilibrium`: Year the model was first applied to organizations (Romanelli and Tushman (1994) cite both Miller and Friesen (1980) and Tushman and Romanelli (1985) as organizational versions; neither was opened, so no first date is settled.)
+- `model:punctuated-equilibrium`: Main features of Tushman and Romanelli's 1985 metamorphosis model (Known only through Romanelli and Tushman (1994). The 1985 chapter in Research in Organizational Behavior was not opened.)
+- `model:situational-leadership`: A meta-analysis of the model's predictions (Individual tests were read in abstract. Graeff (1997) and Thompson and Vecchio (2009) were found, but their abstracts were not available.)
 - `method:dialogue`: Originator of the method and the year it was introduced (Bohm, Factor, and Garrett's 1991 proposal is the earliest opened statement. Bohm's book On Dialogue and earlier seminars were not opened, so no first year is recorded.)
 - `method:dialogue`: Founding year of the MIT Dialogue Project (Isaacs (1993) names the project and its director. No opened source gives its start date.)
 - `method:dialogue`: Controlled or comparative evidence on outcomes (Opened sources give practitioner accounts and one transcript study of how learning happens. No outcome study was found.)
@@ -326,6 +345,8 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `method:search-conference`: Origin of the name "search conference" (No opened source says who coined the name or when it first appeared in print.)
 - `method:search-conference`: Independent evaluations of search conference outcomes (Opened sources rest on the developers' own cases or evaluate future search. A 1997 Emerald article on search conferences could not be opened.)
 - `method:search-conference`: Place, length, and participants of the Bristol/Siddeley conference (Opened sources say only that it served the merger of two aero-engine companies.)
+- `method:self-managing-teams`: First use of the term "self-managing team" (Trist (1981) uses "autonomous groups" for 1949; Hackman (1976) uses "self-managing work groups" and credits sociotechnical theorists. Searched OpenAlex and the web for an earlier first use; none confirmed.)
+- `method:whole-scale-change`: Year the name Whole-Scale Change was adopted (Dannemiller Tyson Associates (2010, p. 5) give the sequence of names (Ford early 1980s, Boeing early 1990s, then United Airlines) but no year for "Whole-Scale." Bartunek et al. (2011) give none either.)
 - `organization:gestalt-institute-of-cleveland`: Full list of founders (The institute names only the teachers whose students founded it. Wikipedia names Nevis and Zinker as founders. No incorporation record was opened.)
 - `organization:gestalt-institute-of-cleveland`: Nonprofit or tax status (The institute's Our Story and What Is Gestalt pages do not state it.)
 - `organization:gestalt-institute-of-cleveland`: Start year of the Organization and Systems Development program (The institute gives 1966 for organizational training in general; Nakamura (2012) gives 1977 for intensive Gestalt OD training. Neither names the OSD program's first year.)
@@ -368,9 +389,11 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `work:dialogic-organization-development`: Authors of chapters 4 through 17 (The O'Reilly contents preview shows authors only for Part I and chapter 3.)
 - `work:dialogic-organization-development`: The editors' account in the book of how dialogic change works (Chapter 1 was not opened; only the contents, the publisher's description, and the opening of chapter 2 were read.)
 - `work:dialogic-organization-development`: Critical reviews of the book (Searched for book reviews; only McKergow's sympathetic review was found.)
+- `work:field-theory-in-social-science`: Publisher and page count of the 1951 first edition (The copy read is the 1964 Harper Torchbook printing (Harper & Row), copyright 1951. Search-result titles give Harper and Brothers, xx and 346 pages, but no record or review page was opened.)
 - `work:revisioning-organization-development`: Arguments of the commentaries published with the article (Crossref and OpenAlex list Marshak and Bushe, Further Reflections on Diagnostic and Dialogic Forms of Organization Development, JABS 45(3), 378-383, and Julie Wolfram Cox, Safe Talk, JABS 45(3), 375-377. No abstract or text could be opened; the SAGE pages failed.)
 - `work:revisioning-organization-development`: Independent measures of the article's influence (The only statement on readership is Bushe's own 2011 claim about downloads. No citable citation count was found.)
 - `work:revisioning-organization-development`: Published critiques that reject the article's distinction (Oswick (2013), Journal of Change Management 13(4), 371-381, may address it, but the open copy at City, University of London was blocked and the abstract does not name the article.)
+- `work:the-causal-texture-of-organizational-environments`: Empirical tests of the four environment types (Only the abstract of White, Crino and Kedia (1984) was read; no study testing the typology was opened.)
 - `work:the-managerial-grid`: Page count of the first printing (The Texas A&M catalog record gives xii, 340 pages; the ERIC record gives 351 pages.)
 - `work:the-managerial-grid`: Table of contents and the authors' stated purpose (The book was not opened; only the ERIC abstract was read.)
 - `work:the-managerial-grid`: Contemporary reviews of the book (Crossref found Brightford (1966), Australian Psychologist 1(2), 106-115, but no abstract or text could be opened.)
@@ -378,6 +401,7 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `work:the-managerial-grid`: Sales of the 1964 book and the number of languages it was published in (Blake's 1992 tribute, quoted by Cai, Fink, and Walker, says only that 'a book' containing the Grid framework sold over two million copies in sixteen languages; it does not name the 1964 book or a specific edition.)
 - `work:the-managerial-grid`: Independent empirical tests of the book's Grid hypotheses (Bernardin and Alvares (1976), ASQ 21(1), DOI 10.2307/2391879. In the fix round no abstract or text could be opened (scilit shows no abstract), so its findings are not used.)
 - `work:the-managerial-grid`: Name and location of the 2,400-person plant in the book's experiment (The ERIC abstract gives only the size and the fifth year of the experiment.)
+- `work:the-social-psychology-of-organizations`: Changes made in the 1978 second edition (Katz (1980) gives the purpose of the revision but not its contents; the second edition was seen only as a catalog record.)
 - `listing:cbodn`: Year the network was founded (Not stated on the network's website.)
 - `listing:isodc`: Whether the society plans a conference for 2026 or 2027 (The society's events page listed no upcoming events on December 3, 2026.)
 - `listing:isodc`: Location of the society's headquarters (Not stated on the society's website.)
