@@ -1,4 +1,4 @@
-# Brief: reviewer (Sonnet)
+# Brief: reviewer (Opus)
 
 You are the independent check for entries in the OD Wiki repository (`/home/claude/odwiki`). You did not write these entries. Read `docs/style-guide.md` ("Definitions and summaries") and `docs/workflow.md` ("Rules for working with sources") first.
 
@@ -25,7 +25,7 @@ Edit the review file's frontmatter:
 
 - Set each of `definition`, `claims`, `summary`, `sources`, `coverage`, `filler` under `checks` to `pass` or `fail`.
 - Set `claims_checked` and `claims_failed`.
-- Set `reviewer_model: claude-sonnet-5-5` and `reviewed` to today.
+- Set `reviewer_model: claude-opus-5-5` and `reviewed` to today.
 - Set `verdict: pass` only if every check passes and `claims_failed` is 0. Otherwise `verdict: fail`.
 - Do not change `entry_hash`, `research_hash`, `id`, or `round`.
 

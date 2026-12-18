@@ -8,8 +8,8 @@ This is the playbook for every new or reworked entry. A run follows it step by s
 | --- | --- | --- |
 | Orchestrator | Sonnet | Runs the steps, starts agents, runs scripts, commits. Does no research and writes no entries. |
 | Scoper | Sonnet | Writes a search plan for each topic. |
-| Researcher | Opus | Researches a topic, completes its research file, then writes the draft entry from that file. |
-| Reviewer | Sonnet | Checks the entry against the research file and the sources. A different agent and model from the researcher. |
+| Researcher | Sonnet | Researches a topic, completes its research file, then writes the draft entry from that file. |
+| Reviewer | Opus | Checks the entry against the research file and the sources. A different agent and model from the researcher. |
 
 **What each step leaves behind** (the gate checks all of it):
 
@@ -28,25 +28,25 @@ This is the playbook for every new or reworked entry. A run follows it step by s
 
 ### 1. Plan (a script)
 
-`npm run workflow -- pick` chooses `batchSize` topics (20): leftovers first, then most-wanted pages, then the content plan from Phase 0 down. With `--rework` it picks legacy entries instead, most-linked first. It opens a research file for each topic. Never choose topics by hand.
+`npm run workflow -- pick` chooses `batchSize` topics (10): leftovers first, then most-wanted pages, then the content plan from Phase 0 down. With `--rework` it picks legacy entries instead, most-linked first. It opens a research file for each topic. Never choose topics by hand.
 
 ### 2. Scope (one Sonnet agent)
 
 Start one agent with `model: "sonnet"` and the brief in `docs/workflow/scoper.md`. It fills the "Scope plan" section of every new research file. Confirm with `npm run workflow -- status` that none still says TODO.
 
-### 3. Research and write (Opus agents, three at a time)
+### 3. Research and write (Sonnet agents, three at a time)
 
-Split the topics into groups of at most `maxTopicsPerResearcher` (3). Run up to `concurrency` (3) agents at once with `model: "opus"` and the brief in `docs/workflow/researcher.md`, starting the next group as each finishes. Give each agent only its own topics and the paths from the pick output.
+Split the topics into groups of at most `maxTopicsPerResearcher` (3). Run up to `concurrency` (3) agents at once with `model: "sonnet"` and the brief in `docs/workflow/researcher.md`, starting the next group as each finishes. Give each agent only its own topics and the paths from the pick output.
 
 Each researcher completes the research file, then writes the draft entry from it, then runs `npm run workflow -- lint <id>` and fixes every problem it reports. A researcher never publishes and never writes a review.
 
-### 4. Check (Sonnet agents, three at a time)
+### 4. Check (Opus agents, three at a time)
 
-For every drafted entry, run `npm run workflow -- review <id>` to open the review file. Then start agents with `model: "sonnet"` and the brief in `docs/workflow/reviewer.md`, up to three at once, at most five entries each. Reviewers never edit entries or research files.
+For every drafted entry, run `npm run workflow -- review <id>` to open the review file. Then start agents with `model: "opus"` and the brief in `docs/workflow/reviewer.md`, up to three at once, at most five entries each. Reviewers never edit entries or research files.
 
 ### 5. Fix (one round)
 
-For each entry that failed review, start a new Opus researcher agent with the review's findings. It fixes the entry (and research file if needed) and runs `lint`. Then run `npm run workflow -- review <id>` again and send it to a Sonnet reviewer. An entry that fails a second time stays a draft. Do not publish it. For a failed rework, restore the old entry with `git checkout -- <entry file>`.
+For each entry that failed review, start a new Sonnet researcher agent with the review's findings. It fixes the entry (and research file if needed) and runs `lint`. Then run `npm run workflow -- review <id>` again and send it to an Opus reviewer. An entry that fails a second time stays a draft. Do not publish it. For a failed rework, restore the old entry with `git checkout -- <entry file>`.
 
 ### 6. Publish and link (scripts, then the orchestrator)
 
