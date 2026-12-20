@@ -24,7 +24,7 @@ gaps:
     note: 'Depends on the first use. Clark (1962) is the earliest found; Bennis''s 1962 paper on organization health was not found.'
   - item: 'Bennis''s 1962 paper on organization health'
     note: 'Bennis, "Toward a ''truly'' scientific management: the concept of organization health" (1962). No open text found; his criteria are reported through Olmstead (1972), who cites Bennis (1966).'
-  - item: 'Miles''s 1965 chapter on organizational health, in his own words'
+  - item: Miles's 1965 definition of organizational health
     note: 'Miles, "Planned change and organizational health: figure and ground" (1965). No open text found; reported through Hernandez and Zamora (2018) and Beckhard.'
   - item: 'Peer-reviewed evidence for a general measure of organizational health'
     note: 'Only one correlational school study and a consulting firm''s proprietary data were read. No meta-analysis found.'

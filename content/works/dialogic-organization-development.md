@@ -28,7 +28,7 @@ gaps:
     note: Berrett-Koehler's page gives May 4, 2015; Penguin Random House gives May 26, 2015 and 456 pages; McKergow's review gives 496 pages.
   - item: Authors of chapters 4 through 17
     note: The O'Reilly contents preview shows authors only for Part I and chapter 3.
-  - item: The editors' account in the book of how dialogic change works
+  - item: The editors' account of how dialogic change works
     note: Chapter 1 was not opened; only the contents, the publisher's description, and the opening of chapter 2 were read.
   - item: Critical reviews of the book
     note: Searched for book reviews; only McKergow's sympathetic review was found.

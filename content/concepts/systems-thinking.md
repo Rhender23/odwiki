@@ -17,7 +17,7 @@ gaps:
   - item: First known use of the phrase "systems thinking"
     field: introduced
     note: Searches for Richmond's System Dynamics Review papers found no openable text; no opened source names a first use.
-  - item: Senge's own definition of systems thinking
+  - item: Senge's definition of systems thinking
     note: The Fifth Discipline was not opened; only Flood's abstract and a colloquium report were read.
   - item: Content of Flood's critique of Senge
     note: Only the abstract of Flood (1998) was read.

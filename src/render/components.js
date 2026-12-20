@@ -1,5 +1,6 @@
 // Reusable page parts. Each returns an HTML string. Templates compose these.
-import { escapeHtml as esc, renderInline, citationNeededCount } from '../lib/markdown.js';
+import { escapeHtml as esc, renderInline } from '../lib/markdown.js';
+import { publicGaps, gapsHeading } from '../lib/public-text.js';
 import { formatCitation, sourceLink } from '../lib/citation.js';
 import { lookup } from '../lib/stubs.js';
 
@@ -53,14 +54,10 @@ export function relationsSection(ctx, e) {
 export function entryMeta(ctx, e) {
   const s = ctx.site;
   const citeText = `${e.title}. (${e.updated.slice(0, 4)}). In ${s.name}. ${s.publisher.name}. Retrieved from ${s.url}${e.url} (entry ${e.id}, updated ${e.updated}).`;
-  const reviewed = e.review.status === 'human-reviewed'
-    ? `Reviewed by a human editor on ${e.review.last_reviewed}`
-    : `Checked by automated review on ${e.review.last_reviewed}`;
   return `<footer class="entry-meta" data-pagefind-ignore>
 <dl>
 <dt>Entry ID</dt><dd><code>${esc(e.id)}</code></dd>
 <dt>Last updated</dt><dd><time datetime="${e.updated}">${e.updated}</time></dd>
-<dt>Review</dt><dd>${esc(reviewed)}${e.moderation.locked ? '. Locked by moderators.' : ''}</dd>
 </dl>
 <div class="cite-box"><p><strong>Cite this entry:</strong> <span id="cite-text">${esc(citeText)}</span></p><button class="copy-btn" type="button" data-copy="cite-text" hidden>Copy citation</button></div>
 </footer>`;
@@ -70,18 +67,16 @@ export function pageTools(ctx, e) {
   const subject = encodeURIComponent(`Correction: ${e.id}`);
   return `<section class="page-tools" aria-labelledby="tools-title"><h2 id="tools-title">This entry</h2><ul>
 <li><a href="mailto:${ctx.site.contact.corrections}?subject=${subject}">Report an error</a></li>
-${e.gaps?.length || citationNeededCount(e.body) ? `<li><a href="#gaps-title">Help fill a gap</a></li>` : ''}
+${e.gaps?.length ? `<li><a href="mailto:${ctx.site.contact.corrections}?subject=${encodeURIComponent(`Gap: ${e.id}`)}">Help fill a gap</a></li>` : ''}
 <li><a href="/opt-out-and-takedown/">Request removal</a></li>
 </ul></section>`;
 }
 
-// Gaps: what this entry does not yet know. Shown openly so people can help.
-export function gapsSection(ctx, e, citationNeeded = 0) {
-  if (!e.gaps?.length && !citationNeeded) return '';
-  const subject = encodeURIComponent(`Gap: ${e.id}`);
-  const items = e.gaps.map((g) => `<li>${esc(g.item)}</li>`).join('');
-  return `<section class="gaps" data-pagefind-ignore aria-labelledby="gaps-title"><h2 id="gaps-title">Not yet confirmed</h2>
-${e.gaps?.length ? `<ul>${items}</ul>` : ''}
-${citationNeeded ? `<p>${citationNeeded === 1 ? 'One statement on this page is' : `${citationNeeded} statements on this page are`} marked <em>citation needed</em>. They await a published source.</p>` : ''}
-<p>Know a published source for any of these? <a href="mailto:${ctx.site.contact.corrections}?subject=${subject}">Send it to the editors</a>.</p></section>`;
+// Gaps: facts about the subject that are not yet confirmed. A plain list of
+// the claims only, attributed to the subject. No explanation, no process notes.
+export function gapsSection(ctx, e) {
+  const items = publicGaps(e);
+  if (!items.length) return '';
+  return `<section class="gaps" data-pagefind-ignore aria-labelledby="gaps-title"><h2 id="gaps-title">${esc(gapsHeading(e))}</h2>
+<ul>${items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul></section>`;
 }

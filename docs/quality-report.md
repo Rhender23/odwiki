@@ -1,6 +1,6 @@
 # Quality report
 
-Generated 2026-12-16 by `npm run audit`. Do not edit by hand.
+Generated 2026-12-20 by `npm run audit`. Do not edit by hand.
 
 Entries: 133. With no flags: 5.
 
@@ -123,7 +123,7 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Year the concept was introduced
 - Gaps: Link between Forrester's system dynamics and Senge's systems thinking
 - Gaps: Meta-analytic evidence linking learning-organization measures to performance
-- Gaps: Original text of Pedler, Burgoyne and Boydell's The Learning Company
+- Gaps: How Pedler, Burgoyne and Boydell define the learning company
 
 ### `concept:od-ethics`
 
@@ -186,7 +186,7 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Who first used the term "organizational health"
 - Gaps: Year the concept was introduced
 - Gaps: Bennis's 1962 paper on organization health
-- Gaps: Miles's 1965 chapter on organizational health, in his own words
+- Gaps: Miles's 1965 definition of organizational health
 - Gaps: Peer-reviewed evidence for a general measure of organizational health
 - Gaps: How organizational health differs from organizational climate
 
@@ -215,7 +215,7 @@ How to clear a flag: find a published source you can open and read, cite it, and
 
 - Gaps: Who coined the term and its first known use
 - Gaps: Year the term was introduced
-- Gaps: Walton's own statement of his eight criteria
+- Gaps: The wording of Walton's eight criteria
 - Gaps: Contents of Davis and Cherns, The Quality of Working Life (1975)
 - Gaps: Outcome evidence across QWL programs
 
@@ -228,7 +228,7 @@ How to clear a flag: find a published source you can open and read, cite it, and
 
 - Gaps: Originator of the concept
 - Gaps: Year the concept was introduced
-- Gaps: Berger and Luckmann's own statement of the thesis
+- Gaps: Berger and Luckmann's statement of the thesis
 - Gaps: Burr's definition
 - Gaps: Constructionist basis of appreciative inquiry in Cooperrider and Srivastva (1987)
 
@@ -242,13 +242,13 @@ How to clear a flag: find a published source you can open and read, cite it, and
 ### `concept:systems-thinking`
 
 - Gaps: First known use of the phrase "systems thinking"
-- Gaps: Senge's own definition of systems thinking
+- Gaps: Senge's definition of systems thinking
 - Gaps: Content of Flood's critique of Senge
 - Gaps: Studies of the effects of systems thinking in organizations
 
 ### `concept:turbulent-environments`
 
-- Gaps: Emery and Trist's own definition of the turbulent field
+- Gaps: Emery and Trist's definition of the turbulent field
 - Gaps: Origin of the term "causal texture"
 - Gaps: Whether "turbulent" was borrowed from physics
 - Gaps: Measures of environmental turbulence and empirical tests of the typology
@@ -599,7 +599,7 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Doctoral adviser at Harvard
 - Gaps: Years at the National Bureau of Standards and at OSTI
 - Gaps: First publication years of Displacement of Concepts and Technology and Change
-- Gaps: Original texts of published critiques of reflection-in-action
+- Gaps: Published critiques of reflection-in-action
 
 ### `person:dorwin-cartwright`
 
@@ -932,14 +932,14 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Role of the union in the plant's design
 - Gaps: Employee turnover and absence at the plant
 - Gaps: A single productivity series on one measurement basis
-- Gaps: Womack, Jones, and Roos's own statement on Uddevalla
+- Gaps: Womack, Jones, and Roos's view of Uddevalla
 - Gaps: Who led the plant's design team at Volvo
 
 ### `work:dialogic-organization-development`
 
 - Gaps: Exact publication date and page count
 - Gaps: Authors of chapters 4 through 17
-- Gaps: The editors' account in the book of how dialogic change works
+- Gaps: The editors' account of how dialogic change works
 - Gaps: Critical reviews of the book
 
 ### `work:field-theory-in-social-science`

@@ -27,7 +27,7 @@ gaps:
     note: Not found in the parts of Sandberg (1994) read.
   - item: A single productivity series on one measurement basis
     note: Berggren gives 36 hours per car for late October 1992; Sandberg gives 32.8 work-hours for October 1992. The sources do not reconcile the two.
-  - item: Womack, Jones, and Roos's own statement on Uddevalla
+  - item: Womack, Jones, and Roos's view of Uddevalla
     note: Only Sandberg's report of their view was read; The Machine That Changed the World (1990) was not opened.
   - item: Who led the plant's design team at Volvo
     note: Sandberg names researchers who helped design it but not the Volvo project leaders in the parts read.

@@ -32,6 +32,7 @@ pages/*.md ─────┘
 | Citations | `src/lib/citation.js` | Citation style for people and machines | Change format |
 | Structured data | `src/lib/jsonld.js` | schema.org mappings | Change mappings |
 | Serialization | `src/lib/serialize.js` | Entry as JSON and Markdown for machines | One place for all machine outputs |
+| Public text | `src/lib/public-text.js` | What readers see: drops research-process sentences, gap notes, review and source-consultation fields | One place for the no-back-office rule |
 | Layout | `src/render/layout.js` | Page shell, head metadata, header, footer | Edit shell |
 | Components | `src/render/components.js` | Infobox, sources, relations, citation box | Edit one function |
 | Type templates | `src/render/templates.js` | Infobox fields per type | Edit one type's block |
@@ -74,7 +75,7 @@ The OD Wiki is a network, and it is built to keep getting denser:
 
 ## Gaps
 
-Every entry type shares an optional `gaps` list (`src/schemas/common.js`): facts the entry should have but cannot yet source. `gapsSection` in `src/render/components.js` shows them on the page under "Not yet confirmed" with a link to send a source; `src/lib/serialize.js` includes them in machine outputs; the `gaps` check keeps them honest; and the link report lists every open gap.
+Every entry type shares an optional `gaps` list (`src/schemas/common.js`): facts the entry should have but cannot yet source. `gapsSection` in `src/render/components.js` shows only the plain items on the page under "Not yet confirmed about <subject>", with no explanation; `src/lib/serialize.js` includes the same items (never the notes) in machine outputs; the `gaps` check keeps them honest; and the link report lists every open gap.
 
 ## Quality report
 
