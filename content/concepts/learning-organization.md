@@ -25,7 +25,7 @@ gaps:
     note: Planned in the scope but not found in any source opened.
   - item: Meta-analytic evidence linking learning-organization measures to performance
     note: None opened. Yang, Watkins and Marsick (2004) list organizational performance outcomes among their validity evidence, but only the abstract was read and it gives no effect sizes.
-  - item: Original text of Pedler, Burgoyne and Boydell's The Learning Company
+  - item: How Pedler, Burgoyne and Boydell define the learning company
     note: Their definition is quoted here through Smith on infed. The book was not opened.
 sources:
   - id: senge-2006

@@ -32,7 +32,7 @@ gaps:
     note: The MIT obituary names both posts; exact start and end years were not confirmed in a quoted passage.
   - item: First publication years of Displacement of Concepts and Technology and Change
     note: Infed gives 1963 and 1967, but neither book or its catalog record was opened.
-  - item: Original texts of published critiques of reflection-in-action
+  - item: Published critiques of reflection-in-action
     note: Eraut, Usher and colleagues, and Richardson are known here only through Smith's summary on infed. Eraut's 1995 paper was searched in OpenAlex without an abstract.
 sources:
   - id: mit-news-1997

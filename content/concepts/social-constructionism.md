@@ -22,7 +22,7 @@ gaps:
   - item: Year the concept was introduced
     field: introduced
     note: No source opened dates the first use of the term "social constructionism."
-  - item: Berger and Luckmann's own statement of the thesis
+  - item: Berger and Luckmann's statement of the thesis
     note: The Social Construction of Reality (1966) could not be opened. Its content here comes from Hacking (1999) and Andrews (2012).
   - item: Burr's definition
     note: Burr's An Introduction to Social Constructionism (1995) is widely cited, including by Andrews (2012), but was not opened.

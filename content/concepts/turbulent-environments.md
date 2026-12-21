@@ -19,7 +19,7 @@ fact_sources:
   originators: [emery-1980]
   introduced: [emery-1980]
 gaps:
-  - item: Emery and Trist's own definition of the turbulent field
+  - item: Emery and Trist's definition of the turbulent field
     note: The 1965 Human Relations paper could not be opened; three linked copies failed and the OpenAlex record has no abstract.
   - item: Origin of the term "causal texture"
     note: The scope plan names Tolman and Brunswik as a possible source. No opened source mentions them.

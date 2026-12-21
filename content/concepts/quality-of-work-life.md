@@ -22,7 +22,7 @@ gaps:
   - item: Year the term was introduced
     field: introduced
     note: See the originators gap. The 1972 conference shows use by that year but not first use.
-  - item: Walton's own statement of his eight criteria
+  - item: The wording of Walton's eight criteria
     note: Walton (1973, 1974) was not opened; the criteria come from Grote and Guest (2017).
   - item: Contents of Davis and Cherns, The Quality of Working Life (1975)
     note: Only catalog records found; a review on Erudit was blocked by a bot check.

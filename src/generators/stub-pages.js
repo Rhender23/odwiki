@@ -14,7 +14,7 @@ ${breadcrumb([{ label: 'Home', href: '/' }, section, { label: s.title }])}
   <div class="entry-body">
     <span class="type-label">${esc(s.typeDef.label)}</span>
     <h1>${esc(s.title)}</h1>
-    <p class="summary"><span class="summary-label">In progress</span>This entry is being researched and written. It will be published here once it meets the OD Wiki's sourcing standards.</p>
+    <p class="summary"><span class="summary-label">Not yet written</span>This entry has not been written yet.</p>
     <section class="relations" aria-labelledby="mentioned-in"><h2 id="mentioned-in">Mentioned in</h2>${linkList(ctx, [...s.mentionedIn])}</section>
   </div>
 </article>`;

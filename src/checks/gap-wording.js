@@ -1,6 +1,6 @@
 // Gap items appear on the public page, so they must read as plain missing facts,
 // never as working notes about sources, searches, or scope.
-const BACK_OFFICE = /\b(searched|opened|could not be|not found|no source|no published|sources?|scope|planned|read)\b/i;
+const BACK_OFFICE = /\b(searched|opened|could not be|not found|no source|no published|sources?|scope|planned|read|original texts?|own (statement|definition|words))\b/i;
 
 export default function gapWording(ctx) {
   const problems = [];

@@ -4,8 +4,11 @@
 import { renderPlain } from './markdown.js';
 import { formatCitation, sourceLink } from './citation.js';
 import { relationLabels } from '../schemas/types.js';
+import { publicBody, publicGaps, gapsHeading } from './public-text.js';
 
-const INTERNAL = new Set(['typeDef', 'file', 'body']);
+// Editors' working fields stay out of every public output.
+const INTERNAL = new Set(['typeDef', 'file', 'body', 'review', 'moderation']);
+const SOURCE_INTERNAL = new Set(['verified', 'consulted']);
 
 export function entryData(ctx, e) {
   const base = ctx.site.url;
@@ -17,14 +20,15 @@ export function entryData(ctx, e) {
   for (const rel of [...e.typeDef.relations, 'related']) {
     out[rel] = (e[rel] || []).filter((id) => ctx.byId.has(id)).map((id) => ({ id, title: ctx.byId.get(id).title, url: `${base}${ctx.byId.get(id).url}` }));
   }
-  out.sources = e.sources.map((s) => ({ ...s, citation: formatCitation(s).replace(/\*/g, ''), link: sourceLink(s) }));
+  if (e.gaps) out.gaps = publicGaps(e).map((item) => ({ item }));
+  out.sources = e.sources.map((s) => ({ ...Object.fromEntries(Object.entries(s).filter(([k]) => !SOURCE_INTERNAL.has(k))), citation: formatCitation(s).replace(/\*/g, ''), link: sourceLink(s) }));
   out.license = ctx.site.license.url;
   return out;
 }
 
 export function entryMarkdown(ctx, e) {
   const s = ctx.site;
-  const { text, order } = renderPlain(e.body, ctx);
+  const { text, order } = renderPlain(publicBody(e.body), ctx);
   const facts = [];
   facts.push(`- Type: ${e.typeDef.label}`);
   facts.push(`- Entry ID: ${e.id}`);
@@ -55,7 +59,7 @@ export function entryMarkdown(ctx, e) {
 ${facts.join('\n')}
 
 ${text}
-${e.gaps?.length ? `\n## Not yet confirmed\n\nNo published source has been found yet for the following.\n\n${e.gaps.map((g) => `- ${g.item}${g.note ? ` (${g.note})` : ''}`).join('\n')}\n` : ''}
+${e.gaps?.length ? `\n## ${gapsHeading(e)}\n\n${publicGaps(e).map((i) => `- ${i}`).join('\n')}\n` : ''}
 ## Sources
 
 ${sources.join('\n')}
@@ -64,6 +68,6 @@ ${sources.join('\n')}
 Source: ${s.url}${e.url}
 Publisher: ${s.name} (${s.publisher.name})
 License: ${s.license.name} (${s.license.url})
-Last updated: ${e.updated}. Last reviewed: ${e.review.last_reviewed} (${e.review.status}).
+Last updated: ${e.updated}.
 `;
 }
