@@ -55,7 +55,7 @@ sources:
     url: https://paisboa.memberclicks.net/assets/aggie-blog/2020/02.14.20/From%20Control%20to%20Commitment%20in%20the%20Workplace.pdf
     accessed: 2026-12-23
     verified: true
-    consulted: full-text
+    consulted: excerpt
   - id: walsh-2019
     type: web
     authors: [Dylan Walsh]

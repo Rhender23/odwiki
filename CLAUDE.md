@@ -40,7 +40,7 @@ Every new or reworked entry follows `docs/workflow.md`: plan, scope, research, w
 - Never edit a research or review file to pass the gate. Never change an entry after its review except link markup, `related`, and `gaps` (gap wording is display text and is not part of the reviewed facts; filling a gap means adding a real field, which does need review).
 - A reviewer never edits entries. The reviewer model must differ from the researcher model.
 - A linking run on a gated entry changes link markup and `related` only.
-- A fix round happens once. If the entry still fails, commit it as `status: draft` and report it.
+- An entry that fails review is rewritten until it passes, then published (owner decision, December 16, 2026). Rewrite failed statements using only what the sources say, or cut them, then review again. Never publish an entry that has not passed.
 - Entries in `config/legacy-entries.json` are reworked through `npm run workflow -- pick --rework`.
 
 ## Purpose

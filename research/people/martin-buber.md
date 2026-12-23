@@ -2,62 +2,77 @@
 id: person:martin-buber
 kind: person
 living: false
-status: in-progress
-researcher_model: ""
+status: complete
+researcher_model: claude-sonnet-5-6
 researched: 2026-12-23
-searches: []
-sources_read: []
-claims: []
+searches:
+  - { where: web search, query: "Stanford Encyclopedia of Philosophy Martin Buber born 1878 Vienna died 1965 Jerusalem I and Thou dialogue" }
+  - { where: web search, query: "Buber I-Thou dialogue organization development organizational dialogue Isaacs Bohm Buber group practice" }
+  - { where: web search, query: "William Isaacs Martin Buber dialogue organizational learning Dialogic OD Buber I-Thou roots" }
+  - { where: web search, query: "Buber dialogue in organizations I-Thou organization development consultant client relationship" }
+  - { where: web search, query: "Martin Buber I and Thou full text Kaufmann Ich und Du" }
+sources_read:
+  - { id: buber-1970, tier: primary, read: excerpt, note: "Short passages of Buber's I and Thou in Walter Kaufmann's translation, read as quoted with page numbers on Wikiquote; not the full book." }
+  - { id: sep-buber, tier: secondary, read: excerpt, note: "Stanford Encyclopedia of Philosophy article by Zachary Braiterman, revised 2026." }
+  - { id: cissna-anderson-1998, tier: secondary, read: abstract, critical: true, note: "Communication Theory article on the 1957 Buber-Rogers conversation; argues against the usual reading of disagreement." }
+  - { id: thompson-2006, tier: secondary, read: abstract, note: "Small qualitative study of leaders in one call center, by a practitioner-researcher; limited evidence." }
+  - { id: hills-2023, tier: secondary, read: excerpt, note: "Conceptual article on remote Dialogic OD in Journal of Managerial Issues; only the passage on Buber was returned." }
+claims:
+  - { claim: "Buber lived from 1878 to 1965.", source: sep-buber, location: "heading", excerpt: "Martin Buber (1878–1965)", read: excerpt }
+  - { claim: "Buber was born in Vienna.", source: sep-buber, location: "biography", excerpt: "Buber was born into fiin-de-siècle Vienna", read: excerpt }
+  - { claim: "Between 1896 and 1899 Buber studied art history, German literature, philosophy and psychology.", source: sep-buber, location: "biography", excerpt: "Between 1896 and 1899 Buber studied the history of art, German literature, philosophy, and psychology", read: excerpt }
+  - { claim: "Buber wrote a doctoral dissertation at Vienna (1904).", source: sep-buber, location: "biography", excerpt: "the theme of Buber’s doctoral dissertation (Vienna 1904)", read: excerpt }
+  - { claim: "Buber first gained literary fame through retellings of Hasidic stories.", source: sep-buber, location: "Hasidism", excerpt: "Buber first gained literary fame through his retellings of Hasidic stories", read: excerpt }
+  - { claim: "Buber's best-known work is I and Thou (1923).", source: sep-buber, location: "I and Thou", excerpt: "Buber’s best-known work is the short philosophical essay I and Thou (1923)", read: excerpt }
+  - { claim: "Buber taught at the University of Frankfurt from 1923 to 1933.", source: sep-buber, location: "biography", excerpt: "From 1923 until 1933, Buber taught at the newly founded University of Frankfurt", read: excerpt }
+  - { claim: "Buber lived and taught in Israel-Palestine from 1938 until death in 1965.", source: sep-buber, location: "biography", excerpt: "lived and taught from 1938 until his death in 1965", read: excerpt }
+  - { claim: "The position Buber accepted at the Hebrew University was in sociology and social philosophy.", source: sep-buber, location: "biography", excerpt: "The position he accepted, with hesitation, was in sociology and social philosophy.", read: excerpt }
+  - { claim: "The I of I-You differs from the I of I-It.", source: buber-1970, location: "p. 53", excerpt: "The I of the basic word I-You is different from that of the basic word I-It.", read: excerpt }
+  - { claim: "There is no I as such, only the I of I-You and of I-It.", source: buber-1970, location: "p. 54", excerpt: "There is no I as such but only the I of the basic word I-You and the I", read: excerpt }
+  - { claim: "I-It is the root of subject-object relations.", source: sep-buber, location: "I and Thou", excerpt: "The I-It is the root of all subject-object relations", read: excerpt }
+  - { claim: "In the I-Thou relation the emphasis is on the between of self and other.", source: sep-buber, location: "I and Thou", excerpt: "In this relation, the emphasis is on the “between” of Self and Other.", read: excerpt }
+  - { claim: "Between human beings the relation involves reciprocity but not identity.", source: sep-buber, location: "dialogue", excerpt: "It occurs between human beings, involving reciprocity but not identity.", read: excerpt }
+  - { claim: "Franz Rosenzweig objected that Buber's treatment of I-It gave I-Thou a cripple for an opponent.", source: sep-buber, location: "criticism", excerpt: "In your setting up the I-IT, you give the I-Thou a cripple for an opponent.", read: excerpt }
+  - { claim: "Levinas held that Buber remained caught in an aestheticizing attitude.", source: sep-buber, location: "criticism", excerpt: "For Levinas, Buber remained caught in an aestheticizing attitude", read: excerpt }
+  - { claim: "Buber held a public dialogue with Carl Rogers on April 18, 1957.", source: sep-buber, location: "bibliography note", excerpt: "the public dialogue between Buber and psychologist Carl Rogers from April 18, 1957", read: excerpt }
+  - { claim: "Cissna and Anderson argue that Rogers held that mutuality and dialogue are possible in role-unequal relationships.", source: cissna-anderson-1998, location: "abstract", excerpt: "mutuality–and, by extension, dialogue–is possible in role-unequal relationships in moments of meeting", read: abstract }
+  - { claim: "Dialogic theory is often associated with Buber, in an article on Dialogic Organization Development.", source: hills-2023, location: "text", excerpt: "often associated with Martin Buber", read: excerpt }
+  - { claim: "Thompson studied a dialogic I-Thou approach in organizations.", source: thompson-2006, location: "abstract", excerpt: "dialogic I-Thou (Buber 1958b and 1965) approach", read: abstract }
+  - { claim: "Thompson argued the approach could promote a culture of humanity in organisations.", source: thompson-2006, location: "abstract", excerpt: "a culture of humanity in organisations", read: abstract }
 ---
 
 ## Scope plan
 
-**Topic:** Austrian-born Jewish philosopher (1878 to 1965, confirm), author of *I and Thou*, whose account of dialogue is cited in dialogue and relational OD practice.
-
-**Aliases:** Mordechai Martin Buber.
-
-**Living:** No.
-
-**Leads:** Stanford Encyclopedia of Philosophy entry (seen in search, not opened): https://plato.stanford.edu/entries/buber/ . It should confirm life dates, works and influence.
-
-**Works (unverified):** *Ich und Du* (1923); *Between Man and Man* (1947); *The Knowledge of Man* (1965); 1957 public dialogue with Carl Rogers.
-
-**Influence to check:** Isaacs, *Dialogue and the Art of Thinking Together*; Bohm; Friedman's biography of Buber; Gestalt OD (I-Thou in Gestalt therapy, Laura Perls studied with or read Buber, check).
-
-**Critique:** Levinas and others on reciprocity; the Rogers-Buber disagreement over mutuality in therapy.
-
-**Separate from:** Bohm's dialogue (method:dialogue exists), Freire's dialogue.
-
-**Queries:** SEP Buber; OpenAlex Buber dialogue organization development; OpenAlex Buber Rogers dialogue 1957; Buber Gestalt therapy Laura Perls; Buber organizational dialogue Isaacs.
+Martin Buber (1878 to 1965), Vienna-born philosopher, author of I and Thou. Alias: Mordechai Martin Buber (not used; unconfirmed). Deceased. The entry covers the ideas that reached Organization Development: I-Thou relation and dialogue. It is separate from method:dialogue, which treats Bohm and Isaacs practice.
 
 ## Sourced life facts
 
-TODO
+Born in Vienna, 1878; died 1965. Lived and taught in Israel-Palestine from 1938. All dates rest on the Stanford Encyclopedia of Philosophy article; no exact birth or death day was read, so only years are given. The entry does not state a place of death.
 
 ## Education and training
 
-TODO
+Studied art history, German literature, philosophy and psychology between 1896 and 1899, and wrote a doctoral dissertation at Vienna dated 1904. The article does not give a list of teachers in the passages read, so none are named in the entry or in the fact fields.
 
 ## Career and affiliations
 
-TODO
+Taught at the University of Frankfurt from 1923 until 1933. Later accepted a position in sociology and social philosophy at the Hebrew University in Jerusalem. Also edited and retold Hasidic stories, which brought early literary fame. Posts held before Frankfurt were not established and are left out.
 
 ## Teachers, collaborators, and students
 
-TODO
+Not found: teachers, advisors or students. The searches and the encyclopedia passages read did not settle them. Franz Rosenzweig appears as a critic, and Carl Rogers as a partner in a public dialogue in 1957.
 
 ## Contributions
 
-TODO
+The distinction between the I-You and I-It relations, the emphasis on the between, and the dialogic principle. The idea reached Organization Development writing through dialogic theory, as Hills notes, and through at least one organizational study of an I-Thou approach to leading teams.
 
 ## Reception and critique
 
-TODO
+Rosenzweig and Levinas criticized aspects of the account. Cissna and Anderson reread the 1957 exchange with Rogers. No critique of Buber's use in Organization Development was found or read. The Levinas and Rosenzweig points are reported briefly, as the encyclopedia states them.
 
 ## Open questions
 
-TODO: What no source you opened can settle. These become gaps on the page.
+Whether Bohm or Isaacs drew on Buber. No readable source connected them; the Bohm Dialogue article does not mention Buber. Exact dates of birth and death.
 
 ## Proposed links and relations
 
-TODO: Entries to link and relation fields to fill, each with the supporting source.
+related method:dialogue and concept:dialogic-od; the link to dialogic OD rests on Hills.

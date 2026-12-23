@@ -28,7 +28,7 @@ This is the playbook for every new or reworked entry. A run follows it step by s
 
 ### 1. Plan (a script)
 
-`npm run workflow -- pick` chooses `batchSize` topics (10): leftovers first, then most-wanted pages, then the content plan from Phase 0 down. With `--rework` it picks legacy entries instead, most-linked first. It opens a research file for each topic. Never choose topics by hand.
+`npm run workflow -- pick` chooses `batchSize` topics (20): leftovers first, then most-wanted pages, then the content plan from Phase 0 down. With `--rework` it picks legacy entries instead, most-linked first. It opens a research file for each topic. Never choose topics by hand.
 
 ### 2. Scope (one Sonnet agent)
 
@@ -44,9 +44,9 @@ Each researcher completes the research file, then writes the draft entry from it
 
 For every drafted entry, run `npm run workflow -- review <id>` to open the review file. Then start agents with `model: "opus"` and the brief in `docs/workflow/reviewer.md`, up to three at once, at most five entries each. Reviewers never edit entries or research files.
 
-### 5. Fix (one round)
+### 5. Fix (until it passes)
 
-For each entry that failed review, start a new Sonnet researcher agent with the review's findings. It fixes the entry (and research file if needed) and runs `lint`. Then run `npm run workflow -- review <id>` again and send it to an Opus reviewer. An entry that fails a second time stays a draft. Do not publish it. For a failed rework, restore the old entry with `git checkout -- <entry file>`.
+For each entry that failed review, start a new Sonnet researcher agent with the review's findings. It fixes the entry (and research file if needed) and runs `lint`. Then run `npm run workflow -- review <id>` again and send it to an Opus reviewer. Rewrite failed statements using only what the sources say, or cut them, then review again. Repeat until the entry passes, and publish the shorter article if that is what the sources support. One request from the owner carries the whole batch to published and pushed. For a rework that cannot pass, restore the old entry with `git checkout -- <entry file>`.
 
 ### 6. Publish and link (scripts, then the orchestrator)
 
@@ -57,7 +57,7 @@ For each entry that failed review, start a new Sonnet researcher agent with the 
 
 ### 7. Commit and report
 
-Commit `content/`, `research/`, `reviews/`, `config/legacy-entries.json`, and `docs/`. Push to main. Include drafts that did not pass so the next run resumes them.
+Commit `content/`, `research/`, `reviews/`, `config/legacy-entries.json`, and `docs/`. Push to main.
 
 Finish with a short report: entries published; entries still in the workflow and why; sources read in full text, abstract, or excerpt; claims checked by reviewers and claims that failed; gaps added; links added; most-wanted pages left; problems the owner should know about.
 

@@ -15,7 +15,7 @@ searches:
 sources_read:
   - { id: hbs-walton, tier: secondary, read: excerpt, note: "School obituary release; celebratory." }
   - { id: walton-1968, tier: primary, read: excerpt, note: "Walton's technical report on third-party work, a public copy; the last part was not read." }
-  - { id: walton-1985, tier: primary, read: full-text, note: "Walton's HBR article, read through a public PDF with targeted quotations." }
+  - { id: walton-1985, tier: primary, read: excerpt, note: "Walton's HBR article, read through a public PDF with targeted quotations." }
   - { id: walsh-2019, tier: secondary, read: excerpt, note: "MIT Sloan article on the 1965 book; admiring." }
   - { id: topeka-pride, tier: secondary, read: excerpt, note: "Unsigned background notes to a training video on the Topeka plant; author and date not stated." }
   - { id: whitsett-yorks-1983, tier: secondary, read: abstract, critical: true, note: "California Management Review reexamination of the Topeka plant." }
@@ -43,7 +43,7 @@ claims:
   - { claim: "Attitudinal restructuring concerns how parties feel during and after bargaining.", source: walsh-2019, location: "sub-processes", excerpt: "maps out the importance of how parties feel during and after a bargaining process.", read: excerpt }
   - { claim: "The fourth sub-process is the intra-organizational side of negotiations, internal discussion and strategizing.", source: walsh-2019, location: "sub-processes", excerpt: "the intra-organizational side of negotiations", read: excerpt }
   - { claim: "The article says internal discussions and strategizing belong to this side.", source: walsh-2019, location: "sub-processes", excerpt: "internal discussions and strategizing", read: excerpt }
-  - { claim: "The plant belonged to General Foods, at Topeka, Kansas.", source: walton-1985, location: "examples", excerpt: "General Foods at Topeka, Kansas", read: full-text }
+  - { claim: "The plant belonged to General Foods, at Topeka, Kansas.", source: walton-1985, location: "examples", excerpt: "General Foods at Topeka, Kansas", read: excerpt }
   - { claim: "The article calls the book widely considered one of the most important in the field of negotiation.", source: walsh-2019, location: "assessment", excerpt: "widely considered one of the most important books in the field of negotiation", read: excerpt }
   - { claim: "Walton's report is about third parties who would help two members of an organization manage their conflict.", source: walton-1968, location: "Chapter I", excerpt: "This book is about the theory and practice of third parties who would help two members of an organization manage their interpersonal conflict.", read: excerpt }
   - { claim: "Confrontation means the parties engage each other directly and focus on their conflict.", source: walton-1968, location: "text", excerpt: "By confrontation we mean the parties directly engage each other and focus on the conflict between them.", read: excerpt }
@@ -62,14 +62,14 @@ claims:
   - { claim: "Walton's later stage was steady state with traces of erosion, 1974 to 1978.", source: topeka-pride, location: "stages", excerpt: "Steady State with Traces of Erosion (1974-78)", read: excerpt }
   - { claim: "A later stage was organizational renewal, 1978 to 1981.", source: topeka-pride, location: "stages", excerpt: "Organizational Renewal (1978-81)", read: excerpt }
   - { claim: "Whitsett and Yorks called the Topeka plant highly publicized and reexamined its development.", source: whitsett-yorks-1983, location: "abstract", excerpt: "The Topeka Pet Food Plant has been one of the most highly publicized examples of organizational innovation in recent times.", read: abstract }
-  - { claim: "In 1985 Walton framed a choice between a strategy of imposing control and one of eliciting commitment.", source: walton-1985, location: "opening", excerpt: "the choice between a strategy based on imposing control and a strategy based on eliciting commitment", read: full-text }
-  - { claim: "Under commitment jobs are designed broader than before and combine planning and implementation.", source: walton-1985, location: "job design", excerpt: "jobs are designed to be broader than before, to combine planning and implementation", read: full-text }
-  - { claim: "Teams, not individuals, are often the units accountable for performance.", source: walton-1985, location: "design", excerpt: "teams, not individuals, often are the organizational units accountable for performance", read: full-text }
-  - { claim: "First-line supervisors are to facilitate rather than direct.", source: walton-1985, location: "supervision", excerpt: "requires first-line supervisors to facilitate rather than direct the work force", read: full-text }
-  - { claim: "Performance expectations are high.", source: walton-1985, location: "design", excerpt: "performance expectations are high and serve not to define minimum standards", read: full-text }
-  - { claim: "Employment security is a higher priority than under the control approach, though not absolute.", source: walton-1985, location: "employment", excerpt: "employment security, though by no means absolute, is a higher priority item than it was under the control approach", read: full-text }
-  - { claim: "Walton noted that the advantages and risks are considerable.", source: walton-1985, location: "conclusion", excerpt: "The advantages—and risks—are considerable.", read: full-text }
-  - { claim: "Walton listed General Foods at Topeka among visible pioneers.", source: walton-1985, location: "examples", excerpt: "The more visible pioneers—among them, General Foods at Topeka, Kansas", read: full-text }
+  - { claim: "In 1985 Walton framed a choice between a strategy of imposing control and one of eliciting commitment.", source: walton-1985, location: "opening", excerpt: "the choice between a strategy based on imposing control and a strategy based on eliciting commitment", read: excerpt }
+  - { claim: "Under commitment jobs are designed broader than before and combine planning and implementation.", source: walton-1985, location: "job design", excerpt: "jobs are designed to be broader than before, to combine planning and implementation", read: excerpt }
+  - { claim: "Teams, not individuals, are often the units accountable for performance.", source: walton-1985, location: "design", excerpt: "teams, not individuals, often are the organizational units accountable for performance", read: excerpt }
+  - { claim: "First-line supervisors are to facilitate rather than direct.", source: walton-1985, location: "supervision", excerpt: "requires first-line supervisors to facilitate rather than direct the work force", read: excerpt }
+  - { claim: "Performance expectations are high.", source: walton-1985, location: "design", excerpt: "performance expectations are high and serve not to define minimum standards", read: excerpt }
+  - { claim: "Employment security is a higher priority than under the control approach, though not absolute.", source: walton-1985, location: "employment", excerpt: "employment security, though by no means absolute, is a higher priority item than it was under the control approach", read: excerpt }
+  - { claim: "Walton noted that the advantages and risks are considerable.", source: walton-1985, location: "conclusion", excerpt: "The advantages—and risks—are considerable.", read: excerpt }
+  - { claim: "Walton listed General Foods at Topeka among visible pioneers.", source: walton-1985, location: "examples", excerpt: "The more visible pioneers—among them, General Foods at Topeka, Kansas", read: excerpt }
 ---
 ## Scope plan
 

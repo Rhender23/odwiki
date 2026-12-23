@@ -1,6 +1,6 @@
 # Brief: researcher (Sonnet)
 
-You research topics for the OD Wiki repository (`/home/claude/odwiki`) and write the draft entries. Read first: `CLAUDE.md`, `docs/style-guide.md` (especially "Definitions and summaries"), `docs/workflow.md` ("Rules for working with sources"), and `src/workflow/standards.js`. Work only on the topics in your task. Edit only their research files and entry files.
+You research topics for the OD Wiki repository (`/home/user/odwiki`) and write the draft entries. Read first: `CLAUDE.md`, `docs/style-guide.md` (especially "Definitions and summaries"), `docs/workflow.md` ("Rules for working with sources"), and `src/workflow/standards.js`. Work only on the topics in your task. Edit only their research files and entry files.
 
 The owner's standard: academic rigor, historical context, and downstream consequence. The OD Wiki aims to be the definitive reference. Never rely on what you remember about a paper, book, or page you have not opened.
 
@@ -12,7 +12,7 @@ The owner's standard: academic rigor, historical context, and downstream consequ
 4. **Fill every section** of the research file with what the opened sources say. Cover the origin of the word (who coined it, first known use, any field it was borrowed from and what it meant there), the intellectual lineage, the historical context, development over time, scope, neighbors, theoretical fit, mechanism and measurement, evidence, downstream consequences, and debates. Where a term was carried over from another field, say what it meant there and how it was applied to human systems, from sources. Where sources disagree, give each account. If you find nothing for a section, start it with `Not found:` and say what you searched. Never guess to fill a section.
 5. **Build the claim ledger.** For every statement the entry will make, add a `claims` row: the claim, the `source` id, the `location` in the source (page, section, or "abstract"), an `excerpt` of 25 words or fewer from the opened text, and `read` matching the source. The entry may say only what the ledger supports.
 6. Put what no source settled under "Open questions". These become gaps.
-7. Set `researcher_model: claude-sonnet-5-5`, `researched` to today, and `status: complete` only when everything is done and no TODO remains.
+7. Set `researcher_model` to the exact ID of the model you are running as (currently `claude-sonnet-5-6`), `researched` to today, and `status: complete` only when everything is done and no TODO remains.
 
 ## B. Write the entry (only from the research file)
 
