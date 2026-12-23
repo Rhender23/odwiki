@@ -16,7 +16,7 @@ sources_read:
   - { id: popova-2025, tier: secondary, read: excerpt, note: "Essay quoting Rogers's 1951 talk; admiring commentary, only Rogers's words used." }
   - { id: apa-rogers, tier: tertiary, read: excerpt, note: "Professional association biography; celebratory." }
   - { id: wikipedia-rogers, tier: tertiary, read: excerpt, note: "Encyclopedia article; used for dates, posts, and books." }
-  - { id: crosby-2017, tier: secondary, read: excerpt, note: "Practitioner's account of OD roots; a family OD lineage, so not neutral." }
+  - { id: crosby-2017, tier: secondary, read: excerpt, note: "Practitioner's account of OD roots; a family OD lineage, so not neutral. Quotes Rogers on the T-group second-hand and gives no citation for the remark." }
   - { id: zand-2009, tier: secondary, read: excerpt, note: "Scholar's reflection on the history of OD." }
   - { id: roback-2000, tier: secondary, read: excerpt, critical: true, note: "Review of harm in group work, including the 1973 encounter group study; does not discuss Rogers." }
 claims:
@@ -46,13 +46,14 @@ claims:
   - { claim: "Rogers held that real communication occurs when we listen with understanding.", source: popova-2025, location: "quotation of Rogers", excerpt: "Real communication occurs, and this evaluative tendency is avoided, when we listen with understanding.", read: excerpt }
   - { claim: "Rogers proposed a rule that speakers first restate the previous speaker's ideas and feelings.", source: popova-2025, location: "quotation of Rogers", excerpt: "only after he has first restated the ideas and feelings of the previous speaker", read: excerpt }
   - { claim: "Rogers described the risk of being changed as frightening.", source: popova-2025, location: "quotation of Rogers", excerpt: "This risk of being changed is one of the most frightening prospects most of us can face.", read: excerpt }
-  - { claim: "Rogers suggested groups try the restating rule as an experiment.", source: popova-2025, location: "quotation of Rogers", excerpt: "just stop the discussion for a moment and for an experiment, institute this rule.", read: excerpt }
+  - { claim: "Rogers suggested trying the restating rule in an argument with a spouse, a friend, or a small group.", source: popova-2025, location: "quotation of Rogers", excerpt: "The next time you get into an argument with your wife, or your friend, or with a small group of friends", read: excerpt }
   - { claim: "The quotations come from Rogers's 1951 talk, later included in On Becoming a Person.", source: popova-2025, location: "article", excerpt: "Communication: Its Blocking and Its Facilitation", read: excerpt }
   - { claim: "Crosby reports that Rogers called the T-group the most important social invention of the century.", source: crosby-2017, location: "appendix", excerpt: "the most important social invention of the twentieth century", read: excerpt }
   - { claim: "Crosby writes that Rogers believed you help clients by creating a structure in which they can solve their own problems.", source: crosby-2017, location: "appendix", excerpt: "creating a structure in which they are able to solve their own problems", read: excerpt }
   - { claim: "Zand credits Rogers with pioneering non-directive counseling in an account of OD.", source: zand-2009, location: "text", excerpt: "Carl Rogers (1961) pioneered non-directive counseling", read: excerpt }
   - { claim: "Lieberman, Yalom and Miles found 16% negative change including 8% casualties.", source: roback-2000, location: "body", excerpt: "a negative change figure of 16% that included 8% casualties", read: excerpt }
   - { claim: "Attack or rejection by the group or leader was a main mechanism of injury.", source: roback-2000, location: "body", excerpt: "attack or other rejection of a member by the group (or leader) was among the primary mechanisms of injury", read: excerpt }
+  - { claim: "The study assigned 210 Stanford student volunteers to 18 encounter groups.", source: roback-2000, location: "body", excerpt: "210 Stanford University student-volunteers were assigned to 18 encounter groups", read: excerpt }
 ---
 
 ## Scope plan
@@ -95,7 +96,7 @@ Person-centered approach; necessary conditions for change in therapy; listening 
 
 ## Reception and critique
 
-The association honors Rogers as a founder of humanistic psychology. The wider encounter group movement drew research on harm: Lieberman, Yalom, and Miles, as reviewed by Roback, reported casualties. Roback does not discuss Rogers's own groups, and the entry says so.
+The association honors Rogers as a founder of humanistic psychology. The wider encounter group movement drew research on harm: Lieberman, Yalom, and Miles, as reviewed by Roback, reported casualties. Roback does not discuss Rogers's own groups. The entry uses that review only for what it says about harm in encounter groups and about the design of the study it describes.
 
 ## Open questions
 

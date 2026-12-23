@@ -2,7 +2,7 @@
 id: person:carl-rogers
 title: Carl Rogers
 slug: carl-rogers
-summary: Carl Rogers (1902 to 1987) was an American psychologist who developed the person-centered approach to psychotherapy. The approach has also been applied to groups and organizations. In OD, Rogers is associated with listening with understanding, encounter groups, and helping people solve their own problems.
+summary: Carl Rogers (1902 to 1987) was an American psychologist who developed the person-centered approach to psychotherapy. The approach has also been applied to groups and organizations. Accounts of OD's history credit Rogers with non-directive counseling and with helping clients solve their own problems.
 aliases: [Carl R. Rogers, Carl Ransom Rogers]
 domains: [od]
 tags: [scholar, group-dynamics]
@@ -22,7 +22,9 @@ same_as: [https://en.wikipedia.org/wiki/Carl_Rogers]
 fact_sources:
   born: [wikipedia-rogers, apa-rogers]
   died: [wikipedia-rogers, apa-rogers]
-gaps: []
+gaps:
+  - item: Direct work with Organization Development practitioners or the NTL Institute
+    note: The sources opened do not say whether Rogers worked directly with either.
 sources:
   - id: rogers-1957
     type: article
@@ -51,8 +53,8 @@ sources:
   - id: apa-rogers
     type: web
     authors: [American Psychological Association]
-    year: 2026
-    title: "Carl R. Rogers"
+    year: 2021
+    title: "Carl Rogers, PhD: 1947 APA President"
     publisher: American Psychological Association
     url: https://www.apa.org/about/governance/president/carl-r-rogers
     accessed: 2026-12-23
@@ -112,7 +114,7 @@ In 1957, Rogers asked which elements are essential if psychotherapy is to change
 
 ## Communication and listening
 
-Rogers argued that people tend to evaluate an emotionally meaningful statement from their own point of view [@popova-2025]. Real communication, in this account, happens when people listen with understanding instead [@popova-2025]. Rogers proposed a test for groups: stop the discussion and require each speaker first to restate the previous speaker's ideas and feelings [@popova-2025]. Rogers also warned that the risk of being changed by what one hears is one of the most frightening prospects most people face [@popova-2025]. These remarks come from a talk titled "Communication: Its Blocking and Its Facilitation" [@popova-2025].
+Rogers argued that people tend to evaluate an emotionally meaningful statement from their own point of view [@popova-2025]. Real communication, in this account, happens when people listen with understanding instead [@popova-2025]. Rogers proposed a test for an argument with a spouse, a friend, or a small group: stop the discussion and let each person speak only after restating the previous speaker's ideas and feelings [@popova-2025]. Rogers also warned that the risk of being changed by what one hears is one of the most frightening prospects most people face [@popova-2025]. These remarks come from a talk titled "Communication: Its Blocking and Its Facilitation" [@popova-2025].
 
 ## Groups and Organization Development
 
@@ -133,4 +135,4 @@ Rogers earned an M.A. (1927) and a Ph.D. (1931) from Teachers College, Columbia 
 
 ## Limits and cautions
 
-Encounter groups have been studied for harm. A 1973 study by Lieberman, Yalom, and Miles reported negative change in 16 percent of participants, including 8 percent counted as casualties [@roback-2000]. Attack or rejection by the group or its leader was among the main sources of injury [@roback-2000]. The findings concern encounter groups in general.
+Encounter groups have been studied for harm. A 1973 study by Lieberman, Yalom, and Miles reported negative change in 16 percent of participants, including 8 percent counted as casualties [@roback-2000]. Attack or rejection by the group or its leader was among the main sources of injury [@roback-2000]. The study followed 210 Stanford University student volunteers in 18 encounter groups [@roback-2000].

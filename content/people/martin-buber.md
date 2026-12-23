@@ -2,7 +2,7 @@
 id: person:martin-buber
 title: Martin Buber
 slug: martin-buber
-summary: Martin Buber (1878 to 1965) was a Vienna-born philosopher who described two ways of relating, I-You and I-It, in the 1923 book I and Thou. Writing on Dialogic Organization Development often associates dialogic theory with Buber.
+summary: Martin Buber (1878 to 1965) was a Vienna-born philosopher who described two ways of relating, I-You and I-It, in the 1923 book I and Thou. A 2023 article on Dialogic Organization Development says that dialogic theory is often associated with Buber.
 aliases: []
 domains: [od]
 tags: [philosopher, dialogue]
@@ -25,12 +25,12 @@ gaps:
   - item: Links between Buber and the dialogue practice of David Bohm and William Isaacs
     note: Searched for a source connecting them; none could be read.
 sources:
-  - id: buber-1970
-    type: book
-    authors: [Martin Buber]
-    year: 1970
+  - id: wikiquote-i-and-thou
+    type: web
+    authors: [Wikiquote contributors]
+    year: 2026
     title: "I and Thou"
-    publisher: Charles Scribner's Sons
+    publisher: Wikimedia Foundation
     url: https://en.wikiquote.org/wiki/I_and_Thou
     accessed: 2026-12-23
     verified: true
@@ -80,6 +80,7 @@ sources:
     container: Journal of Managerial Issues
     volume: "35"
     issue: "3"
+    pages: 282-299
     url: https://b-m-institute.com/wp-content/uploads/2024/01/Hills-A-Conceptual-Model-for-Remote-Dialogic-OD.pdf
     accessed: 2026-12-23
     verified: true
@@ -90,19 +91,19 @@ Martin Buber (1878 to 1965) was a philosopher born in Vienna [@sep-buber]. Buber
 
 ## I-You and I-It
 
-Buber wrote of two "basic words," I-You and I-It. The I of I-You differs from the I of I-It [@buber-1970]. There is no I on its own, apart from these two [@buber-1970]. The I-It is the root of all relations between a subject and an object [@sep-buber]. In the I-Thou relation, the emphasis falls on the "between" of self and other [@sep-buber]. Between human beings, it involves reciprocity but not identity [@sep-buber].
+Buber wrote of two "basic words," I-You and I-It [@wikiquote-i-and-thou]. The I of I-You differs from the I of I-It [@wikiquote-i-and-thou]. There is no I on its own, apart from these two [@wikiquote-i-and-thou]. The I-It is the root of all relations between a subject and an object [@sep-buber]. In the I-Thou relation, the emphasis falls on the "between" of self and other [@sep-buber]. Between human beings, it involves reciprocity but not identity [@sep-buber].
 
 ## Dialogue with Carl Rogers
 
-Buber held a public dialogue with the psychologist Carl Rogers on April 18, 1957 [@sep-buber]. Kenneth Cissna and Rob Anderson argue that Rogers developed a position that mutuality, and so dialogue, is possible between people in unequal roles, in moments of meeting [@cissna-anderson-1998].
+Buber held a public dialogue with the psychologist Carl Rogers on April 18, 1957 [@sep-buber]. Kenneth Cissna and Rob Anderson argue that a shared Buber-Rogers position emerged from the exchange: mutuality, and so dialogue, is possible between people in unequal roles, in moments of meeting [@cissna-anderson-1998].
 
 ## Reach into Organization Development
 
-Dialogic theory is often associated with Buber in writing on [[concept:dialogic-od|Dialogic Organization Development]] [@hills-2023]. Geoff Thompson studied a dialogic I-Thou approach to relating with team leaders [@thompson-2006]. Thompson argued that it could promote "a culture of humanity in organisations" [@thompson-2006].
+In an article on [[concept:dialogic-od|Dialogic Organization Development]], Vanessa Hills notes that dialogic theory is often associated with Buber [@hills-2023]. Geoff Thompson studied a dialogic I-Thou approach to relating with team leaders [@thompson-2006]. Thompson argued that it could promote "a culture of humanity in organisations" [@thompson-2006].
 
 ## Critique
 
-Franz Rosenzweig objected to Buber's treatment of I-It: "you give the I-Thou a cripple for an opponent" [@sep-buber]. Emmanuel Levinas held that Buber remained caught in an aestheticizing attitude [@sep-buber].
+In a letter to Buber, quoted in the *Stanford Encyclopedia of Philosophy*, Franz Rosenzweig objected to the treatment of I-It: "you give the I-Thou a cripple for an opponent" [@sep-buber]. Emmanuel Levinas held that Buber remained caught in an aestheticizing attitude [@sep-buber].
 
 ## Life
 

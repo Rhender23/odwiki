@@ -26,6 +26,7 @@ sources:
     volume: "19"
     issue: "3"
     pages: 220-233
+    doi: 10.1177/1056492609349349
     url: https://scispace.com/pdf/appreciative-inquiry-as-a-shadow-process-oxwmwi5rmy.pdf
     accessed: 2026-12-23
     verified: true
@@ -79,6 +80,7 @@ sources:
     container: Organization Development Journal
     volume: "13"
     issue: "3"
+    pages: 14-22
     url: https://gervasebushe.ca/aiodj.htm
     accessed: 2026-12-23
     verified: true
@@ -95,13 +97,13 @@ The positive stance of AI is perhaps its most used and most criticized feature [
 - Applied in a trivial way, positivity could produce partial or distorted outcomes [@clouder-king-2015].
 - It risks encouraging people to avoid problems they already know about [@clouder-king-2015].
 - It may repress important conversations, a concern raised by [[person:gervase-bushe|Gervase Bushe]] [@clouder-king-2015].
-- One study of practice found that some people saw AI as glossing over problems [@clouder-king-2015].
+- A review by Trajkovski and colleagues found some perceptions that AI glossed over problems [@clouder-king-2015].
 
-Stephen Fineman argued that by favoring only positive narratives, AI fails to value chances for positive change [@fitzgerald-2010]. Fineman also questioned the wider "positive" turn in organization studies, including the moral and cultural basis of positivity [@fineman-2006].
+Stephen Fitzgerald, Christine Oliver, and Joan Hoxsey quote Stephen Fineman's argument that by favoring only positive narratives, AI fails to value the chances for positive change in times of anger, anxiety, fear, or shame [@fitzgerald-2010]. Fineman also questioned the wider "positive" turn in organization studies, including the moral and cultural basis of positivity [@fineman-2006].
 
 ## The shadow
 
-Stephen Fitzgerald, Christine Oliver, and Joan Hoxsey examined AI's relation to the "shadow" [@fitzgerald-2010]. They define it as censored emotional or cognitive content [@fitzgerald-2010]. They describe three relationships [@fitzgerald-2010]:
+Fitzgerald and colleagues also examined AI's relation to the "shadow" [@fitzgerald-2010]. They define it as censored emotional or cognitive content [@fitzgerald-2010]. They describe three relationships [@fitzgerald-2010]:
 
 - AI can create a shadow through its "light" and through norms that censor [@fitzgerald-2010].
 - AI can act as an intervention into the shadow [@fitzgerald-2010].
@@ -111,7 +113,7 @@ The authors also suggest that treating AI as only about the positive is a largel
 
 ## Power and support
 
-Critics also raise power. One writer argued that AI must not ignore power within organizations [@clouder-king-2015]. The same writer is cited as warning that without powerful supporters, AI's results risk being set aside [@clouder-king-2015]. Bushe has written that AI does not magically overcome poor sponsorship, poor communication, or insensitive facilitation [@fitzgerald-2010]. See [[concept:od-and-power|Power and Organization Development]].
+Critics also raise power. Clouder and King cite Reed, among others, for the view that AI must not ignore power within organizations [@clouder-king-2015]. They also cite Reed's warning that without powerful supporters, AI's results risk being set aside [@clouder-king-2015]. Fitzgerald and colleagues quote Bushe as writing in 2007 that AI does not magically overcome poor sponsorship, poor communication, insensitive facilitation, or unaddressed organizational politics [@fitzgerald-2010]. See [[concept:od-and-power|Power and Organization Development]].
 
 ## Evidence and method
 

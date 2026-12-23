@@ -124,10 +124,10 @@ It drew on a study of a hospital in Ontario. The aim was to show how constructin
 
 ## Power in change strategy
 
-Robert Chin and [[person:kenneth-benne|Kenneth Benne]] described a power-coercive family of change strategies [@nickols-2016]. It assumes people generally do what they are told or can be made to do [@nickols-2016]. Its basic aim is to narrow people's options [@nickols-2016].
+Fred Nickols summarizes three change strategies from Robert Chin and [[person:kenneth-benne|Kenneth Benne]], one of them power-coercive [@nickols-2016]. In Nickols's summary, it assumes people generally do what they are told or can be made to do [@nickols-2016]. Its basic aim is to narrow people's options [@nickols-2016].
 
-A 2022 study of ways of talking about change describes a "unitary" view of organizations. In that view, the role of power and politics is largely ignored [@maes-2022].
+A 2022 literature review by Guido Maes and Geert Van Hootegem compares four discourses on organizational change [@maes-2022]. In the unitary view of one of them, the normative discourse, the role of power and politics is largely ignored [@maes-2022].
 
 ## Power in dialogic OD
 
-[[concept:dialogic-od|Dialogic OD]] works on the premise that reality is negotiated, and the negotiation may involve power and political processes [@bushe-marshak-2009]. [[person:gervase-bushe|Gervase Bushe]] and [[person:robert-marshak|Robert Marshak]] also report that critical theorists stress that any inquiry process contains seeds of domination and control [@bushe-marshak-2009].
+[[concept:dialogic-od|Dialogic OD]] works on the premise that reality is negotiated, and the negotiation may involve power and political processes [@bushe-marshak-2009]. [[person:gervase-bushe|Gervase Bushe]] and [[person:robert-marshak|Robert Marshak]] also report the view of critical theorists that every form of inquiry can carry some domination and control [@bushe-marshak-2009].

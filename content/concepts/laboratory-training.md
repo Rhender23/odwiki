@@ -2,7 +2,7 @@
 id: concept:laboratory-training
 title: Laboratory Training
 slug: laboratory-training
-summary: Laboratory training is a way of learning about yourself and groups, centered on an unstructured group called a T-group. It grew from a 1946 workshop and a 1947 summer session at Bethel, Maine. It has been used in organization development and is often called sensitivity training.
+summary: Laboratory training is a way of learning about yourself and groups, centered on an unstructured group called a T-group. It grew from a 1946 workshop and a 1947 summer session at Bethel, Maine. It has been used in organization development and is also called sensitivity training.
 aliases: [Laboratory education, Laboratory method, Sensitivity training, Laboratory learning]
 domains: [od]
 tags: [history, training, groups]
@@ -91,27 +91,27 @@ sources:
     consulted: excerpt
 ---
 
-Laboratory training, also called laboratory education, is a set of training courses that combine traditional methods with T-group or sensitivity training [@champion-1973]. The traditional methods include lectures, group problem-solving sessions, and role playing [@champion-1973]. The definition covers both personnel and organizational development [@champion-1973]. Roger Harrison used "sensitivity training," T-Group training, and laboratory training in human relations to mean the same thing [@harrison-1967].
+Laboratory training, also called laboratory education, is a set of training courses that combine traditional methods with T-group or sensitivity training [@champion-1973]. This definition comes from Bradford, Gibb, and [[person:kenneth-benne|Benne]] (1964), as quoted in a 1973 report by Joel Champion [@champion-1973]. The traditional methods it names include lectures, group problem-solving sessions, and role playing [@champion-1973]. The definition covers both personnel and organizational development [@champion-1973]. Roger Harrison used "sensitivity training," T-Group training, and laboratory training in human relations to mean the same thing [@harrison-1967].
 
 ## Origins
 
-The NTL Institute says it grew out of a discovery in 1946 [@ntl-legacy]. The staff resolved to carry on the participant-centered laboratory learning the following summer [@ntl-legacy]. That 1947 session was the first of what became the National Training Laboratory for Group Development [@ntl-legacy]. See [[study:national-training-laboratory-bethel-1947|the 1947 Bethel laboratory]] and [[organization:ntl-institute|the NTL Institute]].
+The NTL Institute traces itself to a 1946 workshop in New Britain, Connecticut, organized by [[person:kurt-lewin|Kurt Lewin]] [@ntl-legacy]. The workshop staff resolved to carry on the participant-centered laboratory learning the following summer [@ntl-legacy]. That 1947 session was the first of what became the National Training Laboratory for Group Development [@ntl-legacy]. See [[study:national-training-laboratory-bethel-1947|the 1947 Bethel laboratory]] and [[organization:ntl-institute|the NTL Institute]].
 
 [[person:robert-blake|Robert Blake]], who recalled the early laboratories years later, wrote that the core activity was the [[method:t-groups|T-group]] [@blake-1995]. The phrase "laboratory learning" has often been applied to T-groups and similar experiential programs [@batista-2018].
 
 ## How it works
 
-A T-group is a relatively unstructured group in which people take part as learners [@woodruff-1969]. One aim is greater awareness of emotional reactions in oneself and in others [@woodruff-1969].
+George Woodruff's 1969 thesis quotes Bradford, Gibb, and Benne, who define a T-group as a relatively unstructured group in which people take part as learners [@woodruff-1969]. One goal they list for laboratory training is greater awareness of emotional reactions in oneself and in others [@woodruff-1969].
 
-In Blake's account, T-groups met each morning for two hours [@blake-1995]. A group had no agenda, but it did have an assigned leader [@blake-1995].
+In Blake's account, T-groups met each morning for two hours [@blake-1995]. Each group had an assigned leader but no agenda [@blake-1995].
 
-Harrison described a range of designs, from lectures, case studies, and role playing to group-oriented and person-oriented T-groups [@harrison-1967]. Seen as a route to individual growth, the basic learning process was receiving feedback in the T-group [@harrison-1967]. Harrison cited Bennis on a broader aim: "a general improvement in adaptive capability for all members" [@harrison-1967].
+As an example, Harrison ordered training methods by depth of personal involvement, from lectures, case studies, and role playing to group-oriented and person-oriented T-groups [@harrison-1967]. Seen as a route to individual growth, the basic learning process was receiving feedback in the T-group [@harrison-1967]. Harrison cited Bennis on a broader aim: "a general improvement in adaptive capability for all members" [@harrison-1967].
 
 ## Evidence
 
-Studying the method is hard. Harrison argued that a control-group problem cannot be solved simply by forcing random assignment to training [@harrison-1967].
+Harrison argued that a control-group problem cannot be solved simply by forcing random assignment to training [@harrison-1967].
 
-A 1973 United States Air Force report by Joel Champion summarized major reviews:
+A 1973 United States Air Force report by Joel Champion summarized earlier reviews:
 
 - Dunnette and Campbell found little firm evidence of significant individual changes in attitude or outlook [@champion-1973].
 - They also concluded that T-group training is at least not incompatible with benefits to the organization [@champion-1973].

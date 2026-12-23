@@ -61,11 +61,11 @@ sources:
     consulted: excerpt
 ---
 
-A change agent is a person or team that takes on the work of helping or leading a deliberate change in a person, group, organization, or community. The agent may come from inside or outside the system being changed [@caldwell-2003].
+A change agent is a person or team that takes on the work of helping or leading a deliberate change in a person, group, organization, or community [@lippitt-watson-westley-1958] [@caldwell-2003]. The agent may come from inside or outside the system being changed [@caldwell-2003].
 
 ## Origins
 
-The staff of the [[organization:ntl-institute|National Training Laboratory]] adopted the term in 1947 [@lippitt-watson-westley-1958]. Raymond Caldwell traces the idea to the work of [[person:kurt-lewin|Kurt Lewin]] [@caldwell-2003].
+The staff of the [[organization:ntl-institute|National Training Laboratory]] adopted the term in 1947 [@lippitt-watson-westley-1958]. Raymond Caldwell traces one version of the idea, the change agent as an inside or outside consultant, to the work of [[person:kurt-lewin|Kurt Lewin]] [@caldwell-2003].
 
 In 1958, [[person:ronald-lippitt|Ronald Lippitt]], Jeanne Watson, and Bruce Westley used it for a wide range of helpers, whatever kind of system they normally worked with [@lippitt-watson-westley-1958]. Psychiatrists, clinical psychologists, and social workers were among them [@lippitt-watson-westley-1958]. A team of helpers could also be a change agent [@lippitt-watson-westley-1958].
 
@@ -81,7 +81,7 @@ Definitions differ in who counts.
 
 Lippitt and colleagues called the person or group being helped the [[concept:client-system|client system]] [@lippitt-watson-westley-1958]. The change agent often works directly with only one contracting part of that system [@lippitt-watson-westley-1958].
 
-In [[concept:planned-change|planned change]], the two work together. McClelland described it as a deliberate, collaborative process involving a change agent and a client system [@mcclelland-1968]. Where the approach relies on reeducating norms, agent and client learn from each other [@mcclelland-1968].
+In [[concept:planned-change|planned change]], the two work together. McClelland described it as a deliberate, collaborative process involving a change agent and a client system [@mcclelland-1968]. In the normative-reeducative approach, which McClelland takes from Robert Chin, agent and client learn from each other [@mcclelland-1968].
 
 An agent may also take different roles at different points in an intervention [@spencer-cullen-1978].
 
@@ -96,6 +96,6 @@ Caldwell objected to treating change agency as a single model [@caldwell-2003]. 
 
 ## Limitations and critiques
 
-Caldwell argued that the change agent of [[concept:organization-development|Organization Development]] (OD) appears best suited to planned change in fairly stable organizations [@caldwell-2003]. In this critique, the OD model also underplays the coercive and political side of power [@caldwell-2003]. Caldwell added that the role is rarely measured for effectiveness [@caldwell-2003].
+Caldwell argued that the change agent of [[concept:organization-development|Organization Development]] (OD) appears best suited to planned change in fairly stable organizations [@caldwell-2003]. In this critique, the OD model also underplays the coercive and political side of power [@caldwell-2003]. Caldwell added that this OD role is rarely measured for effectiveness [@caldwell-2003].
 
-Research on what makes an agent effective was limited [@spencer-cullen-1978]. A 1978 literature review reported one study that found no link between consulting experience and successful change [@spencer-cullen-1978]. Its authors cautioned that such findings came from only a few studies with weak methods [@spencer-cullen-1978].
+A 1978 literature review by Lyle Spencer and Bernard Cullen quoted Beer's 1976 statement that no research was available on the qualities of an effective consultant [@spencer-cullen-1978]. It also reported a 1976 study by Franklin that found no link between consulting experience and successful change [@spencer-cullen-1978]. Its authors cautioned that such findings came from only a few studies with weak methods [@spencer-cullen-1978].

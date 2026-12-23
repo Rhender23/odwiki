@@ -43,6 +43,8 @@ claims:
   - { claim: "Transformation was linked to supporting self-organizing change processes.", source: bushe-kassam-2005, location: "abstract", excerpt: "supporting self-organizing change processes", read: abstract }
   - { claim: "In 1995 Bushe wrote that there was no universally accepted method for doing an appreciative inquiry.", source: bushe-1995, location: "article text", excerpt: "Currently there is no universally accepted method for doing an appreciative inquiry.", read: excerpt }
   - { claim: "Bushe wrote that talking about a peak experience can easily degenerate into banter and cliche.", source: bushe-1995, location: "article text", excerpt: "can easily degenerate into social banter and cliché-ridden interaction.", read: excerpt }
+  - { claim: "Fineman locates those opportunities in periods of anger, anxiety, fear, or shame.", source: fitzgerald-2010, location: "p. 223, block quotation from Fineman 2006, p. 275", excerpt: "periods of anger, anxiety, fear, or shame", read: excerpt }
+  - { claim: "Bushe's list of what AI does not overcome includes unaddressed organizational politics.", source: fitzgerald-2010, location: "p. 221, quoting Bushe 2007", excerpt: "or un-addressed organizational politics", read: excerpt }
 working_definition: "Critiques of Appreciative Inquiry are the body of published arguments that question the assumptions, practice, or evidence of the change method called appreciative inquiry."
 definition_tests: { not_circular: pass, not_defined_by_effects_or_causes: pass, says_what_it_is_not_only_what_it_is_not: pass, not_too_broad: pass, not_too_narrow: pass }
 ---
