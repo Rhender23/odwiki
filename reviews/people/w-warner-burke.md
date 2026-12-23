@@ -1,31 +1,30 @@
 ---
 id: person:w-warner-burke
-round: 1
-verdict: fail
+round: 2
+verdict: pass
 reviewed: 2026-12-23
 reviewer_model: claude-opus-5-6
-entry_hash: 1c3c7a91edb80d80
-research_hash: d39c234b165ca1c9
-checks: { definition: pass, claims: pass, summary: pass, sources: pass, coverage: fail, filler: pass }
+entry_hash: 4355fd428c886ba7
+research_hash: 9b2fc3e0748ce7a0
+checks: { definition: pass, claims: pass, summary: pass, sources: pass, coverage: pass, filler: pass }
 claims_checked: 31
 claims_failed: 0
 ---
 
 ## Findings
 
-**Failure (coverage).** Quote: "It also separates two ideas that are often confused." No ledger row says climate and culture are often confused, and the sentence has no citation. The article says only that the authors "attempt to be very explicit about the distinction between climate and culture." Replace with: "The authors also set out to be explicit about the distinction between climate and culture [@burke-litwin-1992]." Ledger change needed: add a row for burke-litwin-1992 with the excerpt "attempt to be very explicit about the distinction between climate and culture", or, if no row is added, use the uncited lead-in "It also separates climate from culture." which the two existing climate and culture rows support.
+The round 1 failure is fixed. "It also separates climate from culture." now stands on the two climate and culture rows. The journal sentence now follows the profile ("He is also Editor of the").
 
-- Definition: pass. The first sentence identifies a person by role and field; the roles match the opened profiles.
-- Claims: pass. All 31 ledger rows were checked against the opened text and are supported.
-- Summary: pass. Under 60 words. First executive director and the 1992 model are both supported.
-- Sources: pass. All five exist and match their descriptions; the `consulted` values are honest.
+- Definition: pass. The first sentence identifies a person by role and field. The Teachers College article reports consulting for Fortune 500 companies, and the Quality & Equality biography describes consulting experience.
+- Claims: pass. All 31 rows were checked. The Teachers College profile, Quality & Equality and 1992 article excerpts were confirmed as word-for-word matches. The 2013 article and DOAJ abstract were confirmed in substance: the fetch tool summarized them and did not return each excerpt in full.
+- Summary: pass. Under 60 words. The first executive director role and the 1992 model are both supported.
+- Sources: pass. All five exist and match their descriptions. The `consulted` values are honest.
+- Coverage: pass. Every sentence traces to a ledger row.
 - Filler: pass. None found.
 - Living persons: pass. Only professional roles, degrees, publications and public awards appear.
+- Neighbors: no conflict with content/models/burke-litwin-model.md or content/people/george-litwin.md.
 
-Notes (not failures):
-- "Burke has been editor of the Journal of Applied Behavioral Science." The profile lists this as a current role ("is also Editor"). Clearer wording: "The Teachers College profile lists Burke as editor of the Journal of Applied Behavioral Science [@tc-faculty]."
-- The ledger row for the master's degree and doctorate quotes only the doctorate. The profile lists both.
-- The profile dates the OD Network Lifetime Achievement Award to 2003, so the year could be added.
+Note (not a failure): the profile dates the OD Network Lifetime Achievement Award to 2003, so the year could be added.
 
 Source URLs:
 - https://www.tc.columbia.edu/faculty/wwb3/ : opened.

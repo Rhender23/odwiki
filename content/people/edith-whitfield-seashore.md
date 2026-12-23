@@ -6,7 +6,7 @@ summary: "Edith Whitfield Seashore, known as Edie, was an American consultant in
 aliases: [Edie Seashore, Edith W. Seashore, Edie Whitfield]
 domains: [od]
 tags: [consulting, diversity, use-of-self]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }
@@ -29,7 +29,7 @@ sources:
   - id: lewin-center
     type: web
     authors: [The Lewin Center]
-    year: 2013
+    year: 2026
     title: "Our Founders"
     publisher: "The Lewin Center"
     url: https://www.thelewincenter.org/our-founders/

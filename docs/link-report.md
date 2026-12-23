@@ -2,54 +2,42 @@
 
 Generated 2026-12-23 by `npm run links`. Do not edit by hand.
 
-Published entries: 153. Planned entries: 259. Links between entries: 1765.
+Published entries: 173. Planned entries: 239. Links between entries: 2040.
 
 ## Most-wanted pages
 
 Planned entries that published entries already link to, most-linked first. Content runs build these first.
 
-1. `person:kathleen-dannemiller` (Kathleen Dannemiller): linked from 3
-2. `person:robert-jacobs` (Robert Jacobs): linked from 3
-3. `model:herzberg-two-factor` (Herzberg Two Factor): linked from 2
-4. `work:unfreezing-change-as-three-steps` (Unfreezing Change As Three Steps): linked from 2
-5. `person:edward-lawler` (Edward Lawler): linked from 2
-6. `person:john-dewey` (John Dewey): linked from 2
-7. `person:frederick-taylor` (Frederick Taylor): linked from 2
-8. `person:frederick-herzberg` (Frederick Herzberg): linked from 2
-9. `person:suresh-srivastva` (Suresh Srivastva): linked from 1
-10. `model:maslow-hierarchy` (Maslow Hierarchy): linked from 1
-11. `work:action-research-and-minority-problems` (Action Research And Minority Problems): linked from 1
-12. `work:organization-and-environment` (Organization And Environment): linked from 1
-13. `work:the-reflective-practitioner` (The Reflective Practitioner): linked from 1
-14. `person:w-warner-burke` (W Warner Burke): linked from 1
-15. `person:george-litwin` (George Litwin): linked from 1
-16. `person:edith-whitfield-seashore` (Edith Whitfield Seashore): linked from 1
-17. `person:charles-seashore` (Charles Seashore): linked from 1
-18. `person:michael-tushman` (Michael Tushman): linked from 1
-19. `person:paul-lawrence` (Paul Lawrence): linked from 1
-20. `person:jay-lorsch` (Jay Lorsch): linked from 1
-21. `person:michael-beer` (Michael Beer): linked from 1
-22. `person:clayton-alderfer` (Clayton Alderfer): linked from 1
-23. `person:thomas-cummings` (Thomas Cummings): linked from 1
-24. `person:richard-walton` (Richard Walton): linked from 1
-25. `person:reuben-harris` (Reuben Harris): linked from 1
-26. `person:diana-whitney` (Diana Whitney): linked from 1
-27. `person:kenneth-gergen` (Kenneth Gergen): linked from 1
-28. `person:john-kotter` (John Kotter): linked from 1
-29. `person:amy-edmondson` (Amy Edmondson): linked from 1
-30. `person:carl-rogers` (Carl Rogers): linked from 1
-31. `person:norbert-wiener` (Norbert Wiener): linked from 1
-32. `person:gregory-bateson` (Gregory Bateson): linked from 1
-33. `person:martin-buber` (Martin Buber): linked from 1
-34. `concept:od-and-power` (OD And Power): linked from 1
-35. `concept:critiques-of-appreciative-inquiry` (Critiques Of Appreciative Inquiry): linked from 1
-36. `study:rushton-mining-experiment` (Rushton Mining Experiment): linked from 1
+1. `model:kolb-learning-cycle` (Kolb Learning Cycle): linked from 1
+2. `person:peter-vaill` (Peter Vaill): linked from 1
+3. `person:michael-beer` (Michael Beer): linked from 1
+4. `person:clayton-alderfer` (Clayton Alderfer): linked from 1
+5. `person:thomas-cummings` (Thomas Cummings): linked from 1
+6. `person:richard-walton` (Richard Walton): linked from 1
+7. `person:reuben-harris` (Reuben Harris): linked from 1
+8. `person:diana-whitney` (Diana Whitney): linked from 1
+9. `person:kenneth-gergen` (Kenneth Gergen): linked from 1
+10. `person:john-kotter` (John Kotter): linked from 1
+11. `person:amy-edmondson` (Amy Edmondson): linked from 1
+12. `person:carl-rogers` (Carl Rogers): linked from 1
+13. `person:norbert-wiener` (Norbert Wiener): linked from 1
+14. `person:gregory-bateson` (Gregory Bateson): linked from 1
+15. `person:martin-buber` (Martin Buber): linked from 1
+16. `concept:od-and-power` (OD And Power): linked from 1
+17. `concept:critiques-of-appreciative-inquiry` (Critiques Of Appreciative Inquiry): linked from 1
+18. `study:rushton-mining-experiment` (Rushton Mining Experiment): linked from 1
 
 ## Unlinked mentions
 
 Entries that name another entry without linking to it. Linking runs add these links (never in locked entries).
 
+- `content/people/charles-seashore.md` mentions "Feedback": link to `concept:feedback`
+- `content/people/edith-whitfield-seashore.md` mentions "Lewin": link to `person:kurt-lewin`
+- `content/people/edith-whitfield-seashore.md` mentions "Feedback": link to `concept:feedback`
+- `content/people/frederick-taylor.md` mentions "Participation": link to `concept:participation`
+- `content/people/john-dewey.md` mentions "search": link to `method:search-conference`
 - `content/people/marvin-weisbord.md` mentions "Future Search": link to `work:future-search`
+- `content/people/michael-tushman.md` mentions "Paul R. Lawrence": link to `person:paul-lawrence`
 - `content/concepts/od-ethics.md` mentions "OD Network": link to `organization:od-network`
 - `content/concepts/organizational-effectiveness.md` mentions "Lewin": link to `person:kurt-lewin`
 - `content/concepts/organizational-effectiveness.md` mentions "search": link to `method:search-conference`
@@ -66,16 +54,15 @@ Entries that name another entry without linking to it. Linking runs add these li
 
 ## Weakly connected entries (fewer than 2 links in or out)
 
-- `person:richard-beckhard`: 5 in, 1 out
-- `concept:od-ethics`: 1 in, 5 out
-- `model:contingency-theory`: 1 in, 6 out
+- `person:richard-beckhard`: 7 in, 1 out
+- `concept:od-ethics`: 1 in, 6 out
 - `model:johari-window`: 1 in, 2 out
 - `model:kotter-eight-steps`: 0 in, 2 out
-- `model:punctuated-equilibrium`: 1 in, 2 out
 - `organization:esalen-institute`: 1 in, 5 out
 - `study:ahmedabad-textile-experiments`: 1 in, 5 out
 - `study:volvo-uddevalla`: 1 in, 6 out
 - `work:open-space-technology-a-users-guide`: 1 in, 3 out
+- `work:the-reflective-practitioner`: 1 in, 2 out
 - `listing:aom-odc-division`: 1 in, 1 out
 - `listing:cbodn`: 0 in, 1 out
 - `listing:isodc`: 1 in, 2 out
@@ -127,6 +114,9 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `person:fritz-perls`: Place of first publication of Ego, Hunger and Aggression (Wikipedia gives 1942 for the first publication with no place. O'Leary cites the 1947 edition.)
 - `person:fritz-perls`: Publication year of his autobiography, In and Out the Garbage Pail (O'Leary names the book, but the opened sample gives no year. The book itself was not opened.)
 - `person:fritz-perls`: His direct contact with OD practitioners other than Richard Wallen (Nakamura (2012) names Wallen. No other opened source documents Perls's own work with OD practitioners or organizations.)
+- `person:george-litwin`: Birth year and place (Searches for a biography and obituary found none.)
+- `person:george-litwin`: Degrees and training (No biography or author note found.)
+- `person:george-litwin`: Positions held over his career (Only the 1992 article's affiliation confirmed. Harvard and consulting posts unconfirmed.)
 - `person:gervase-bushe`: Year of his PhD (His professional bio names the degree and Case Western Reserve University but gives no year.)
 - `person:gervase-bushe`: Years of his appointments at Simon Fraser University (The 2009 JABS author note names him an associate professor; no source opened dates his appointments or promotion.)
 - `person:gervase-bushe`: First edition of Clear Leadership (His bio names only the 2009 edition. The first edition was not opened.)
@@ -174,6 +164,7 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `person:marvin-weisbord`: Year Productive Workplaces was first published (Only the 2012 anniversary edition's publisher text was read. It says 25 years had passed since the first edition but gives no year.)
 - `person:marvin-weisbord`: Years at Block Petrella Associates and Block Petrella Weisbord (The obituary and the 1976 article name the firms but give no dates.)
 - `person:marvin-weisbord`: Published critiques of the Six-Box Model and Future Search (Goldberg (2017) discusses limits of his legacy, but only the abstract was read. Burke and Bunker and Alban were planned but not opened.)
+- `person:michael-tushman`: Birth year and place (Harvard directory page gives none.)
 - `person:peter-senge`: Academic posts at MIT between 1978 and 1990 (Senge (2016) covers his years on Forrester's team; Fisher (2005) calls him an MIT instructor in 1990. No source read gives his titles or dates in between, or when he became senior lecturer.)
 - `person:rensis-likert`: Role in developing survey feedback (No opened source names Likert as a developer of survey feedback. His 1961 and 1967 books may say more; only their catalog records were read.)
 - `person:richard-beckhard`: Birth year (Not yet added with a source.)
@@ -206,6 +197,9 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `person:stanley-seashore`: Doctoral advisor (Neither the obituary nor the autobiography names one.)
 - `person:stanley-seashore`: Years he led ISR's organizational research group and chaired the Organizational Psychology Program (The autobiography gives roles without dates.)
 - `person:stanley-seashore`: Honors and awards (None named in the obituary or autobiography.)
+- `person:suresh-srivastva`: Birth year and place (Taos memorial and Case news obituary of 2010 give none; searches for a biography found none.)
+- `person:suresh-srivastva`: Degrees and where they were earned (Not in the Taos memorial or Case obituary.)
+- `person:w-warner-burke`: Birth year and place (Teachers College profile and news page and the Quality & Equality biography give none.)
 - `person:warren-bennis`: Ideas or methods he is best known for (Sources read do not tie him to psychological safety. The Edmondson and Lei (2014) abstract names no early authors. Needs the full text of Schein and Bennis (1965) or of a review that cites it.)
 - `person:warren-bennis`: Who influenced his work (Thinkers50 says he studied under Douglas McGregor but does not describe McGregor's influence.)
 - `person:warren-bennis`: Whether he studied or trained with Herbert Shepard and Edgar Schein (Sources read confirm only that he co-wrote works with them.)

@@ -6,7 +6,7 @@ summary: Edward E. Lawler III is a scholar of organizations who holds a doctorat
 aliases: [Ed Lawler, Edward Lawler, Edward Emmet Lawler III]
 domains: [od]
 tags: [motivation, work design, organizational effectiveness]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }
@@ -90,7 +90,7 @@ Edward E. Lawler III is a scholar whose research topics include compensation, or
 
 ## Contributions to OD
 
-S. A. Mohrman calls Lawler a central figure in organizational behavior, management, and Organization Development [@mohrman-2017].
+S. A. Mohrman calls Lawler a central figure in organizational behavior, management, and [[concept:organization-development|Organization Development]] [@mohrman-2017].
 
 **Motivation and involvement.** Lawler generated and tested frameworks about motivation and performance [@mohrman-2017]. He also developed a high-involvement management framework [@mohrman-2017].
 

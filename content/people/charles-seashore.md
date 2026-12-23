@@ -2,11 +2,11 @@
 id: person:charles-seashore
 title: Charles N. Seashore
 slug: charles-seashore
-summary: "Charles N. Seashore, known as Charlie, was an American social psychologist. He joined the NTL Institute in the 1950s as a research assistant. In organization development he taught and mentored practitioners and wrote about how people choose to use themselves in their work, including with his wife, Edie Seashore."
+summary: "Charles N. Seashore, known as Charlie, was an American organizational consultant trained in social psychology. He first went to the NTL Institute in 1957 as a research assistant. He taught and mentored practitioners of organization development and wrote about how people choose to use themselves in their work, including with his wife, Edie Seashore."
 aliases: [Charlie Seashore, Charles Seashore]
 domains: [od]
 tags: [consulting, group-dynamics, use-of-self]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }
@@ -14,7 +14,7 @@ moderation: { locked: false }
 living: false
 born: 1932
 died: 2013
-roles: [Social psychologist, Organization development consultant, Faculty member]
+roles: [Organizational consultant, Executive coach, Faculty member]
 affiliations: [organization:ntl-institute]
 known_for: [concept:use-of-self]
 related: [person:edith-whitfield-seashore, person:ronald-lippitt, person:kurt-lewin]
@@ -29,7 +29,7 @@ sources:
   - id: lewin-center
     type: web
     authors: [The Lewin Center]
-    year: 2013
+    year: 2026
     title: "Our Founders"
     publisher: "The Lewin Center"
     url: https://www.thelewincenter.org/our-founders/
@@ -83,7 +83,7 @@ sources:
     consulted: excerpt
 ---
 
-Charles N. Seashore (June 19, 1932, to January 20, 2013), known as Charlie, was an American social psychologist [@lewin-center] [@sfc-charles]. He worked with the [[organization:ntl-institute|NTL Institute]] and as an organizational consultant [@sfc-charles]. Mary M. Nash writes that he embodied characteristics of the consummate [[concept:organization-development|organization development]] (OD) scholar-practitioner [@nash-2014].
+Charles N. Seashore (June 19, 1932, to January 20, 2013), known as Charlie, was an American organizational consultant and teacher trained in social psychology [@lewin-center] [@sfc-charles]. He joined the staff of the [[organization:ntl-institute|NTL Institute]] in 1962 [@lewin-center]. Mary M. Nash writes that he embodied characteristics of the consummate [[concept:organization-development|organization development]] (OD) scholar-practitioner [@nash-2014].
 
 ## Contributions
 
@@ -97,7 +97,7 @@ Charles N. Seashore (June 19, 1932, to January 20, 2013), known as Charlie, was 
 
 Seashore was born in Eugene, Oregon, and grew up in Wilmette, Illinois [@lewin-center]. Sally Helgesen writes that his grandfather had been instrumental in bringing [[person:kurt-lewin|Kurt Lewin]] to the University of Iowa [@helgesen-2006]. He earned a B.A. in psychology and an M.A. in sociology from the University of Colorado [@lewin-center]. In 1961 he earned a Ph.D. in social psychology from the University of Michigan as a student of [[person:ronald-lippitt|Ronald Lippitt]] [@lewin-center].
 
-He went to Bethel, Maine, as a research assistant at NTL, where he met Edith Whitfield [@sfc-charles]. She was his first NTL trainer [@helgesen-2006]. They married in 1961 [@sfc-charles]. He joined the NTL staff in 1962 [@lewin-center] and became a program director [@helgesen-2006]. He also began a long association with the National Institutes of Health [@helgesen-2006].
+In 1957 he went to Bethel, Maine, as a research assistant at NTL, where he met Edith Whitfield [@sfc-charles]. She was his first NTL trainer [@helgesen-2006]. They married in 1961 [@sfc-charles]. He became a program director at NTL [@helgesen-2006]. He also began a long association with the National Institutes of Health [@helgesen-2006].
 
 In 1972 he opened a private consulting practice and began teaching in graduate programs [@lewin-center]. He served on the faculty of Fielding Graduate University from 1985 [@helgesen-2006]. He also held posts at the Washington School of Psychiatry and Johns Hopkins University [@sfc-charles]. He worked as an executive coach and consultant in Washington, D.C., for over 40 years [@sfc-charles]. He was a founder and president of The Lewin Center [@lewin-center].
 

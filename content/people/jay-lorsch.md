@@ -6,7 +6,7 @@ summary: Jay W. Lorsch (1932 to 2025) was a Harvard Business School professor wh
 aliases: [Jay W. Lorsch, Jay William Lorsch]
 domains: [od]
 tags: [scholar, organization-design]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }
@@ -147,7 +147,7 @@ Jay William Lorsch (October 8, 1932, to August 5, 2025) was a Harvard Business S
 
 **Differentiation and integration.** With [[person:paul-lawrence|Paul Lawrence]], Lorsch wrote [[work:organization-and-environment|*Organization and Environment*]]. The book argued that there is no single recipe for organizational effectiveness [@hbs-lorsch-2025]. It studied ten firms in plastics, food, and containers [@hinings-greenwood-meyer-2018]. Differentiation here means dividing tasks and responsibilities among departments or other subunits [@hinings-greenwood-meyer-2018]. Integration means achieving coordinated effort among those parts [@hinings-greenwood-meyer-2018]. A 1967 journal article compared six organizations in the same industrial environment [@lawrence-lorsch-1967-asq]. That environment required high performers to be both highly differentiated and well integrated [@lawrence-lorsch-1967-asq]. Hinings, Greenwood, and Meyer write that the book added the term [[model:contingency-theory|contingency theory]] to organization theory [@hinings-greenwood-meyer-2018].
 
-**Fit between task, organization, and people.** In 1970, John Morse and Lorsch argued that [[person:douglas-mcgregor|McGregor's]] Theory Y does not explain motivation in all circumstances [@morse-lorsch-1970]. They held that a person's central need is a sense of competence [@morse-lorsch-1970]. That need is most likely met when task and organization fit [@morse-lorsch-1970]. Lorsch later wrote *Organizations and Their Members: A Contingency Theory* (1974) [@hbs-lorsch-2025].
+**Fit between task, organization, and people.** In 1970, John Morse and Lorsch argued that [[person:douglas-mcgregor|McGregor's]] [[model:theory-x-and-theory-y|Theory Y]] does not explain motivation in all circumstances [@morse-lorsch-1970]. They held that a person's central need is a sense of competence [@morse-lorsch-1970]. That need is most likely met when task and organization fit [@morse-lorsch-1970]. Lorsch later wrote *Organizations and Their Members: A Contingency Theory* (1974) [@hbs-lorsch-2025].
 
 **Corporate boards.** Lorsch and Elizabeth MacIver found that boards were acting more like pawns than the potentates the law intended [@lorsch-2013]. Their book was *Pawns or Potentates* (1989) [@lorsch-2013]. Lorsch later reported that chief executives and the Business Roundtable argued the research must be flawed [@lorsch-2013].
 

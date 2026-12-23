@@ -8,8 +8,8 @@ domains: [od]
 tags: [organizational-learning, reflective-practice, theory]
 status: published
 created: 2026-12-03
-updated: 2026-12-04
-review: { status: automated, last_reviewed: 2026-12-04, reviewer: automated }
+updated: 2026-12-23
+review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }
 moderation: { locked: false }
 living: false
 born: 1930
@@ -17,7 +17,7 @@ died: 1997
 roles: [Philosopher, Ford Professor of Urban Studies and Education at MIT, Senior staff member at Arthur D. Little, Co-founder of the Organization for Social and Technological Innovation]
 known_for: [concept:double-loop-learning, work:the-reflective-practitioner]
 influenced_by: [person:john-dewey]
-related: [person:chris-argyris, concept:organizational-learning, concept:learning-organization, concept:action-research, work:organizational-learning-a-theory-of-action-perspective]
+related: [person:chris-argyris, concept:organizational-learning, concept:learning-organization, concept:action-research, work:organizational-learning-a-theory-of-action-perspective, work:the-reflective-practitioner]
 same_as: []
 fact_sources:
   born: [lex-schon, infed-schon]
@@ -121,7 +121,7 @@ He gave the 1970 Reith Lectures in London [@infed-schon]. He began at MIT as a v
 
 **Organizational learning.** At MIT, Schön began a long collaboration with Chris Argyris [@infed-schon]. They worked on theories of action and on single-loop and double-loop learning, central ideas in [[concept:organizational-learning|organizational learning]] [@ramage-2017]. Smith dates their account of single-loop learning to their 1974 work [@infed-schon].
 
-**Reflective practice.** Schön challenged technical rationality, which he called a positivist epistemology of practice [@infed-schon]. In a 1992 paper he analyzed a loss of confidence in professional knowledge. He argued that professional education rests on a positivist philosophy that favors the technical, the testable, and the objective. He proposed instead an epistemology of practice based on reflection in and on practice [@schon-1992]. Reflection-in-action is sometimes described as thinking on one's feet. Reflection-on-action happens later, after the encounter [@infed-schon]. His books on the theme include [[work:the-reflective-practitioner|The Reflective Practitioner]] and *Educating the Reflective Practitioner* [@mit-news-1997].
+**Reflective practice.** Schön challenged technical rationality, which Usher and colleagues describe as a positivist epistemology of practice [@infed-schon]. In a 1992 paper he analyzed a loss of confidence in professional knowledge. He argued that professional education rests on a positivist philosophy that favors the technical, the testable, and the objective. He proposed instead an epistemology of practice based on reflection in and on practice [@schon-1992]. Reflection-in-action is sometimes described as thinking on one's feet. Reflection-on-action happens later, after the encounter [@infed-schon]. His books on the theme include [[work:the-reflective-practitioner|The Reflective Practitioner]] and *Educating the Reflective Practitioner* [@mit-news-1997].
 
 **Policy frames.** With Martin Rein, Schön wrote *Frame Reflection* (1994), on how intractable policy controversies can be reconciled [@infed-schon].
 

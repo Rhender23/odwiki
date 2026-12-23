@@ -6,7 +6,7 @@ summary: Kathleen (Kathie) Dannemiller (1929–2003) was an American consultant 
 aliases: [Kathie Dannemiller, Kathy Dannemiller, Kathleen D. Dannemiller]
 domains: [od]
 tags: [large-group, consulting, practitioner]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }
@@ -115,7 +115,7 @@ sources:
     consulted: excerpt
 ---
 
-Kathleen D. Dannemiller (1929–2003), known as Kathie, was an American consultant in Organization Development (OD) [@obituary-2003] [@dta-history]. She cofounded the firm Dannemiller Tyson Associates [@dta-history]. Her firm's early large group work was known as the Large Group Interactive Process [@dta-history]. The approach was later called [[method:real-time-strategic-change|Real Time Strategic Change]] and then [[method:whole-scale-change|Whole-Scale Change]] [@bunker-alban-2006].
+Kathleen D. Dannemiller (1929–2003), known as Kathie, was an American consultant in [[concept:organization-development|Organization Development]] (OD) [@obituary-2003] [@dta-history]. She cofounded the firm Dannemiller Tyson Associates [@dta-history]. Her firm's early large group work was known as the Large Group Interactive Process [@dta-history]. The approach was later called [[method:real-time-strategic-change|Real Time Strategic Change]] and then [[method:whole-scale-change|Whole-Scale Change]] [@bunker-alban-2006].
 
 ## Contributions
 
@@ -131,7 +131,7 @@ In 1992 Dannemiller and Jacobs published "Changing the Way Organizations Change"
 
 ### The change formula
 
-Silverman presents a [[model:beckhard-harris-change-formula|change formula]] as revised by Dannemiller and based on the work of Richard Beckhard and Reuben Harris [@silverman-2000].
+Silverman presents a [[model:beckhard-harris-change-formula|change formula]] as revised by Dannemiller and based on the work of [[person:richard-beckhard|Richard Beckhard]] and Reuben Harris [@silverman-2000].
 
 ## Life and career
 
@@ -143,7 +143,7 @@ She and Chuck Tyson founded Dannemiller Tyson Associates in 1984 [@dta-history].
 
 ## Influence and legacy
 
-Five authors of a handbook chapter about her write that she was the first to facilitate large groups in an interactive process that got real work done [@blixt-2017]. Her firm says she received the Organization Development Network's Lifetime Achievement Award near the end of her life [@dta-history].
+Five authors of a handbook chapter about her write that she was the first to guide large groups in an interactive process that got real work done [@blixt-2017]. Her firm says she received the [[organization:od-network|Organization Development Network]]'s Lifetime Achievement Award near the end of her life [@dta-history].
 
 ## Assessment
 

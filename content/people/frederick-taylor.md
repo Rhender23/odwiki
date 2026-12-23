@@ -2,11 +2,11 @@
 id: person:frederick-taylor
 title: Frederick Winslow Taylor
 slug: frederick-taylor
-summary: Frederick Winslow Taylor (1856–1915) was an American engineer known as the father of scientific management, in which managers study and plan work in detail. In Organization Development, his approach is a point of contrast for later work on job design, human relations, and open systems.
+summary: Frederick Winslow Taylor (1856–1915) was an American engineer known as the father of scientific management, in which managers study and plan work in detail. Later work on human relations and open systems set itself against his approach.
 aliases: [Frederick Taylor, F. W. Taylor]
 domains: [od]
 tags: [scientific management, work design]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }
@@ -100,24 +100,24 @@ sources:
     consulted: excerpt
 ---
 
-Frederick Winslow Taylor (1856 to 1915) was an American engineer whose ideas earned him the title "Father of Scientific Management" [@asme-taylor]. Scientific management treats management as a science with defined laws, rules, and principles [@taylor-1911]. For Organization Development, Taylor matters as a starting point that later work on motivation, job design, and systems answered [@grant-2010] [@katz-1980].
+Frederick Winslow Taylor (1856 to 1915) was an American engineer whose ideas earned him the title "Father of Scientific Management" [@asme-taylor]. Scientific management treats management as a science with defined laws, rules, and principles [@taylor-1911]. Grant and colleagues write that it sparked a reaction, from which the human relations movement was born [@grant-2010]. Daniel Katz later set open system theory against it [@katz-1980].
 
 ## Scientific management
 
 In *The Principles of Scientific Management* (1911), Taylor wrote that managers should select, train, teach, and develop each worker scientifically [@taylor-1911]. He described a system in which management plans each worker's task at least a day in advance [@taylor-1911]. He called for "an almost equal division of the work and the responsibility" between managers and workers [@taylor-1911]. He also wrote that the principal object of management should be to secure maximum prosperity for the employer, coupled with that of each employee [@taylor-1911]. Adam Grant, Yitzhak Fried, and Tina Juillerat note that he used time and motion studies to systematize the division of labor [@grant-2010].
 
-## What later OD work answered
+## Later responses
 
 **Motivation and job design.** Grant and colleagues write that attempts to achieve efficiency were pursued at the expense of employee satisfaction and motivation [@grant-2010]. They connect this cost to the [[concept:human-relations-movement|human relations]] response [@grant-2010].
 
-**Systems.** Daniel Katz wrote that organizational and industrial psychology had been linked with Taylor's scientific management [@katz-1980]. Writing about the [[model:open-systems-model|open systems approach]] he developed with Robert Kahn, he said that older view accepted existing structures as givens [@katz-1980].
+**Systems.** Daniel Katz wrote that organizational and industrial psychology had been linked with Taylor's scientific management [@katz-1980]. Writing about the [[model:open-systems-model|open systems approach]] he developed with Robert Kahn, he said the older view, Taylor's scientific management or Weber's classic bureaucracy, accepted existing structures as givens [@katz-1980].
 
-**Participation and output.** Edwin Locke writes that Taylor did not favor manual workers taking part in management [@locke-1982]. Taylor did want workers to suggest improvements once they had mastered the best known methods [@locke-1982]. Locke also argues that Taylor identified restriction of output, which Taylor called "soldiering," decades before the Hawthorne studies [@locke-1982]. In Locke's account, Taylor saw it as a problem to remove, while [[person:elton-mayo|Elton Mayo]] saw it as a lasting human need [@locke-1982].
+**Participation and output.** Edwin Locke writes that Taylor did not advocate manual workers taking part in management [@locke-1982]. Taylor did want workers to suggest improvements once they had mastered the best known methods [@locke-1982]. Locke also argues that Taylor identified restriction of output, which Taylor called "soldiering," decades before the [[study:hawthorne-studies|Hawthorne studies]] [@locke-1982]. In Locke's account, Taylor saw it as a problem caused by poor management, while [[person:elton-mayo|Elton Mayo]] saw it as a lasting human need [@locke-1982].
 
 ## Career
 
-Taylor was born to a wealthy Philadelphia family [@asme-taylor]. He began as a laborer at Midvale Steel and rose quickly in the company [@asme-taylor]. He wrote *A Piece-Rate System* (1895) and *Shop Management* (1903) [@stevens-fwt]. His 1906 paper "On the Art of Cutting Metals" was his presidential address to the American Society of Mechanical Engineers [@stevens-fwt]. He promoted his system until his death [@asme-taylor].
+Taylor was born to a wealthy Philadelphia family [@asme-taylor]. After an apprenticeship in a machine shop, he worked as a laborer at Midvale Steel and rose quickly in the company [@asme-taylor]. He wrote *A Piece-Rate System* (1895) and *Shop Management* (1903) [@stevens-fwt]. His 1906 paper "On the Art of Cutting Metals" was his presidential address to the American Society of Mechanical Engineers [@stevens-fwt]. He promoted his system until his death [@asme-taylor].
 
 ## Assessment
 
-Accounts of Taylor differ. Locke concluded that most major criticisms of Taylor are unjustified, though the charge of overspecialization is partly justified [@locke-1982]. He also wrote that managers had accepted Taylor's views well [@locke-1982]. Sally Helgesen, reviewing [[person:marvin-weisbord|Marvin Weisbord]]'s *Productive Workplaces*, describes Taylor as "both an efficiency engineer and a fierce advocate of workplace democracy" [@helgesen-2012]. She points to a struggle between Taylor's holistic instincts and his wish to measure performance [@helgesen-2012].
+Accounts of Taylor differ. Locke concluded that most major criticisms of Taylor are unjustified, though the charge of overspecialization is partly justified [@locke-1982]. He also wrote that managers had accepted Taylor's views well [@locke-1982]. Sally Helgesen, reviewing [[person:marvin-weisbord|Marvin Weisbord]]'s *[[work:productive-workplaces|Productive Workplaces]]*, describes Taylor as "both an efficiency engineer and a fierce advocate of workplace democracy" [@helgesen-2012]. She points to a struggle between Taylor's holistic instincts and his wish to measure performance [@helgesen-2012].

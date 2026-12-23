@@ -6,7 +6,7 @@ summary: Unfreezing Change as Three Steps is a 2016 journal article by Stephen C
 aliases: ["Unfreezing change as three steps: Rethinking Kurt Lewin's legacy for change management", "Cummings, Bridgman, and Brown (2016)"]
 domains: [od]
 tags: [article, history, change]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }

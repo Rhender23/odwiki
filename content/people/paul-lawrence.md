@@ -6,7 +6,7 @@ summary: Paul R. Lawrence (1922 to 2011) was a Harvard Business School professor
 aliases: [Paul R. Lawrence, Paul Roger Lawrence]
 domains: [od]
 tags: [scholar, organization-design]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }
@@ -154,7 +154,7 @@ sources:
     consulted: excerpt
 ---
 
-Paul R. Lawrence (April 26, 1922, to November 1, 2011) was a Harvard Business School professor of organizational behavior [@wikipedia-paul-lawrence] [@encyclopedia-com-lawrence]. Lawrence's work covered organization design, leadership, and change [@tushman-2017]. Michael Tushman calls Lawrence one of the earliest and most influential figures in the emergence of organizational behavior [@tushman-2017].
+Paul R. Lawrence (April 26, 1922, to November 1, 2011) was a Harvard Business School professor of organizational behavior [@wikipedia-paul-lawrence] [@encyclopedia-com-lawrence]. Lawrence's work covered organization design, leadership, and change [@tushman-2017]. [[person:michael-tushman|Michael Tushman]] calls Lawrence one of the earliest and most influential figures in the emergence of organizational behavior [@tushman-2017].
 
 ## Contributions
 

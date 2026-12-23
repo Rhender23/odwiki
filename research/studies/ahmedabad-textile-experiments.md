@@ -14,7 +14,7 @@ searches:
   - { where: "web fetch", query: "ILO, The Ahmedabad Experiment in Labour-Management Relations II", note: "Concerns mill management reorganization; no weaving-shed findings, so not used." }
 sources_read:
   - { id: miller-1975, tier: primary, read: abstract, note: "Eric Miller worked on the Ahmedabad project with Rice, so this follow-up is a participant's account of its own work. Abstract read through OpenAlex and the Sage page." }
-  - { id: trist-1981, tier: secondary, read: excerpt, note: "Trist was a founder of the Tavistock sociotechnical work; an insider history. Ahmedabad passage, pp. 18-19. Its summary of Miller conflicts with Miller's own abstract." }
+  - { id: trist-1981, tier: secondary, read: excerpt, note: "Trist was a founder of the Tavistock sociotechnical work; an insider history. Ahmedabad passage, pp. 18-19. Its account of the loomsheds conflicts with Miller's own abstract." }
   - { id: banerjee-2026, tier: secondary, read: excerpt, critical: true, note: "Peer-reviewed critical historiography in Organization using archival work; argues the standard account leaves out spinners and the union." }
   - { id: haensel-2022, tier: secondary, read: abstract, critical: true, note: "Conference abstract by a labor historian on wage categories and the group system." }
   - { id: haensel-thesis, tier: secondary, read: excerpt, note: "Doctoral thesis on wage regulation in Ahmedabad; only the early pages were reachable, not the chapter on the experiment." }
@@ -86,7 +86,7 @@ The change came amid automation in the Ahmedabad textile industry. Banerjee repo
 
 ## Replications and critiques
 
-Miller's follow-up is the main later test (miller-1975). Trist (p. 19) summarizes Miller the other way round, saying the non-automatic sheds regressed and the automatic ones kept the method. Miller's own abstract is followed for what Miller found, and the conflict is reported. Banerjee argues that the account of success omitted the spinners and the union (banerjee-2026). The group method did not spread to other mills as expected (trist-1981).
+Miller's follow-up is the main later test (miller-1975). Trist (p. 19) gives the reverse: citing Miller, he says the non-automatic sheds regressed, and he adds in his own voice that the automatic ones kept the method. Miller's own abstract is followed for what Miller found, and the conflict is reported. Banerjee argues that the account of success omitted the spinners and the union (banerjee-2026). The group method did not spread to other mills as expected (trist-1981).
 
 ## Significance
 
@@ -98,4 +98,4 @@ Measured output and damage figures from Rice's reports: not read, since Rice (19
 
 ## Proposed links and relations
 
-concept:sociotechnical-systems, concept:autonomous-work-groups, study:longwall-coal-mining-study, organization:tavistock-institute, person:eric-trist. Planned: person:a-k-rice, person:eric-miller. The published entries model:open-systems-model follow Trist on which sheds kept group working; Miller's abstract says otherwise.
+concept:sociotechnical-systems, concept:autonomous-work-groups, study:longwall-coal-mining-study, organization:tavistock-institute, person:eric-trist. Planned: person:a-k-rice, person:eric-miller. model:open-systems-model gives both accounts of which sheds kept group working.

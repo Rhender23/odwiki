@@ -6,7 +6,7 @@ summary: Maslow's hierarchy of needs is a theory that people's basic needs come 
 aliases: [Hierarchy of needs, Need hierarchy theory, Maslow's pyramid]
 domains: [od]
 tags: [motivation]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }
@@ -134,7 +134,7 @@ Maslow placed the theory in the functionalist tradition of James and Dewey [@mas
 
 [[person:douglas-mcgregor|Douglas McGregor]] brought Maslow's work into management studies [@bridgman-2019]. McGregor first met the theory in 1944 and drew on it to develop [[model:theory-x-and-theory-y|Theory X and Theory Y]] [@bridgman-2019]. The idea that people pursue only one need at a time comes from McGregor, not Maslow, according to Todd Bridgman and coauthors [@bridgman-2019].
 
-Cait Caffrey writes that Frederick Herzberg based the research behind the [[model:herzberg-two-factor|two-factor theory]] on the hierarchy [@caffrey-2022]. A 1977 United States Air Force report said [[method:job-enrichment|job enrichment]] rests on self-actualization principles that Maslow first developed [@watson-zumbro-1977]. The same report grouped job enrichment with Organization Development activities [@watson-zumbro-1977].
+Cait Caffrey writes that [[person:frederick-herzberg|Frederick Herzberg]] based the research behind the [[model:herzberg-two-factor|two-factor theory]] on the hierarchy [@caffrey-2022]. A 1977 United States Air Force report said [[method:job-enrichment|job enrichment]] rests on self-actualization principles that Maslow first developed [@watson-zumbro-1977]. The same report grouped job enrichment with [[concept:organization-development|Organization Development]] activities [@watson-zumbro-1977].
 
 ## The pyramid
 

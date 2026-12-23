@@ -11,11 +11,11 @@ searches:
   - { where: web search, query: "Charles Seashore personal support system NTL article" }
   - { where: web search, query: "\"Charlie Seashore\" consummate scholar-practitioner Journal of Applied Behavioral Science" }
 sources_read:
-  - { id: lewin-center, tier: primary, read: excerpt, note: "Founders page of a center the Seashores co-founded. The Edie Seashore section is partly in her own words; the Charles Seashore section is a memorial biography. Self-description and tribute, favorable. No year is printed; the page reports the 2013 deaths, so the record gives 2013." }
+  - { id: lewin-center, tier: primary, read: excerpt, note: "Founders page of a center the Seashores co-founded. The Edie Seashore section is partly in her own words; the Charles Seashore section is a memorial biography. Self-description and tribute, favorable. Undated page; the year in the entry is the access year." }
   - { id: helgesen-2006, tier: secondary, read: excerpt, note: "Magazine profile of the couple by Sally Helgesen, strategy+business, November 30, 2006. Admiring journalism based on interviews." }
   - { id: nash-2014, tier: secondary, read: abstract, note: "Abstract read on the Sage page. A favorable life-and-work article in a peer-reviewed journal." }
   - { id: sfc-charles, tier: tertiary, read: excerpt, note: "Death notice published in the San Francisco Chronicle, read on Legacy.com. Likely family-written." }
-  - { id: cheung-judge-jamieson-uos, tier: secondary, read: excerpt, note: "Practitioner research report on use of self; advocates of the idea. Pages 4-7 passages." }
+  - { id: cheung-judge-jamieson-uos, tier: secondary, read: excerpt, note: "Practitioner research report on use of self; advocates of the idea. Pages 4-7 passages. No year is printed; 2020 comes from the file's upload stamp." }
 claims:
   - { claim: "Charles Seashore was born June 19, 1932, in Eugene, Oregon, and raised in Wilmette.", source: lewin-center, location: "Charles Seashore section", excerpt: "Charlie was born June 19, 1932, to Robert and Marjorie Seashore in Eugene, Oregon, raised in Wilmette", read: excerpt }
   - { claim: "He grew up in Wilmette, Illinois.", source: sfc-charles, location: "obituary", excerpt: "Born June 19, 1932 to Robert and Marjorie Seashore Charlie grew up in Wilmette, IL.", read: excerpt }
@@ -23,7 +23,7 @@ claims:
   - { claim: "He received a B.A. in psychology and an M.A. in sociology from the University of Colorado.", source: lewin-center, location: "Charles Seashore section", excerpt: "He received a B.A. in psychology and an M.A. in sociology from the University of Colorado.", read: excerpt }
   - { claim: "He earned a Ph.D. in social psychology at Michigan in 1961 as a student of Ronald Lippitt.", source: lewin-center, location: "Charles Seashore section", excerpt: "In 1961, he earned a Ph.D. in social psychology at the University of Michigan as a student of Ronald Lippitt", read: excerpt }
   - { claim: "His grandfather was instrumental in bringing Kurt Lewin to the University of Iowa.", source: helgesen-2006, location: "article", excerpt: "his grandfather had been instrumental in bringing Kurt Lewin to the University of Iowa", read: excerpt }
-  - { claim: "He went to Bethel as a research assistant at NTL.", source: sfc-charles, location: "obituary", excerpt: "Charlie went to Bethel, ME as a research assistant at the National Training Laboratories (NTL) Institute", read: excerpt }
+  - { claim: "In 1957 he went to Bethel as a research assistant at NTL.", source: sfc-charles, location: "obituary", excerpt: "In 1957, Charlie went to Bethel, ME as a research assistant at the National Training Laboratories (NTL) Institute", read: excerpt }
   - { claim: "In 1962 he joined the NTL staff.", source: lewin-center, location: "Charles Seashore section", excerpt: "In 1962, Charlie joined the staff of the National Training Laboratories Institute for Applied Behavioral Science.", read: excerpt }
   - { claim: "He was a research assistant at NTL.", source: lewin-center, location: "Charles Seashore section", excerpt: "as a research assistant at the National Training Laboratories (NTL) Institute", read: excerpt }
   - { claim: "At Bethel he met Edith Whitfield.", source: sfc-charles, location: "obituary", excerpt: "where he met Edith Whitfield.", read: excerpt }
@@ -61,7 +61,7 @@ claims:
 
 ## Scope plan
 
-Charles N. Seashore was an American social psychologist, NTL member and faculty member at Fielding (confirm). Aliases: Charlie Seashore. Not Carl Seashore or Stanley Seashore (most search hits are those two).
+Charles N. Seashore was an American consultant trained in social psychology, NTL member and faculty member at Fielding (confirm). Aliases: Charlie Seashore. Not Carl Seashore or Stanley Seashore (most search hits are those two).
 
 **Living:** deceased. A 2013 tribute, opened, says Charlie and Edie Seashore passed away in 2013: https://strategy-business.com/blog/A-Tribute-to-Four-Elders-Engelbart-Seashore-Seashore-and-Burns (no exact dates).
 
@@ -86,7 +86,7 @@ He earned a B.A. in psychology and an M.A. in sociology from the University of C
 
 ## Career and affiliations
 
-He went to Bethel as an NTL research assistant (sfc-charles; lewin-center), joined the staff in 1962 (lewin-center), and became a program director (helgesen-2006). He opened a private practice in 1972 (lewin-center), taught at Fielding from 1985 (helgesen-2006), and held posts at the Washington School of Psychiatry and Johns Hopkins (sfc-charles). He was a founder and president of The Lewin Center (lewin-center).
+He went to Bethel as an NTL research assistant in 1957 (sfc-charles; lewin-center), joined the staff in 1962 (lewin-center), and became a program director (helgesen-2006). He opened a private practice in 1972 (lewin-center), taught at Fielding from 1985 (helgesen-2006), and held posts at the Washington School of Psychiatry and Johns Hopkins (sfc-charles). He was a founder and president of The Lewin Center (lewin-center).
 
 ## Teachers, collaborators, and students
 

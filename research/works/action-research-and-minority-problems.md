@@ -15,6 +15,7 @@ searches:
   - { where: web search, query: "Lewin intergroup relations action research minority problems article text fact-finding pdf", note: "Found an openable copy of the 1946 article." }
 sources_read:
   - { id: lewin-1946, tier: primary, read: excerpt, note: "The article itself, in a copy posted with course readings on fionawangstudio.com, pages 34-46, headed with the title and author. Passages from pp. 34-45 were retrieved through repeated targeted fetches; the whole text was not read line by line. The copy carries no journal line." }
+  - { id: lewin-1948, tier: primary, read: excerpt, note: "Contents and preface of the 1948 collection of Lewin's papers, archive.org text." }
   - { id: smith-action-research, tier: tertiary, read: excerpt, note: "infed encyclopedia page by Mark K. Smith; an informal education reference." }
   - { id: bargal-2006, tier: secondary, read: abstract, note: "Abstract via OpenAlex. Sympathetic to Lewin." }
   - { id: cherry-borshuk-1998, tier: secondary, read: abstract, note: "Abstract via OpenAlex. History of the Commission." }
@@ -66,7 +67,7 @@ claims:
   - { claim: "The Commission on Community Interrelations was launched in 1945 by the American Jewish Congress with Lewin as chief consultant.", source: cherry-borshuk-1998, location: "abstract", excerpt: "launched in 1945 by the American Jewish Congress (AJC) with Kurt Lewin as its chief consultant", read: abstract }
   - { claim: "Its intent was to bring research to bear on religious and racial discrimination.", source: cherry-borshuk-1998, location: "abstract", excerpt: "to bring research to bear on religious and racial discrimination", read: abstract }
   - { claim: "Dege's chapter says Moreno, Lewin and Collier developed distinct research approaches.", source: dege-2023, location: "abstract", excerpt: "Jacob Levi Moreno, Kurt Lewin, and John Collier developed distinct research approaches.", read: excerpt }
-  - { claim: "The article was reprinted in Resolving Social Conflicts (1948).", source: smith-action-research, location: "citations", excerpt: "Lewin 1946, reproduced in Lewin 1948", read: excerpt }
+  - { claim: "The article was reprinted in Resolving Social Conflicts (1948).", source: lewin-1948, location: "Contents, chapter 13, p. 201, and preface", excerpt: "Journal of Social Issues, (1946), II, pp. 34-46.", read: excerpt }
 ---
 
 ## Scope plan
@@ -101,7 +102,7 @@ Smith says Lewin is generally credited with coining the term and names the spira
 
 ## Citation details
 
-Lewin, K. (1946). Action research and minority problems. Journal of Social Issues, 2(4), 34-46. DOI 10.1111/j.1540-4560.1946.tb02295.x. Reprinted in Lewin, K. (1948), Resolving Social Conflicts, edited by Gertrud Weiss Lewin. The page range comes from the reference list of the Dege chapter, and the reprint note from the citations on Smith's page.
+Lewin, K. (1946). Action research and minority problems. Journal of Social Issues, 2(4), 34-46. DOI 10.1111/j.1540-4560.1946.tb02295.x. Reprinted in Lewin, K. (1948), Resolving Social Conflicts, edited by Gertrud Weiss Lewin. The page range comes from the reference list of the Dege chapter, and the reprint note from the contents and preface of the 1948 book.
 
 ## Open questions
 

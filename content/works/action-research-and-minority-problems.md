@@ -2,11 +2,11 @@
 id: work:action-research-and-minority-problems
 title: "Action Research and Minority Problems"
 slug: action-research-and-minority-problems
-summary: Action Research and Minority Problems is a 1946 article by the social psychologist Kurt Lewin in the Journal of Social Issues. It calls for research that guides action on group relations, in repeated steps of planning, action, and fact-finding. Action research is also used in Organization Development.
+summary: Action Research and Minority Problems is a 1946 article by Kurt Lewin in the Journal of Social Issues. It calls for research that guides action on group relations, in repeated steps of planning, action, and fact-finding. Action research is also used in Organization Development.
 aliases: ["Lewin 1946"]
 domains: [od]
 tags: [article, foundations, action-research, history]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }
@@ -34,6 +34,17 @@ sources:
     pages: 34-46
     doi: 10.1111/j.1540-4560.1946.tb02295.x
     url: http://www.fionawangstudio.com/ddcontent/Instructions/action_research/readings/Lewin_1946_action%20research%20and%20minority%20problems.pdf
+    accessed: 2026-12-23
+    verified: true
+    consulted: excerpt
+  - id: lewin-1948
+    type: book
+    authors: [Kurt Lewin]
+    editors: [Gertrud Weiss Lewin]
+    year: 1948
+    title: "Resolving Social Conflicts: Selected Papers on Group Dynamics"
+    publisher: Harper & Brothers
+    url: https://archive.org/stream/in.ernet.dli.2015.34206/2015.34206.Resolving-Social-Conflicts-Selected-Papers-On-Group-Dynamics_djvu.txt
     accessed: 2026-12-23
     verified: true
     consulted: excerpt
@@ -143,8 +154,8 @@ Lewin wrote that so-called minority problems are in fact majority problems [@lew
 
 **Influences.** In 2006, Bargal marked the 60th anniversary of the paper by discussing eight principles of action research drawn from Lewin's writings [@bargal-2006]. Bargal traces Lewin's approach to four sources: Lewin's history as a Jew and an immigrant to America, field theory, a commitment to democracy, and a theory of social change [@bargal-2006].
 
-**A wider field.** A 2023 chapter by M. Dege treats Jacob Levi Moreno, Lewin, and John Collier as developers of distinct research approaches [@dege-2023]. Bill Cooke examines managerial uses of action research, including in Organization Development, which critics have called cooptation [@cooke-2006]. Drawing on letters between [[person:ronald-lippitt|Ronald Lippitt]] and Collier, Cooke argues that they proposed a more socially engaged version [@cooke-2006]. Cooke holds that this version was shut down in the Cold War, and that the managerial version was articulated in response [@cooke-2006].
+**A wider field.** A 2023 chapter by M. Dege treats Jacob Levi Moreno, Lewin, and John Collier as developers of distinct research approaches [@dege-2023]. Bill Cooke examines managerial uses of action research, including in [[concept:organization-development|Organization Development]], which critics have called cooptation [@cooke-2006]. Drawing on letters between [[person:ronald-lippitt|Ronald Lippitt]] and Collier, Cooke argues that they proposed a more socially engaged version [@cooke-2006]. Cooke holds that this version was shut down in the Cold War, and that the managerial version was articulated in response [@cooke-2006].
 
 ## Publication
 
-The article appeared in volume 2, issue 4, pages 34 to 46 [@dege-2023]. It was reprinted in Lewin's [[work:resolving-social-conflicts|Resolving Social Conflicts]] (1948) [@smith-action-research].
+The article appeared in volume 2, issue 4, pages 34 to 46 [@dege-2023]. It was reprinted in Lewin's [[work:resolving-social-conflicts|Resolving Social Conflicts]] (1948) [@lewin-1948].

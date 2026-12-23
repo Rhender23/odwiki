@@ -2,17 +2,17 @@
 
 Generated 2026-12-23 by `npm run audit`. Do not edit by hand.
 
-Entries: 153. With no flags: 19.
+Entries: 173. With no flags: 33.
 
 | Flag | Count |
 | --- | --- |
 | Citation needed | 12 |
-| Gaps | 332 |
+| Gaps | 339 |
 | Uncited passages | 19 |
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |
 | Long sentences | 9 |
-| Stock phrases | 0 |
+| Stock phrases | 2 |
 
 How to clear a flag: find a published source you can open and read, cite it, and record what you read in `consulted`. If no source can be found, mark the statement `[citation needed]` or remove it, and record missing facts under `gaps`. Never fill a flag from memory.
 
@@ -688,6 +688,12 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Publication year of his autobiography, In and Out the Garbage Pail
 - Gaps: His direct contact with OD practitioners other than Richard Wallen
 
+### `person:george-litwin`
+
+- Gaps: Birth year and place
+- Gaps: Degrees and training
+- Gaps: Positions held over his career
+
 ### `person:gervase-bushe`
 
 - Gaps: Year of his PhD
@@ -735,6 +741,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Her work before 1974, including her role in the farmworker movement
 - Gaps: Dates of her MIT and Institute for the Future affiliations
 - Gaps: Comparative evidence on World Café outcomes
+
+### `person:kathleen-dannemiller`
+
+- Stock phrases: uses "facilitate"
 
 ### `person:kenneth-benne`
 
@@ -795,6 +805,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Years at Block Petrella Associates and Block Petrella Weisbord
 - Gaps: Published critiques of the Six-Box Model and Future Search
 
+### `person:michael-tushman`
+
+- Gaps: Birth year and place
+
 ### `person:peter-senge`
 
 - Gaps: Academic posts at MIT between 1978 and 1990
@@ -833,6 +847,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Titles of his 1991 and 1994 books
 - Gaps: Independent empirical tests of the Managerial Grid
 - Gaps: Consistent count of his publications
+
+### `person:robert-jacobs`
+
+- Stock phrases: uses "leverage"
 
 ### `person:robert-marshak`
 
@@ -876,6 +894,15 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Doctoral advisor
 - Gaps: Years he led ISR's organizational research group and chaired the Organizational Psychology Program
 - Gaps: Honors and awards
+
+### `person:suresh-srivastva`
+
+- Gaps: Birth year and place
+- Gaps: Degrees and where they were earned
+
+### `person:w-warner-burke`
+
+- Gaps: Birth year and place
 
 ### `person:warren-bennis`
 

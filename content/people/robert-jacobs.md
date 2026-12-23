@@ -6,7 +6,7 @@ summary: Robert W. "Jake" Jacobs is a consultant and author who works on changin
 aliases: [Jake Jacobs, Robert Jacobs, Robert W. Jake Jacobs]
 domains: [od]
 tags: [large-group, consulting, practitioner]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }
@@ -148,7 +148,7 @@ sources:
     consulted: excerpt
 ---
 
-Robert W. "Jake" Jacobs is a consultant and author who works on change that involves a whole organization [@bk-jacobs] [@pw-1994]. He is a former partner of the consulting firm Dannemiller Tyson Associates [@dta-history]. He is associated with [[method:real-time-strategic-change|Real Time Strategic Change]], a large group method in Organization Development (OD) [@silverman-2000] [@bunker-alban-2006].
+Robert W. "Jake" Jacobs is a consultant and author who works on change that involves a whole organization [@bk-jacobs] [@pw-1994]. He is a former partner of the consulting firm Dannemiller Tyson Associates [@dta-history]. He is associated with [[method:real-time-strategic-change|Real Time Strategic Change]], a large group method in [[concept:organization-development|Organization Development]] (OD) [@silverman-2000] [@bunker-alban-2006].
 
 ## Contributions
 
@@ -160,9 +160,9 @@ His book *Real Time Strategic Change* appeared from Berrett-Koehler in 1994 [@si
 
 Barbara Bunker and Billie Alban write that [[method:whole-scale-change|Whole-Scale Change]], first called Real Time Strategic Change, was developed by Dannemiller and later with Jacobs [@bunker-alban-2006].
 
-### Leverage Change
+### Eight levers
 
-In 2021 Berrett-Koehler published his book *Leverage Change: 8 Ways to Achieve Faster, Easier, Better Results* [@jacobs-2021]. It explains eight levers in its first eight chapters [@jacobs-2021]. It calls a lever both a mindset and a guide for action [@jacobs-2021]. The chapter titles include "Create a Common Database" and "Think and Act as If the Future Were Now!" [@jacobs-2021].
+In 2021 Berrett-Koehler published his book on eight ways to achieve faster, easier, and better results from change [@jacobs-2021]. It explains eight levers in its first eight chapters [@jacobs-2021]. It calls a lever both a mindset and a guide for action [@jacobs-2021]. The chapter titles include "Create a Common Database" and "Think and Act as If the Future Were Now!" [@jacobs-2021].
 
 ## Career
 

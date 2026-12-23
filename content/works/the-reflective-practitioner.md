@@ -2,11 +2,11 @@
 id: work:the-reflective-practitioner
 title: "The Reflective Practitioner"
 slug: the-reflective-practitioner
-summary: The Reflective Practitioner is a 1983 book by Donald Schön on how professionals think while they work. It questions the idea that good practice is mainly applying formulas learned in school. In Organization Development it is known for reflection-in-action and for its chapter on managing and organizational learning.
+summary: The Reflective Practitioner is a 1983 book by Donald Schön on how professionals think while they work. It questions the idea that good practice is mainly applying formulas learned in school. It describes reflection-in-action, thinking done in the middle of work, and one chapter applies the idea to managing within an organizational learning system.
 aliases: ["The Reflective Practitioner: How Professionals Think in Action"]
 domains: [od]
 tags: [book, reflective-practice, organizational-learning]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }
@@ -110,7 +110,7 @@ sources:
 
 ## Argument
 
-**Beyond formulas.** Schön maintains that the best professionals know more than they can put into words [@schon-1983]. In solving problems, they rely less on formulas learned in graduate school than on improvisation learned in practice [@schon-routledge]. The book moves from a crisis of confidence in professional knowledge to a chapter titled "From technical rationality to reflection-in-action" [@schon-routledge]. Smith, drawing on Usher and colleagues, explains technical rationality as a positivist epistemology of practice, that is, a theory of what counts as practical knowledge [@infed-schon].
+**Beyond formulas.** Schön maintains that the best professionals know more than they can put into words [@schon-1983]. In solving problems, they rely less on formulas learned in graduate school than on improvisation learned in practice [@schon-routledge]. The book moves from a crisis of confidence in professional knowledge to a chapter titled "From technical rationality to reflection-in-action" [@schon-routledge]. Smith, drawing on Usher and colleagues, explains technical rationality as a positivist epistemology of practice [@infed-schon].
 
 **How reflection-in-action works.** Smith describes it with the common phrase "thinking on our feet" [@infed-schon]. In Schön's account, practitioners let themselves feel surprise, puzzlement, or confusion in an uncertain or unique case [@infed-schon]. They reflect on what is before them and on the understandings behind their own behavior. They then try an experiment that yields both new understanding and a change in the situation [@infed-schon].
 
@@ -120,7 +120,7 @@ sources:
 
 ## Contents
 
-After the opening chapters, the book turns to professional settings [@schon-routledge]. They include design, psychotherapy, science-based professions, and town planning [@schon-routledge]. One chapter treats managing as reflection-in-action within an [[concept:organizational-learning|organizational learning]] system [@schon-routledge]. It closes with implications for the professions and their place in society [@schon-routledge].
+After the opening chapters, the book turns to professional settings [@schon-routledge]. They include design, psychotherapy, science-based professions, and town planning [@schon-routledge]. One chapter treats managing as reflection-in-action within an [[concept:organizational-learning|organizational learning]] system [@schon-routledge]. The book closes with implications for the professions and their place in society [@schon-routledge].
 
 ## Reception
 

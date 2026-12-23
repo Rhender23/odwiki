@@ -6,7 +6,7 @@ summary: Michael L. Tushman is an organization scholar who studies how technolog
 aliases: [Michael L. Tushman, M. L. Tushman]
 domains: [od]
 tags: [change, diagnosis, scholar]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }

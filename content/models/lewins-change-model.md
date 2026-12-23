@@ -14,7 +14,7 @@ moderation: { locked: false }
 originators: [person:kurt-lewin]
 introduced: 1947
 family: change-process
-related: [method:force-field-analysis, concept:action-research, person:edgar-schein]
+related: [method:force-field-analysis, concept:action-research, person:edgar-schein, work:unfreezing-change-as-three-steps]
 same_as: []
 fact_sources:
   originators: [lewin-1947]

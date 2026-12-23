@@ -1,46 +1,39 @@
 ---
 id: person:frederick-taylor
-round: 1
-verdict: fail
+round: 2
+verdict: pass
 reviewed: 2026-12-23
 reviewer_model: claude-opus-5-6
-entry_hash: 6f143b7fe35e6062
-research_hash: 388f2d169b60421c
-checks: { definition: pass, claims: fail, summary: pass, sources: pass, coverage: fail, filler: pass }
-claims_checked: 24
-claims_failed: 5
+entry_hash: 02ccf3f4fe8b64ff
+research_hash: 2864b5868b1ee317
+checks: { definition: pass, claims: pass, summary: pass, sources: pass, coverage: pass, filler: pass }
+claims_checked: 33
+claims_failed: 0
 ---
 
 ## Findings
 
-**Failure 1 (claims).** Quote: "He began as a laborer at Midvale Steel and rose quickly in the company [@asme-taylor]." The ASME page says he first took "an apprenticeship in a machining shop", and "After two years, he worked as a laborer at Midvale Steel". Replace with: "After an apprenticeship in a machine shop, he worked as a laborer at Midvale Steel and rose quickly in the company [@asme-taylor]." Ledger row must change: add the apprenticeship, with the excerpt "he chose instead to take an apprenticeship in a machining shop."
+The round 1 corrections hold. Every changed excerpt was asked for word for word, and each is in its source.
 
-**Failure 2 (coverage).** Quote: "For Organization Development, Taylor matters as a starting point that later work on motivation, job design, and systems answered [@grant-2010] [@katz-1980]." Neither cited passage mentions Organization Development, and no ledger row makes this claim. Grant and colleagues say scientific management "sparked a reactionary movement" and that the human relations movement was born in response. Katz contrasts open system theory with it. Replace with: "Grant and colleagues write that it sparked a reaction, from which the human relations movement was born [@grant-2010]. Daniel Katz later set open system theory against it [@katz-1980]." Also change the heading "What later OD work answered" to "Later responses". Ledger row must be added for grant-2010 with the excerpt "scientific management sparked a reactionary movement."
+**The Stevens excerpt.** "as his presidential address" appears word for word. The finding aid's sentence reads: "IN 1906, Taylor presented his epoch-making paper, "On the Art if Cutting Metals," beore the American Society of Mechanical Engineers as his presidential address." The misspellings are the finding aid's own. The entry rightly gives the title as "On the Art of Cutting Metals".
 
-**Failure 3 (claims, ledger only).** Three Locke excerpts are paraphrases presented as quotations and are not in the article. The entry sentences are supported and can stay. Replace the excerpts:
-- "Taylor identified restriction of output ... decades before the Hawthorne studies." Use: "he had identified exactly the same phenomenon as the Hawthorne researchers several decades earlier".
-- "Taylor saw it as a management problem to eliminate, while Mayo saw it as a lasting human need." Use: "Taylor viewed soldiering as a problem caused by poor management" and "Mayo saw it as a reflection of an ineradicable human need."
-- "Taylor did not favor management participation by manual workers". Use: "Taylor did not advocate participation in management matters by his uneducated, manual workers." (p. 19)
-
-**Failure 4 (claims, ledger only).** The Stevens excerpt "On the Art of Cutting Metals, 1906, presidential address to the American Society of Mechanical Engineers" is not in the finding aid. The entry sentence is supported and can stay. Use: "In 1906, Taylor presented his epoch-making paper" and "as his presidential address."
-
-- Definition: pass. The person is named by profession and known work, and scientific management is explained from Taylor's own text.
-- Claims: fail. All 24 rows checked, 5 failed (above). The other 19 were found and support the entry.
-- Summary: pass. Under 60 words. The contrast with later work is what Grant and colleagues and Katz describe. Suggested safer wording for the last sentence: "Later work on human relations and open systems set itself against his approach."
-- Sources: pass. All seven exist and are described accurately.
+- Definition: pass. The first sentence names a person by nationality and role. Scientific management is explained from Taylor's own text.
+- Claims: pass. All 33 rows were checked and support the entry. This includes the Locke rows on manual workers, suggestions, soldiering and Mayo, and the Grant rows on the reaction and the birth of the human relations movement.
+- Summary: pass. Under 60 words. The human relations and open systems contrasts rest on Grant and colleagues and on Katz.
+- Sources: pass. All seven exist and are described accurately. The `consulted` values are honest.
+- Coverage: pass. Every sentence traces to a ledger row.
 - Filler: pass. None found.
-- Neighbors: agrees with content/models/open-systems-model.md, content/models/job-characteristics-model.md and content/works/productive-workplaces.md.
+- Neighbors: agrees with content/models/open-systems-model.md, content/works/the-social-psychology-of-organizations.md and content/works/productive-workplaces.md.
 
 Notes (not failures):
-- Katz names Taylor's scientific management "or the classic bureaucracy of Weber" as the older view. "that older view" could say so.
-- Locke's overspecialization sentence is on p. 22 of the copy opened, not pp. 18-21.
-- The Stevens publications excerpt runs a longer list together; copy the list as printed.
+- Ledger only: the Grant excerpt "Attempts to achieve efficiency were pursued" starts with a capital; the source has "attempts" in mid-sentence.
+- Ledger only: some Locke page numbers may be off by one. The fetched text puts the overspecialization and "well accepted" sentences on p. 21, not p. 22, but its page numbers are inferred.
 
-Source URLs, all opened:
-- https://www.gutenberg.org/cache/epub/6435/pg6435.html
-- The Locke 1982 PDF at classdat.appstate.edu
-- https://faculty.wharton.upenn.edu/wp-content/uploads/2012/06/GrantFriedJuillerat_WorkMattersHandbook.pdf
-- https://garfield.library.upenn.edu/classics1980/A1980JY55100001.pdf
-- https://www.strategy-business.com/article/00148f?pg=all
-- https://asme.org/topics-resources/content/frederick-winslow-taylor
-- https://web.stevens.edu/libraryexhibits/FindingAids/FWT_FindingAid.html
+Source URLs:
+- https://www.gutenberg.org/cache/epub/6435/pg6435.html : opened.
+- https://classdat.appstate.edu/COB/MGT/VillanPD/OB%20Fall%202021/Unit%201%20-%20Inference/MGT%20jobs/Locke%201982-Ideas%20of%20FW%20Taylor.pdf : opened.
+- https://faculty.wharton.upenn.edu/wp-content/uploads/2012/06/GrantFriedJuillerat_WorkMattersHandbook.pdf : opened.
+- https://garfield.library.upenn.edu/classics1980/A1980JY55100001.pdf : opened.
+- https://www.strategy-business.com/article/00148f?pg=all : opened.
+- https://asme.org/topics-resources/content/frederick-winslow-taylor : opened.
+- https://web.stevens.edu/libraryexhibits/FindingAids/FWT_FindingAid.html : opened.

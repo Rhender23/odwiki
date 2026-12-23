@@ -6,7 +6,7 @@ summary: W. Warner Burke is a scholar and consultant in Organization Development
 aliases: [Warner Burke]
 domains: [od]
 tags: [change, diagnosis, scholar]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }
@@ -84,7 +84,7 @@ sources:
     consulted: abstract
 ---
 
-W. Warner Burke is a scholar and consultant in Organization Development (OD) [@tc-2013] [@qe-conversation]. Burke is Edward Lee Thorndike Professor Emeritus of Psychology and Education at Teachers College, Columbia University [@tc-faculty]. Burke also served as the first executive director of the [[organization:od-network|OD Network]] [@qe-conversation].
+W. Warner Burke is a scholar and consultant in [[concept:organization-development|Organization Development]] (OD) [@tc-2013] [@qe-conversation]. Burke is Edward Lee Thorndike Professor Emeritus of Psychology and Education at Teachers College, Columbia University [@tc-faculty]. Burke also served as the first executive director of the [[organization:od-network|OD Network]] [@qe-conversation].
 
 ## Contributions
 
@@ -94,7 +94,7 @@ In 1992 Burke and [[person:george-litwin|George Litwin]] published "A Causal Mod
 
 The model separates two kinds of change. Transformational change occurs as a response to the external environment [@burke-litwin-1992]. Transactional change works mainly through relatively short-term give and take among people and groups [@burke-litwin-1992].
 
-It also separates two ideas that are often confused. [[concept:organizational-climate|Climate]] concerns how people perceive the management of their local work unit [@burke-litwin-1992]. [[concept:organizational-culture|Culture]] is analyzed at the level of the whole organization [@burke-litwin-1992].
+It also separates climate from culture. [[concept:organizational-climate|Climate]] concerns how people perceive the management of their local work unit [@burke-litwin-1992]. [[concept:organizational-culture|Culture]] is analyzed at the level of the whole organization [@burke-litwin-1992].
 
 ### Where the model came from
 
@@ -104,7 +104,7 @@ Burke and Litwin write that the early thinking behind the model came from Litwin
 
 Burke held senior positions at Clark University and the [[organization:ntl-institute|NTL Institute]] [@tc-faculty]. At Clark, Burke chaired the Department of Management [@qe-conversation]. Burke joined the Teachers College faculty in 1979 [@tc-faculty]. A Quality & Equality biography calls Burke a founder of the college's graduate programs in social-organizational psychology [@qe-conversation].
 
-Burke has been editor of the Journal of Applied Behavioral Science [@tc-faculty]. Burke also co-founded the Eisenhower Leaders Development Program, run jointly by Teachers College and the U.S. Military Academy at West Point [@tc-2013].
+The Teachers College profile lists Burke as editor of the Journal of Applied Behavioral Science [@tc-faculty]. Burke also co-founded the Eisenhower Leaders Development Program, run jointly by Teachers College and the U.S. Military Academy at West Point [@tc-2013].
 
 ## Education
 

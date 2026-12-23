@@ -177,6 +177,26 @@ Runs do not choose by hand. `npm run workflow -- pick` applies the order below a
 - work:organizational-learning-a-theory-of-action-perspective
 - work:productive-workplaces
 - work:resolving-social-conflicts
+- person:charles-seashore
+- person:edith-whitfield-seashore
+- person:edward-lawler
+- person:frederick-herzberg
+- person:frederick-taylor
+- person:george-litwin
+- person:jay-lorsch
+- person:john-dewey
+- person:kathleen-dannemiller
+- person:michael-tushman
+- person:paul-lawrence
+- person:robert-jacobs
+- person:suresh-srivastva
+- person:w-warner-burke
+- model:herzberg-two-factor
+- model:maslow-hierarchy
+- work:action-research-and-minority-problems
+- work:organization-and-environment
+- work:the-reflective-practitioner
+- work:unfreezing-change-as-three-steps
 
 ## Phase 10: Directory
 
@@ -206,14 +226,12 @@ The most fundamental, most connected pages, in priority order. Build these first
 , concept:laboratory-training, concept:change-agent, concept:client-system, concept:intervention, concept:entry-and-contracting, concept:od-values, concept:process-vs-content, concept:organization-design, method:team-building, method:intergroup-conflict-resolution, method:confrontation-meeting, method:action-learning, model:lippitt-watson-westley-phases, person:wilfred-bion, person:mary-parker-follett, person:robert-tannenbaum
 ## Phase 1: Founders and foundations
 
-person:jack-gibb, person:a-k-rice, person:eric-miller, person:elliott-jaques, person:isabel-menzies-lyth, person:sheldon-davis, person:alex-bavelas, person:morton-deutsch, person:suresh-srivastva
-
-, organization:a-k-rice-institute, organization:taos-institute, organization:academy-of-management-odc-division, organization:center-for-creative-leadership, organization:grubb-institute, organization:roffey-park, organization:human-systems-dynamics-institute
+person:jack-gibb, person:a-k-rice, person:eric-miller, person:elliott-jaques, person:isabel-menzies-lyth, person:sheldon-davis, person:alex-bavelas, person:morton-deutsch, organization:a-k-rice-institute, organization:taos-institute, organization:academy-of-management-odc-division, organization:center-for-creative-leadership, organization:grubb-institute, organization:roffey-park, organization:human-systems-dynamics-institute
 , concept:single-loop-learning, concept:espoused-theory-and-theory-in-use, concept:defensive-routines, concept:action-science, concept:high-performance-work-systems, concept:social-defenses, concept:group-relations, concept:basic-assumption-groups, concept:internal-and-external-consulting, concept:od-competencies, concept:integration-of-individual-and-organization, concept:functional-roles-in-groups
 
 ## Phase 2: Models
 
-model:organizational-transitions-model, model:bridges-transition-model, model:adkar, model:change-curve, model:greiner-growth-model, model:galbraith-star-model, model:mckinsey-7s, model:leavitt-diamond, model:tpc-framework, model:denison-culture-model, model:hofstede-cultural-dimensions, model:cultural-web, model:firo, model:gibb-trust-model, model:bases-of-social-power, model:model-i-and-model-ii, model:ladder-of-inference, model:kolb-learning-cycle, model:immunity-to-change, model:maslow-hierarchy, model:herzberg-two-factor, model:tannenbaum-schmidt-continuum, model:mintzberg-configurations, model:requisite-organization, model:stacey-matrix, model:cynefin, model:theory-u, model:complex-responsive-processes, model:generativity
+model:organizational-transitions-model, model:bridges-transition-model, model:adkar, model:change-curve, model:greiner-growth-model, model:galbraith-star-model, model:mckinsey-7s, model:leavitt-diamond, model:tpc-framework, model:denison-culture-model, model:hofstede-cultural-dimensions, model:cultural-web, model:firo, model:gibb-trust-model, model:bases-of-social-power, model:model-i-and-model-ii, model:ladder-of-inference, model:kolb-learning-cycle, model:immunity-to-change, model:tannenbaum-schmidt-continuum, model:mintzberg-configurations, model:requisite-organization, model:stacey-matrix, model:cynefin, model:theory-u, model:complex-responsive-processes, model:generativity
 
 ## Phase 3: Methods
 
@@ -225,11 +243,11 @@ study:food-habits-studies, study:connecticut-workshop-1946, study:detroit-edison
 
 ## Phase 5: Defining works
 
-, work:action-research-and-minority-problems, work:overcoming-resistance-to-change, work:the-human-side-of-enterprise, work:personality-and-organization, work:new-patterns-of-management, work:the-human-organization, work:organization-and-environment, work:organization-development-strategies-and-models, work:organization-development-its-nature-origins-and-prospects, work:process-consultation, work:t-group-theory-and-laboratory-method, work:the-planning-of-change, work:the-dynamics-of-planned-change, work:organization-development-french-and-bell, work:organizational-transitions, work:flawless-consulting, work:organizational-culture-and-leadership, work:organizational-diagnosis-workbook, work:appreciative-inquiry-in-organizational-life, work:appreciative-inquiry-a-positive-revolution-in-change, work:organization-development-and-change, work:organization-change-theory-and-practice, work:unfreezing-change-as-three-steps, work:the-practical-theorist, work:humble-inquiry, work:helping, work:coercive-persuasion, work:the-reflective-practitioner, work:competing-by-design, work:experiences-in-groups, work:longwall-method-of-coal-getting, work:functional-roles-of-group-members
+, work:overcoming-resistance-to-change, work:the-human-side-of-enterprise, work:personality-and-organization, work:new-patterns-of-management, work:the-human-organization, work:organization-development-strategies-and-models, work:organization-development-its-nature-origins-and-prospects, work:process-consultation, work:t-group-theory-and-laboratory-method, work:the-planning-of-change, work:the-dynamics-of-planned-change, work:organization-development-french-and-bell, work:organizational-transitions, work:flawless-consulting, work:organizational-culture-and-leadership, work:organizational-diagnosis-workbook, work:appreciative-inquiry-in-organizational-life, work:appreciative-inquiry-a-positive-revolution-in-change, work:organization-development-and-change, work:organization-change-theory-and-practice, work:the-practical-theorist, work:humble-inquiry, work:helping, work:coercive-persuasion, work:competing-by-design, work:experiences-in-groups, work:longwall-method-of-coal-getting, work:functional-roles-of-group-members
 
 ## Phase 6: Builders (1965 to 2000)
 
-person:w-warner-burke, person:george-litwin, person:wendell-french, person:cecil-bell, person:peter-block*, person:edith-whitfield-seashore, person:charles-seashore, person:david-kolb*, person:william-torbert*, person:peter-vaill, person:kathleen-dannemiller, person:robert-jacobs, person:jay-galbraith, person:david-nadler, person:michael-tushman*, person:paul-lawrence, person:jay-lorsch*, person:edward-lawler*, person:michael-beer*, person:larry-greiner, person:clayton-alderfer, person:thomas-cummings*, person:christopher-worley*, person:geoffrey-bellman, person:roger-harrison, person:reg-revans, person:ralph-kilmann*, person:noel-tichy*, person:william-pasmore*, person:richard-walton, person:david-bowers, person:lester-coch, person:reuben-harris, person:ronald-fry*, person:diana-whitney*, person:frank-barrett*, person:kenneth-gergen*, person:albert-cherns, person:hugh-murray
+, person:wendell-french, person:cecil-bell, person:peter-block*, person:david-kolb*, person:william-torbert*, person:peter-vaill, person:jay-galbraith, person:david-nadler, person:michael-beer*, person:larry-greiner, person:clayton-alderfer, person:thomas-cummings*, person:christopher-worley*, person:geoffrey-bellman, person:roger-harrison, person:reg-revans, person:ralph-kilmann*, person:noel-tichy*, person:william-pasmore*, person:richard-walton, person:david-bowers, person:lester-coch, person:reuben-harris, person:ronald-fry*, person:diana-whitney*, person:frank-barrett*, person:kenneth-gergen*, person:albert-cherns, person:hugh-murray
 
 ## Phase 7: Programs
 
@@ -237,7 +255,7 @@ program:pepperdine-msod, program:american-university-msod, program:bowling-green
 
 ## Phase 8: Adjacent figures
 
-person:john-kotter*, person:william-bridges, person:daryl-conner*, person:amy-edmondson*, person:robert-kegan*, person:otto-scharmer*, person:dave-snowden*, person:ralph-stacey, person:patricia-shaw*, person:glenda-eoyang*, person:geert-hofstede, person:henry-mintzberg*, person:allan-church*, person:peter-schein*, person:carl-rogers, person:john-dewey, person:norbert-wiener, person:melanie-klein, person:gregory-bateson, person:martin-buber, person:paulo-freire, person:jacob-moreno, person:frederick-taylor, person:max-weber, person:frederick-herzberg, person:muzafer-sherif
+person:john-kotter*, person:william-bridges, person:daryl-conner*, person:amy-edmondson*, person:robert-kegan*, person:otto-scharmer*, person:dave-snowden*, person:ralph-stacey, person:patricia-shaw*, person:glenda-eoyang*, person:geert-hofstede, person:henry-mintzberg*, person:allan-church*, person:peter-schein*, person:carl-rogers, person:norbert-wiener, person:melanie-klein, person:gregory-bateson, person:martin-buber, person:paulo-freire, person:jacob-moreno, person:max-weber, person:muzafer-sherif
 
 ## Phase 9: History, debates, and practice
 

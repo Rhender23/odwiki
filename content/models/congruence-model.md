@@ -41,7 +41,7 @@ The congruence model gives practitioners a structured way to find out why an org
 
 ## Origins
 
-David Nadler and Michael Tushman introduced the model in a 1980 article, building on open systems theory. They aimed to give managers a practical tool for analyzing organizational behavior and diagnosing problems [@nadler-tushman-1980].
+David Nadler and [[person:michael-tushman|Michael Tushman]] introduced the model in a 1980 article, building on open systems theory. They aimed to give managers a practical tool for analyzing organizational behavior and diagnosing problems [@nadler-tushman-1980].
 
 ## How it works
 

@@ -6,7 +6,7 @@ summary: Suresh Srivastva (died 2010) was a professor of organizational behavior
 aliases: [S. Srivastva]
 domains: [od]
 tags: [appreciative-inquiry, scholar]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }

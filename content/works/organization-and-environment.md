@@ -6,7 +6,7 @@ summary: Organization and Environment is a 1967 book by Paul Lawrence and Jay Lo
 aliases: [Organization and Environment, Lawrence and Lorsch 1967]
 domains: [od]
 tags: [book, organization-design, theory]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }

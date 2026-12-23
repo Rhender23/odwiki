@@ -6,7 +6,7 @@ summary: Herzberg's two-factor theory says that what makes people satisfied at w
 aliases: [Motivation-hygiene theory, Motivator-hygiene theory, Two-factor theory, Dual-factor theory]
 domains: [od]
 tags: [motivation, work design]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }

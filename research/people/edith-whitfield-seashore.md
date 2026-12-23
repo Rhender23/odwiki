@@ -11,12 +11,12 @@ searches:
   - { where: web search, query: "Seashore \"use of self\" choice \"What Did You Say\" Edie interview" }
   - { where: web search, query: "\"Charlie Seashore\" scholar-practitioner life and contribution Fielding University of Michigan NTL" }
 sources_read:
-  - { id: lewin-center, tier: primary, read: excerpt, note: "Founders page of a center the Seashores co-founded. The Edie Seashore section is partly in her own words; the Charles Seashore section is a memorial biography. Self-description and tribute, favorable. No year is printed; the page reports the 2013 deaths, so the record gives 2013." }
+  - { id: lewin-center, tier: primary, read: excerpt, note: "Founders page of a center the Seashores co-founded. The Edie Seashore section is partly in her own words; the Charles Seashore section is a memorial biography. Self-description and tribute, favorable. Undated page; the year in the entry is the access year." }
   - { id: helgesen-2006, tier: secondary, read: excerpt, note: "Magazine profile of the couple by Sally Helgesen, strategy+business, November 30, 2006. Admiring journalism based on interviews." }
   - { id: bunker-2017, tier: secondary, read: abstract, note: "Abstract read on the Springer page. A tribute chapter by a colleague who was one of the group that worked with Seashore at NTL; favorable." }
   - { id: wapo-edith, tier: tertiary, read: excerpt, note: "Death notice published in the Washington Post, read on Legacy.com. Likely family-written." }
-  - { id: au-seashore, tier: secondary, read: excerpt, note: "University faculty profile, undated; describes her as current faculty. Promotional. The year comes from the page footer copyright line." }
-  - { id: cheung-judge-jamieson-uos, tier: secondary, read: excerpt, note: "Practitioner research report on use of self; advocates of the idea. Pages 4-7 passages." }
+  - { id: au-seashore, tier: secondary, read: excerpt, note: "University faculty profile, undated; describes her as current faculty. Promotional. Undated page; the year in the entry is the access year." }
+  - { id: cheung-judge-jamieson-uos, tier: secondary, read: excerpt, note: "Practitioner research report on use of self; advocates of the idea. Pages 4-7 passages. No year is printed; 2020 comes from the file's upload stamp." }
 claims:
   - { claim: "Edith Whitfield Seashore lived from March 8, 1928, to February 23, 2013.", source: lewin-center, location: "Edie Seashore section, heading", excerpt: "Edith Whitfield Seashore – March 8, 1928 – Feb. 23, 2013", read: excerpt }
   - { claim: "She was born in Montclair, New Jersey.", source: lewin-center, location: "Edie Seashore section", excerpt: "born in Montclair, New Jersey, in 1928", read: excerpt }

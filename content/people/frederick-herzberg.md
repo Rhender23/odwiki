@@ -6,7 +6,7 @@ summary: Frederick Herzberg was an American psychologist who studied motivation 
 aliases: [Frederick Irving Herzberg, Frederick I. Herzberg, Fred Herzberg]
 domains: [od]
 tags: [scholar, motivation, work design]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }
@@ -120,7 +120,7 @@ Frederick Herzberg (1923 to 2000) was an American psychologist known for work on
 
 The 1959 book rested on a study of 200 engineers and accountants [@sage-twofactor]. Herzberg also wrote *Work and the Nature of Man* (1966) and, in 1968, the article "One More Time: How Do You Motivate Employees?" [@herzberg-1968].
 
-The theory suggests that work should be enriched so that people are used effectively [@herzberg-1968]. Adam Grant and coauthors write that Herzberg and colleagues introduced [[method:job-enrichment|job enrichment]] to applied psychology and organizational behavior [@grant-2010]. A 1977 United States Air Force report grouped job enrichment with Organization Development activities [@watson-zumbro-1977]. The report also judged that Herzberg's group probably did the most to popularize self-actualization in industry [@watson-zumbro-1977].
+The theory suggests that work should be enriched so that people are used effectively [@herzberg-1968]. Adam Grant and coauthors write that Herzberg and colleagues introduced [[method:job-enrichment|job enrichment]] to applied psychology and organizational behavior [@grant-2010]. A 1977 United States Air Force report grouped job enrichment with [[concept:organization-development|Organization Development]] activities [@watson-zumbro-1977]. The report also judged that Herzberg's group probably did the most to popularize self-actualization in industry [@watson-zumbro-1977].
 
 ## Early life and education
 

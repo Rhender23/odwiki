@@ -61,7 +61,7 @@ Appreciative Inquiry asks a different first question from most change methods. I
 
 ## Origins
 
-[[person:david-cooperrider|David Cooperrider]] and Suresh Srivastva at Case Western Reserve University introduced Appreciative Inquiry in a 1987 chapter. They argued that traditional [[concept:action-research|action research]] had become too focused on problem solving, which limited its ability to produce new ideas and theories. They proposed an inquiry focused on what gives life to an organization [@cooperrider-srivastva-1987].
+[[person:david-cooperrider|David Cooperrider]] and [[person:suresh-srivastva|Suresh Srivastva]] at Case Western Reserve University introduced Appreciative Inquiry in a 1987 chapter. They argued that traditional [[concept:action-research|action research]] had become too focused on problem solving, which limited its ability to produce new ideas and theories. They proposed an inquiry focused on what gives life to an organization [@cooperrider-srivastva-1987].
 
 ## How it works
 

@@ -6,7 +6,7 @@ summary: George H. Litwin researched organizational climate in the 1960s, meanin
 aliases: [George H. Litwin]
 domains: [od]
 tags: [climate, diagnosis, scholar]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }

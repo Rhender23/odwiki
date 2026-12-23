@@ -14,7 +14,7 @@ moderation: { locked: false }
 living: true
 roles: [Professor emeritus]
 known_for: [method:appreciative-inquiry]
-related: [method:appreciative-inquiry, method:appreciative-inquiry-summit, concept:action-research]
+related: [method:appreciative-inquiry, method:appreciative-inquiry-summit, concept:action-research, person:suresh-srivastva]
 fact_sources:
   roles: [case-faculty]
   known_for: [case-faculty]
