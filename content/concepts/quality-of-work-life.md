@@ -118,7 +118,7 @@ Irving Bluestone, a vice-president of the United Auto Workers (UAW), wrote that 
 
 ## How it works
 
-**Criteria.** Grote and Guest report eight categories from Richard Walton's work of 1973 and 1974 [@grote-guest-2017]:
+**Criteria.** Grote and Guest report eight categories from [[person:richard-walton|Richard Walton]]'s work of 1973 and 1974 [@grote-guest-2017]:
 
 - Adequate and fair compensation [@grote-guest-2017].
 - A safe and healthy working environment [@grote-guest-2017].

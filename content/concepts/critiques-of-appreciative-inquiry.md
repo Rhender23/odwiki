@@ -6,7 +6,7 @@ summary: Critiques of Appreciative Inquiry question a change method known for it
 aliases: [Criticisms of Appreciative Inquiry, Shadow side of Appreciative Inquiry]
 domains: [od]
 tags: [dialogic, change]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }

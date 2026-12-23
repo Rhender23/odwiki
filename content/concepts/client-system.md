@@ -6,7 +6,7 @@ summary: A client system is the person, group, organization, or community that a
 aliases: [Client-system]
 domains: [od]
 tags: [consulting, change]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }

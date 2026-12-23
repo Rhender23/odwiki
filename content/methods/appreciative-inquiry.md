@@ -13,7 +13,7 @@ review: { status: automated, last_reviewed: 2026-12-02, reviewer: automated }
 moderation: { locked: false }
 introduced: 1987
 level: [whole-system, inquiry]
-related: [concept:organization-development, concept:action-research]
+related: [concept:organization-development, concept:action-research, concept:critiques-of-appreciative-inquiry, person:diana-whitney]
 same_as: [https://en.wikipedia.org/wiki/Appreciative_inquiry]
 fact_sources:
   introduced: [cooperrider-srivastva-1987]

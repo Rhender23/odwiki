@@ -14,7 +14,7 @@ moderation: { locked: false }
 originators: [person:edgar-schein]
 introduced: 1969
 level: [individual, team]
-related: [concept:organization-development, concept:action-research]
+related: [concept:organization-development, concept:action-research, concept:client-system]
 same_as: []
 fact_sources:
   originators: [schein-1969]

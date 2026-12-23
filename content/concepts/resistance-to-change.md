@@ -105,7 +105,7 @@ Piderit argued that responses to change are rarely just for or against. She prop
 
 ## Resistance as a relationship
 
-Jeffrey Ford, Laurie Ford, and Angelo D'Amelio argued that change agents help create resistance through their own actions and inactions. They also proposed that resistance can be a resource for change [@ford-ford-damelio-2008].
+Jeffrey Ford, Laurie Ford, and Angelo D'Amelio argued that [[concept:change-agent|change agents]] help create resistance through their own actions and inactions. They also proposed that resistance can be a resource for change [@ford-ford-damelio-2008].
 
 ## Use in practice
 

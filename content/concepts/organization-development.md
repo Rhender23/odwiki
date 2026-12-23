@@ -50,7 +50,7 @@ Organization Development is both a body of knowledge and a way of working. OD pr
 
 ## Origins
 
-OD emerged in the United States in the late 1940s and 1950s from several streams of work. The most important was [[person:kurt-lewin|Kurt Lewin]]'s research on group dynamics and his model of [[concept:action-research|action research]]. Laboratory training, especially the [[method:t-groups|T-group]] developed at the [[organization:ntl-institute|NTL Institute]], gave practitioners a method for learning about group behavior. Survey research and feedback methods, and studies of work as a combined social and technical system, added further foundations [@french-bell-1999].
+OD emerged in the United States in the late 1940s and 1950s from several streams of work. The most important was [[person:kurt-lewin|Kurt Lewin]]'s research on group dynamics and his model of [[concept:action-research|action research]]. [[concept:laboratory-training|Laboratory training]], especially the [[method:t-groups|T-group]] developed at the [[organization:ntl-institute|NTL Institute]], gave practitioners a method for learning about group behavior. Survey research and feedback methods, and studies of work as a combined social and technical system, added further foundations [@french-bell-1999].
 
 The term "organization development" came into use in the late 1950s. Accounts differ on who coined it, and several early practitioners have been credited [@french-bell-1999].
 

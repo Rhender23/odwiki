@@ -65,7 +65,7 @@ sources:
     publisher: Wiley
 ---
 
-Kenneth Benne brought a philosopher's concern with democracy and education to the study of groups. He was one of the founders of laboratory training and a lasting contributor to how practitioners understand what people do in groups.
+Kenneth Benne brought a philosopher's concern with democracy and education to the study of groups. He was one of the founders of [[concept:laboratory-training|laboratory training]] and a lasting contributor to how practitioners understand what people do in groups.
 
 ## Career
 

@@ -148,6 +148,6 @@ Louis Tay and Ed Diener studied 60,865 people in 123 countries [@tay-diener-2011
 
 ## Revisions and alternatives
 
-Clayton Alderfer developed ERG theory in the late 1960s as an expansion and refinement of Maslow's hierarchy [@standifer-erg].
+[[person:clayton-alderfer|Clayton Alderfer]] developed ERG theory in the late 1960s as an expansion and refinement of Maslow's hierarchy [@standifer-erg].
 
 In 2010, Douglas Kenrick and coauthors proposed a revised pyramid [@kenrick-2010]. They argued that the basic structure is worth keeping [@kenrick-2010]. They removed self-actualization from the top, treating it as largely part of status and mating motives [@kenrick-2010]. They added mate acquisition, mate retention, and parenting [@kenrick-2010].

@@ -2,30 +2,14 @@
 
 Generated 2026-12-23 by `npm run links`. Do not edit by hand.
 
-Published entries: 173. Planned entries: 239. Links between entries: 2040.
+Published entries: 193. Planned entries: 219. Links between entries: 2256.
 
 ## Most-wanted pages
 
 Planned entries that published entries already link to, most-linked first. Content runs build these first.
 
-1. `model:kolb-learning-cycle` (Kolb Learning Cycle): linked from 1
-2. `person:peter-vaill` (Peter Vaill): linked from 1
-3. `person:michael-beer` (Michael Beer): linked from 1
-4. `person:clayton-alderfer` (Clayton Alderfer): linked from 1
-5. `person:thomas-cummings` (Thomas Cummings): linked from 1
-6. `person:richard-walton` (Richard Walton): linked from 1
-7. `person:reuben-harris` (Reuben Harris): linked from 1
-8. `person:diana-whitney` (Diana Whitney): linked from 1
-9. `person:kenneth-gergen` (Kenneth Gergen): linked from 1
-10. `person:john-kotter` (John Kotter): linked from 1
-11. `person:amy-edmondson` (Amy Edmondson): linked from 1
-12. `person:carl-rogers` (Carl Rogers): linked from 1
-13. `person:norbert-wiener` (Norbert Wiener): linked from 1
-14. `person:gregory-bateson` (Gregory Bateson): linked from 1
-15. `person:martin-buber` (Martin Buber): linked from 1
-16. `concept:od-and-power` (OD And Power): linked from 1
-17. `concept:critiques-of-appreciative-inquiry` (Critiques Of Appreciative Inquiry): linked from 1
-18. `study:rushton-mining-experiment` (Rushton Mining Experiment): linked from 1
+1. `person:david-kolb` (David Kolb): linked from 1
+2. `study:rushton-mining-experiment` (Rushton Mining Experiment): linked from 1
 
 ## Unlinked mentions
 
@@ -54,16 +38,19 @@ Entries that name another entry without linking to it. Linking runs add these li
 
 ## Weakly connected entries (fewer than 2 links in or out)
 
-- `person:richard-beckhard`: 7 in, 1 out
-- `concept:od-ethics`: 1 in, 6 out
-- `model:johari-window`: 1 in, 2 out
-- `model:kotter-eight-steps`: 0 in, 2 out
-- `organization:esalen-institute`: 1 in, 5 out
+- `person:john-kotter`: 1 in, 3 out
+- `person:michael-beer`: 1 in, 3 out
+- `person:peter-vaill`: 1 in, 4 out
+- `person:richard-walton`: 1 in, 3 out
+- `person:thomas-cummings`: 1 in, 5 out
+- `model:johari-window`: 1 in, 3 out
+- `model:kotter-eight-steps`: 1 in, 3 out
+- `organization:esalen-institute`: 1 in, 6 out
 - `study:ahmedabad-textile-experiments`: 1 in, 5 out
 - `study:volvo-uddevalla`: 1 in, 6 out
 - `work:open-space-technology-a-users-guide`: 1 in, 3 out
 - `work:the-reflective-practitioner`: 1 in, 2 out
-- `listing:aom-odc-division`: 1 in, 1 out
+- `listing:aom-odc-division`: 2 in, 1 out
 - `listing:cbodn`: 0 in, 1 out
 - `listing:isodc`: 1 in, 2 out
 
@@ -76,11 +63,13 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `person:alvin-zander`: Education and degrees (No source opened names his degrees or schools.)
 - `person:alvin-zander`: Whether he worked with Lewin at Iowa before MIT (Sources opened place him with Lewin's group only at MIT.)
 - `person:alvin-zander`: Years on the Michigan faculty and year of retirement (Sources give only his RCGD directorship (1959 to 1978) and emeritus status by 1997.)
+- `person:amy-edmondson`: Birth year (Not stated in the profile pages or Wikipedia text read.)
 - `person:bruce-tuckman`: Exact birth date and birthplace (SAGE gives only the birth year 1938. Wikipedia gives November 24, 1938, and two conflicting birthplaces, both uncited, so they were not used.)
 - `person:bruce-tuckman`: Place of death (The memorial tribute and SAGE page give the date or year only.)
 - `person:bruce-tuckman`: Dissertation title and doctoral advisor (The memorial names Robert Gagné as a major influence and says Tuckman was his research assistant, but does not call him the advisor.)
 - `person:bruce-tuckman`: Year he joined Ohio State University (SAGE says he joined after Florida State (1983 to 1998) without a year.)
 - `person:bruce-tuckman`: Title, author, and journal of the 2017 memorial tribute (The informahealthcare.com page showed none. Crossref and OpenAlex lookups of DOI 10.1080/00220973.2017.1236514 were blocked.)
+- `person:carl-rogers`: Direct work with Organization Development practitioners or the NTL Institute (The sources opened do not say whether Rogers worked directly with either.)
 - `person:chris-argyris`: Birth year (Not yet added with a source.)
 - `person:david-bohm`: Measured results of Bohm's dialogue method in organizations (The 1991 proposal, Isaacs (1993), and Macy (2020) give no controlled or comparative study. None was found.)
 - `person:david-isaacs`: Birth year (The Systems Thinker and Gurteen bios give no birth year.)
@@ -122,6 +111,7 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `person:gervase-bushe`: First edition of Clear Leadership (His bio names only the 2009 edition. The first edition was not opened.)
 - `person:gervase-bushe`: Papers that won his two Douglas McGregor awards (His bio reports the awards but does not name the papers or years.)
 - `person:gervase-bushe`: Published critiques of his work (No critique that names him was opened. Only the abstract of Oswick (2013), on the turn to emergent OD, was read. Grant and Humphries (2006) was planned but not opened.)
+- `person:gregory-bateson`: Academic posts and their dates (The encyclopedia article returned these only as paraphrase.)
 - `person:harrison-owen`: Year H.H. Owen and Company was founded (The obituary says 1979. The Open Space World biography says 1977. No third source was found.)
 - `person:harrison-owen`: Place of the 1985 symposium where Open Space was first used (The obituary names the Third International Symposium on Organization Transformation but not where it met.)
 - `person:harrison-owen`: Publication years of his books (The obituary says he wrote 12 books. Opened sources name several titles but give no years, including for the first Berrett-Koehler edition of the User's Guide.)
@@ -160,15 +150,21 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `person:leon-festinger`: Students he trained (Schachter mentions a group of students in the vision work but names none.)
 - `person:leon-festinger`: What the 1954 date for dissonance theory refers to (The APA's 2019 volume dates the theory to 1954; the book appeared in 1957. No opened source explains the earlier date.)
 - `person:leon-festinger`: Replication record of the 1959 forced-compliance experiment (No replication study was opened.)
+- `person:martin-buber`: Links between Buber and the dialogue practice of David Bohm and William Isaacs (Searched for a source connecting them; none could be read.)
 - `person:marvin-weisbord`: Birthplace (The obituary says he grew up in the Wynnefield section of Philadelphia but does not name where he was born.)
 - `person:marvin-weisbord`: Year Productive Workplaces was first published (Only the 2012 anniversary edition's publisher text was read. It says 25 years had passed since the first edition but gives no year.)
 - `person:marvin-weisbord`: Years at Block Petrella Associates and Block Petrella Weisbord (The obituary and the 1976 article name the firms but give no dates.)
 - `person:marvin-weisbord`: Published critiques of the Six-Box Model and Future Search (Goldberg (2017) discusses limits of his legacy, but only the abstract was read. Burke and Bunker and Alban were planned but not opened.)
+- `person:michael-beer`: Birth year (Checked the HBS profile, Conference Board bio and National Academy of HR directory.)
 - `person:michael-tushman`: Birth year and place (Harvard directory page gives none.)
+- `person:norbert-wiener`: Direct use of Wiener's feedback idea in Organization Development methods (Searched for Lewin and T-group borrowing of the term from cybernetics; no readable source traced it.)
 - `person:peter-senge`: Academic posts at MIT between 1978 and 1990 (Senge (2016) covers his years on Forrester's team; Fisher (2005) calls him an MIT instructor in 1990. No source read gives his titles or dates in between, or when he became senior lecturer.)
 - `person:rensis-likert`: Role in developing survey feedback (No opened source names Likert as a developer of survey feedback. His 1961 and 1967 books may say more; only their catalog records were read.)
+- `person:reuben-harris`: Birth year (No birth year is used; only a repository resume gives personal details, which the living-person rules exclude.)
+- `person:reuben-harris`: Career after 1992 (The latest source on posts is the February 1992 resume in the Naval Postgraduate School repository.)
 - `person:richard-beckhard`: Birth year (Not yet added with a source.)
 - `person:richard-beckhard`: Death year (Not yet added with a source.)
+- `person:richard-walton`: Birth date and birthplace (The HBS obituary release gives age 90 at death in July 2021 and childhood in Elkhart, Indiana, but no birth date or place.)
 - `person:robert-blake`: Dissertation title and doctoral adviser (The obituary and the NCMR tribute give the 1947 Texas PhD but not the dissertation or adviser.)
 - `person:robert-blake`: Whom he worked with at the Tavistock Clinic (Sources name the Clinic and the 1949 Fulbright only.)
 - `person:robert-blake`: Years of the Exxon study and the Bayway contract (The T+D memorial says the Exxon study ran 10 years; Blake (1979) gives a three-year Bayway contract. Neither gives dates.)
@@ -208,6 +204,9 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `concept:autonomous-work-groups`: Evaluations of the Volvo Kalmar and Uddevalla plants (Planned in the scope but not found in the sources opened.)
 - `concept:autonomous-work-groups`: Meta-analytic evidence on outcomes (No meta-analysis was opened. The evidence here is one field comparison and one quasi-experiment.)
 - `concept:autonomous-work-groups`: Differences from quality circles and participative management (No source opened compares them.)
+- `concept:change-agent`: Who first used the term (Lippitt, Watson and Westley say National Training Laboratory staff adopted it in 1947; the passages read do not name a person or say whether it was used earlier.)
+- `concept:client-system`: Who first used the term (Lippitt, Watson and Westley (1958) introduce it as their term; the passages read do not say whether it was used earlier.)
+- `concept:critiques-of-appreciative-inquiry`: How Appreciative Inquiry compares with problem-focused methods in controlled tests (No controlled comparison was found in the searches run.)
 - `concept:cybernetics`: Whether Wiener knew of Ampère's earlier use of the word (Neither Wiener's Introduction nor the Britannica entry says so.)
 - `concept:cybernetics`: Published critiques of management cybernetics and the Viable System Model (Ulrich (1981), A critique of pure cybernetic reason, was searched for but no text or abstract could be opened.)
 - `concept:cybernetics`: Direct influence of cybernetics on early Organization Development practice (The American Society for Cybernetics lists Lewin as a Macy core member; no opened source traces a line from cybernetics to OD methods.)
@@ -235,11 +234,15 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `concept:industrial-democracy`: Date German co-determination was introduced (Herzog describes co-determination and the steel and mining model but gives no dates in the parts read.)
 - `concept:industrial-democracy`: Guild socialism and G. D. H. Cole's version of the idea (In the scope plan; no source opened.)
 - `concept:industrial-democracy`: Meta-analytic evidence on workplace democracy (None opened. Herzog reports Levine and Tyson (1990); Jäger et al. (2021) is a single natural experiment.)
+- `concept:laboratory-training`: Why the training was called a laboratory (Searched web, ERIC, and DTIC; the works opened use the word without explaining it.)
+- `concept:laboratory-training`: When the term laboratory training was first used (Not stated in the works opened.)
 - `concept:learning-organization`: Who first used the phrase "learning organization" (Sources read credit Senge with popularizing the term in 1990 and trace related ideas to Schön (1971) and Pedler, Burgoyne and Boydell (1991). None names a coiner.)
 - `concept:learning-organization`: Year the concept was introduced (Depends on the first use of the phrase, which no source read settles.)
 - `concept:learning-organization`: Link between Forrester's system dynamics and Senge's systems thinking (Planned in the scope but not found in any source opened.)
 - `concept:learning-organization`: Meta-analytic evidence linking learning-organization measures to performance (None opened. Yang, Watkins and Marsick (2004) list organizational performance outcomes among their validity evidence, but only the abstract was read and it gives no effect sizes.)
 - `concept:learning-organization`: How Pedler, Burgoyne and Boydell define the learning company (Their definition is quoted here through Smith on infed. The book was not opened.)
+- `concept:od-and-power`: Who first raised the charge that OD neglects power (Searched web and OpenAlex; the works opened report the criticism without naming its first author.)
+- `concept:od-and-power`: Argument of Larry Greiner and Virginia Schein's 1988 book on power and OD (Only a catalog record was seen.)
 - `concept:od-ethics`: Earliest use of the term "OD ethics" (Walton and Warwick's 1973 JABS article titled "The Ethics of Organization Development" appeared in search results but could not be opened. Earliest dated sources read are Connor (1977) and White and Wooten (1983).)
 - `concept:od-ethics`: Originator of the concept (No source opened credits one person or group with introducing OD ethics as a concept.)
 - `concept:od-ethics`: Year the concept was introduced (No source opened dates the concept.)

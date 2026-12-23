@@ -106,7 +106,7 @@ Gervase Bushe is the Professor of Leadership and [[concept:organization-developm
 
 ## Education
 
-Bushe received a PhD in Organizational Behavior from Case Western Reserve University [@bushe-probio]. He was trained in laboratory education methods at the Sir George Williams Centre in Montreal [@bushe-probio]. Tom Kenward links his work to experiential laboratory education, such as [[method:t-groups|T-groups]], and to the [[concept:action-research|action research]] tradition [@kenward-2017].
+Bushe received a PhD in Organizational Behavior from Case Western Reserve University [@bushe-probio]. He was trained in [[concept:laboratory-training|laboratory education]] methods at the Sir George Williams Centre in Montreal [@bushe-probio]. Tom Kenward links his work to experiential laboratory education, such as [[method:t-groups|T-groups]], and to the [[concept:action-research|action research]] tradition [@kenward-2017].
 
 ## Career
 

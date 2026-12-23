@@ -6,7 +6,7 @@ summary: Kolb's learning cycle is a model of learning as four repeating stages o
 aliases: [Kolb's experiential learning cycle, Experiential learning cycle, Kolb cycle]
 domains: [od]
 tags: [learning]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }
@@ -144,7 +144,7 @@ Kolb and Mark Plovnick described a self-description inventory, the Learning Styl
 
 ## Origins
 
-Statements of experiential learning theory date to 1971, by Kolb and by Kolb with Rubin and McIntyre [@kolb-kolb-2005]. The theory draws on [[person:john-dewey|John Dewey]], [[person:kurt-lewin|Kurt Lewin]], Jean Piaget, William James, Carl Jung, Paulo Freire, Carl Rogers, and others [@kolb-kolb-2005]. In 1974 Kolb and Plovnick traced its roots to Lewin's social psychology [@kolb-plovnick-1974]. They also linked it to the [[method:t-groups|sensitivity training]] and laboratory education of the 1950s and 1960s [@kolb-plovnick-1974].
+Statements of experiential learning theory date to 1971, by Kolb and by Kolb with Rubin and McIntyre [@kolb-kolb-2005]. The theory draws on [[person:john-dewey|John Dewey]], [[person:kurt-lewin|Kurt Lewin]], Jean Piaget, William James, Carl Jung, Paulo Freire, [[person:carl-rogers|Carl Rogers]], and others [@kolb-kolb-2005]. In 1974 Kolb and Plovnick traced its roots to Lewin's social psychology [@kolb-plovnick-1974]. They also linked it to the [[method:t-groups|sensitivity training]] and laboratory education of the 1950s and 1960s [@kolb-plovnick-1974].
 
 ## Use in management and organizations
 

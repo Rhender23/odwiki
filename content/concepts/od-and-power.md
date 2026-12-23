@@ -6,7 +6,7 @@ summary: Power and Organization Development concerns how OD, a field of planned 
 aliases: [Power and politics in OD, OD and power]
 domains: [od]
 tags: [change, ethics]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }

@@ -6,7 +6,7 @@ summary: Kenneth Gergen is an American social psychologist known for social cons
 aliases: [Kenneth J. Gergen, Ken Gergen]
 domains: [od]
 tags: [scholar, theory, dialogic]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }

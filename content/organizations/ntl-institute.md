@@ -14,7 +14,7 @@ moderation: { locked: false }
 founded: 1947
 location: Bethel, Maine, United States
 org_status: unknown
-related: [method:t-groups, person:kurt-lewin, concept:organization-development]
+related: [method:t-groups, person:kurt-lewin, concept:organization-development, concept:laboratory-training]
 same_as: [https://en.wikipedia.org/wiki/National_Training_Laboratories]
 fact_sources:
   founded: [highhouse-2002]
@@ -58,7 +58,7 @@ The Bethel laboratories brought together educators, managers, community leaders,
 
 ## Work and programs
 
-NTL's programs centered on laboratory training: learning about oneself, groups, and organizations through structured experience and feedback. Over time the institute expanded from group training into programs on leadership, organizational change, and consulting [@bradford-gibb-benne-1964].
+NTL's programs centered on [[concept:laboratory-training|laboratory training]]: learning about oneself, groups, and organizations through structured experience and feedback. Over time the institute expanded from group training into programs on leadership, organizational change, and consulting [@bradford-gibb-benne-1964].
 
 ## Influence
 

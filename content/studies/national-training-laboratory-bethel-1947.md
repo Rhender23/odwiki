@@ -156,4 +156,4 @@ Critics focused on the sensitivity training that grew out of these laboratories.
 
 ## Significance
 
-D. B. Szabla calls the 1947 laboratory the first occurrence of laboratory training for organizational development [@szabla-2017]. The organization's name later became the NTL Institute for Applied Behavioral Science [@ntl-legacy]. In 1970 Time wrote that NTL's Maine retreat opened in 1947 [@time-1970]. It called NTL the first serious entrant in the human potential movement [@time-1970].
+D. B. Szabla calls the 1947 laboratory the first occurrence of [[concept:laboratory-training|laboratory training]] for organizational development [@szabla-2017]. The organization's name later became the NTL Institute for Applied Behavioral Science [@ntl-legacy]. In 1970 Time wrote that NTL's Maine retreat opened in 1947 [@time-1970]. It called NTL the first serious entrant in the human potential movement [@time-1970].

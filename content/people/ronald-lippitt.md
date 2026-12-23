@@ -68,7 +68,7 @@ sources:
     publisher: Harcourt, Brace
 ---
 
-Ronald Lippitt connected Kurt Lewin's research on groups to the practice of helping organizations and communities change. His work spans the founding experiments of group dynamics, the invention of laboratory training, and one of the first models of the consultant's role in change.
+Ronald Lippitt connected Kurt Lewin's research on groups to the practice of helping organizations and communities change. His work spans the founding experiments of group dynamics, the invention of [[concept:laboratory-training|laboratory training]], and one of the first models of the consultant's role in change.
 
 ## Career
 
@@ -80,8 +80,8 @@ Lippitt worked with [[person:kurt-lewin|Kurt Lewin]] at the University of Iowa, 
 
 **Laboratory training.** Lippitt was one of the staff of the 1946 Connecticut workshop where feedback sessions on group behavior gave rise to the [[method:t-groups|T-group]]. With [[person:leland-bradford|Leland Bradford]] and [[person:kenneth-benne|Kenneth Benne]], he organized the first laboratory in Bethel, Maine, in 1947, which became the [[organization:ntl-institute|NTL Institute]] [@highhouse-2002].
 
-**[[concept:planned-change|Planned change]].** In *The Dynamics of Planned Change* (1958), Lippitt, Jeanne Watson, and Bruce Westley described change as a sequence of phases in a helping relationship between a change agent and a client system. The book extended [[model:lewins-change-model|Lewin's three steps]] into a more detailed model of consulting work [@lippitt-watson-westley-1958].
+**[[concept:planned-change|Planned change]].** In *The Dynamics of Planned Change* (1958), Lippitt, Jeanne Watson, and Bruce Westley described change as a sequence of phases in a helping relationship between a [[concept:change-agent|change agent]] and a [[concept:client-system|client system]]. The book extended [[model:lewins-change-model|Lewin's three steps]] into a more detailed model of consulting work [@lippitt-watson-westley-1958].
 
 ## Influence and legacy
 
-Lippitt's career links the experimental science of group dynamics with the practice that became Organization Development. Terms he helped establish, including "change agent" and "client system," remain standard in the field [@lippitt-watson-westley-1958].
+Lippitt's career links the experimental science of group dynamics with the practice that became Organization Development. The 1958 book uses the terms "change agent" and "client system" [@lippitt-watson-westley-1958].

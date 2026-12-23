@@ -6,7 +6,7 @@ summary: Michael Beer is a Harvard Business School professor emeritus who studie
 aliases: [Mike Beer]
 domains: [od]
 tags: [scholar, change]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }

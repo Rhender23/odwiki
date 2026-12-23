@@ -6,7 +6,7 @@ summary: Amy Edmondson is a Harvard Business School professor of leadership and 
 aliases: [Amy C. Edmondson]
 domains: [od]
 tags: [scholar, teams, learning]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }

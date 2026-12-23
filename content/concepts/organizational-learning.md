@@ -11,7 +11,7 @@ created: 2026-12-03
 updated: 2026-12-03
 review: { status: automated, last_reviewed: 2026-12-03, reviewer: automated }
 moderation: { locked: false }
-related: [concept:double-loop-learning, concept:learning-organization, concept:psychological-safety, concept:action-research]
+related: [concept:double-loop-learning, concept:learning-organization, concept:psychological-safety, concept:action-research, model:kolb-learning-cycle, person:gregory-bateson]
 same_as: [https://en.wikipedia.org/wiki/Organizational_learning]
 gaps:
   - item: Originators of the concept

@@ -54,7 +54,7 @@ sources:
     publisher: Basic Books
 ---
 
-Leland Bradford built the institution that carried laboratory training from an experiment into a movement. As the longtime leader of the NTL Institute, he shaped how a generation of managers, educators, and consultants learned about groups.
+Leland Bradford built the institution that carried [[concept:laboratory-training|laboratory training]] from an experiment into a movement. As the longtime leader of the NTL Institute, he shaped how a generation of managers, educators, and consultants learned about groups.
 
 ## Career
 

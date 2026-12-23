@@ -6,7 +6,7 @@ summary: Thomas G. Cummings is a professor of management and organization at the
 aliases: [Thomas G. Cummings, Thomas Gerald Cummings, Tom Cummings]
 domains: [od]
 tags: [scholar, work-design]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }
@@ -115,6 +115,6 @@ Cummings earned BS and MBA degrees from Cornell University and a PhD in business
 
 ## Service and books
 
-Cummings served as President of the Academy of Management [@usc-cummings]. Other posts include chair of the Academy's Organization Development and Change Division and president of the Western Academy of Management [@sage-cummings]. Cummings was also editor-in-chief of the *Journal of Management Inquiry* [@sage-cummings].
+Cummings served as President of the Academy of Management [@usc-cummings]. Other posts include chair of the Academy's [[listing:aom-odc-division|Organization Development and Change Division]] and president of the Western Academy of Management [@sage-cummings]. Cummings was also editor-in-chief of the *Journal of Management Inquiry* [@sage-cummings].
 
 Cummings's books include the *Handbook of Organization Development* [@usc-cummings]. In 2007 Cummings received a Book of the Year Award from the Academy of Human Resource Management [@usc-cummings].

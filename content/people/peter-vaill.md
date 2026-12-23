@@ -6,7 +6,7 @@ summary: Peter B. Vaill (1936 to 2020) was a scholar of organizational behavior 
 aliases: [Peter B. Vaill]
 domains: [od]
 tags: [scholar, leadership]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }

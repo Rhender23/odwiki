@@ -2,12 +2,12 @@
 
 Generated 2026-12-23 by `npm run audit`. Do not edit by hand.
 
-Entries: 173. With no flags: 35.
+Entries: 193. With no flags: 42.
 
 | Flag | Count |
 | --- | --- |
 | Citation needed | 12 |
-| Gaps | 339 |
+| Gaps | 355 |
 | Uncited passages | 19 |
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |
@@ -33,6 +33,18 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Evaluations of the Volvo Kalmar and Uddevalla plants
 - Gaps: Meta-analytic evidence on outcomes
 - Gaps: Differences from quality circles and participative management
+
+### `concept:change-agent`
+
+- Gaps: Who first used the term
+
+### `concept:client-system`
+
+- Gaps: Who first used the term
+
+### `concept:critiques-of-appreciative-inquiry`
+
+- Gaps: How Appreciative Inquiry compares with problem-focused methods in controlled tests
 
 ### `concept:cybernetics`
 
@@ -117,6 +129,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Guild socialism and G. D. H. Cole's version of the idea
 - Gaps: Meta-analytic evidence on workplace democracy
 
+### `concept:laboratory-training`
+
+- Gaps: Why the training was called a laboratory
+- Gaps: When the term laboratory training was first used
+
 ### `concept:learning-organization`
 
 - Gaps: Who first used the phrase "learning organization"
@@ -124,6 +141,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Link between Forrester's system dynamics and Senge's systems thinking
 - Gaps: Meta-analytic evidence linking learning-organization measures to performance
 - Gaps: How Pedler, Burgoyne and Boydell define the learning company
+
+### `concept:od-and-power`
+
+- Gaps: Who first raised the charge that OD neglects power
+- Gaps: Argument of Larry Greiner and Virginia Schein's 1988 book on power and OD
 
 ### `concept:od-ethics`
 
@@ -578,6 +600,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Whether he worked with Lewin at Iowa before MIT
 - Gaps: Years on the Michigan faculty and year of retirement
 
+### `person:amy-edmondson`
+
+- Gaps: Birth year
+
 ### `person:bruce-tuckman`
 
 - Gaps: Exact birth date and birthplace
@@ -585,6 +611,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Dissertation title and doctoral advisor
 - Gaps: Year he joined Ohio State University
 - Gaps: Title, author, and journal of the 2017 memorial tribute
+
+### `person:carl-rogers`
+
+- Gaps: Direct work with Organization Development practitioners or the NTL Institute
 
 ### `person:chris-argyris`
 
@@ -702,6 +732,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Papers that won his two Douglas McGregor awards
 - Gaps: Published critiques of his work
 
+### `person:gregory-bateson`
+
+- Gaps: Academic posts and their dates
+
 ### `person:harrison-owen`
 
 - Gaps: Year H.H. Owen and Company was founded
@@ -794,6 +828,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: What the 1954 date for dissonance theory refers to
 - Gaps: Replication record of the 1959 forced-compliance experiment
 
+### `person:martin-buber`
+
+- Gaps: Links between Buber and the dialogue practice of David Bohm and William Isaacs
+
 ### `person:marvin-weisbord`
 
 - Gaps: Birthplace
@@ -801,9 +839,17 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Years at Block Petrella Associates and Block Petrella Weisbord
 - Gaps: Published critiques of the Six-Box Model and Future Search
 
+### `person:michael-beer`
+
+- Gaps: Birth year
+
 ### `person:michael-tushman`
 
 - Gaps: Birth year and place
+
+### `person:norbert-wiener`
+
+- Gaps: Direct use of Wiener's feedback idea in Organization Development methods
 
 ### `person:peter-senge`
 
@@ -822,6 +868,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@likert-1961] supports text, but only its catalog record was read
 - Sources not confirmed by reading: [@likert-1967] supports text, but only its catalog record was read
 
+### `person:reuben-harris`
+
+- Gaps: Birth year
+- Gaps: Career after 1992
+
 ### `person:richard-beckhard`
 
 - Gaps: Birth year
@@ -834,6 +885,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Unverified sources: beckhard-1967 is not marked verified
 - Unverified sources: beckhard-harris-1977 is not marked verified
 - Long sentences: 44 words: "**Defining OD.** In *Organization Development: Strategies and Models* …"
+
+### `person:richard-walton`
+
+- Gaps: Birth date and birthplace
 
 ### `person:robert-blake`
 

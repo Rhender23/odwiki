@@ -6,7 +6,7 @@ summary: John Kotter, born in 1947, is an emeritus professor of leadership at Ha
 aliases: [John P. Kotter, John Paul Kotter]
 domains: [od]
 tags: [scholar, change]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }

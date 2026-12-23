@@ -13,7 +13,7 @@ review: { status: automated, last_reviewed: 2026-12-11, reviewer: automated }
 moderation: { locked: false }
 originators: []
 level: [inquiry]
-related: [person:david-bohm, person:edgar-schein, person:peter-senge, concept:organizational-learning, concept:dialogic-od, method:t-groups]
+related: [person:david-bohm, person:edgar-schein, person:peter-senge, concept:organizational-learning, concept:dialogic-od, method:t-groups, person:martin-buber]
 same_as: []
 fact_sources:
   level: [isaacs-1993]

@@ -11,7 +11,7 @@ created: 2026-12-03
 updated: 2026-12-03
 review: { status: automated, last_reviewed: 2026-12-03, reviewer: automated }
 moderation: { locked: false }
-related: [method:t-groups, method:survey-feedback, model:johari-window, concept:action-research]
+related: [method:t-groups, method:survey-feedback, model:johari-window, concept:action-research, person:norbert-wiener]
 same_as: [https://en.wikipedia.org/wiki/Feedback]
 sources:
   - id: highhouse-2002

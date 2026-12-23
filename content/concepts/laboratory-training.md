@@ -6,7 +6,7 @@ summary: Laboratory training is a way of learning about yourself and groups, cen
 aliases: [Laboratory education, Laboratory method, Sensitivity training, Laboratory learning]
 domains: [od]
 tags: [history, training, groups]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }

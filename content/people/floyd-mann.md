@@ -98,7 +98,7 @@ sources:
     consulted: full-text
 ---
 
-Floyd Mann studied how survey results could be returned to the groups that produced them. Clayton Alderfer and John Holbrook cite his 1957 work as a source of the usual practice in [[method:survey-feedback|survey feedback]] [@alderfer-holbrook-1972].
+Floyd Mann studied how survey results could be returned to the groups that produced them. [[person:clayton-alderfer|Clayton Alderfer]] and John Holbrook cite his 1957 work as a source of the usual practice in [[method:survey-feedback|survey feedback]] [@alderfer-holbrook-1972].
 
 ## Career
 

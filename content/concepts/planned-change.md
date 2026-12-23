@@ -12,7 +12,7 @@ updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }
 moderation: { locked: false }
 originators: [person:kurt-lewin]
-related: [concept:organization-development, concept:action-research, concept:field-theory, model:lewins-change-model, concept:dialogic-od, person:kurt-lewin, person:ronald-lippitt]
+related: [concept:organization-development, concept:action-research, concept:field-theory, model:lewins-change-model, concept:dialogic-od, person:kurt-lewin, person:ronald-lippitt, concept:change-agent, concept:client-system]
 same_as: []
 fact_sources:
   originators: [by-2005, marshak-bushe-2018]
@@ -137,7 +137,7 @@ sources:
     consulted: full-text
 ---
 
-Planned change is a deliberate, collaborative process between a change agent, the person helping with the change, and a client system, the people being helped [@mcclelland-1968]. [[concept:organization-development|Organization Development]] (OD) has long been associated with it, if not treated as the same thing [@marshak-bushe-2018].
+Planned change is a deliberate, collaborative process between a [[concept:change-agent|change agent]], the person helping with the change, and a client system, the people being helped [@mcclelland-1968]. [[concept:organization-development|Organization Development]] (OD) has long been associated with it, if not treated as the same thing [@marshak-bushe-2018].
 
 ## Origins
 

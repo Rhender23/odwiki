@@ -117,7 +117,7 @@ Raanan Lipshitz wrote in 2000 that few names are more closely associated with or
 
 A 2023 review states that double-loop learning is widely cited but has had a superficial impact on the literature and practice [@caceres-furlan-2023].
 
-A related idea, deutero-learning, has also been revisited. Max Visser reformulated it in 2007, drawing on Gregory Bateson and on Argyris and Schön [@visser-2007]. Visser found existing definitions conceptually confused and ambiguous in their terms [@visser-2007].
+A related idea, deutero-learning, has also been revisited. Max Visser reformulated it in 2007, drawing on [[person:gregory-bateson|Gregory Bateson]] and on Argyris and Schön [@visser-2007]. Visser found existing definitions conceptually confused and ambiguous in their terms [@visser-2007].
 
 In 1997 a Spanish journal of sociology reprinted an excerpt of the book among its classic texts [@argyris-schon-1997].
 

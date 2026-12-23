@@ -6,7 +6,7 @@ summary: Diana Whitney is a consultant and writer who helped develop appreciativ
 aliases: []
 domains: [od]
 tags: [practitioner, dialogic]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }
@@ -107,7 +107,7 @@ Diana Whitney is a consultant and writer known for work on [[method:appreciative
 
 Whitney earned a bachelor's degree in speech communication in 1970 and a master's degree in classical rhetorical theory in 1972 [@wikipedia-whitney]. A doctorate in organizational communication followed in 1980, all from Temple University [@wikipedia-whitney] [@champlain-whitney]. Whitney's research on the spread of educational innovations was funded by the National Institute of Education [@cpc-leadership].
 
-Whitney serves as Distinguished Consulting Faculty at Saybrook University [@cpc-leadership]. Consulting clients have included British Airways, Verizon, and Johnson & Johnson [@cpc-leadership]. The International Organization Development Network gave Whitney its Larry Porter Award for written contributions to the field [@champlain-whitney].
+Whitney serves as Distinguished Consulting Faculty at Saybrook University [@cpc-leadership]. Consulting clients have included British Airways, Verizon, and Johnson & Johnson [@cpc-leadership]. The International [[organization:od-network|Organization Development Network]] gave Whitney its Larry Porter Award for written contributions to the field [@champlain-whitney].
 
 ## Critique of the approach
 

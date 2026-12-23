@@ -6,7 +6,7 @@ summary: Reuben T. Harris is a scholar of organizational behavior who has taught
 aliases: [Reuben T. Harris, R. T. Harris]
 domains: [od]
 tags: [scholar, change]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }

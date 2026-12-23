@@ -6,7 +6,7 @@ summary: Norbert Wiener (1894 to 1964) was an American mathematician who gave cy
 aliases: []
 domains: [od]
 tags: [scholar, systems]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }

@@ -197,6 +197,26 @@ Runs do not choose by hand. `npm run workflow -- pick` applies the order below a
 - work:organization-and-environment
 - work:the-reflective-practitioner
 - work:unfreezing-change-as-three-steps
+- person:amy-edmondson
+- person:carl-rogers
+- person:clayton-alderfer
+- person:diana-whitney
+- person:gregory-bateson
+- person:john-kotter
+- person:kenneth-gergen
+- person:michael-beer
+- person:norbert-wiener
+- person:peter-vaill
+- person:reuben-harris
+- person:richard-walton
+- person:thomas-cummings
+- concept:change-agent
+- concept:client-system
+- concept:critiques-of-appreciative-inquiry
+- concept:laboratory-training
+- concept:od-and-power
+- model:kolb-learning-cycle
+- person:martin-buber
 
 ## Phase 10: Directory
 
@@ -223,7 +243,7 @@ Programs: degree and certificate programs are built as `program` entries (Phase 
 
 The most fundamental, most connected pages, in priority order. Build these first, top to bottom.
 
-, concept:laboratory-training, concept:change-agent, concept:client-system, concept:intervention, concept:entry-and-contracting, concept:od-values, concept:process-vs-content, concept:organization-design, method:team-building, method:intergroup-conflict-resolution, method:confrontation-meeting, method:action-learning, model:lippitt-watson-westley-phases, person:wilfred-bion, person:mary-parker-follett, person:robert-tannenbaum
+, concept:intervention, concept:entry-and-contracting, concept:od-values, concept:process-vs-content, concept:organization-design, method:team-building, method:intergroup-conflict-resolution, method:confrontation-meeting, method:action-learning, model:lippitt-watson-westley-phases, person:wilfred-bion, person:mary-parker-follett, person:robert-tannenbaum
 ## Phase 1: Founders and foundations
 
 person:jack-gibb, person:a-k-rice, person:eric-miller, person:elliott-jaques, person:isabel-menzies-lyth, person:sheldon-davis, person:alex-bavelas, person:morton-deutsch, organization:a-k-rice-institute, organization:taos-institute, organization:academy-of-management-odc-division, organization:center-for-creative-leadership, organization:grubb-institute, organization:roffey-park, organization:human-systems-dynamics-institute
@@ -231,7 +251,7 @@ person:jack-gibb, person:a-k-rice, person:eric-miller, person:elliott-jaques, pe
 
 ## Phase 2: Models
 
-model:organizational-transitions-model, model:bridges-transition-model, model:adkar, model:change-curve, model:greiner-growth-model, model:galbraith-star-model, model:mckinsey-7s, model:leavitt-diamond, model:tpc-framework, model:denison-culture-model, model:hofstede-cultural-dimensions, model:cultural-web, model:firo, model:gibb-trust-model, model:bases-of-social-power, model:model-i-and-model-ii, model:ladder-of-inference, model:kolb-learning-cycle, model:immunity-to-change, model:tannenbaum-schmidt-continuum, model:mintzberg-configurations, model:requisite-organization, model:stacey-matrix, model:cynefin, model:theory-u, model:complex-responsive-processes, model:generativity
+model:organizational-transitions-model, model:bridges-transition-model, model:adkar, model:change-curve, model:greiner-growth-model, model:galbraith-star-model, model:mckinsey-7s, model:leavitt-diamond, model:tpc-framework, model:denison-culture-model, model:hofstede-cultural-dimensions, model:cultural-web, model:firo, model:gibb-trust-model, model:bases-of-social-power, model:model-i-and-model-ii, model:ladder-of-inference, model:immunity-to-change, model:tannenbaum-schmidt-continuum, model:mintzberg-configurations, model:requisite-organization, model:stacey-matrix, model:cynefin, model:theory-u, model:complex-responsive-processes, model:generativity
 
 ## Phase 3: Methods
 
@@ -247,7 +267,7 @@ study:food-habits-studies, study:connecticut-workshop-1946, study:detroit-edison
 
 ## Phase 6: Builders (1965 to 2000)
 
-, person:wendell-french, person:cecil-bell, person:peter-block*, person:david-kolb*, person:william-torbert*, person:peter-vaill, person:jay-galbraith, person:david-nadler, person:michael-beer*, person:larry-greiner, person:clayton-alderfer, person:thomas-cummings*, person:christopher-worley*, person:geoffrey-bellman, person:roger-harrison, person:reg-revans, person:ralph-kilmann*, person:noel-tichy*, person:william-pasmore*, person:richard-walton, person:david-bowers, person:lester-coch, person:reuben-harris, person:ronald-fry*, person:diana-whitney*, person:frank-barrett*, person:kenneth-gergen*, person:albert-cherns, person:hugh-murray
+, person:wendell-french, person:cecil-bell, person:peter-block*, person:david-kolb*, person:william-torbert*, person:jay-galbraith, person:david-nadler, person:larry-greiner, person:christopher-worley*, person:geoffrey-bellman, person:roger-harrison, person:reg-revans, person:ralph-kilmann*, person:noel-tichy*, person:william-pasmore*, person:david-bowers, person:lester-coch, person:ronald-fry*, person:frank-barrett*, person:albert-cherns, person:hugh-murray
 
 ## Phase 7: Programs
 
@@ -255,11 +275,11 @@ program:pepperdine-msod, program:american-university-msod, program:bowling-green
 
 ## Phase 8: Adjacent figures
 
-person:john-kotter*, person:william-bridges, person:daryl-conner*, person:amy-edmondson*, person:robert-kegan*, person:otto-scharmer*, person:dave-snowden*, person:ralph-stacey, person:patricia-shaw*, person:glenda-eoyang*, person:geert-hofstede, person:henry-mintzberg*, person:allan-church*, person:peter-schein*, person:carl-rogers, person:norbert-wiener, person:melanie-klein, person:gregory-bateson, person:martin-buber, person:paulo-freire, person:jacob-moreno, person:max-weber, person:muzafer-sherif
+, person:william-bridges, person:daryl-conner*, person:robert-kegan*, person:otto-scharmer*, person:dave-snowden*, person:ralph-stacey, person:patricia-shaw*, person:glenda-eoyang*, person:geert-hofstede, person:henry-mintzberg*, person:allan-church*, person:peter-schein*, person:melanie-klein, person:paulo-freire, person:jacob-moreno, person:max-weber, person:muzafer-sherif
 
 ## Phase 9: History, debates, and practice
 
-concept:history-of-organization-development, concept:od-and-change-management, concept:future-of-od-debate, concept:evidence-based-od, concept:od-and-power, concept:critiques-of-t-groups, concept:critiques-of-appreciative-inquiry, concept:origin-of-the-term-organization-development, concept:od-in-healthcare, concept:od-in-government, concept:od-in-nonprofits, concept:od-in-education, concept:od-in-technology-companies, concept:od-and-agile, concept:od-and-human-resources, concept:od-and-learning-and-development, concept:od-and-industrial-organizational-psychology, concept:od-careers, concept:od-certifications, concept:od-journals, concept:od-conferences, concept:global-od
+concept:history-of-organization-development, concept:od-and-change-management, concept:future-of-od-debate, concept:evidence-based-od, concept:critiques-of-t-groups, concept:origin-of-the-term-organization-development, concept:od-in-healthcare, concept:od-in-government, concept:od-in-nonprofits, concept:od-in-education, concept:od-in-technology-companies, concept:od-and-agile, concept:od-and-human-resources, concept:od-and-learning-and-development, concept:od-and-industrial-organizational-psychology, concept:od-careers, concept:od-certifications, concept:od-journals, concept:od-conferences, concept:global-od
 
 ## Phase 11: Case studies (owner direction, December 7, 2026)
 

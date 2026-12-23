@@ -6,7 +6,7 @@ summary: Gregory Bateson (1904 to 1980) was a British-born anthropologist who de
 aliases: []
 domains: [od]
 tags: [scholar, systems, learning]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }

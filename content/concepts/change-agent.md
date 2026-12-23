@@ -6,7 +6,7 @@ summary: A change agent is a person or team that takes on the work of helping or
 aliases: [Agent of change, Change agency]
 domains: [od]
 tags: [change]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }

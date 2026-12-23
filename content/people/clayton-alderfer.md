@@ -6,7 +6,7 @@ summary: Clayton P. Alderfer (1940 to 2015) was an organizational psychologist. 
 aliases: [Clayton P. Alderfer, Clayton Paul Alderfer, Clay Alderfer]
 domains: [od]
 tags: [scholar, motivation, intergroup-relations]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }

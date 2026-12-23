@@ -6,7 +6,7 @@ summary: Carl Rogers (1902 to 1987) was an American psychologist who developed t
 aliases: [Carl R. Rogers, Carl Ransom Rogers]
 domains: [od]
 tags: [scholar, group-dynamics]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }

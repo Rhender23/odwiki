@@ -6,7 +6,7 @@ summary: Martin Buber (1878 to 1965) was a Vienna-born philosopher who described
 aliases: []
 domains: [od]
 tags: [philosopher, dialogue]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }
@@ -25,6 +25,16 @@ gaps:
   - item: Links between Buber and the dialogue practice of David Bohm and William Isaacs
     note: Searched for a source connecting them; none could be read.
 sources:
+  - id: buber-passages
+    type: web
+    authors: [Martin Buber]
+    year: 2026
+    title: "I and Thou: Selected Passages"
+    publisher: My Jewish Learning
+    url: https://myjewishlearning.com/?p=26991
+    accessed: 2026-12-23
+    verified: true
+    consulted: excerpt
   - id: wikiquote-i-and-thou
     type: web
     authors: [Wikiquote contributors]
@@ -91,15 +101,17 @@ Martin Buber (1878 to 1965) was a philosopher born in Vienna [@sep-buber]. Buber
 
 ## I-You and I-It
 
-Buber wrote of two "basic words," I-You and I-It [@wikiquote-i-and-thou]. The I of I-You differs from the I of I-It [@wikiquote-i-and-thou]. There is no I on its own, apart from these two [@wikiquote-i-and-thou]. The I-It is the root of all relations between a subject and an object [@sep-buber]. In the I-Thou relation, the emphasis falls on the "between" of self and other [@sep-buber]. Between human beings, it involves reciprocity but not identity [@sep-buber].
+Buber wrote of two "basic words," I-You and I-It [@buber-passages]. I-You and I-Thou are two English translations of the same German term [@buber-passages]. The I of I-You differs from the I of I-It [@buber-passages]. There is no I on its own, apart from these two [@wikiquote-i-and-thou]. The I-It is the root of all relations between a subject and an object [@sep-buber]. In the I-Thou relation, the emphasis falls on the "between" of self and other [@sep-buber]. Between human beings, it involves reciprocity but not identity [@sep-buber].
+
+In Buber's account, a person can speak the basic word I-You only with their whole being [@buber-passages]. Someone addressed as You is not a thing among other things, nor made up of things [@buber-passages]. The I of I-It, by contrast, appears as an ego that sees itself as a subject who experiences and uses [@buber-passages].
 
 ## Dialogue with Carl Rogers
 
-Buber held a public dialogue with the psychologist Carl Rogers on April 18, 1957 [@sep-buber]. Kenneth Cissna and Rob Anderson argue that a shared Buber-Rogers position emerged from the exchange: mutuality, and so dialogue, is possible between people in unequal roles, in moments of meeting [@cissna-anderson-1998].
+Buber held a public dialogue with the psychologist [[person:carl-rogers|Carl Rogers]] on April 18, 1957 [@sep-buber]. Kenneth Cissna and Rob Anderson argue that a shared Buber-Rogers position emerged from the exchange: mutuality, and so dialogue, is possible between people in unequal roles, in moments of meeting [@cissna-anderson-1998].
 
 ## Reach into Organization Development
 
-In an article on [[concept:dialogic-od|Dialogic Organization Development]], Vanessa Hills notes that dialogic theory is often associated with Buber [@hills-2023]. Geoff Thompson studied a dialogic I-Thou approach to relating with team leaders [@thompson-2006]. Thompson argued that it could promote "a culture of humanity in organisations" [@thompson-2006].
+In an article on [[concept:dialogic-od|Dialogic Organization Development]], Vanessa Hills notes that dialogic theory is often associated with Buber [@hills-2023]. Geoff Thompson studied a dialogic I-Thou approach to relating with eight team leaders in a call center [@thompson-2006]. Thompson argued that it could promote "a culture of humanity in organisations" [@thompson-2006].
 
 ## Critique
 

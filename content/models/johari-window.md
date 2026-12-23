@@ -33,7 +33,7 @@ sources:
     publisher: National Press Books
 ---
 
-The Johari window is a simple picture of how people come to know themselves and each other in groups. It became a standard teaching tool in laboratory training, team building, and leadership development [@luft-1969].
+The Johari window is a simple picture of how people come to know themselves and each other in groups. It became a standard teaching tool in [[concept:laboratory-training|laboratory training]], team building, and leadership development [@luft-1969].
 
 ## Origins
 

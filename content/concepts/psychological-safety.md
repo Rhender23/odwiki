@@ -13,7 +13,7 @@ review: { status: automated, last_reviewed: 2026-12-03, reviewer: automated }
 moderation: { locked: false }
 originators: [person:edgar-schein, person:warren-bennis]
 introduced: 1965
-related: [model:lewins-change-model, concept:double-loop-learning, concept:organizational-learning]
+related: [model:lewins-change-model, concept:double-loop-learning, concept:organizational-learning, person:amy-edmondson]
 same_as: [https://en.wikipedia.org/wiki/Psychological_safety]
 fact_sources:
   originators: [edmondson-lei-2014]

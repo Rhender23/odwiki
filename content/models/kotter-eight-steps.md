@@ -14,7 +14,7 @@ moderation: { locked: false }
 originators: [person:john-kotter]
 introduced: 1995
 family: change-process
-related: [model:lewins-change-model, model:burke-litwin-model]
+related: [model:lewins-change-model, model:burke-litwin-model, person:john-kotter]
 same_as: []
 fact_sources:
   originators: [kotter-1995]

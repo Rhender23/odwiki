@@ -6,7 +6,7 @@ summary: Richard E. Walton (died 2021) was a Harvard Business School professor w
 aliases: [Richard E. Walton, Richard Eugene Walton, Dick Walton]
 domains: [od]
 tags: [scholar, work-design, conflict]
-status: draft
+status: published
 created: 2026-12-23
 updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }

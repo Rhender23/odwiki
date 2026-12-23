@@ -131,7 +131,7 @@ In 1992 Dannemiller and Jacobs published "Changing the Way Organizations Change"
 
 ### The change formula
 
-Silverman presents a [[model:beckhard-harris-change-formula|change formula]] as revised by Dannemiller and based on the work of [[person:richard-beckhard|Richard Beckhard]] and Reuben Harris [@silverman-2000].
+Silverman presents a [[model:beckhard-harris-change-formula|change formula]] as revised by Dannemiller and based on the work of [[person:richard-beckhard|Richard Beckhard]] and [[person:reuben-harris|Reuben Harris]] [@silverman-2000].
 
 ## Life and career
 

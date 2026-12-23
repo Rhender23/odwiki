@@ -13,7 +13,7 @@ review: { status: automated, last_reviewed: 2026-12-02, reviewer: automated }
 moderation: { locked: false }
 originators: [person:kurt-lewin]
 introduced: 1946
-related: [concept:organization-development, method:force-field-analysis, model:lewins-change-model, work:action-research-and-minority-problems]
+related: [concept:organization-development, method:force-field-analysis, model:lewins-change-model, work:action-research-and-minority-problems, concept:client-system]
 same_as: [https://en.wikipedia.org/wiki/Action_research]
 fact_sources:
   originators: [lewin-1946]
