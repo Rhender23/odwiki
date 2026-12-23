@@ -1,11 +1,11 @@
 ---
 id: person:paul-lawrence
-round: 1
+round: 2
 verdict: pending
 reviewed: 2026-12-23
 reviewer_model: ""
-entry_hash: 35d3ed80ae599533
-research_hash: 40494e9fa819d393
+entry_hash: f6e155a1c18dd811
+research_hash: e819b65c53b4e2b9
 checks: { definition: pending, claims: pending, summary: pending, sources: pending, coverage: pending, filler: pending }
 claims_checked: 0
 claims_failed: 0

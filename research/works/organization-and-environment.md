@@ -14,7 +14,7 @@ searches:
 sources_read:
   - { id: hinings-greenwood-meyer-2018, tier: secondary, read: excerpt, critical: true, note: "Academy of Management Review essay on older books, read in the accepted manuscript posted by Copenhagen Business School. Sympathetic to the book but records criticism." }
   - { id: lawrence-lorsch-1967-asq, tier: primary, read: abstract, note: "The authors' journal report of the research, not the book itself. Abstract via OpenAlex." }
-  - { id: hbs-lorsch-2025, tier: secondary, read: excerpt, note: "Employer's obituary of the second author; celebratory in tone. Used for authorship, date, and the award." }
+  - { id: hbs-lorsch-2025, tier: secondary, read: excerpt, note: "Employer's obituary of the second author; celebratory in tone. Used for authorship and the award." }
   - { id: tosi-aldag-storey-1973, tier: secondary, read: abstract, critical: true, note: "Measurement critique in Administrative Science Quarterly. Abstract via OpenAlex." }
   - { id: weisbord-1976, tier: secondary, read: excerpt, note: "OD diagnosis article read from a course-page PDF. Shows use of the book's ideas in OD." }
 claims:
@@ -23,10 +23,10 @@ claims:
   - { claim: "Lawrence and Lorsch collaborated on the book after Lorsch joined the faculty in 1964.", source: hbs-lorsch-2025, location: "obituary", excerpt: "most notably Organization and Environment: Managing Differentiation and Integration.", read: excerpt }
   - { claim: "Lawrence was a professor of organizational behavior at Harvard Business School.", source: hinings-greenwood-meyer-2018, location: "p. 14", excerpt: "Paul Lawrence, who died in 2011, was Professor of Organizational Behavior at the Harvard Business School.", read: excerpt }
   - { claim: "Weisbord's 1976 article names six places to look for trouble.", source: weisbord-1976, location: "title", excerpt: "Organizational Diagnosis: Six Places to Look for Trouble With or Without a Theory", read: excerpt }
-  - { claim: "The essay discusses Lawrence and Lorsch's 1967 book Organization and Environment.", source: hinings-greenwood-meyer-2018, location: "p. 14", excerpt: "It was this book that added the term contingency theory to organization theory’s vocabulary.", read: excerpt }
+  - { claim: "The Division of Research at Harvard's Graduate School of Business Administration published the book in Boston in 1967.", source: hinings-greenwood-meyer-2018, location: "reference list", excerpt: "1967. Organization and environment: managing differentiation and integration. Boston: Division of Research, Graduate School of Business Administration, Harvard University.", read: excerpt }
   - { claim: "The book asked what kind of organization it takes to deal with various economic and market conditions.", source: hinings-greenwood-meyer-2018, location: "p. 14", excerpt: "What kind of organization does it take to deal with various economic and market conditions?", read: excerpt }
   - { claim: "The study covered ten firms in plastics, food, and containers.", source: hinings-greenwood-meyer-2018, location: "p. 14", excerpt: "carried out in ten firms in three different industries – plastics, food and containers.", read: excerpt }
-  - { claim: "Industries were chosen for their very different environments.", source: hinings-greenwood-meyer-2018, location: "p. 14", excerpt: "The firms in each industry were chosen for the very different environments that they faced.", read: excerpt }
+  - { claim: "The firms in each industry were chosen for the very different environments they faced.", source: hinings-greenwood-meyer-2018, location: "p. 14", excerpt: "The firms in each industry were chosen for the very different environments that they faced.", read: excerpt }
   - { claim: "Differentiation is the allocation of tasks and responsibilities between subunits.", source: hinings-greenwood-meyer-2018, location: "p. 15", excerpt: "(the allocation of tasks and responsibilities between organizational subunits/departments)", read: excerpt }
   - { claim: "Integration is the achievement of coordinated collective effort of the differentiated parts.", source: hinings-greenwood-meyer-2018, location: "p. 15", excerpt: "(achievement of coordinated collective effort of the differentiated parts)", read: excerpt }
   - { claim: "The essay reports that organizations need to mirror the differentiation of their environments.", source: hinings-greenwood-meyer-2018, location: "p. 15", excerpt: "organizations internally need to mirror the degree of differentiation of their environments", read: excerpt }
@@ -48,8 +48,7 @@ claims:
   - { claim: "In the article, effective organizations differed in pattern of influence and mode of resolving conflict.", source: lawrence-lorsch-1967-asq, location: "abstract", excerpt: "pattern of influence in the organization and the typical mode of behavior used to resolve conflict", read: abstract }
   - { claim: "Differentiation was inversely related to integration obtained.", source: lawrence-lorsch-1967-asq, location: "abstract", excerpt: "be inversely related to the degree of integration obtained", read: abstract }
   - { claim: "Tosi, Aldag, and Storey assessed the authors' environmental uncertainty subscale.", source: tosi-aldag-storey-1973, location: "title", excerpt: "An Assessment of the Lawrence and Lorsch Environmental Uncertainty Subscale", read: abstract }
-  - { claim: "Their abstract casts doubt on the accuracy of certain measures.", source: tosi-aldag-storey-1973, location: "abstract", excerpt: "cast doubt on either the accuracy of measurement of certain of these measures", read: abstract }
-  - { claim: "It also questions their sufficiency in isolating environmental factors.", source: tosi-aldag-storey-1973, location: "abstract", excerpt: "sufficiency in isolating environmental factors", read: abstract }
+  - { claim: "They reported doubt about the accuracy of certain environmental measures, their underlying meaning, or their sufficiency in isolating relevant factors.", source: tosi-aldag-storey-1973, location: "abstract", excerpt: "cast doubt on either the accuracy of measurement of certain of these measures, their underlying meaning, or their sufficiency in isolating relevant environmental factors", read: abstract }
   - { claim: "Weisbord cited the authors on conflict that ought to be managed rather than suppressed.", source: weisbord-1976, location: "p. 439", excerpt: "This conflict is potentially useful and ought to be managed rather than suppressed", read: excerpt }
   - { claim: "Weisbord said they came up with a contingency theory.", source: weisbord-1976, location: "p. 433", excerpt: "came up with a contingency theory", read: excerpt }
 ---
@@ -84,7 +83,7 @@ The essay reports an Academy of Management award received in 1969 and credits th
 
 ## Citation details
 
-Lawrence, Paul R., and Jay W. Lorsch. 1967. Organization and Environment: Managing Differentiation and Integration. A library catalog record (OCLC 229592) lists Harvard's Division of Research, Boston, as publisher; it is not used on the page. The book itself was not opened.
+Lawrence, Paul R., and Jay W. Lorsch. 1967. Organization and Environment: Managing Differentiation and Integration. The reference list of Hinings, Greenwood, and Meyer gives the publisher as Boston: Division of Research, Graduate School of Business Administration, Harvard University. The book itself was not opened.
 
 ## Open questions
 

@@ -12,10 +12,10 @@ updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }
 moderation: { locked: false }
 living: true
-roles: [Distinguished Professor of Business, Founder and Director Emeritus of the Center for Effective Organizations]
+roles: [Distinguished Research Professor Emeritus of Business at the University of Southern California, Founder and Director Emeritus of the Center for Effective Organizations]
 related: [person:j-richard-hackman, person:stanley-seashore, concept:quality-of-work-life, method:job-enrichment]
 fact_sources:
-  roles: [usc-ceo]
+  roles: [usc-marshall-2024, usc-ceo]
 gaps: []
 sources:
   - id: usc-ceo
@@ -106,7 +106,7 @@ In a 1973 field experiment, Lawler, Hackman, and Stanley Kaufman studied a telep
 
 ## Career
 
-Lawler holds a PhD from the University of California, Berkeley [@usc-ceo]. He joined USC in 1978 [@usc-ceo]. In 2019, he was a distinguished professor at the USC Marshall School of Business [@la-business-journal-2019].
+Lawler holds a PhD from the University of California, Berkeley [@usc-ceo]. He joined USC in 1978 [@usc-ceo]. In 2019, he was a distinguished professor at the USC Marshall School of Business [@la-business-journal-2019]. By January 2024, his title there was Distinguished Research Professor Emeritus of Business [@usc-marshall-2024].
 
 His center profile counts more than 450 articles and 52 books written or co-written [@usc-ceo]. The books include *Rewarding Excellence* (2000) and *Human Resource Excellence* (2018) [@usc-ceo].
 

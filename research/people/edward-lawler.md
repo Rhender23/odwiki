@@ -18,7 +18,7 @@ sources_read:
   - { id: lawler-hackman-kaufman-1973, tier: primary, read: abstract, note: "Field experiment abstract on the University of Michigan ISR site. Reports a null and negative result." }
   - { id: ssspace-2014, tier: tertiary, read: excerpt, note: "Social Science Space (SAGE) post of October 2014 on Academy of Management awards." }
 claims:
-  - { claim: "Lawler is Founder, Director Emeritus, and Distinguished Professor of Business.", source: usc-ceo, location: "profile heading", excerpt: "Founder, Director Emeritus, and Distinguished Professor of Business", read: excerpt }
+  - { claim: "The center's profile lists him as Founder, Director Emeritus, and Distinguished Professor of Business.", source: usc-ceo, location: "profile heading", excerpt: "Founder, Director Emeritus, and Distinguished Professor of Business", read: excerpt }
   - { claim: "He holds a PhD from the University of California, Berkeley.", source: usc-ceo, location: "education", excerpt: "PhD – University of California, Berkeley", read: excerpt }
   - { claim: "He joined USC in 1978.", source: usc-ceo, location: "biography", excerpt: "joined USC in 1978", read: excerpt }
   - { claim: "In 1979 he founded and became director of the Center for Effective Organizations.", source: usc-ceo, location: "biography", excerpt: "during 1979, founded and became director of the University's Center for Effective Organizations", read: excerpt }
@@ -40,6 +40,7 @@ claims:
   - { claim: "The study discussed implications for Hackman and Lawler's 1971 theory of job redesign.", source: lawler-hackman-kaufman-1973, location: "abstract", excerpt: "theory of job redesign proposed by Hackman and Lawler (1971) are discussed.", read: abstract }
   - { claim: "The Academy of Management gave him the Herbert Heneman Jr. Award for Career Achievement.", source: ssspace-2014, location: "post, 2014", excerpt: "awarded Dr. Lawler both the Herbert Heneman Jr. Award for Career Achievement", read: excerpt }
   - { claim: "It also gave him the Research Center Impact Award for work with the center.", source: ssspace-2014, location: "post, 2014", excerpt: "the USC Center for Effective Organizations, of which he is the founder and director.", read: excerpt }
+  - { claim: "USC Marshall lists him as Distinguished Research Professor Emeritus of Business.", source: usc-marshall-2024, location: "news item", excerpt: "Distinguished Research Professor Emeritus of Business", read: excerpt }
 ---
 
 ## Scope plan
@@ -70,7 +71,7 @@ The center profile gives a PhD from the University of California, Berkeley [usc-
 
 ## Career and affiliations
 
-He joined USC in 1978 and in 1979 founded and became director of the Center for Effective Organizations [usc-ceo]. In 2019 he was a distinguished professor at USC's Marshall School of Business [la-business-journal-2019]. A 2024 USC Marshall item announced a lifetime achievement award given to retired faculty [usc-marshall-2024].
+He joined USC in 1978 and in 1979 founded and became director of the Center for Effective Organizations [usc-ceo]. In 2019 he was a distinguished professor at USC's Marshall School of Business [la-business-journal-2019]. A 2024 USC Marshall item announced a lifetime achievement award given to retired faculty, and calls him Distinguished Research Professor Emeritus of Business and Professor Emeritus of Management and Organization [usc-marshall-2024]. Titles conflict: the center profile says Distinguished Professor of Business without "emeritus", and the body of the 2024 item also uses that shorter form. The page gives the emeritus title as current.
 
 ## Teachers, collaborators, and students
 

@@ -1,11 +1,11 @@
 ---
 id: model:herzberg-two-factor
-round: 1
+round: 2
 verdict: pending
 reviewed: 2026-12-23
 reviewer_model: ""
-entry_hash: 5ac27ab872f62b20
-research_hash: 74a7d977e14dad51
+entry_hash: 63da17c0ae5a8652
+research_hash: cf2699e65096f899
 checks: { definition: pending, claims: pending, summary: pending, sources: pending, coverage: pending, filler: pending }
 claims_checked: 0
 claims_failed: 0

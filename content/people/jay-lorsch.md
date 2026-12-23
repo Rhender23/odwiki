@@ -55,7 +55,7 @@ sources:
     url: https://store.hbr.org/product/beyond-theory-y/70307
     accessed: 2026-12-23
     verified: true
-    consulted: excerpt
+    consulted: abstract
   - id: lorsch-2013
     type: article
     authors: [Jay W. Lorsch]
@@ -69,7 +69,7 @@ sources:
     consulted: excerpt
   - id: hbswk-future-of-boards
     type: web
-    authors: [Harvard Business School Working Knowledge]
+    authors: [Julia Hanna]
     year: 2012
     title: "The Future of Boards"
     publisher: Harvard Business School
@@ -145,7 +145,7 @@ Jay William Lorsch (October 8, 1932, to August 5, 2025) was a Harvard Business S
 
 ## Contributions
 
-**Differentiation and integration.** With [[person:paul-lawrence|Paul Lawrence]], Lorsch wrote [[work:organization-and-environment|*Organization and Environment*]]. The book argued that there is no single recipe for organizational effectiveness [@hbs-lorsch-2025]. It studied ten firms in plastics, food, and containers [@hinings-greenwood-meyer-2018]. Differentiation here means dividing tasks and responsibilities among departments or other subunits [@hinings-greenwood-meyer-2018]. Integration means achieving coordinated effort among those parts [@hinings-greenwood-meyer-2018]. A journal report of the research found that high performers needed to be both highly differentiated and well integrated [@lawrence-lorsch-1967-asq]. Hinings, Greenwood, and Meyer write that the book added the term [[model:contingency-theory|contingency theory]] to organization theory [@hinings-greenwood-meyer-2018].
+**Differentiation and integration.** With [[person:paul-lawrence|Paul Lawrence]], Lorsch wrote [[work:organization-and-environment|*Organization and Environment*]]. The book argued that there is no single recipe for organizational effectiveness [@hbs-lorsch-2025]. It studied ten firms in plastics, food, and containers [@hinings-greenwood-meyer-2018]. Differentiation here means dividing tasks and responsibilities among departments or other subunits [@hinings-greenwood-meyer-2018]. Integration means achieving coordinated effort among those parts [@hinings-greenwood-meyer-2018]. A 1967 journal article compared six organizations in the same industrial environment [@lawrence-lorsch-1967-asq]. That environment required high performers to be both highly differentiated and well integrated [@lawrence-lorsch-1967-asq]. Hinings, Greenwood, and Meyer write that the book added the term [[model:contingency-theory|contingency theory]] to organization theory [@hinings-greenwood-meyer-2018].
 
 **Fit between task, organization, and people.** In 1970, John Morse and Lorsch argued that [[person:douglas-mcgregor|McGregor's]] Theory Y does not explain motivation in all circumstances [@morse-lorsch-1970]. They held that a person's central need is a sense of competence [@morse-lorsch-1970]. That need is most likely met when task and organization fit [@morse-lorsch-1970]. Lorsch later wrote *Organizations and Their Members: A Contingency Theory* (1974) [@hbs-lorsch-2025].
 
@@ -159,6 +159,6 @@ Lorsch was born in St. Joseph, Missouri, and took a bachelor's degree at Antioch
 
 ## Influence and assessment
 
-The Academy of Management named *Organization and Environment* the best management book of 1967 [@hbs-lorsch-2025]. Brett Geier and A. Hasan titled their chapter on Lorsch "The Academic Who Changed the Corporate Board Room" [@geier-hasan-2017].
+Harvard Business School says the Academy of Management named *Organization and Environment* the best management book of 1967 [@hbs-lorsch-2025]. Hinings, Greenwood, and Meyer write that it received the Academy's book award in 1969 [@hinings-greenwood-meyer-2018]. Brett Geier and A. Hasan titled their chapter on Lorsch "The Academic Who Changed the Corporate Board Room" [@geier-hasan-2017].
 
-In 1973, Henry Tosi, Ramon Aldag, and Ronald Storey assessed the environmental uncertainty scale used by Lawrence and Lorsch [@tosi-aldag-storey-1973]. They reported doubt about the accuracy of certain environmental measures [@tosi-aldag-storey-1973].
+In 1973, Henry Tosi, Ramon Aldag, and Ronald Storey assessed the environmental uncertainty scale used by Lawrence and Lorsch [@tosi-aldag-storey-1973]. They reported doubt about the accuracy of certain environmental measures, their underlying meaning, or their sufficiency in isolating relevant factors [@tosi-aldag-storey-1973].

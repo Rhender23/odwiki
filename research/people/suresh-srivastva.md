@@ -17,8 +17,9 @@ sources_read:
   - { id: taos-memorial, tier: tertiary, read: excerpt, note: "Taos Institute in-memoriam page. Only the opening of the memorial was returned." }
   - { id: cooperrider-2017, tier: primary, read: excerpt, note: "Cooperrider's 2017 chapter in Research in Organizational Change and Development 25, which reprints the 1987 article by Cooperrider and Srivastva. Participants' own account." }
   - { id: grieten-2018, tier: secondary, read: excerpt, note: "Grieten and colleagues' published conversation with Cooperrider and Fry, Journal of Management Inquiry 27(1). Recollections of former students, decades later." }
-  - { id: srivastva-1988-integrity, tier: primary, read: excerpt, note: "CiNii catalog record with contents list for Executive Integrity (Jossey-Bass, 1988). Bibliographic details and chapter titles only." }
-  - { id: srivastva-1975, tier: primary, read: excerpt, note: "Google Books record for the 1975 job satisfaction report: title, author, publisher and short description." }
+  - { id: barrett-cv, tier: primary, read: excerpt, note: "Curriculum vitae of Frank Barrett, co-author of the chapter in Executive Integrity; lists the chapter, book, and publisher." }
+  - { id: srivastva-obert-neilsen-1977, tier: primary, read: abstract, note: "Publisher page for the 1977 chapter: title, authors, and abstract." }
+  - { id: srivastva-1975, tier: primary, read: abstract, note: "Google Books record for the 1975 job satisfaction report: title, author, publisher and short description. A 1977 article by Cummings and others, seen only as a fetch paraphrase and not cited, lists the report under Srivastva and coauthors." }
   - { id: jonas-1990, tier: primary, read: abstract, note: "Jonas, Fry and Srivastva, Academy of Management Perspectives 4(3), abstract from OpenAlex." }
 claims:
   - { claim: "The Jonas, Fry and Srivastva article is based on a study of Cleveland chief executives.", source: jonas-1990, location: "abstract", excerpt: "based on a study of Cleveland CEOs", read: abstract }
@@ -37,10 +38,16 @@ claims:
   - { claim: "Fry recalls that Srivastva had a history of working with leaders at the clinic where Cooperrider and peers did research.", source: grieten-2018, location: "p. 104, Fry", excerpt: "he had a history in the clinic working with their leadership", read: excerpt }
   - { claim: "Fry recalls Srivastva asking whether what was happening resulted from the questions they were asking.", source: grieten-2018, location: "p. 104, Fry", excerpt: "I wonder if what is happening right now is a consequence of the questions we are asking", read: excerpt }
   - { claim: "Srivastva, Obert and Neilsen argued that the history of organization development paralleled advances in group theory, as the 1987 article by Cooperrider and Srivastva, reprinted in the 2017 chapter, states.", source: cooperrider-2017, location: "p. 107", excerpt: "Srivastva, Obert, and Neilsen (1977) have shown that the historical development of the discipline has paralleled advances", read: excerpt }
-  - { claim: "He wrote a 1975 report on job satisfaction and productivity, published by the Department of Organizational Behavior.", source: srivastva-1975, location: "record", excerpt: "Job Satisfaction and Productivity: An Evaluation of Policy Related Research on Productivity", read: excerpt }
-  - { claim: "Executive Integrity (1988) is by Srivastva and associates and includes a chapter by Srivastva and Frank Barrett.", source: srivastva-1988-integrity, location: "record and contents", excerpt: "Foundations for executive integrity", read: excerpt }
+  - { claim: "Srivastva is an author of a 1975 report on job satisfaction and productivity, published by the Department of Organizational Behavior.", source: srivastva-1975, location: "record", excerpt: "Job Satisfaction and Productivity: An Evaluation of Policy Related Research", read: abstract }
+  - { claim: "Executive Integrity (1988, Jossey-Bass), by Srivastva and Associates, includes a chapter by Srivastva and Frank Barrett on the foundations of executive integrity.", source: barrett-cv, location: "publication list", excerpt: "Foundations for Executive Integrity: Dialogue, Diversity, and Development", read: excerpt }
   - { claim: "Jonas, Fry and Srivastva studied Cleveland chief executives and grouped their work into three agendas.", source: jonas-1990, location: "abstract", excerpt: "three principal agendas (1) creating a context for change: (2) building commitment and ownership:", read: abstract }
   - { claim: "His 1967 article Toward a Social Psychology in Management was among his early works.", source: case-news-2010, location: "article", excerpt: "Toward a Social Psychology in Management: Some Neglected Variables in Management Thinking", read: excerpt }
+  - { claim: "The 1975 report evaluates research in occupational psychology.", source: srivastva-1975, location: "description", excerpt: "Report comprising an evaluation of occupational psychology research projects", read: abstract }
+  - { claim: "Srivastva wrote a 1977 chapter on group processes and Organization Development with Steven Obert and Eric Neilsen.", source: srivastva-obert-neilsen-1977, location: "chapter title", excerpt: "Organizational Analysis through Group Processes: A Theoretical Perspective for Organization Development", read: abstract }
+  - { claim: "Fry says the link between intervention and inquiry became very concrete for him.", source: grieten-2018, location: "p. 104, Fry", excerpt: "became very concrete for me right there at that moment", read: excerpt }
+  - { claim: "Fry recalls a tense meeting in Srivastva's office after a day of interviews at the Cleveland Clinic.", source: grieten-2018, location: "p. 104, Fry", excerpt: "kind of demoralized and stressed", read: excerpt }
+  - { claim: "The tense meeting took place in Srivastva's office.", source: grieten-2018, location: "p. 104, Fry", excerpt: "I remember sitting in Suresh's office, with David, Alan Jensen, and Frank Barrett.", read: excerpt }
+  - { claim: "The interviewers had returned from a day of interviews.", source: grieten-2018, location: "p. 104, Fry", excerpt: "They had come back from a day of interviews and they were really upset.", read: excerpt }
 ---
 
 ## Scope plan
@@ -74,11 +81,11 @@ Professor of organizational behavior at Case Western Reserve University, later e
 
 ## Teachers, collaborators, and students
 
-Student: David Cooperrider, whose dissertation committee he chaired (grieten-2018). Collaborators: Cooperrider, Ronald Fry, Frank Barrett, Steven Obert, Eric Neilsen, and Harry Jonas (cooperrider-2017, grieten-2018, srivastva-1988-integrity, jonas-1990). No teachers of Srivastva were found in any source read, and no other doctoral students are named in them.
+Student: David Cooperrider, whose dissertation committee he chaired (grieten-2018). Collaborators: Cooperrider, Ronald Fry, Frank Barrett, Steven Obert, Eric Neilsen, and Harry Jonas (cooperrider-2017, grieten-2018, barrett-cv, jonas-1990). No teachers of Srivastva were found in any source read, and no other doctoral students are named in them.
 
 ## Contributions
 
-Appreciative Inquiry with Cooperrider, set out in 1987 (cooperrider-2017), with accounts that also name Fry (grieten-2018). Theory of OD through group processes with Obert and Neilsen, 1977 (cooperrider-2017). Research on job satisfaction and productivity (srivastva-1975). Executive work and integrity, including the 1988 volume and the 1990 study of chief executives (srivastva-1988-integrity, jonas-1990).
+Appreciative Inquiry with Cooperrider, set out in 1987 (cooperrider-2017), with accounts that also name Fry (grieten-2018). Theory of OD through group processes with Obert and Neilsen, 1977 (srivastva-obert-neilsen-1977, cooperrider-2017). Research on job satisfaction and productivity (srivastva-1975). Executive work and integrity, including the 1988 volume and the 1990 study of chief executives (barrett-cv, jonas-1990).
 
 ## Reception and critique
 

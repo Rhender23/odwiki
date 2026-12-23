@@ -153,7 +153,7 @@ Herzberg also separated movement from motivation. External pressure, which Herzb
 
 ## Use in practice
 
-Herzberg argued that the theory points toward enriching work so that people are used well [@herzberg-1968]. Herzberg called this vertical loading: which means adding motivator factors to a job [@herzberg-1968]. The method is described under [[method:job-enrichment|job enrichment]].
+Herzberg argued that the theory points toward enriching work so that people are used well [@herzberg-1968]. Herzberg called this vertical loading, which means adding motivator factors to a job [@herzberg-1968]. The method is described under [[method:job-enrichment|job enrichment]].
 
 ## Cases and outcomes
 
@@ -165,7 +165,7 @@ The original data came from the critical incident technique, which drew on accou
 
 The categories also overlapped in the original findings. A failure to receive recognition, a motivator, was the principal cause of 18 percent of the bad episodes [@sage-twofactor].
 
-Reviews raised further doubts:
+Studies and reviews raised further doubts:
 
 - Robert House and Lawrence Wigdor concluded in 1967 that the split was not well supported, as reported in a later Air Force review [@watson-zumbro-1977].
 - Marvin Dunnette, John Campbell, and Milton Hakel studied six occupational groups and called the theory "a grossly oversimplified portrayal" [@dunnette-1967].
@@ -176,4 +176,4 @@ Others defend it. Nigel Bassett-Jones and Geoffrey Lloyd studied why employees o
 
 ## Related ideas
 
-Watson and Zumbro note that the theory applies specifically to the workplace, which makes it narrower than [[model:theory-x-and-theory-y|McGregor's Theory Y]] [@watson-zumbro-1977]. The [[model:job-characteristics-model|job characteristics model]] is a later approach to job design that Grant and coauthors discuss alongside it [@grant-2010].
+Watson and Zumbro note that the theory, unlike [[model:maslow-hierarchy|Maslow's]], applies specifically to the workplace [@watson-zumbro-1977]. They also call it more specific than [[model:theory-x-and-theory-y|McGregor's Theory Y]] in what it implies for changing jobs [@watson-zumbro-1977]. The [[model:job-characteristics-model|job characteristics model]] is a later approach to job design that Grant and coauthors discuss alongside it [@grant-2010].

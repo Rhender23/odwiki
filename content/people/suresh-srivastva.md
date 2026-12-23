@@ -89,17 +89,29 @@ sources:
     url: https://books.google.com/books/about/Job_Satisfaction_and_Productivity.html?id=fEY7cAAACAAJ
     accessed: 2026-12-23
     verified: true
-    consulted: excerpt
-  - id: srivastva-1988-integrity
-    type: book
-    authors: [Suresh Srivastva]
-    year: 1988
-    title: "Executive Integrity: The Search for High Human Values in Organizational Life"
-    publisher: Jossey-Bass
-    url: https://ci.nii.ac.jp/ncid/BA04905441?l=ja
+    consulted: abstract
+  - id: barrett-cv
+    type: web
+    authors: [Frank J. Barrett]
+    year: 2026
+    title: "Frank J. Barrett, Ph.D.: Professional History"
+    url: https://media-speakerfile-pre.s3.amazonaws.com/documents/7daab4d866ac7541a2e269c71cfca9e91466553896.pdf
     accessed: 2026-12-23
     verified: true
     consulted: excerpt
+  - id: srivastva-obert-neilsen-1977
+    type: chapter
+    authors: [Suresh Srivastva, Steven L. Obert, Eric H. Neilsen]
+    editors: [C. L. Cooper]
+    year: 1977
+    title: "Organizational Analysis through Group Processes: A Theoretical Perspective for Organization Development"
+    container: Organizational Development in the UK and USA
+    publisher: Palgrave Macmillan
+    doi: 10.1007/978-1-349-03284-6_5
+    url: https://link.springer.com/chapter/10.1007/978-1-349-03284-6_5
+    accessed: 2026-12-23
+    verified: true
+    consulted: abstract
   - id: jonas-1990
     type: article
     authors: [Harry S. Jonas, Ronald E. Fry, Suresh Srivastva]
@@ -124,15 +136,15 @@ Suresh Srivastva (died 2010) was a professor of organizational behavior at Case 
 
 Cooperrider writes that the 1987 article was written in collaboration with Srivastva, whom he calls his mentor [@cooperrider-2017]. Srivastva also chaired Cooperrider's dissertation committee [@grieten-2018]. Styn Grieten and colleagues write that Cooperrider and Ronald Fry created the approach together with Srivastva [@grieten-2018]. The Taos Institute calls him an instrumental figure in its creation and development [@taos-memorial].
 
-Fry recalls a tense moment in the research group. Srivastva wondered aloud whether what was happening was a consequence of the questions they were asking [@grieten-2018]. Fry says the link between intervention and inquiry then became very concrete for him [@grieten-2018].
+Fry recalls a tense meeting in Srivastva's office after a day of interviews at the Cleveland Clinic [@grieten-2018]. Srivastva wondered aloud whether what was happening was a consequence of the questions they were asking [@grieten-2018]. Fry says the link between intervention and inquiry then became very concrete for him [@grieten-2018].
 
 ### Organization Development and group theory
 
-In 1977 Srivastva wrote on group processes and [[concept:organization-development|Organization Development]] (OD) with Steven Obert and Eric Neilsen. The 1987 article by Cooperrider and Srivastva says this work showed that the discipline's history had paralleled advances in group theory [@cooperrider-2017].
+In 1977 Srivastva wrote on group processes and [[concept:organization-development|Organization Development]] (OD) with Steven Obert and Eric Neilsen [@srivastva-obert-neilsen-1977]. The 1987 article by Cooperrider and Srivastva says this work showed that the discipline's history had paralleled advances in group theory [@cooperrider-2017].
 
 ### Work and executives
 
-In 1975 the Department of Organizational Behavior published his report evaluating policy research on job satisfaction and productivity [@srivastva-1975]. *Executive Integrity* (1988), by Srivastva and associates, includes a chapter he wrote with Frank Barrett on the foundations of executive integrity [@srivastva-1988-integrity]. With Harry Jonas and Fry, he studied chief executives in Cleveland and grouped their work into three agendas [@jonas-1990].
+Srivastva was an author of a 1975 report on job satisfaction and productivity, published by the Department of Organizational Behavior [@srivastva-1975]. The report evaluated research in occupational psychology [@srivastva-1975]. *Executive Integrity* (1988), by Srivastva and associates, includes a chapter he wrote with Frank Barrett on the foundations of executive integrity [@barrett-cv]. With Harry Jonas and Fry, he studied chief executives in Cleveland and grouped their work into three agendas [@jonas-1990].
 
 ## Career
 

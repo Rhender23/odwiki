@@ -2,7 +2,7 @@
 id: work:action-research-and-minority-problems
 title: "Action Research and Minority Problems"
 slug: action-research-and-minority-problems
-summary: Action Research and Minority Problems is a 1946 article by the social psychologist Kurt Lewin in the Journal of Social Issues. It calls for research that guides social action and describes repeated steps of planning, action, and fact-finding. In Organization Development it is a key source for Lewin's idea of action research.
+summary: Action Research and Minority Problems is a 1946 article by the social psychologist Kurt Lewin in the Journal of Social Issues. It calls for research that guides action on group relations, in repeated steps of planning, action, and fact-finding. Action research is also used in Organization Development.
 aliases: ["Lewin 1946"]
 domains: [od]
 tags: [article, foundations, action-research, history]
@@ -15,7 +15,7 @@ work_kind: article
 authors: [person:kurt-lewin]
 author_names: [Kurt Lewin]
 published: 1946
-related: [concept:action-research, work:resolving-social-conflicts, person:ronald-lippitt]
+related: [concept:action-research, work:resolving-social-conflicts, person:ronald-lippitt, organization:research-center-for-group-dynamics]
 same_as: []
 fact_sources:
   authors: [dege-2023]
@@ -33,7 +33,7 @@ sources:
     issue: "4"
     pages: 34-46
     doi: 10.1111/j.1540-4560.1946.tb02295.x
-    url: https://infed.org/dir/action-research/
+    url: http://www.fionawangstudio.com/ddcontent/Instructions/action_research/readings/Lewin_1946_action%20research%20and%20minority%20problems.pdf
     accessed: 2026-12-23
     verified: true
     consulted: excerpt
@@ -104,7 +104,7 @@ sources:
     consulted: excerpt
 ---
 
-"Action Research and Minority Problems" is an article by [[person:kurt-lewin|Kurt Lewin]], published in the *Journal of Social Issues* in 1946 [@dege-2023]. It presents [[concept:action-research|action research]] as research meant to guide social action [@lewin-1946].
+"Action Research and Minority Problems" is an article by [[person:kurt-lewin|Kurt Lewin]], published in the *Journal of Social Issues* in 1946 [@dege-2023]. It calls for research to guide social action on relations between groups [@lewin-1946]. Under the heading of [[concept:action-research|action research]], it describes a spiral of planning, action, and fact-finding [@lewin-1946].
 
 ## Context
 
@@ -112,9 +112,30 @@ In 1945 the American Jewish Congress launched the Commission on Community Interr
 
 ## Argument
 
-Lewin called for "research for social management or social engineering" [@lewin-1946]. He described it as comparative research on the conditions and effects of various forms of social action [@lewin-1946]. In his words, "Research that produces nothing but books will not suffice" [@lewin-1946].
+**The problem.** Lewin saw a great deal of good-will and readiness to act on group relations [@lewin-1946]. Yet workers in the field named their own lack of clarity about what ought to be done as an obstacle [@lewin-1946]. Without objective standards of achievement, he argued, no learning can take place [@lewin-1946].
 
-The work starts with a careful look at the idea in the light of the means available [@lewin-1946]. It then proceeds in steps. Each is a circle of planning, action, and fact-finding about the result of the action [@lewin-1946]. Lewin also describes the next step as planning, executing, and "reconnaissance" or fact-finding [@lewin-1946].
+**The research needed.** Lewin called for "research for social management or social engineering" [@lewin-1946]. It would compare the conditions and effects of various forms of social action [@lewin-1946]. He wrote that "Research that produces nothing but books will not suffice" [@lewin-1946]. This did not make it any less scientific [@lewin-1946].
+
+**Two kinds of questions.** Lewin separated the study of general laws of group life from the diagnosis of a specific situation [@lewin-1946]. The research would include laboratory and field experiments in social change [@lewin-1946]. General laws, he noted, do not tell what conditions exist at a given place and time [@lewin-1946].
+
+**The spiral.** Planning usually starts with a general idea [@lewin-1946]. The first step is to examine it carefully in light of the means available [@lewin-1946]. Management then proceeds in a spiral of steps, each a circle of planning, action, and fact-finding about the result [@lewin-1946].
+
+**What fact-finding does.** Lewin gave it four functions [@lewin-1946]:
+
+- It evaluates the action [@lewin-1946].
+- It gives planners a chance to learn [@lewin-1946].
+- It informs the planning of the next step [@lewin-1946].
+- It provides a basis for changing the overall plan [@lewin-1946].
+
+He wanted these "social eyes and ears" built into social action bodies [@lewin-1946].
+
+## The Connecticut workshop
+
+Lewin reports a project in which three agencies cooperated, one of them the [[organization:research-center-for-group-dynamics|Research Center for Group Dynamics]] [@lewin-1946]. It brought together fifty community workers in intergroup relations from across Connecticut [@lewin-1946]. Some came one to a town, and others came in teams meant to stay together afterward [@lewin-1946]. A third group would receive some expert help after returning home [@lewin-1946]. Each day ended with an evaluation session, and a further diagnosis was planned for some months later [@lewin-1946]. Lewin concluded that action, research, and training form a triangle that should be kept together [@lewin-1946].
+
+## Minority problems
+
+Lewin wrote that so-called minority problems are in fact majority problems [@lewin-1946].
 
 ## Reception
 

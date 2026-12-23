@@ -40,7 +40,6 @@ claims:
   - { claim: "A control group kept doing the job the traditional way.", source: herzberg-1968, location: "p. 94", excerpt: "A control group continued to do its job in the traditional way.", read: excerpt }
   - { claim: "After six months the enriched unit was outperforming the control group.", source: herzberg-1968, location: "p. 94", excerpt: "At the end of six months the members of the achieving unit were found to be outperforming their counterparts", read: excerpt }
   - { claim: "The enriched group had lower absenteeism and a higher rate of promotion.", source: herzberg-1968, location: "p. 94", excerpt: "the achieving group had lower absenteeism and, subsequently, a much higher rate of promotion.", read: excerpt }
-  - { claim: "The 1959 book was by Herzberg, Bernard Mausner, and Barbara Bloch Snyderman.", source: sage-twofactor, location: "opening section (book authors as given)", excerpt: "an empirical study of 200 engineers and accountants", read: excerpt }
   - { claim: "The 1959 study covered 200 engineers and accountants.", source: sage-twofactor, location: "opening section", excerpt: "an empirical study of 200 engineers and accountants", read: excerpt }
   - { claim: "The study used the critical incident technique, asking about especially happy or unhappy events at work.", source: sage-twofactor, location: "opening section", excerpt: "artifacts of the critical incident technique employed in the research", read: excerpt }
   - { claim: "The theory treats satisfaction and dissatisfaction as orthogonal constructs, each with different causes.", source: sage-twofactor, location: "opening section", excerpt: "orthogonal constructs, each caused by different antecedent conditions", read: excerpt }
@@ -57,7 +56,7 @@ claims:
   - { claim: "Later research challenged the distinction between motivators and hygiene factors.", source: grant-2010, location: "p. 420", excerpt: "Subsequent research challenged the validity of distinguishing between motivators and hygiene factors", read: excerpt }
   - { claim: "Grant and colleagues judge the theory method bound, with little support for predicting satisfaction.", source: grant-2010, location: "p. 420", excerpt: "the two-factor theory is method bound and has little empirical support for predicting satisfaction", read: excerpt }
   - { claim: "Watson and Zumbro report that Herzberg's group argued two distinct need categories are isolated.", source: watson-zumbro-1977, location: "p. 8", excerpt: "They argued that two distinctly different need categories are being isolated.", read: excerpt }
-  - { claim: "Watson and Zumbro report that the theory applies specifically to the workplace, unlike broader accounts such as McGregor's Theory Y.", source: watson-zumbro-1977, location: "p. 8", excerpt: "theory applies specifically to the workplace", read: excerpt }
+  - { claim: "Watson and Zumbro say the theory, unlike Maslow's, applies specifically to the workplace, and is more specific than McGregor's Theory Y in its implications for job intervention.", source: watson-zumbro-1977, location: "p. 8", excerpt: "unlike Maslow's, his theory applies specifically to the workplace and is more specific than McGregor's Theory Y in providing implications for job intervention.", read: excerpt }
   - { claim: "House and Wigdor (1967) concluded the dichotomy was not well supported, as reported by Watson and Zumbro.", source: watson-zumbro-1977, location: "p. 16", excerpt: "concluded that the motivator-hygiene dichotomy was not well-supported.", read: excerpt }
   - { claim: "King (1970) found experimenter-coded studies tended to confirm the theory and subject-coded ones usually did not, as reported by Watson and Zumbro.", source: watson-zumbro-1977, location: "p. 16", excerpt: "the experimenter-coded studies tended to confirm the theory; the subject-coded studies usually did not.", read: excerpt }
   - { claim: "King found five distinct micro-hypotheses formulated by Herzberg or other researchers, as reported by Watson and Zumbro.", source: watson-zumbro-1977, location: "p. 15", excerpt: "formulated either by Herzberg or other researchers", read: excerpt }
@@ -104,7 +103,7 @@ The theory concerns job attitudes and motivation at work; Watson and Zumbro note
 
 ## Neighboring concepts
 
-Maslow's hierarchy orders needs in general; Herzberg's theory sorts workplace factors into two sets. McGregor's Theory Y is broader. Job enrichment is the method Herzberg drew from the theory. The job characteristics model is a later account of job design that Grant and colleagues treat beside it.
+Maslow's hierarchy orders needs in general; Herzberg's theory sorts workplace factors into two sets. Watson and Zumbro call Herzberg's theory more specific than McGregor's Theory Y in its implications for job intervention. Job enrichment is the method Herzberg drew from the theory. The job characteristics model is a later account of job design that Grant and colleagues treat beside it.
 
 ## Theoretical fit
 

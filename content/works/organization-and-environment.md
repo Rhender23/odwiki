@@ -20,7 +20,7 @@ same_as: []
 fact_sources:
   authors: [hbs-lorsch-2025]
   author_names: [hbs-lorsch-2025]
-  published: [hbs-lorsch-2025]
+  published: [hinings-greenwood-meyer-2018]
 gaps: []
 sources:
   - id: hinings-greenwood-meyer-2018
@@ -89,13 +89,13 @@ sources:
     consulted: excerpt
 ---
 
-*Organization and Environment: Managing Differentiation and Integration* is a 1967 book by [[person:paul-lawrence|Paul R. Lawrence]] and [[person:jay-lorsch|Jay W. Lorsch]] [@hbs-lorsch-2025]. It asked what kind of organization it takes to deal with various economic and market conditions [@hinings-greenwood-meyer-2018]. The Division of Research at Harvard's business school published it in Boston [@hinings-greenwood-meyer-2018].
+*Organization and Environment: Managing Differentiation and Integration* is a 1967 book by [[person:paul-lawrence|Paul R. Lawrence]] and [[person:jay-lorsch|Jay W. Lorsch]] [@hbs-lorsch-2025] [@hinings-greenwood-meyer-2018]. It asked what kind of organization it takes to deal with various economic and market conditions [@hinings-greenwood-meyer-2018]. The Division of Research at Harvard's business school published it in Boston [@hinings-greenwood-meyer-2018].
 
 C. R. Hinings, Royston Greenwood, and Renate Meyer write that this book added the term [[model:contingency-theory|contingency theory]] to organization theory [@hinings-greenwood-meyer-2018].
 
 ## The study
 
-The research covered ten firms in three industries: plastics, food, and containers [@hinings-greenwood-meyer-2018]. The industries were chosen for the very different environments their firms faced [@hinings-greenwood-meyer-2018].
+The research covered ten firms in three industries: plastics, food, and containers [@hinings-greenwood-meyer-2018]. The firms in each industry were chosen for the very different environments they faced [@hinings-greenwood-meyer-2018].
 
 The authors also reported research in an article in 1967. That article compares six organizations operating in the same industrial environment [@lawrence-lorsch-1967-asq].
 
@@ -105,9 +105,9 @@ The authors also reported research in an article in 1967. That article compares 
 
 **Integration** is the achievement of coordinated collective effort among the differentiated parts [@hinings-greenwood-meyer-2018]. The authors saw differentiation and integration as essentially antagonistic, so managing both is a central challenge [@hinings-greenwood-meyer-2018].
 
-In the essay's account, an organization needs to mirror the degree of differentiation in its environment [@hinings-greenwood-meyer-2018]. The more differentiated it is, the greater and more complex its means of integration should be [@hinings-greenwood-meyer-2018]. Those means range from hierarchy through project teams and integrators to incentive systems [@hinings-greenwood-meyer-2018]. The book rejects the idea that one set of integrating structures fits every degree of differentiation [@hinings-greenwood-meyer-2018]. Poorer performers had either too much or too little integrating effort [@hinings-greenwood-meyer-2018].
+As Hinings, Greenwood, and Meyer describe it, an organization needs to mirror the degree of differentiation in its environment [@hinings-greenwood-meyer-2018]. The more differentiated it is, the greater and more complex its means of integration should be [@hinings-greenwood-meyer-2018]. Those means range from hierarchy through project teams and integrators to incentive systems [@hinings-greenwood-meyer-2018]. The book rejects the idea that one set of integrating structures fits every degree of differentiation [@hinings-greenwood-meyer-2018]. Poorer performers had either too much or too little integrating effort [@hinings-greenwood-meyer-2018].
 
-Conflict remains inevitable in all organizations [@hinings-greenwood-meyer-2018]. The journal article reports that the most effective organizations stood out partly in their patterns of influence and ways of resolving conflict [@lawrence-lorsch-1967-asq].
+The authors acknowledged that conflict remains inevitable in all organizations [@hinings-greenwood-meyer-2018]. The journal article reports that the most effective organizations stood out partly in their patterns of influence and ways of resolving conflict [@lawrence-lorsch-1967-asq].
 
 ## Use in Organization Development
 
@@ -117,6 +117,6 @@ Conflict remains inevitable in all organizations [@hinings-greenwood-meyer-2018]
 
 Harvard Business School reports that the Academy of Management named it the best management book of 1967 [@hbs-lorsch-2025]. Hinings, Greenwood, and Meyer write that it received the Academy's book award in 1969 [@hinings-greenwood-meyer-2018].
 
-In 1973, Henry Tosi, Ramon Aldag, and Ronald Storey assessed the authors' scale of environmental uncertainty [@tosi-aldag-storey-1973]. They reported doubt about how accurately certain environmental measures worked and whether they were sufficient [@tosi-aldag-storey-1973].
+In 1973, Henry Tosi, Ramon Aldag, and Ronald Storey assessed the authors' scale of environmental uncertainty [@tosi-aldag-storey-1973]. They reported doubt about the accuracy of certain environmental measures, their underlying meaning, or their sufficiency in isolating relevant factors [@tosi-aldag-storey-1973].
 
 Hinings, Greenwood, and Meyer note that the contingency approach to design has been criticized and discredited in many ways [@hinings-greenwood-meyer-2018]. They still connect the book to current interest in "ambidexterity" [@hinings-greenwood-meyer-2018].

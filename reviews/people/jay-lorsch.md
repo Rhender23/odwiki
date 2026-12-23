@@ -1,11 +1,11 @@
 ---
 id: person:jay-lorsch
-round: 1
+round: 2
 verdict: pending
 reviewed: 2026-12-23
 reviewer_model: ""
-entry_hash: 0d170d3ce7af85da
-research_hash: 1a6bea8c8b74e013
+entry_hash: a4c4457cbde86236
+research_hash: 005c1ac3b0da968d
 checks: { definition: pending, claims: pending, summary: pending, sources: pending, coverage: pending, filler: pending }
 claims_checked: 0
 claims_failed: 0

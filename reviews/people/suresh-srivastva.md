@@ -1,11 +1,11 @@
 ---
 id: person:suresh-srivastva
-round: 1
+round: 2
 verdict: pending
 reviewed: 2026-12-23
 reviewer_model: ""
-entry_hash: 3e2e47c99984374e
-research_hash: d8652dae7e61581c
+entry_hash: 7e8a921e971abebf
+research_hash: f688be7f94f5cf7c
 checks: { definition: pending, claims: pending, summary: pending, sources: pending, coverage: pending, filler: pending }
 claims_checked: 0
 claims_failed: 0

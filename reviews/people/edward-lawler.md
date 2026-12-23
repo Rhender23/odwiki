@@ -1,11 +1,11 @@
 ---
 id: person:edward-lawler
-round: 1
+round: 2
 verdict: pending
 reviewed: 2026-12-23
 reviewer_model: ""
-entry_hash: af3c80aea51fd5b8
-research_hash: 16057b47a4f40b2c
+entry_hash: c4db5b6eb1645e8e
+research_hash: 2b7c47cf2e60942a
 checks: { definition: pending, claims: pending, summary: pending, sources: pending, coverage: pending, filler: pending }
 claims_checked: 0
 claims_failed: 0
