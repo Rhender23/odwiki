@@ -41,7 +41,7 @@ The Burke-Litwin model goes further than most diagnostic frameworks. It not only
 
 ## Origins
 
-W. Warner Burke and George Litwin published the model in 1992 in the *Journal of Management*, drawing on their consulting work and on earlier research into organizational climate [@burke-litwin-1992].
+[[person:w-warner-burke|W. Warner Burke]] and [[person:george-litwin|George Litwin]] published the model in 1992 in the *Journal of Management*, drawing on their consulting work and on earlier research into organizational climate [@burke-litwin-1992].
 
 ## The 12 factors
 

@@ -104,7 +104,7 @@ Trist reports results that surpassed expectations [@trist-1981]. Banerjee summar
 
 Miller returned to the question in 1970 and published the results in 1975 [@miller-1975]. In a non-automatic shed, work organization and performance had stayed virtually unchanged over 16 years [@miller-1975]. In a newer automatic shed, group working had largely disappeared [@miller-1975]. The automatic experimental site had also regressed considerably [@miller-1975]. Miller concluded that the assumptions behind Rice's original experiment were substantially confirmed [@miller-1975]. Banerjee reports that Miller linked the return to hierarchy to changing markets, outside competition, and a loss of sociotechnical balance [@banerjee-2026].
 
-Trist's 1981 summary of this follow-up differs. It says the non-automatic sheds gradually went back to conventional working, while the automatic sheds kept the group method [@trist-1981]. This reverses the pattern in Miller's own summary [@miller-1975].
+Trist's 1981 account differs. Citing Miller's study, he wrote that the non-automatic sheds gradually went back to conventional working [@trist-1981]. The automatic sheds, in his account, kept the group method [@trist-1981]. This reverses the pattern in Miller's own summary [@miller-1975].
 
 ## Critiques
 

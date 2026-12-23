@@ -183,7 +183,7 @@ Among the guidelines, practitioners are asked to serve the long-term well-being 
 
 The Pacific Northwest OD Network adopted the OD Institute's code in 2005 [@pnodn-ethics]. The [[organization:isodc|International Society for Organization Development and Change]] (ISODC) publishes a list of values that OD professionals acknowledge for themselves and their profession [@isodc-ethics]. They include free choice, justice, dignity, cooperation, authenticity, systemic thinking, fair weighing of stakeholder interests, and democratic participation [@isodc-ethics].
 
-In a 1992 interview study of 12 experienced practitioners, Allan Church, Robert Hurley, and W. Warner Burke reported that humanistic values remain at the core of OD efforts [@church-hurley-burke-1992]. [[person:gervase-bushe|Gervase Bushe]] and [[person:robert-marshak|Robert Marshak]] argued in 2009 that newer [[concept:dialogic-od|dialogic forms of OD]] keep these humanistic and democratic values [@bushe-marshak-2009].
+In a 1992 interview study of 12 experienced practitioners, Allan Church, Robert Hurley, and [[person:w-warner-burke|W. Warner Burke]] reported that humanistic values remain at the core of OD efforts [@church-hurley-burke-1992]. [[person:gervase-bushe|Gervase Bushe]] and [[person:robert-marshak|Robert Marshak]] argued in 2009 that newer [[concept:dialogic-od|dialogic forms of OD]] keep these humanistic and democratic values [@bushe-marshak-2009].
 
 ## Limitations and critiques
 

@@ -16,7 +16,7 @@ died: 1970
 living: false
 roles: [Psychologist, Professor of psychology at Brandeis University]
 influenced: [person:douglas-mcgregor]
-related: [model:theory-x-and-theory-y]
+related: [model:theory-x-and-theory-y, model:maslow-hierarchy]
 same_as: []
 fact_sources:
   born: [engel-ebsco]

@@ -17,7 +17,7 @@ living: false
 roles: [Psychologist, Researcher]
 known_for: [concept:action-research, method:force-field-analysis, model:lewins-change-model, method:t-groups]
 influenced: [person:edgar-schein]
-related: [concept:organization-development, organization:ntl-institute]
+related: [concept:organization-development, organization:ntl-institute, work:action-research-and-minority-problems]
 same_as: [https://en.wikipedia.org/wiki/Kurt_Lewin]
 fact_sources:
   born: [marrow-1969]

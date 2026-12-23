@@ -108,7 +108,7 @@ Dialogic [[concept:organization-development|Organization Development]]: The Theo
 
 ## Background
 
-Bushe and Marshak named dialogic OD in a [[work:revisioning-organization-development|2009 article]]. There they wrote that dialogic practices assume organizations are socially coconstructed realities [@bushe-marshak-2009]. They also said the theoretical basis of dialogic OD needed to be more finely stated [@bushe-marshak-2009]. A 2014 chapter extended that article and proposed three core change processes behind successful dialogic OD [@bushe-marshak-2014-rocd]. In the book, Bushe dates his first experience of what he would now call dialogic OD to 1987, working with Charlie Seashore [@bushe-marshak-2015].
+Bushe and Marshak named dialogic OD in a [[work:revisioning-organization-development|2009 article]]. There they wrote that dialogic practices assume organizations are socially coconstructed realities [@bushe-marshak-2009]. They also said the theoretical basis of dialogic OD needed to be more finely stated [@bushe-marshak-2009]. A 2014 chapter extended that article and proposed three core change processes behind successful dialogic OD [@bushe-marshak-2014-rocd]. In the book, Bushe dates his first experience of what he would now call dialogic OD to 1987, working with [[person:charles-seashore|Charlie Seashore]] [@bushe-marshak-2015].
 
 ## Contents
 

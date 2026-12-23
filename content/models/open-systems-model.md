@@ -8,8 +8,8 @@ domains: [od]
 tags: [foundations, systems, diagnosis]
 status: published
 created: 2026-12-15
-updated: 2026-12-16
-review: { status: automated, last_reviewed: 2026-12-16, reviewer: automated }
+updated: 2026-12-23
+review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }
 moderation: { locked: false }
 originators: []
 family: diagnostic
@@ -78,6 +78,20 @@ sources:
     accessed: 2026-12-15
     verified: true
     consulted: full-text
+  - id: miller-1975
+    type: article
+    authors: [Eric J. Miller]
+    year: 1975
+    title: "Socio-Technical Systems in Weaving, 1953-1970: A Follow-up Study"
+    container: Human Relations
+    volume: "28"
+    issue: "4"
+    pages: 349-386
+    doi: 10.1177/001872677502800403
+    url: https://journals.sagepub.com/doi/abs/10.1177/001872677502800403
+    accessed: 2026-12-23
+    verified: true
+    consulted: abstract
   - id: trist-1981
     type: report
     authors: [Eric Trist]
@@ -148,9 +162,9 @@ Donde Ashmos and George Huber list nine characteristics of open systems, adapted
 
 ## Cases and outcomes
 
-Tavistock researchers applied the open-system concept to the enterprise through sociotechnical field projects [@trist-1981]. Trist, a participant, reported these outcomes:
+Tavistock researchers applied the open-system concept to the enterprise through sociotechnical field projects [@trist-1981]. Trist, a participant, reported these outcomes. On Calico Mills, his account differs from Eric Miller's follow-up study:
 
-- **Calico Mills, Ahmedabad, India (from 1953).** An automatic loomshed changed from conventional to autonomous group working, with results that surpassed expectations [@trist-1981]. The automatic sheds kept the group method and a high level of performance [@trist-1981]. The method did not spread to other mills as expected, and the non-automatic sheds slowly went back to conventional working [@trist-1981]. See [[study:ahmedabad-textile-experiments|the Ahmedabad textile experiments]].
+- **Calico Mills, Ahmedabad, India (from 1953).** An automatic loomshed changed from conventional to autonomous group working, with results that surpassed expectations [@trist-1981]. The method did not spread to other mills as expected [@trist-1981]. Accounts of what lasted differ. Miller's 1970 follow-up, published in 1975, found the original non-automatic shed virtually unchanged over 16 years [@miller-1975]. Group working had largely disappeared in a newer automatic shed, and the automatic experimental site had regressed considerably [@miller-1975]. Trist's 1981 account says the reverse. Citing Miller's study, he wrote that the non-automatic sheds gradually went back to conventional working [@trist-1981]. The automatic sheds, in his account, kept the group method and a high level of performance [@trist-1981]. See [[study:ahmedabad-textile-experiments|the Ahmedabad textile experiments]].
 - **Shell (U.K.) refineries (from 1965).** The [[organization:tavistock-institute|Tavistock]] began a project with Shell in 1965 [@trist-1981]. It showed the need for a new management philosophy [@trist-1981]. After about four years, its advances were arrested [@trist-1981].
 
 ## Limitations and critiques
