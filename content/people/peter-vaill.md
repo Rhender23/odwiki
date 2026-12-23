@@ -2,7 +2,7 @@
 id: person:peter-vaill
 title: Peter Vaill
 slug: peter-vaill
-summary: Peter B. Vaill (1936 to 2020) was an American scholar of organizational behavior and Organization Development, trained at Harvard Business School. Vaill coined the phrase "permanent white water" for constantly changing organizational conditions. Vaill also argued that managing is a performing art and studied high-performing systems.
+summary: Peter B. Vaill (1936 to 2020) was a scholar of organizational behavior and Organization Development, trained at Harvard Business School. Vaill coined the phrase "permanent white water" for constantly changing organizational conditions. Vaill also argued that managing is a performing art and studied high-performing systems.
 aliases: [Peter B. Vaill]
 domains: [od]
 tags: [scholar, leadership]
@@ -68,7 +68,7 @@ sources:
     consulted: excerpt
   - id: ccl-2003
     type: web
-    authors: [Center for Creative Leadership]
+    authors: [Stephen Rush]
     year: 2003
     title: "Riding the Rapids: A Conversation with Peter Vaill"
     publisher: Center for Creative Leadership
@@ -88,17 +88,17 @@ sources:
     consulted: excerpt
 ---
 
-Peter B. Vaill (November 5, 1936, to March 24, 2020) was an American scholar whose work spanned organizational behavior, [[concept:organization-development|Organization Development]], and leadership [@post-obituary-2020]. Vaill coined the term "permanent whitewater" for the constantly changing context in which organizations work [@dent-2020-od].
+Peter B. Vaill (November 5, 1936, to March 24, 2020) was a scholar whose work spanned organizational behavior, [[concept:organization-development|Organization Development]], and leadership [@post-obituary-2020]. Vaill coined the term "permanent whitewater" for the constantly changing context in which organizations work [@dent-2020-od].
 
 ## Contributions
 
-**High-performing systems.** In 1972, Vaill launched the study of organizational excellence, or high-performing systems, with 47 descriptive characteristics [@dent-2020-od]. The Center for Creative Leadership calls that essay the first contemporary description of organizational excellence [@ccl-2003]. Vaill later wrote that conventional research to keep validating the characteristics did not interest him [@dent-2020-od].
+**High-performing systems.** In 1972, Vaill launched the study of organizational excellence, or high-performing systems, with 47 descriptive characteristics [@dent-2020-od]. The Center for Creative Leadership calls that essay the first contemporary description of organizational excellence [@ccl-2003]. Vaill wrote that conventional research to keep validating the characteristics did not interest him [@dent-2020-od].
 
 **Managing as a performing art.** Vaill argued that managing is a performing art, and set out the idea in a 1989 book with that title [@dent-2020-od].
 
 **Permanent white water.** The phrase describes a changing organizational context that seemed to speed up in the 1980s [@dent-2020-od]. Its conditions are surprising, novel, messy, costly, and recurring [@dent-2020-od]. Vaill's 1996 book *Learning as a Way of Being* took up the theme of learning in such a world [@vaill-stthomas] [@dent-2020-notice].
 
-**Process and theory.** Vaill was critical of how most popular management and leadership theories were framed [@dent-2020-od]. Vaill held that there was no theory of leadership or management independent of performance [@dent-2020-od]. Vaill recommended giving much more weight to process than to content [@dent-2020-od]. A later book was *Spirited Leading and Learning: Process Wisdom for a New Age* [@dent-2020-notice].
+**Process and theory.** Vaill was critical of how most popular management and leadership theories were framed [@dent-2020-od]. Vaill held that there was no theory of leadership or management independent of performance [@dent-2020-od]. In teaching management, Vaill recommended giving much more weight to process than to content [@dent-2020-od]. A 1998 book was *Spirited Leading and Learning: Process Wisdom for a New Age* [@dent-2020-od].
 
 ## Life and career
 
@@ -112,4 +112,4 @@ Vaill belonged to the [[organization:ntl-institute|NTL Institute]] from 1971 to 
 
 ## Assessment
 
-Eric Dent, writing in *Organizational Dynamics*, described Vaill's last word on running organizations as "quite controversial" and possibly breakthrough thinking [@dent-2020-od]. That view held that running an organization is a matter of encouraging, and that leader-managers need courage [@dent-2020-od].
+Eric Dent, writing in *Organizational Dynamics*, described Vaill's last word on running organizations as "quite controversial" and possibly breakthrough thinking [@dent-2020-od]. Vaill suggested that running an organization is a matter of encouraging, and that leader-managers need courage [@dent-2020-od].

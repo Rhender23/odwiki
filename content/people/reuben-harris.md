@@ -12,7 +12,7 @@ updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }
 moderation: { locked: false }
 living: true
-roles: ["Professor of Management, Naval Postgraduate School"]
+roles: ["Professor of Management, Naval Postgraduate School (as of 1992)"]
 affiliations: []
 known_for: [model:beckhard-harris-change-formula]
 related: [person:richard-beckhard, concept:organization-development]
@@ -39,10 +39,11 @@ sources:
     consulted: full-text
   - id: harris-1978-amp
     type: article
-    authors: [Reuben T. Harris]
+    authors: [Reuben T. Harris, Jerry I. Porras]
     year: 1978
     title: "The Consequences of Large System Change in Practice: An Empirical Assessment"
     container: Academy of Management Proceedings
+    pages: 298-302
     doi: 10.5465/ambpp.1978.4977153
     url: https://doi.org/10.5465/ambpp.1978.4977153
     accessed: 2026-12-23
@@ -89,15 +90,27 @@ sources:
     accessed: 2026-12-23
     verified: true
     consulted: excerpt
+  - id: silverman-2000
+    type: article
+    authors: [Lori L. Silverman]
+    year: 2000
+    title: "Using Real Time Strategic Change for Strategy Implementation"
+    container: The Quality Management Forum
+    volume: "26"
+    issue: "4"
+    url: https://www.partnersforprogress.com/Articles/LargeGroupInterventions.pdf
+    accessed: 2026-12-23
+    verified: true
+    consulted: excerpt
 ---
 
 Reuben T. Harris is a scholar of organizational behavior who has taught management and advised executives [@harris-resume-1992]. Harris co-wrote *Organizational Transitions: Managing Complex Change*, first published in 1977 and revised in 1987 [@harris-resume-1992].
 
 ## Contributions
 
-**Organizational transitions.** Harris's co-author was [[person:richard-beckhard|Richard Beckhard]]. In their 1977 book they cited David Gleicher for a formula about the conditions for change [@pataki-2020]. Gleicher had not published it [@pataki-2020]. It is known as the [[model:beckhard-harris-change-formula|Beckhard-Harris change formula]].
+**Organizational transitions.** Harris's co-author was [[person:richard-beckhard|Richard Beckhard]]. In their 1977 book they cited David Gleicher for a formula about the conditions for change [@pataki-2020]. Gleicher had not published it [@pataki-2020]. Lori Silverman, a consultant, later called it Beckhard and Harris's [[model:beckhard-harris-change-formula|change formula]] [@silverman-2000].
 
-**Research on change programs.** Harris assessed a program of several [[concept:organization-development|Organization Development]] (OD) interventions in a large, geographically dispersed organization [@harris-1978-amp]. The study followed the program with a quasi-experimental design that used measurements over time [@harris-1978-amp].
+**Research on change programs.** With Jerry I. Porras, Harris assessed a program of several [[concept:organization-development|Organization Development]] (OD) interventions in a large, geographically dispersed organization [@harris-1978-amp]. The study followed the program with a quasi-experimental design that used measurements over time [@harris-1978-amp].
 
 **Health care and the field.** In 1978 Harris published "Improving Patient Satisfaction through Action Research" [@harris-1978-jabs]. A short 1981 piece asked whether OD was ready to be seen as an industry [@harris-1981-jabs].
 

@@ -2,7 +2,7 @@
 id: person:thomas-cummings
 title: Thomas Cummings
 slug: thomas-cummings
-summary: Thomas G. Cummings is a professor of management and organization at the University of Southern California. Cummings is best known for the textbook Organization Development and Change. Cummings's work brings together Organization Development, the design of work, and sociotechnical systems thinking.
+summary: Thomas G. Cummings is a professor of management and organization at the University of Southern California. Cummings is best known for the textbook Organization Development and Change. Cummings's work brings together Organization Development, organization design, and sociotechnical systems.
 aliases: [Thomas G. Cummings, Thomas Gerald Cummings, Tom Cummings]
 domains: [od]
 tags: [scholar, work-design]
@@ -14,12 +14,11 @@ moderation: { locked: false }
 living: true
 roles: ["Professor of Management and Organization, University of Southern California"]
 affiliations: []
-known_for: [concept:autonomous-work-groups]
+known_for: []
 related: [concept:organization-development, concept:sociotechnical-systems, concept:autonomous-work-groups, concept:planned-change]
 same_as: []
 fact_sources:
   roles: [usc-cummings]
-  known_for: [cummings-1978]
 gaps: []
 sources:
   - id: usc-cummings
@@ -95,9 +94,9 @@ Thomas G. Cummings is a professor of management and organization at the Marshall
 
 ## Ideas and contributions
 
-**What OD is.** Cummings defines [[concept:organization-development|Organization Development]] (OD) as applying behavioral science knowledge across a whole system to [[concept:planned-change|planned change]] [@cummings-2004]. The aim is to develop the strategies, design components, and processes that let organizations be effective [@cummings-2004]. In this account, change is a process, not a single event or end state [@cummings-2004]. It runs as an ongoing series of diagnosis, action planning, implementation, and evaluation [@cummings-2004]. OD places strong value on human development, democratic principles, and open inquiry [@cummings-2004].
+**What OD is.** Cummings defines [[concept:organization-development|Organization Development]] (OD) as applying behavioral science knowledge across a whole system to [[concept:planned-change|planned change]] [@cummings-2004]. The aim is to build the strategies, designs, and ways of working that make organizations effective [@cummings-2004]. In this account, change is a process, not a single event or end state [@cummings-2004]. It runs as an ongoing series of diagnosis, action planning, implementation, and evaluation [@cummings-2004]. OD places a high value on developing people, democratic principles, and open inquiry [@cummings-2004].
 
-Cummings describes four areas of OD practice [@cummings-2004]:
+Cummings describes four targets of OD change [@cummings-2004]:
 
 - social processes
 - work designs
@@ -106,7 +105,7 @@ Cummings describes four areas of OD practice [@cummings-2004]:
 
 **Work design.** Cummings has had a long engagement with [[concept:sociotechnical-systems|sociotechnical systems]] and organization design, and has joined them with traditional OD [@adler-2017]. A 1978 article called [[concept:autonomous-work-groups|self-regulating work groups]] a promising alternative to traditional work design [@cummings-1978]. It traced them to sociotechnical theory and field experiments and set out how to put them in place [@cummings-1978]. It also proposed what managers should do to design and supervise them [@cummings-1978].
 
-**Beyond one organization.** Cummings has also worked on the design of systems that span several organizations, called transorganizational design [@adler-2017]. In 1983 Cummings, Larry Greiner, and Judith Blumenthal described such systems as an innovative and increasingly frequent response to organizational decline [@cummings-1983].
+**Beyond one organization.** Cummings has also worked on transorganizational design [@adler-2017]. In 1983 Cummings, Larry Greiner, and Judith Blumenthal described transorganizational systems as an innovative and increasingly frequent response to organizational decline [@cummings-1983].
 
 Other work concerns the strategy process, along with emerging work on "care" in organization studies [@adler-2017].
 

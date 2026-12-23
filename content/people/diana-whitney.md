@@ -12,18 +12,17 @@ updated: 2026-12-23
 review: { status: automated, last_reviewed: 2026-12-23, reviewer: automated }
 moderation: { locked: false }
 living: true
+born: 1948
 roles: ["Founder and president emeritus, Corporation for Positive Change"]
 affiliations: []
 known_for: [method:appreciative-inquiry, method:appreciative-inquiry-summit]
 related: [person:david-cooperrider, person:kenneth-gergen]
 same_as: [https://en.wikipedia.org/wiki/Diana_Whitney]
 fact_sources:
+  born: [wikipedia-whitney]
   roles: [cpc-leadership]
-  known_for: [ludema-2009, stavros-2015]
-gaps:
-  - item: Birth year
-    field: born
-    note: Searched the firm, Taos Institute, university, and encyclopedia pages.
+  known_for: [ludema-2003, stavros-2015]
+gaps: []
 sources:
   - id: cpc-leadership
     type: web
@@ -37,7 +36,7 @@ sources:
     consulted: excerpt
   - id: champlain-whitney
     type: web
-    authors: [Champlain College AI Commons]
+    authors: [The Appreciative Inquiry Commons]
     year: 2026
     title: "Diana Whitney"
     publisher: Champlain College
@@ -55,10 +54,10 @@ sources:
     accessed: 2026-12-23
     verified: true
     consulted: excerpt
-  - id: ludema-2009
+  - id: ludema-2003
     type: book
     authors: [James D. Ludema, Diana Whitney, Bernard J. Mohr, Thomas J. Griffin]
-    year: 2009
+    year: 2003
     title: "The Appreciative Inquiry Summit: A Practitioner's Guide for Leading Large-Group Change"
     publisher: Berrett-Koehler
     url: https://www.bkconnection.com/static/The_Appreciative_Inquiry_Summit_EXCERPT.pdf
@@ -96,11 +95,11 @@ Diana Whitney is a consultant and writer known for work on [[method:appreciative
 
 ## Contributions
 
-**The summit.** [[person:david-cooperrider|David Cooperrider]] and Whitney coined the name [[method:appreciative-inquiry-summit|Appreciative Inquiry Summit]] in 1995, while working with Bishop William Swing [@ludema-2009]. The summit is a method for speeding up change by involving a broad range of stakeholders inside and outside an organization [@ludema-2009]. Whitney co-wrote its practitioner guide, *The Appreciative Inquiry Summit* [@wikipedia-whitney].
+**The summit.** [[person:david-cooperrider|David Cooperrider]] and Whitney coined the name [[method:appreciative-inquiry-summit|Appreciative Inquiry Summit]] in 1995, while working with Bishop William Swing [@ludema-2003]. The summit brings many people from inside and outside an organization into the work of change, so that change happens faster [@ludema-2003]. Whitney co-wrote its practitioner guide, *The Appreciative Inquiry Summit* (2003), with James Ludema, Bernard Mohr, and Thomas Griffin [@wikipedia-whitney].
 
-**Principles.** A chapter by Jacqueline Stavros, Lindsey Godwin, and Cooperrider credits Whitney and Amanda Trosten-Bloom with principles of wholeness, enactment, and free choice [@stavros-2015]. The same chapter places the approach's roots in social constructionism, the idea that words create worlds [@stavros-2015].
+**Principles.** A chapter by Jacqueline Stavros, Lindsey Godwin, and Cooperrider credits Whitney and Amanda Trosten-Bloom with principles of wholeness, enactment, and free choice [@stavros-2015]. The same chapter places the approach's roots in social constructionism and says these suggest that words create worlds [@stavros-2015].
 
-**Leadership.** Whitney also wrote on appreciative leadership, including *Appreciative Leadership: Focus on What Works to Drive Winning Performance* [@wikipedia-whitney].
+**Leadership.** With Kae Rader and Amanda Trosten-Bloom, Whitney wrote *Appreciative Leadership: Focus on What Works to Drive Winning Performance and Build a Thriving Organization* (2010) [@wikipedia-whitney].
 
 **Interfaith work.** Whitney served as an advisor and facilitator in the design and development of the United Religions Initiative, an interfaith network [@wikipedia-whitney] [@cpc-leadership].
 

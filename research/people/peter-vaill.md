@@ -46,9 +46,11 @@ claims:
   - { claim: "Vaill published Learning as a Way of Being in 1996.", source: vaill-stthomas, location: "introduction", excerpt: "his 1996 book, Learning as a Way of Being", read: excerpt }
   - { claim: "Vaill was critical of the framing of most popular management and leadership theories.", source: dent-2020-od, location: "article", excerpt: "Vaill was critical of the framing of most popular management and leadership theories.", read: excerpt }
   - { claim: "Vaill held that there is no theory of leadership or management independent of performance.", source: dent-2020-od, location: "article", excerpt: "We do not have a theory of leadership or management that is independent of performance.", read: excerpt }
-  - { claim: "Vaill recommended giving much more weight to process than to content.", source: dent-2020-od, location: "article", excerpt: "Vaill recommended placing significantly more weight on the latter.", read: excerpt }
+  - { claim: "In teaching management, Vaill recommended giving much more weight to process than to content.", source: dent-2020-od, location: "article", excerpt: "Vaill recommended placing significantly more weight on the latter.", read: excerpt }
   - { claim: "Dent calls Vaill's final thoughts quite controversial and possibly breakthrough thinking.", source: dent-2020-od, location: "article", excerpt: "Vaill's final thoughts on the subject are quite controversial and may represent breakthrough thinking.", read: excerpt }
-  - { claim: "Vaill's books also include Spirited Leading and Learning.", source: dent-2020-notice, location: "post", excerpt: "Spirited Leading and Learning: Process Wisdom for a New Age", read: excerpt }
+  - { claim: "Vaill published Spirited Leading and Learning in 1998.", source: dent-2020-od, location: "bibliography", excerpt: "Spirited leading and learning: Process wisdom for the new age", read: excerpt }
+  - { claim: "Learning as a Way of Being is about learning in a world of permanent white water.", source: dent-2020-notice, location: "post", excerpt: "Learning as a Way of Being: Strategies for Survival in a World of Permanent White Water", read: excerpt }
+  - { claim: "Vaill wondered whether management is encouragement.", source: dent-2020-od, location: "encouragement section", excerpt: "wondered whether management is, surprisingly, encouragement", read: excerpt }
   - { claim: "Vaill was on the Board of Governors of the Center for Creative Leadership for a decade.", source: dent-2020-notice, location: "post", excerpt: "was a member of the Board of Governors of the Center for Creative Leadership, Greensboro, NC for a decade", read: excerpt }
   - { claim: "Dent's section heading states that management, that is, running an organization, is encouraging.", source: dent-2020-od, location: "section heading", excerpt: "Management (i.e., Running an organization) is En-courag-ing", read: excerpt }
   - { claim: "In Vaill's view, what leader-managers need is courage.", source: dent-2020-od, location: "encouragement section", excerpt: "Consequently, what leader-managers need is courage.", read: excerpt }
@@ -56,7 +58,7 @@ claims:
 
 ## Scope plan
 
-American organizational behavior and OD scholar (1936 to 2020), known for permanent white water, managing as a performing art, and high-performing systems. Alias: Peter B. Vaill. Deceased.
+Organizational behavior and OD scholar (1936 to 2020), known for permanent white water, managing as a performing art, and high-performing systems. Alias: Peter B. Vaill. Deceased.
 
 ## Sourced life facts
 

@@ -30,7 +30,8 @@ claims:
   - { claim: "Beer co-founded TruePoint Partners, a management consultancy.", source: hbs-profile, location: "profile", excerpt: "co-founder of TruePoint Partners, a management consultancy,", read: excerpt }
   - { claim: "The strategic fitness process has been used by more than 800 organizations.", source: hbs-profile, location: "profile", excerpt: "Used by over eight hundred organizations across the globe, the strategic fitness process has helped leaders", read: excerpt }
   - { claim: "The process was developed at Becton Dickinson.", source: conference-board-bio, location: "bio", excerpt: "the development of the Strategic Fitness Process at Becton Dickinson", read: excerpt }
-  - { claim: "Beer's current research focuses on what makes an effective organization.", source: hbs-profile, location: "profile", excerpt: "Michael Beer's current research focuses on the question of what makes an Effective Organization.", read: excerpt }
+  - { claim: "Beer and Russ Eisenstat received a 1998 award for developing the Strategic Fitness Process at Becton Dickinson.", source: conference-board-bio, location: "bio", excerpt: "Mike and Russ Eisenstat received the 1998 Organizational Development Institute Award", read: excerpt }
+  - { claim: "Beer's research focuses on what makes an effective organization.", source: hbs-profile, location: "profile", excerpt: "Michael Beer's current research focuses on the question of what makes an Effective Organization.", read: excerpt }
   - { claim: "Beer is mainly known for work on organizational change.", source: fredberg-pregmark-2021, location: "introduction", excerpt: "Michael Beer of the Harvard Business School is mainly known for his work on organizational change", read: excerpt }
   - { claim: "Fredberg and Pregmark note that management usually does not address changes in a systemic way.", source: fredberg-pregmark-2021, location: "introduction", excerpt: "management usually does not address changes in a systemic way", read: excerpt }
   - { claim: "Theory E aims at economic value, often expressed as shareholder value.", source: beer-nohria-2001, location: "excerpt", excerpt: "Theory E has as its purpose the creation of economic value, often expressed as shareholder value.", read: excerpt }
@@ -41,12 +42,13 @@ claims:
   - { claim: "They argue that rather than a halfhearted mix, managers are better off picking a pure model.", source: beer-nohria-2001, location: "excerpt", excerpt: "Instead of this halfhearted approach, managers are better off picking a pure model", read: excerpt }
   - { claim: "The argument comes from the book Breaking the Code of Change.", source: nahr-directory, location: "publication list", excerpt: "Breaking the Code of Change, ed. with Nohria (2000)", read: excerpt }
   - { claim: "Beer and Eisenstat describe mutually reinforcing barriers that block strategy implementation and organizational learning.", source: beer-eisenstat-2000, location: "article", excerpt: "mutually reinforcing barriers that block strategy implementation and organizational learning.", read: excerpt }
-  - { claim: "They say senior managers approach change in a narrow, nonsystemic and programmatic manner.", source: beer-eisenstat-2000, location: "article", excerpt: "they approach change in a narrow, nonsystemic and programmatic manner", read: excerpt }
+  - { claim: "They say senior managers approach change in a narrow, nonsystemic and programmatic manner that does not address root causes.", source: beer-eisenstat-2000, location: "article", excerpt: "they approach change in a narrow, nonsystemic and programmatic manner that does not address root causes", read: excerpt }
   - { claim: "They call these barriers silent killers.", source: beer-eisenstat-2000, location: "article", excerpt: "Companies, too, have silent killers working below the surface", read: excerpt }
   - { claim: "Their method enlists senior managers as co-investigators.", source: beer-eisenstat-2000, location: "article", excerpt: "we enlist a team of senior managers to serve as our co-investigators.", read: excerpt }
   - { claim: "They urge leaders to engage people in an honest conversation about the barriers.", source: beer-eisenstat-2000, location: "article", excerpt: "engage people throughout their organizations in an honest conversation", read: excerpt }
   - { claim: "Leppitt argued that testing the Beer and Nohria model exposes its limitations.", source: leppitt-2006, location: "abstract", excerpt: "the limitations of their model are exposed.", read: abstract }
   - { claim: "Leppitt questioned the usefulness of the split between Theory E and Theory O, calling it an inefficient dichotomy.", source: leppitt-2006, location: "abstract", excerpt: "inefficient dichotomy", read: abstract }
+  - { claim: "Leppitt compared Beer and Nohria's model with 18 other change management approaches.", source: leppitt-2006, location: "abstract", excerpt: "By comparing the integrated model identified by Beer and Nohria (2000) with 18 other change management approaches", read: abstract }
   - { claim: "Beer wrote The Critical Path to Corporate Renewal (1990).", source: nahr-directory, location: "publication list", excerpt: "The Critical Path to Corporate Renewal (1990)", read: excerpt }
   - { claim: "Beer wrote Organization Change and Development: A Systems View.", source: nahr-directory, location: "publication list", excerpt: "Organization Change and Development: A Systems View", read: excerpt }
   - { claim: "Beer's books include Managing Human Assets (1984).", source: nahr-directory, location: "publication list", excerpt: "Managing Human Assets (1984)", read: excerpt }
@@ -54,7 +56,7 @@ claims:
   - { claim: "Beer's books include Higher Ambition (2011).", source: nahr-directory, location: "publication list", excerpt: "Higher Ambition (2011)", read: excerpt }
   - { claim: "Beer's books include Fit to Compete (2020).", source: nahr-directory, location: "publication list", excerpt: "Fit to Compete (2020)", read: excerpt }
   - { claim: "Beer was named an Academy of Management Fellow in 1997.", source: hbs-profile, location: "profile", excerpt: "Named an Academy of Management Fellow in 1997.", read: excerpt }
-  - { claim: "Beer won the Academy of Management's Distinguished Scientist-Practitioner Award in 2006.", source: hbs-profile, location: "profile", excerpt: "Winner of the 2006 Distinguished Scientist-Practitioner Award from the Academy of Management.", read: excerpt }
+  - { claim: "Beer received the Academy of Management's Distinguished Scholar-Practitioner Award.", source: hbs-profile, location: "biography", excerpt: "Distinguished Scholar-Practitioner Award", read: excerpt }
 ---
 
 ## Scope plan

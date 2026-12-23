@@ -29,7 +29,7 @@ sources:
   - id: yale62-alderfer
     type: web
     authors: [Yale College Class of 1962]
-    year: 2015
+    year: 2026
     title: "Yale College Class of 1962: Obituaries: Clayton P. Alderfer"
     publisher: Yale College Class of 1962
     url: https://yale62.org/obituaries/alderfer0916.html
@@ -104,8 +104,9 @@ sources:
     container: Administrative Science Quarterly
     volume: "27"
     issue: "1"
+    pages: 35-65
     doi: 10.2307/2392545
-    url: https://doi.org/10.2307/2392545
+    url: https://eric.ed.gov/?q=%22Studying+Intergroup+Relations+Embedded+in+Organizations%22&id=EJ265743
     accessed: 2026-12-23
     verified: true
     consulted: abstract
@@ -119,7 +120,7 @@ sources:
     issue: "4"
     pages: 654-670
     doi: 10.2307/2392286
-    url: https://doi.org/10.2307/2392286
+    url: https://eric.ed.gov/?id=EJ238577
     accessed: 2026-12-23
     verified: true
     consulted: abstract
@@ -143,7 +144,7 @@ Alderfer published "An empirical test of a new theory of human needs" in 1969 [@
 
 Alderfer studied groups as parts of a larger organization. A 1977 article reports a "microcosm group" of 12 members drawn from an organization of 250 [@alderfer-1977-microcosm]. The group was asked to improve communication among work groups and levels of the hierarchy [@alderfer-1977-microcosm]. It represented the system in small form and took up problems raised by employees and managers [@alderfer-1977-microcosm]. Alderfer reported evidence that it made it much easier to talk about difficult issues [@alderfer-1977-microcosm].
 
-In 1982 Alderfer and Ken K. Smith set out a theory and method for studying relations between groups embedded in organizations [@alderfer-smith-1982]. They proposed that basic researchers could reach otherwise unavailable data by adopting methods from [[concept:action-research|action research]] [@alderfer-smith-1982]. The methods assume that intergroup forces also act on the behavior of the investigators themselves [@alderfer-smith-1982].
+In 1982 Alderfer and Ken K. Smith described how methods from [[concept:action-research|action research]] can give researchers better access to relations between groups embedded in organizations [@alderfer-smith-1982]. They discussed studies in two corporations, one on work groups and one on race relations between Black and White managers [@alderfer-smith-1982].
 
 ## Organization Development and diagnosis
 
@@ -157,4 +158,4 @@ In 1992 Alderfer moved to Rutgers and directed its Organizational Psychology Pro
 
 ## Assessment
 
-ERG theory has met contrary evidence. In 1980 Rauschenberger, Schmitt, and Hunter surveyed 547 high school graduates three times, using a modified version of Alderfer's need questionnaire [@rauschenberger-1980]. They tested the need hierarchy theories of Maslow and Alderfer, and both models were disconfirmed [@rauschenberger-1980].
+One early test went against ERG theory. In 1980 Rauschenberger, Schmitt, and Hunter surveyed 547 high school graduates three times, using a modified version of Alderfer's need questionnaire [@rauschenberger-1980]. They tested the need hierarchy theories of Maslow and Alderfer, and both models were disconfirmed [@rauschenberger-1980].

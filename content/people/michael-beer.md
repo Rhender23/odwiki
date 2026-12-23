@@ -27,7 +27,7 @@ sources:
     type: web
     authors: [Harvard Business School]
     year: 2026
-    title: "Michael Beer - Faculty & Research"
+    title: "Michael Beer - Faculty & Research (archived copy of profile)"
     publisher: Harvard Business School
     url: https://d3vgmmrg377kge.cloudfront.net/faculty/Pages/profile.aspx?facId=6421
     accessed: 2026-12-23
@@ -101,7 +101,7 @@ sources:
     consulted: abstract
 ---
 
-Michael Beer is Cahners-Rabb Professor of Business Administration, Emeritus, at Harvard Business School [@conference-board-bio]. Beer is mainly known for work on organizational change [@fredberg-pregmark-2021]. Beer's current research asks what makes an effective organization [@hbs-profile].
+Michael Beer is Cahners-Rabb Professor of Business Administration, Emeritus, at Harvard Business School [@conference-board-bio]. Beer is mainly known for work on organizational change [@fredberg-pregmark-2021]. Beer's research asks what makes an effective organization [@hbs-profile].
 
 ## Contributions
 
@@ -112,9 +112,9 @@ Michael Beer is Cahners-Rabb Professor of Business Administration, Emeritus, at 
 
 Beer and Nohria argue that Theory E change must be combined with Theory O [@beer-nohria-2001]. They warn that a halfhearted mix is worse than picking a pure model [@beer-nohria-2001].
 
-**Silent killers.** With Russell Eisenstat, Beer described mutually reinforcing barriers that block strategy implementation and [[concept:organizational-learning|organizational learning]] [@beer-eisenstat-2000]. They called them "silent killers" [@beer-eisenstat-2000]. In their account, senior managers often approach change in a narrow, nonsystemic, and programmatic way [@beer-eisenstat-2000]. Their method enlists senior managers as co-investigators [@beer-eisenstat-2000]. They urge leaders to engage people across the organization in an honest conversation about the barriers [@beer-eisenstat-2000].
+**Silent killers.** With Russell Eisenstat, Beer described mutually reinforcing barriers that block strategy implementation and [[concept:organizational-learning|organizational learning]] [@beer-eisenstat-2000]. They called them "silent killers" [@beer-eisenstat-2000]. In their account, senior managers misjudge what change takes. They run piecemeal programs that miss the root causes [@beer-eisenstat-2000]. Their method enlists senior managers as co-investigators [@beer-eisenstat-2000]. They urge leaders to engage people across the organization in an honest conversation about the barriers [@beer-eisenstat-2000].
 
-**Strategic fitness process.** The process was developed at Becton Dickinson [@conference-board-bio]. Harvard Business School reports that more than 800 organizations have used it [@hbs-profile].
+**Strategic fitness process.** Beer and Eisenstat received a 1998 award for developing this process at Becton Dickinson [@conference-board-bio]. Harvard Business School reports that more than 800 organizations have used it [@hbs-profile].
 
 ## Career
 
@@ -134,6 +134,6 @@ At Corning, Beer was Director of Organizational Research and Development, a depa
 
 ## Recognition and critique
 
-Beer was named an Academy of Management Fellow in 1997 and won the Academy's Distinguished Scientist-Practitioner Award in 2006 [@hbs-profile].
+Beer was named an Academy of Management Fellow in 1997 and also received the Academy's Distinguished Scholar-Practitioner Award [@hbs-profile].
 
 The E and O framework has drawn criticism. In a 2006 study, Nigel Leppitt compared Beer and Nohria's model with other approaches and reported that its limitations were exposed [@leppitt-2006]. Leppitt questioned the usefulness of splitting change into the two theories [@leppitt-2006].

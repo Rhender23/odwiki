@@ -23,7 +23,7 @@ sources:
   - id: ludema-2009
     type: book
     authors: [James D. Ludema, Diana Whitney, Bernard J. Mohr, Thomas J. Griffin]
-    year: 2009
+    year: 2003
     title: "The Appreciative Inquiry Summit: A Practitioner's Guide for Leading Large-Group Change"
     publisher: Berrett-Koehler
     url: https://www.bkconnection.com/static/The_Appreciative_Inquiry_Summit_EXCERPT.pdf

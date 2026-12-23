@@ -18,6 +18,7 @@ sources_read:
   - { id: harris-1978-jabs, tier: primary, read: excerpt, note: "Publisher page: title, byline, and affiliation only." }
   - { id: harris-1981-jabs, tier: primary, read: excerpt, note: "Publisher page: title, byline, affiliation, and one footnote." }
   - { id: pataki-2020, tier: secondary, read: excerpt, critical: true, note: "Peer-reviewed article on change formulas; used for the citation history of the formula and its criticism." }
+  - { id: silverman-2000, tier: secondary, read: excerpt, note: "Consultant's article in The Quality Management Forum; used only for the name given to the change formula." }
 claims:
   - { claim: "Harris studied mechanical engineering at Antioch College.", source: harris-resume-1992, location: "education", excerpt: "He atten:ied Antioch College in Yellow Springs, Ohio", read: full-text }
   - { claim: "Harris took a B.S. in mechanical engineering in 1969, an M.B.A. from Rochester in 1972, and a Ph.D. in organizational behavior from Stanford in 1975.", source: harris-resume-1992, location: "education", excerpt: "Bachelor of Science in June 1969.", read: full-text }
@@ -40,7 +41,8 @@ claims:
   - { claim: "Harris had been associate editor and was consulting editor of the Journal of Applied Behavioral Science.", source: harris-resume-1992, location: "service", excerpt: "He is a past associate editor arrl currently serves as a consulting editor for", read: full-text }
   - { claim: "The journal was the Journal of Applied Behavioral Science.", source: harris-resume-1992, location: "service", excerpt: "the Jouma.1 of Applied Behavioral sciences", read: full-text }
   - { claim: "Harris's doctoral research concerned client orientation, structure, information sharing, and effectiveness in service organizations.", source: harris-resume-1992, location: "research", excerpt: "His research focused on the interrelations arrorq", read: full-text }
-  - { claim: "Harris studied a multiple-intervention OD program in a large, dispersed organization.", source: harris-1978-amp, location: "abstract", excerpt: "The impact of a multiple-intervention OD program, involving a number of semi-autonomous units", read: abstract }
+  - { claim: "Harris and Jerry I. Porras studied a multiple-intervention OD program in a large, dispersed organization.", source: harris-1978-amp, location: "abstract", excerpt: "The impact of a multiple-intervention OD program, involving a number of semi-autonomous units", read: abstract }
+  - { claim: "The study's authors were Reuben T. Harris and Jerry I. Porras.", source: harris-1978-amp, location: "byline", excerpt: "Reuben T. Harris, Jerry I. Porras", read: abstract }
   - { claim: "The program's organization was large and geographically dispersed.", source: harris-1978-amp, location: "abstract", excerpt: "geographically dispersed organization, was assessed.", read: abstract }
   - { claim: "The study used a multiple time-series, quasi-experimental design.", source: harris-1978-amp, location: "abstract", excerpt: "The research utilized a multiple time-series, quasi-experimental design.", read: abstract }
   - { claim: "Harris published an article on patient satisfaction through action research in 1978, listed with the MIT Sloan School.", source: harris-1978-jabs, location: "title and byline", excerpt: "Improving Patient Satisfaction through Action Research", read: excerpt }
@@ -48,6 +50,7 @@ claims:
   - { claim: "Beckhard and Harris (1977) cited Gleicher for the change formula.", source: pataki-2020, location: "p. 62", excerpt: "either citing him (Beckhard, 1975; Beckhard & Harris, 1977; Buchanan & Boddy, 1992)", read: excerpt }
   - { claim: "Gleicher did not publish the formula himself.", source: pataki-2020, location: "p. 62", excerpt: "He did not publish it himself, but others did", read: excerpt }
   - { claim: "Pataki and Padar argue that the change formulas are not dimensionally consistent and express qualitative ideas.", source: pataki-2020, location: "p. 62", excerpt: "Neither of the formulas is dimensionally consistent", read: excerpt }
+  - { claim: "Silverman calls the formula Beckhard and Harris's change formula.", source: silverman-2000, location: "change formula", excerpt: "is based on Dick Beckhard and Reuben Harris's change formula", read: excerpt }
 ---
 
 ## Scope plan
@@ -68,7 +71,7 @@ Faculty posts at the College of Business of the University of California, Berkel
 
 ## Teachers, collaborators, and students
 
-Not found: a doctoral adviser, teachers, or notable students; searched the resume, OpenAlex, and the web. The one collaborator confirmed for the entry is Richard Beckhard, co-author of *Organizational Transitions* [pataki-2020].
+Not found: a doctoral adviser, teachers, or notable students; searched the resume, OpenAlex, and the web. Confirmed collaborators are Richard Beckhard, co-author of *Organizational Transitions* [pataki-2020], and Jerry I. Porras, co-author of the 1978 study [harris-1978-amp].
 
 ## Contributions
 

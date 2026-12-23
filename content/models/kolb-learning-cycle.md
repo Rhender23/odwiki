@@ -2,7 +2,7 @@
 id: model:kolb-learning-cycle
 title: Kolb's learning cycle
 slug: kolb-learning-cycle
-summary: Kolb's learning cycle is a model of learning as four repeating stages of experience, reflection, concepts, and testing. David Kolb and colleagues first stated the theory behind it in 1971, with roots in Kurt Lewin's social psychology. It has been applied to management. Learning styles, often confused with it, describe which stages dominate.
+summary: Kolb's learning cycle is a model of learning as four repeating stages of experience, reflection, concepts, and testing. David Kolb and colleagues first stated the theory behind it in 1971, with roots in Kurt Lewin's social psychology. It has been applied to management. Learning styles are related to it and describe which stages dominate in a person.
 aliases: [Kolb's experiential learning cycle, Experiential learning cycle, Kolb cycle]
 domains: [od]
 tags: [learning]
@@ -140,11 +140,11 @@ The cycle is separate from learning styles, which describe the two abilities tha
 - **Converging:** abstract conceptualization and active experimentation [@kolb-kolb-2005].
 - **Accommodating:** concrete experience and active experimentation [@kolb-kolb-2005].
 
-Kolb and Mark Plovnick described a self-description questionnaire, the Learning Style Inventory, in 1974 [@kolb-plovnick-1974]. The Kolbs say it was first developed as a self-assessment exercise and a way to test the theory's constructs [@kolb-kolb-2005].
+Kolb and Mark Plovnick described a self-description inventory, the Learning Style Inventory, in 1974 [@kolb-plovnick-1974]. The Kolbs say it was first developed as a self-assessment exercise and a way to test the theory's constructs [@kolb-kolb-2005].
 
 ## Origins
 
-Statements of experiential learning theory date to 1971, by Kolb and by Kolb with Rubin and McIntyre [@kolb-kolb-2005]. The theory draws on [[person:john-dewey|John Dewey]], [[person:kurt-lewin|Kurt Lewin]], Jean Piaget, William James, Carl Jung, Paulo Freire, Carl Rogers, and others [@kolb-kolb-2005]. In 1974 Kolb and Plovnick traced its roots to Lewin's social psychology [@kolb-plovnick-1974]. They also linked it to the sensitivity training and laboratory education of the 1950s and 1960s, the world of [[method:t-groups|T-groups]] [@kolb-plovnick-1974].
+Statements of experiential learning theory date to 1971, by Kolb and by Kolb with Rubin and McIntyre [@kolb-kolb-2005]. The theory draws on [[person:john-dewey|John Dewey]], [[person:kurt-lewin|Kurt Lewin]], Jean Piaget, William James, Carl Jung, Paulo Freire, Carl Rogers, and others [@kolb-kolb-2005]. In 1974 Kolb and Plovnick traced its roots to Lewin's social psychology [@kolb-plovnick-1974]. They also linked it to the [[method:t-groups|sensitivity training]] and laboratory education of the 1950s and 1960s [@kolb-plovnick-1974].
 
 ## Use in management and organizations
 
@@ -152,7 +152,7 @@ Kolb set out the cycle in a 1976 article on management and learning in *Californ
 
 ## Critiques and revisions
 
-Reijo Miettinen calls the model a fundamental presentation of the experiential learning approach, then challenges it [@miettinen-2000]. Miettinen says it is misleading to call the model Lewinian, since Kolb took only direct feedback from a Lewin training seminar [@miettinen-2000]. In Miettinen's view, the phases "remain separate" and do not connect in any necessary way [@miettinen-2000]. Miettinen also argues that observation is shaped by prior concepts and cultural expectations [@miettinen-2000]. Miettinen concludes that the essence of Dewey's thought disappears in Kolb's treatment [@miettinen-2000].
+Reijo Miettinen calls the model a fundamental presentation of the experiential learning approach, then challenges it [@miettinen-2000]. Miettinen says it is misleading to call the model Lewinian [@miettinen-2000]. Kolb's presentation does not refer to Lewin, and it takes only direct feedback from a report on a seminar Lewin led [@miettinen-2000]. In Miettinen's view, the phases "remain separate" and do not connect in any necessary way [@miettinen-2000]. Miettinen also points to work showing that observation is shaped by prior concepts and cultural expectations [@miettinen-2000]. Miettinen concludes that the essence of Dewey's thought disappears in Kolb's treatment [@miettinen-2000].
 
 Harald Bergsteiner, Gayle Avery, and Ruth Neumann examined the diagram itself [@bergsteiner-2010]. They reported basic errors in its graphic construction and proposed guidelines for redrawing it [@bergsteiner-2010].
 

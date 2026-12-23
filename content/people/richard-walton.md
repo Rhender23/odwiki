@@ -69,8 +69,8 @@ sources:
   - id: topeka-pride
     type: web
     authors: [Modern Times Workplace]
-    year: 1990
-    title: "Topeka Pride: Twenty Years of Teamwork (background notes)"
+    year: 2026
+    title: "Topeka Pride: Twenty Years of Teamwork"
     publisher: Modern Times Workplace
     url: http://moderntimesworkplace.com/DVD_Collection/Whole/TopekaPride.pdf
     accessed: 2026-12-23
@@ -105,12 +105,12 @@ An MIT Sloan article calls the book widely considered one of the most important 
 
 ## Conflict and third parties
 
-A 1968 report by Walton concerns third parties who help two members of an organization manage their conflict [@walton-1968]. It separates disagreements over substantive issues from personal and emotional differences [@walton-1968]. It uses "confrontation" to mean that the parties engage each other directly and focus on the conflict between them [@walton-1968]. Among the things a third party can do are [@walton-1968]:
+A 1968 report by Walton concerns third parties who help two members of an organization manage their conflict [@walton-1968]. It separates disagreements over substantive issues from personal and emotional differences [@walton-1968]. It uses "confrontation" to mean that the parties engage each other directly and focus on the conflict between them [@walton-1968]. The report's model of conflict management points to four ways to handle conflict [@walton-1968]:
 
-- prevent the conflict from igniting [@walton-1968]
-- limit the form that open conflict takes [@walton-1968]
-- help the parties cope differently with its consequences [@walton-1968]
-- remove the issues in dispute [@walton-1968]
+- preventing the conflict from igniting [@walton-1968]
+- limiting the form that open conflict takes [@walton-1968]
+- coping differently with its consequences [@walton-1968]
+- removing the issues in dispute [@walton-1968]
 
 ## The Topeka plant
 
@@ -122,7 +122,7 @@ The plant was highly publicized [@whitsett-yorks-1983]. Walton divided its histo
 
 In a 1985 article, Walton described a choice between a strategy of imposing control and one of eliciting commitment [@walton-1985]. Under the commitment strategy, jobs are broader and combine planning with doing [@walton-1985]. Teams rather than individuals are often accountable for performance [@walton-1985]. First-line supervisors help the work force rather than direct it [@walton-1985]. Performance expectations are high [@walton-1985]. Job security, though never absolute, gets more priority than under control [@walton-1985].
 
-Walton named Topeka among the more visible pioneers and said that the advantages and risks are considerable [@walton-1985].
+Walton named Topeka among the more visible pioneers. Walton said the advantages and risks of the commitment strategy are considerable [@walton-1985].
 
 ## Life and career
 

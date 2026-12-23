@@ -49,10 +49,10 @@ claims:
   - { claim: "Confrontation means the parties engage each other directly and focus on their conflict.", source: walton-1968, location: "text", excerpt: "By confrontation we mean the parties directly engage each other and focus on the conflict between them.", read: excerpt }
   - { claim: "The report distinguishes substantive disagreements from personal and emotional differences.", source: walton-1968, location: "text", excerpt: "the more personal and emotional differences which arise between Interdependent human beings.", read: excerpt }
   - { claim: "The substantive kind is disagreement over substantive issues.", source: walton-1968, location: "text", excerpt: "Interpersonal disagreements over substantive Issues", read: excerpt }
-  - { claim: "The report names preventing ignition of conflict and constraining its form among third-party strategic functions.", source: walton-1968, location: "Chapter V", excerpt: "Preventing Ignition of Conflict Interchange", read: excerpt }
-  - { claim: "Another function is constraining the form of manifest conflict.", source: walton-1968, location: "Chapter V", excerpt: "Constraining the Form of Manifest Conflict", read: excerpt }
-  - { claim: "Another is coping differently with the consequences of conflict.", source: walton-1968, location: "Chapter V", excerpt: "Coping Differently with the Consequences of Conflict", read: excerpt }
-  - { claim: "Another is eliminating the conflict issues.", source: walton-1968, location: "Chapter V", excerpt: "Eliminating the Conflict Issues", read: excerpt }
+  - { claim: "The report lists preventing ignition of conflict among the implications of its model of conflict management.", source: walton-1968, location: "contents, Chapter V, section F", excerpt: "Preventing Ignition of Conflict Interchange", read: excerpt }
+  - { claim: "The report lists constraining the form of manifest conflict among the implications of its model of conflict management.", source: walton-1968, location: "contents, Chapter V", excerpt: "Constraining the Form of Manifest Conflict", read: excerpt }
+  - { claim: "The report lists coping differently with the consequences of conflict among the implications of its model of conflict management.", source: walton-1968, location: "contents, Chapter V", excerpt: "Coping Differently with the Consequences of Conflict", read: excerpt }
+  - { claim: "The report lists eliminating the conflict issues among the implications of its model of conflict management.", source: walton-1968, location: "contents, Chapter V", excerpt: "Eliminating the Conflict Issues", read: excerpt }
   - { claim: "The Topeka plant design was developed by a project group led by Ed Dulworth with help from Walton and others.", source: topeka-pride, location: "design", excerpt: "with assistance provided by (among others) Prof. Richard Walton of Harvard Business School.", read: excerpt }
   - { claim: "The project group was led by Ed Dulworth.", source: topeka-pride, location: "design", excerpt: "A project group led by Ed Dulworth", read: excerpt }
   - { claim: "The plant began as a Gaines dry dog-food plant employing 80 people in 1971.", source: topeka-pride, location: "history", excerpt: "began as a Gaines dry dog-food plant employing 80 people in 1971.", read: excerpt }
@@ -68,7 +68,7 @@ claims:
   - { claim: "First-line supervisors are to facilitate rather than direct.", source: walton-1985, location: "supervision", excerpt: "requires first-line supervisors to facilitate rather than direct the work force", read: excerpt }
   - { claim: "Performance expectations are high.", source: walton-1985, location: "design", excerpt: "performance expectations are high and serve not to define minimum standards", read: excerpt }
   - { claim: "Employment security is a higher priority than under the control approach, though not absolute.", source: walton-1985, location: "employment", excerpt: "employment security, though by no means absolute, is a higher priority item than it was under the control approach", read: excerpt }
-  - { claim: "Walton noted that the advantages and risks are considerable.", source: walton-1985, location: "conclusion", excerpt: "The advantages—and risks—are considerable.", read: excerpt }
+  - { claim: "Walton said the advantages and risks of the commitment strategy are considerable.", source: walton-1985, location: "conclusion", excerpt: "The advantages—and risks—are considerable.", read: excerpt }
   - { claim: "Walton listed General Foods at Topeka among visible pioneers.", source: walton-1985, location: "examples", excerpt: "The more visible pioneers—among them, General Foods at Topeka, Kansas", read: excerpt }
 ---
 ## Scope plan
