@@ -1,84 +1,81 @@
 # Link report
 
-Generated 2026-12-16 by `npm run links`. Do not edit by hand.
+Generated 2026-12-23 by `npm run links`. Do not edit by hand.
 
-Published entries: 133. Planned entries: 279. Links between entries: 1545.
+Published entries: 153. Planned entries: 259. Links between entries: 1765.
 
 ## Most-wanted pages
 
 Planned entries that published entries already link to, most-linked first. Content runs build these first.
 
-1. `person:david-bohm` (David Bohm): linked from 3
-2. `organization:society-for-organizational-learning` (Society For Organizational Learning): linked from 2
-3. `person:j-richard-hackman` (J Richard Hackman): linked from 2
-4. `person:abraham-maslow` (Abraham Maslow): linked from 2
-5. `concept:planned-change` (Planned Change): linked from 1
-6. `model:beckhard-harris-change-formula` (Beckhard Harris Change Formula): linked from 1
-7. `person:david-cooperrider` (David Cooperrider): linked from 1
-8. `organization:od-network` (OD Network): linked from 1
-9. `model:hackman-team-effectiveness` (Hackman Team Effectiveness): linked from 1
-10. `model:job-characteristics-model` (Job Characteristics Model): linked from 1
-11. `model:contingency-theory` (Contingency Theory): linked from 1
-12. `method:real-time-strategic-change` (Real Time Strategic Change): linked from 1
-13. `method:job-enrichment` (Job Enrichment): linked from 1
-14. `study:ahmedabad-textile-experiments` (Ahmedabad Textile Experiments): linked from 1
-15. `work:resolving-social-conflicts` (Resolving Social Conflicts): linked from 1
-16. `work:frontiers-in-group-dynamics` (Frontiers In Group Dynamics): linked from 1
-17. `work:organizational-learning-a-theory-of-action-perspective` (Organizational Learning A Theory Of Action Perspective): linked from 1
-18. `work:productive-workplaces` (Productive Workplaces): linked from 1
-19. `work:open-space-technology-a-users-guide` (Open Space Technology A Users Guide): linked from 1
-20. `work:future-search` (Future Search): linked from 1
-21. `work:unfreezing-change-as-three-steps` (Unfreezing Change As Three Steps): linked from 1
-22. `work:the-reflective-practitioner` (The Reflective Practitioner): linked from 1
-23. `person:w-warner-burke` (W Warner Burke): linked from 1
-24. `person:george-litwin` (George Litwin): linked from 1
-25. `person:edith-whitfield-seashore` (Edith Whitfield Seashore): linked from 1
-26. `person:charles-seashore` (Charles Seashore): linked from 1
-27. `person:kathleen-dannemiller` (Kathleen Dannemiller): linked from 1
-28. `person:robert-jacobs` (Robert Jacobs): linked from 1
-29. `person:michael-tushman` (Michael Tushman): linked from 1
-30. `person:michael-beer` (Michael Beer): linked from 1
-31. `person:clayton-alderfer` (Clayton Alderfer): linked from 1
-32. `person:thomas-cummings` (Thomas Cummings): linked from 1
-33. `person:richard-walton` (Richard Walton): linked from 1
-34. `person:diana-whitney` (Diana Whitney): linked from 1
-35. `person:kenneth-gergen` (Kenneth Gergen): linked from 1
-36. `person:john-kotter` (John Kotter): linked from 1
-37. `person:amy-edmondson` (Amy Edmondson): linked from 1
-38. `person:carl-rogers` (Carl Rogers): linked from 1
-39. `person:john-dewey` (John Dewey): linked from 1
-40. `person:norbert-wiener` (Norbert Wiener): linked from 1
-41. `person:gregory-bateson` (Gregory Bateson): linked from 1
-42. `person:martin-buber` (Martin Buber): linked from 1
-43. `person:frederick-taylor` (Frederick Taylor): linked from 1
-44. `concept:od-and-power` (OD And Power): linked from 1
-45. `concept:critiques-of-appreciative-inquiry` (Critiques Of Appreciative Inquiry): linked from 1
-46. `study:rushton-mining-experiment` (Rushton Mining Experiment): linked from 1
+1. `person:kathleen-dannemiller` (Kathleen Dannemiller): linked from 3
+2. `person:robert-jacobs` (Robert Jacobs): linked from 3
+3. `model:herzberg-two-factor` (Herzberg Two Factor): linked from 2
+4. `work:unfreezing-change-as-three-steps` (Unfreezing Change As Three Steps): linked from 2
+5. `person:edward-lawler` (Edward Lawler): linked from 2
+6. `person:john-dewey` (John Dewey): linked from 2
+7. `person:frederick-taylor` (Frederick Taylor): linked from 2
+8. `person:frederick-herzberg` (Frederick Herzberg): linked from 2
+9. `person:suresh-srivastva` (Suresh Srivastva): linked from 1
+10. `model:maslow-hierarchy` (Maslow Hierarchy): linked from 1
+11. `work:action-research-and-minority-problems` (Action Research And Minority Problems): linked from 1
+12. `work:organization-and-environment` (Organization And Environment): linked from 1
+13. `work:the-reflective-practitioner` (The Reflective Practitioner): linked from 1
+14. `person:w-warner-burke` (W Warner Burke): linked from 1
+15. `person:george-litwin` (George Litwin): linked from 1
+16. `person:edith-whitfield-seashore` (Edith Whitfield Seashore): linked from 1
+17. `person:charles-seashore` (Charles Seashore): linked from 1
+18. `person:michael-tushman` (Michael Tushman): linked from 1
+19. `person:paul-lawrence` (Paul Lawrence): linked from 1
+20. `person:jay-lorsch` (Jay Lorsch): linked from 1
+21. `person:michael-beer` (Michael Beer): linked from 1
+22. `person:clayton-alderfer` (Clayton Alderfer): linked from 1
+23. `person:thomas-cummings` (Thomas Cummings): linked from 1
+24. `person:richard-walton` (Richard Walton): linked from 1
+25. `person:reuben-harris` (Reuben Harris): linked from 1
+26. `person:diana-whitney` (Diana Whitney): linked from 1
+27. `person:kenneth-gergen` (Kenneth Gergen): linked from 1
+28. `person:john-kotter` (John Kotter): linked from 1
+29. `person:amy-edmondson` (Amy Edmondson): linked from 1
+30. `person:carl-rogers` (Carl Rogers): linked from 1
+31. `person:norbert-wiener` (Norbert Wiener): linked from 1
+32. `person:gregory-bateson` (Gregory Bateson): linked from 1
+33. `person:martin-buber` (Martin Buber): linked from 1
+34. `concept:od-and-power` (OD And Power): linked from 1
+35. `concept:critiques-of-appreciative-inquiry` (Critiques Of Appreciative Inquiry): linked from 1
+36. `study:rushton-mining-experiment` (Rushton Mining Experiment): linked from 1
 
 ## Unlinked mentions
 
 Entries that name another entry without linking to it. Linking runs add these links (never in locked entries).
 
+- `content/people/marvin-weisbord.md` mentions "Future Search": link to `work:future-search`
+- `content/concepts/od-ethics.md` mentions "OD Network": link to `organization:od-network`
 - `content/concepts/organizational-effectiveness.md` mentions "Lewin": link to `person:kurt-lewin`
 - `content/concepts/organizational-effectiveness.md` mentions "search": link to `method:search-conference`
-- `content/models/situational-leadership.md` mentions "The Managerial Grid": link to `work:the-managerial-grid`
 - `content/methods/appreciative-inquiry-summit.md` mentions "Dialogue": link to `method:dialogue`
+- `content/methods/appreciative-inquiry-summit.md` mentions "Future Search": link to `work:future-search`
 - `content/methods/dialogue.md` mentions "search": link to `method:search-conference`
 - `content/methods/future-search.md` mentions "search": link to `method:search-conference`
-- `content/methods/gestalt-od-practice.md` mentions "Resistance": link to `concept:resistance-to-change`
+- `content/methods/future-search.md` mentions "Future Search": link to `work:future-search`
+- `content/methods/large-group-interventions.md` mentions "Future Search": link to `work:future-search`
+- `content/methods/real-time-strategic-change.md` mentions "Participation": link to `concept:participation`
+- `content/methods/search-conference.md` mentions "Future Search": link to `work:future-search`
+- `content/organizations/isodc.md` mentions "OD Network": link to `organization:od-network`
+- `content/works/future-search.md` mentions "search": link to `method:search-conference`
 
 ## Weakly connected entries (fewer than 2 links in or out)
 
-- `person:harrison-owen`: 1 in, 3 out
-- `person:richard-beckhard`: 4 in, 1 out
+- `person:richard-beckhard`: 5 in, 1 out
 - `concept:od-ethics`: 1 in, 5 out
+- `model:contingency-theory`: 1 in, 6 out
 - `model:johari-window`: 1 in, 2 out
 - `model:kotter-eight-steps`: 0 in, 2 out
-- `model:punctuated-equilibrium`: 1 in, 1 out
-- `method:whole-scale-change`: 1 in, 10 out
-- `organization:esalen-institute`: 1 in, 4 out
-- `study:longwall-coal-mining-study`: 1 in, 4 out
-- `study:volvo-uddevalla`: 1 in, 5 out
+- `model:punctuated-equilibrium`: 1 in, 2 out
+- `organization:esalen-institute`: 1 in, 5 out
+- `study:ahmedabad-textile-experiments`: 1 in, 5 out
+- `study:volvo-uddevalla`: 1 in, 6 out
+- `work:open-space-technology-a-users-guide`: 1 in, 3 out
 - `listing:aom-odc-division`: 1 in, 1 out
 - `listing:cbodn`: 0 in, 1 out
 - `listing:isodc`: 1 in, 2 out
@@ -98,6 +95,7 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `person:bruce-tuckman`: Year he joined Ohio State University (SAGE says he joined after Florida State (1983 to 1998) without a year.)
 - `person:bruce-tuckman`: Title, author, and journal of the 2017 memorial tribute (The informahealthcare.com page showed none. Crossref and OpenAlex lookups of DOI 10.1080/00220973.2017.1236514 were blocked.)
 - `person:chris-argyris`: Birth year (Not yet added with a source.)
+- `person:david-bohm`: Measured results of Bohm's dialogue method in organizations (The 1991 proposal, Isaacs (1993), and Macy (2020) give no controlled or comparative study. None was found.)
 - `person:david-isaacs`: Birth year (The Systems Thinker and Gurteen bios give no birth year.)
 - `person:david-isaacs`: Education, including degrees, schools, and years (Neither bio names his own schooling; they list only places he taught.)
 - `person:david-isaacs`: Years of his MIT Organizational Learning Center role (The Gurteen profile names the role without dates.)
@@ -107,7 +105,7 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `person:donald-schon`: Doctoral adviser at Harvard (The MIT obituary and infed give the degree and the dissertation topic but not the adviser.)
 - `person:donald-schon`: Years at the National Bureau of Standards and at OSTI (The MIT obituary names both posts; exact start and end years were not confirmed in a quoted passage.)
 - `person:donald-schon`: First publication years of Displacement of Concepts and Technology and Change (Infed gives 1963 and 1967, but neither book or its catalog record was opened.)
-- `person:donald-schon`: Original texts of published critiques of reflection-in-action (Eraut, Usher and colleagues, and Richardson are known here only through Smith's summary on infed. Eraut's 1995 paper was searched in OpenAlex without an abstract.)
+- `person:donald-schon`: Published critiques of reflection-in-action (Eraut, Usher and colleagues, and Richardson are known here only through Smith's summary on infed. Eraut's 1995 paper was searched in OpenAlex without an abstract.)
 - `person:dorwin-cartwright`: Honors and awards (The University Record obituary and the Wikipedia article name none. A University of Michigan faculty memoir may list them.)
 - `person:dorwin-cartwright`: Positions after the RCGD directorship and year of retirement (The obituary says he spent 31 years at Michigan but gives no later titles. A lead that he later taught elsewhere was not confirmed.)
 - `person:dorwin-cartwright`: Whether Lewin was a doctoral advisor or a postdoctoral mentor (Wikipedia lists Lewin and Edwin Boring as doctoral advisors. The obituary describes only postdoctoral work with Lewin at Iowa.)
@@ -247,7 +245,7 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `concept:learning-organization`: Year the concept was introduced (Depends on the first use of the phrase, which no source read settles.)
 - `concept:learning-organization`: Link between Forrester's system dynamics and Senge's systems thinking (Planned in the scope but not found in any source opened.)
 - `concept:learning-organization`: Meta-analytic evidence linking learning-organization measures to performance (None opened. Yang, Watkins and Marsick (2004) list organizational performance outcomes among their validity evidence, but only the abstract was read and it gives no effect sizes.)
-- `concept:learning-organization`: Original text of Pedler, Burgoyne and Boydell's The Learning Company (Their definition is quoted here through Smith on infed. The book was not opened.)
+- `concept:learning-organization`: How Pedler, Burgoyne and Boydell define the learning company (Their definition is quoted here through Smith on infed. The book was not opened.)
 - `concept:od-ethics`: Earliest use of the term "OD ethics" (Walton and Warwick's 1973 JABS article titled "The Ethics of Organization Development" appeared in search results but could not be opened. Earliest dated sources read are Connor (1977) and White and Wooten (1983).)
 - `concept:od-ethics`: Originator of the concept (No source opened credits one person or group with introducing OD ethics as a concept.)
 - `concept:od-ethics`: Year the concept was introduced (No source opened dates the concept.)
@@ -280,27 +278,28 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `concept:organizational-health`: Who first used the term "organizational health" (The earliest use read is James Clark, A Healthy Organization, California Management Review (1962). No source read names a coiner or says whether earlier uses exist.)
 - `concept:organizational-health`: Year the concept was introduced (Depends on the first use. Clark (1962) is the earliest found; Bennis's 1962 paper on organization health was not found.)
 - `concept:organizational-health`: Bennis's 1962 paper on organization health (Bennis, "Toward a 'truly' scientific management: the concept of organization health" (1962). No open text found; his criteria are reported through Olmstead (1972), who cites Bennis (1966).)
-- `concept:organizational-health`: Miles's 1965 chapter on organizational health, in his own words (Miles, "Planned change and organizational health: figure and ground" (1965). No open text found; reported through Hernandez and Zamora (2018) and Beckhard.)
+- `concept:organizational-health`: Miles's 1965 definition of organizational health (Miles, "Planned change and organizational health: figure and ground" (1965). No open text found; reported through Hernandez and Zamora (2018) and Beckhard.)
 - `concept:organizational-health`: Peer-reviewed evidence for a general measure of organizational health (Only one correlational school study and a consulting firm's proprietary data were read. No meta-analysis found.)
 - `concept:organizational-health`: How organizational health differs from organizational climate (No source read compares the two.)
 - `concept:organizational-learning`: Originators of the concept (Smith's infed.org summary of Argyris and Schön (1978) does not say they originated the concept, and the book itself was not opened. Abstracts of Levitt and March (1988), Huber (1991), and Crossan, Lane, and White (1999) do not name an originator.)
 - `concept:organizational-learning`: Year the concept was introduced (No opened source dates the first use of the term. The 1978 Argyris and Schön book was not opened beyond its bibliographic details.)
+- `concept:planned-change`: First known use of the term (Searched web and OpenAlex for the coiner; chapters and reviews opened do not say. Lewin used "planned social change" in 1947 (quoted in Burnes 2020).)
 - `concept:quality-of-work-life`: Who coined the term and its first known use (No opened source names who coined it. Roustang (1977) cites a 1972 international conference at Harriman, New York, that used the term in its name; Grote and Guest (2017) date the movement to the late 1960s.)
 - `concept:quality-of-work-life`: Year the term was introduced (See the originators gap. The 1972 conference shows use by that year but not first use.)
-- `concept:quality-of-work-life`: Walton's own statement of his eight criteria (Walton (1973, 1974) was not opened; the criteria come from Grote and Guest (2017).)
+- `concept:quality-of-work-life`: The wording of Walton's eight criteria (Walton (1973, 1974) was not opened; the criteria come from Grote and Guest (2017).)
 - `concept:quality-of-work-life`: Contents of Davis and Cherns, The Quality of Working Life (1975) (Only catalog records found; a review on Erudit was blocked by a bot check.)
 - `concept:quality-of-work-life`: Outcome evidence across QWL programs (No meta-analysis or review of program outcomes was opened.)
 - `concept:resistance-to-change`: Year the term was introduced (The Dent and Goldberg (1999) abstract credits Kurt Lewin with introducing the term but gives no year. Piderit (2000) and Desmond and Wilson (2018) do not date it. The full text of Coch and French (1948) was not opened.)
 - `concept:social-constructionism`: Originator of the concept (Hacking (1999) names Berger and Luckmann's 1966 book as the first with "social construction" in its title, and Gergen (1985) named the movement in psychology. No source opened calls either the originator.)
 - `concept:social-constructionism`: Year the concept was introduced (No source opened dates the first use of the term "social constructionism.")
-- `concept:social-constructionism`: Berger and Luckmann's own statement of the thesis (The Social Construction of Reality (1966) could not be opened. Its content here comes from Hacking (1999) and Andrews (2012).)
+- `concept:social-constructionism`: Berger and Luckmann's statement of the thesis (The Social Construction of Reality (1966) could not be opened. Its content here comes from Hacking (1999) and Andrews (2012).)
 - `concept:social-constructionism`: Burr's definition (Burr's An Introduction to Social Constructionism (1995) is widely cited, including by Andrews (2012), but was not opened.)
 - `concept:social-constructionism`: Constructionist basis of appreciative inquiry in Cooperrider and Srivastva (1987) (Not opened. The OD link here rests on Bushe and Marshak (2009) and Marshak and Grant (2008).)
 - `concept:systems-thinking`: First known use of the phrase "systems thinking" (Searches for Richmond's System Dynamics Review papers found no openable text; no opened source names a first use.)
-- `concept:systems-thinking`: Senge's own definition of systems thinking (The Fifth Discipline was not opened; only Flood's abstract and a colloquium report were read.)
+- `concept:systems-thinking`: Senge's definition of systems thinking (The Fifth Discipline was not opened; only Flood's abstract and a colloquium report were read.)
 - `concept:systems-thinking`: Content of Flood's critique of Senge (Only the abstract of Flood (1998) was read.)
 - `concept:systems-thinking`: Studies of the effects of systems thinking in organizations (No meta-analysis or controlled study was found among the sources opened.)
-- `concept:turbulent-environments`: Emery and Trist's own definition of the turbulent field (The 1965 Human Relations paper could not be opened; three linked copies failed and the OpenAlex record has no abstract.)
+- `concept:turbulent-environments`: Emery and Trist's definition of the turbulent field (The 1965 Human Relations paper could not be opened; three linked copies failed and the OpenAlex record has no abstract.)
 - `concept:turbulent-environments`: Origin of the term "causal texture" (The scope plan names Tolman and Brunswik as a possible source. No opened source mentions them.)
 - `concept:turbulent-environments`: Whether "turbulent" was borrowed from physics (No opened source discusses the word's origin.)
 - `concept:turbulent-environments`: Measures of environmental turbulence and empirical tests of the typology (No meta-analysis or validated scale was found in the sources opened.)
@@ -365,10 +364,14 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `organization:isodc`: Requirements for the RODC designation (The About page names the designation but does not say how it is earned.)
 - `organization:isodc`: Independent assessment of the society (Searches for an independent history, a Union of International Associations entry, and scholarly mentions found none.)
 - `organization:ntl-institute`: Whether the institute is active today, and its current location (Needs a current, published source.)
+- `organization:od-network`: Names of the founders (NTL says founders in the field without naming them. Searched the web and the OD Network home page.)
+- `organization:society-for-organizational-learning`: Present leadership and activities of the wider network (Opened SoL pages show a 2024 workshop and no leadership. The global network pages were not found.)
+- `organization:society-for-organizational-learning`: Independent assessment of the society's results (The accounts read are by participants, plus one MIT news item.)
 - `organization:survey-research-center`: Names of the six associates who came with Likert (Kish and Wikipedia say six associates came from Washington; ISR names Katona, Cannell, Kish, and Katz as arriving by 1947 but does not say which were the six.)
 - `organization:survey-research-center`: Year the Michigan election study began (ISR's history lists the Michigan Election Studies under 1948; the SRC page read gives 1952 for the time series. The first year was not confirmed from an excerpt.)
 - `organization:survey-research-center`: Current staff size and budget (SRC's home and history pages give no figures.)
 - `organization:survey-research-center`: Independent history of the center (Converse, Survey Research in the United States (1987), could not be opened.)
+- `study:ahmedabad-textile-experiments`: Measured changes in output and cloth damage (Rice's 1953 article and 1958 book could not be opened; no figures were read.)
 - `study:esso-od-programs`: Years of the Baton Rouge, Bayway, Baytown, and Lago programs (Blake and Mouton (1979) place Baton Rouge in "the Fifties" and give Bayway a three-year contract but no dates. Wikipedia says "late fifties" for Shepard's work.)
 - `study:esso-od-programs`: Who in the company sponsored the programs (Not stated in any source opened.)
 - `study:esso-od-programs`: Measured results at each site (Blake reports post-seminar evaluations at Bayway without method or numbers. No production, safety, or financial results were found.)
@@ -390,13 +393,14 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `study:volvo-uddevalla`: Role of the union in the plant's design (The opened chapters did not give quotable statements on union agreements or labor-market conditions.)
 - `study:volvo-uddevalla`: Employee turnover and absence at the plant (Not found in the parts of Sandberg (1994) read.)
 - `study:volvo-uddevalla`: A single productivity series on one measurement basis (Berggren gives 36 hours per car for late October 1992; Sandberg gives 32.8 work-hours for October 1992. The sources do not reconcile the two.)
-- `study:volvo-uddevalla`: Womack, Jones, and Roos's own statement on Uddevalla (Only Sandberg's report of their view was read; The Machine That Changed the World (1990) was not opened.)
+- `study:volvo-uddevalla`: Womack, Jones, and Roos's view of Uddevalla (Only Sandberg's report of their view was read; The Machine That Changed the World (1990) was not opened.)
 - `study:volvo-uddevalla`: Who led the plant's design team at Volvo (Sandberg names researchers who helped design it but not the Volvo project leaders in the parts read.)
 - `work:dialogic-organization-development`: Exact publication date and page count (Berrett-Koehler's page gives May 4, 2015; Penguin Random House gives May 26, 2015 and 456 pages; McKergow's review gives 496 pages.)
 - `work:dialogic-organization-development`: Authors of chapters 4 through 17 (The O'Reilly contents preview shows authors only for Part I and chapter 3.)
-- `work:dialogic-organization-development`: The editors' account in the book of how dialogic change works (Chapter 1 was not opened; only the contents, the publisher's description, and the opening of chapter 2 were read.)
+- `work:dialogic-organization-development`: The editors' account of how dialogic change works (Chapter 1 was not opened; only the contents, the publisher's description, and the opening of chapter 2 were read.)
 - `work:dialogic-organization-development`: Critical reviews of the book (Searched for book reviews; only McKergow's sympathetic review was found.)
 - `work:field-theory-in-social-science`: Publisher and page count of the 1951 first edition (The copy read is the 1964 Harper Torchbook printing (Harper & Row), copyright 1951. Search-result titles give Harper and Brothers, xx and 346 pages, but no record or review page was opened.)
+- `work:resolving-social-conflicts`: How reviewers received the book in 1948 and 1949 (Reviews by Williams (American Sociological Review 1948, 10.2307/2086832), Bettelheim (American Journal of Sociology 1949, 10.1086/220420), and English (Journal of Applied Psychology 1949, 10.1037/h0051148) are indexed, but none could be opened.)
 - `work:revisioning-organization-development`: Arguments of the commentaries published with the article (Crossref and OpenAlex list Marshak and Bushe, Further Reflections on Diagnostic and Dialogic Forms of Organization Development, JABS 45(3), 378-383, and Julie Wolfram Cox, Safe Talk, JABS 45(3), 375-377. No abstract or text could be opened; the SAGE pages failed.)
 - `work:revisioning-organization-development`: Independent measures of the article's influence (The only statement on readership is Bushe's own 2011 claim about downloads. No citable citation count was found.)
 - `work:revisioning-organization-development`: Published critiques that reject the article's distinction (Oswick (2013), Journal of Change Management 13(4), 371-381, may address it, but the open copy at City, University of London was blocked and the abstract does not name the article.)

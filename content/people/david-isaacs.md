@@ -90,7 +90,7 @@ The World Café book says that Brown and Isaacs's early experience included soci
 
 Isaacs has served as a line executive managing crisis and transition [@systemsthinker-isaacs]. He leads Clearing Communications, which another profile describes as an organizational and communications strategy company [@gurteen-isaacs]. His clients have included Ericsson, Hewlett-Packard, Intel, and Sanofi-Aventis [@systemsthinker-isaacs].
 
-In 1996 he and Brown were senior affiliates at the MIT Center for Organizational Learning [@brown-isaacs-1996]. He was a co-convener of that center's Strategic Dialogue on Large Scale Systems Change [@gurteen-isaacs].
+In 1996 he and Brown were senior affiliates at the [[organization:society-for-organizational-learning|MIT Center for Organizational Learning]] [@brown-isaacs-1996]. He was a co-convener of that center's Strategic Dialogue on Large Scale Systems Change [@gurteen-isaacs].
 
 He has taught in the Executive MBA program at the University of Texas at San Antonio and the MA in Leadership program at St. Mary's University [@systemsthinker-isaacs]. He has also taught with the California Institute of Integral Studies and the Kaos Pilots [@systemsthinker-isaacs].
 

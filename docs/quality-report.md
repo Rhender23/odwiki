@@ -1,13 +1,13 @@
 # Quality report
 
-Generated 2026-12-20 by `npm run audit`. Do not edit by hand.
+Generated 2026-12-23 by `npm run audit`. Do not edit by hand.
 
-Entries: 133. With no flags: 5.
+Entries: 153. With no flags: 19.
 
 | Flag | Count |
 | --- | --- |
 | Citation needed | 12 |
-| Gaps | 325 |
+| Gaps | 332 |
 | Uncited passages | 19 |
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |
@@ -203,6 +203,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@coch-french-1948] supports text, but only its catalog record was read
 - Sources not confirmed by reading: [@likert-1961] supports text, but only its catalog record was read
 - Sources not confirmed by reading: [@french-israel-as-1960] supports text, but only its catalog record was read
+
+### `concept:planned-change`
+
+- Gaps: First known use of the term
 
 ### `concept:psychological-safety`
 
@@ -525,6 +529,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Unverified sources: bradford-gibb-benne-1964 is not marked verified
 - Unverified sources: marrow-1969 is not marked verified
 
+### `organization:od-network`
+
+- Gaps: Names of the founders
+
 ### `organization:research-center-for-group-dynamics`
 
 - Uncited passages: No citation: "The Research Center for Group Dynamics was the first research institute devoted to the sci…"
@@ -534,6 +542,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@cartwright-1951] supports text, but what was read is not recorded (set consulted)
 - Sources not confirmed by reading: [@loveridge-willman-deery-2007] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: marrow-1969 is not marked verified
+
+### `organization:society-for-organizational-learning`
+
+- Gaps: Present leadership and activities of the wider network
+- Gaps: Independent assessment of the society's results
 
 ### `organization:survey-research-center`
 
@@ -584,6 +597,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@argyris-schon-1978] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: argyris-1957 is not marked verified
 - Unverified sources: argyris-schon-1978 is not marked verified
+
+### `person:david-bohm`
+
+- Gaps: Measured results of Bohm's dialogue method in organizations
 
 ### `person:david-isaacs`
 
@@ -870,6 +887,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@bennis-shepard-1956] supports text, but only its catalog record was read
 - Sources not confirmed by reading: [@schein-bennis-1965] supports text, but only its catalog record was read
 
+### `study:ahmedabad-textile-experiments`
+
+- Gaps: Measured changes in output and cloth damage
+
 ### `study:esso-od-programs`
 
 - Gaps: Years of the Baton Rouge, Bayway, Baytown, and Lago programs
@@ -945,6 +966,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 ### `work:field-theory-in-social-science`
 
 - Gaps: Publisher and page count of the 1951 first edition
+
+### `work:resolving-social-conflicts`
+
+- Gaps: How reviewers received the book in 1948 and 1949
 
 ### `work:revisioning-organization-development`
 

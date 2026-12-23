@@ -91,7 +91,7 @@ sources:
     consulted: excerpt
 ---
 
-Marvin Weisbord was an American consultant and author in [[concept:organization-development|Organization Development]] (OD). He was born on June 11, 1931, and died on March 19, 2025, at age 93 [@weisbord-obituary-2025]. He is known for the [[model:six-box-model|Six-Box Model]], the book *Productive Workplaces*, and the [[method:future-search|Future Search]] method he built with [[person:sandra-janoff|Sandra Janoff]] [@weisbord-1976][@weisbord-2012][@weisbord-janoff-2010].
+Marvin Weisbord was an American consultant and author in [[concept:organization-development|Organization Development]] (OD). He was born on June 11, 1931, and died on March 19, 2025, at age 93 [@weisbord-obituary-2025]. He is known for the [[model:six-box-model|Six-Box Model]], the book *[[work:productive-workplaces|Productive Workplaces]]*, and the [[method:future-search|Future Search]] method he built with [[person:sandra-janoff|Sandra Janoff]] [@weisbord-1976][@weisbord-2012][@weisbord-janoff-2010].
 
 ## Early life and education
 

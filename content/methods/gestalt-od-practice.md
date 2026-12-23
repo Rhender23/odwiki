@@ -157,7 +157,7 @@ Gestalt OD practice is an approach to consulting with groups and organizations t
 
 **Presence and use of self.** The consultant aims to provide a presence that is otherwise lacking in the client system [@stevenson-gestalt-consulting]. The consultant's own here-and-now observations, values, and feelings become a tool of change [@nakamura-2012]. Nakamura calls this [[concept:use-of-self|use of self]] [@nakamura-2012]. Nevis named two modes of influence: evocative, which draws the client out, and provocative, which pushes for action [@nakamura-2012].
 
-**Resistance.** Gestalt OD treats "resistance" as a label that change agents attach [@nakamura-2012]. Nevis gives the meaning of resistance in organizations its own chapter [@nevis-1997].
+**[[concept:resistance-to-change|Resistance]].** Gestalt OD treats "resistance" as a label that change agents attach [@nakamura-2012]. Nevis gives the meaning of resistance in organizations its own chapter [@nevis-1997].
 
 ## Procedure
 

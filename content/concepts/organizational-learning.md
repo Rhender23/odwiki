@@ -81,7 +81,7 @@ Organizational learning asks how an organization, not just its members, can lear
 
 ## Origins
 
-[[person:chris-argyris|Chris Argyris]] and [[person:donald-schon|Donald Schön]] published *Organizational Learning: A Theory of Action Perspective* in 1978 [@argyris-schon-1978]. They described learning as the detection and correction of error. An organization learns when its members act for it and their findings are embedded in shared maps and organizational memory [@smith-2001]. In single-loop learning, errors are corrected so the organization can keep its present policies and objectives. In [[concept:double-loop-learning|double-loop learning]], the organization changes its underlying norms, policies, and objectives [@smith-2001].
+[[person:chris-argyris|Chris Argyris]] and [[person:donald-schon|Donald Schön]] published *[[work:organizational-learning-a-theory-of-action-perspective|Organizational Learning: A Theory of Action Perspective]]* in 1978 [@argyris-schon-1978]. They described learning as the detection and correction of error. An organization learns when its members act for it and their findings are embedded in shared maps and organizational memory [@smith-2001]. In single-loop learning, errors are corrected so the organization can keep its present policies and objectives. In [[concept:double-loop-learning|double-loop learning]], the organization changes its underlying norms, policies, and objectives [@smith-2001].
 
 ## How it works
 

@@ -118,7 +118,7 @@ Volvo's chronology later records that its C70 was to be hand-built at the AutoNo
 
 **Learning.** Adler and Cole compared Uddevalla with NUMMI [@adler-cole-1994]. They credit Uddevalla with an extremely impressive range of personal learning opportunities for its employees [@adler-cole-1994]. They argue this had no counterpart in [[concept:organizational-learning|organizational learning]] [@adler-cole-1994]. They report that NUMMI averaged 20.8 total hourly and salaried hours per vehicle in 1986 [@adler-cole-1994]. They also argue it is just as plausible that Uddevalla's teams would have regressed as kept improving [@adler-cole-1994].
 
-**Job enrichment.** Sandberg reports that Womack and colleagues called long-cycle assembly a very limited form of job enrichment [@sandberg-1994-intro]. He says Berggren's survey refutes this view [@sandberg-1994-intro].
+**[[method:job-enrichment|Job enrichment]].** Sandberg reports that Womack and colleagues called long-cycle assembly a very limited form of job enrichment [@sandberg-1994-intro]. He says Berggren's survey refutes this view [@sandberg-1994-intro].
 
 **Defense.** Berggren concludes that the plant was not a noble experiment that failed [@berggren-1994].
 

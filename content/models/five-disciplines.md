@@ -126,7 +126,7 @@ The five disciplines is a model from *The Fifth Discipline*, [[person:peter-seng
 
 Senge holds a master's degree in social systems modeling and a PhD in management from the MIT Sloan School of Management [@mit-sloan-senge]. Doubleday Currency published *The Fifth Discipline* [@supel-1993]. A second edition followed in 2006 [@wikipedia-fifth-discipline].
 
-In a 1992 paper, Senge wrote that [[concept:organizational-learning|organizational learning]] is systemic by nature, because it deals with changes in thinking and acting [@senge-1992]. He described a new Center for Organizational Learning at MIT that was trying to develop a rigorous foundation. It built on past work in organizational learning and system dynamics [@senge-1992]. Senge became founding chair of the Society for Organizational Learning [@mit-sloan-senge].
+In a 1992 paper, Senge wrote that [[concept:organizational-learning|organizational learning]] is systemic by nature, because it deals with changes in thinking and acting [@senge-1992]. He described a new Center for Organizational Learning at MIT that was trying to develop a rigorous foundation. It built on past work in organizational learning and system dynamics [@senge-1992]. Senge became founding chair of the [[organization:society-for-organizational-learning|Society for Organizational Learning]] [@mit-sloan-senge].
 
 Senge described learning organizations as places where people continually expand their capacity to create the results they truly desire, as quoted by Mark Smith [@smith-2001]. Garvin noted that Senge also called the five disciplines "component technologies" for reaching that end [@garvin-1993].
 

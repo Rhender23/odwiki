@@ -69,7 +69,7 @@ Group dynamics is the study of how groups work and how they change. Research in 
 
 [[person:kurt-lewin|Kurt Lewin]] was the first psychologist to study group dynamics. He treated a group as a whole whose members share a common fate, not as a set of separate individuals [@burnes-2019]. In 1945 he founded the [[organization:research-center-for-group-dynamics|Research Center for Group Dynamics]] at MIT. After Lewin died in 1947, the center moved to the University of Michigan in 1948 [@rcgd-history].
 
-In his 1947 paper "Frontiers in Group Dynamics," Lewin described group life as held in quasi-stationary equilibria. Opposing forces keep each such state at its level [@burnes-2019]. Earlier, Lewin and colleagues had run experiments comparing autocratic and democratic leadership [@burnes-2019]. See [[study:leadership-climates-experiments|leadership climates experiments]].
+In his 1947 paper "[[work:frontiers-in-group-dynamics|Frontiers in Group Dynamics]]," Lewin described group life as held in quasi-stationary equilibria. Opposing forces keep each such state at its level [@burnes-2019]. Earlier, Lewin and colleagues had run experiments comparing autocratic and democratic leadership [@burnes-2019]. See [[study:leadership-climates-experiments|leadership climates experiments]].
 
 Burnes lists four main elements of Lewin's planned approach to change. They are [[concept:field-theory|field theory]], group dynamics, action research, and the three-step model [@burnes-2004].
 

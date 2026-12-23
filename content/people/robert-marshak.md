@@ -103,7 +103,7 @@ Marshak holds a BA in political science from Duke University [@marshak-au-profil
 
 Marshak held senior executive positions in policy and management analysis in the US government [@marshak-au-profile]. In 2009 he was scholar in residence for the AU/NTL MSOD program in the School of Public Affairs [@bushe-marshak-2009]. His current title is Distinguished Scholar in Residence [@marshak-au-profile].
 
-He has served on the boards of the [[organization:ntl-institute|NTL Institute]] and the Organization Development Network [@marshak-au-profile]. He was Acting Editor of the *Journal of Applied Behavioral Science* [@marshak-au-profile]. His profile credits him with four books and more than 100 publications [@marshak-au-profile].
+He has served on the boards of the [[organization:ntl-institute|NTL Institute]] and the [[organization:od-network|Organization Development Network]] [@marshak-au-profile]. He was Acting Editor of the *Journal of Applied Behavioral Science* [@marshak-au-profile]. His profile credits him with four books and more than 100 publications [@marshak-au-profile].
 
 ## Contributions
 
