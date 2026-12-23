@@ -2,7 +2,7 @@
 
 Generated 2026-12-23 by `npm run audit`. Do not edit by hand.
 
-Entries: 173. With no flags: 33.
+Entries: 173. With no flags: 35.
 
 | Flag | Count |
 | --- | --- |
@@ -12,7 +12,7 @@ Entries: 173. With no flags: 33.
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |
 | Long sentences | 9 |
-| Stock phrases | 2 |
+| Stock phrases | 0 |
 
 How to clear a flag: find a published source you can open and read, cite it, and record what you read in `consulted`. If no source can be found, mark the statement `[citation needed]` or remove it, and record missing facts under `gaps`. Never fill a flag from memory.
 
@@ -742,10 +742,6 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Dates of her MIT and Institute for the Future affiliations
 - Gaps: Comparative evidence on World Café outcomes
 
-### `person:kathleen-dannemiller`
-
-- Stock phrases: uses "facilitate"
-
 ### `person:kenneth-benne`
 
 - Gaps: Birth year
@@ -847,10 +843,6 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Titles of his 1991 and 1994 books
 - Gaps: Independent empirical tests of the Managerial Grid
 - Gaps: Consistent count of his publications
-
-### `person:robert-jacobs`
-
-- Stock phrases: uses "leverage"
 
 ### `person:robert-marshak`
 
