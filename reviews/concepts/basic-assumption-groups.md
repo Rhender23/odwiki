@@ -1,37 +1,29 @@
 ---
 id: concept:basic-assumption-groups
-round: 1
-verdict: fail
+round: 2
+verdict: pass
 reviewed: 2026-12-25
 reviewer_model: claude-opus-5-6
-entry_hash: 6edd653f4246470e
-research_hash: 036f2bf2884ad472
-checks: { definition: pass, claims: pass, summary: fail, sources: pass, coverage: fail, filler: pass }
-claims_checked: 27
+entry_hash: 4f9e2ea27e067c51
+research_hash: b67ec88d953e47e6
+checks: { definition: pass, claims: pass, summary: pass, sources: pass, coverage: pass, filler: pass }
+claims_checked: 30
 claims_failed: 0
 ---
 
 ## Findings
 
-All 27 ledger rows were checked against opened text, and every excerpt is real text that supports its claim. Two sentences in the entry go beyond the ledger.
+Round 2. The 27 rows confirmed in round 1 carry forward. The three new rows and the reworded karterud-1989 row were checked against freshly opened text.
 
-- **Summary: fail.** 48 words or so, within the limit, but one statement is unsupported.
-  - Sentence: "The psychoanalyst Wilfred Bion developed the idea from his study of groups, first published in 1948."
-  - Problem: this says the idea of basic assumptions was first published in 1948. The part of the 1948 paper that was opened never mentions basic assumptions, and the research file says the first printed use was not found.
-  - Replace with: "The psychoanalyst Wilfred Bion developed the idea. Bion's series of papers on groups began in 1948."
-- **Coverage: fail.**
-  - Sentence: "The papers were later gathered as a book, *Experiences in Groups* (1961) [@defontaine]."
-  - Problem: Defontaine only lists the book: "Bion, Wilfred R. (1961). Experiences in groups. London: Tavistock Publications." Nothing there says the papers were gathered into it, and there is no ledger row.
-  - Replace with: "Bion's book *Experiences in Groups* was published in 1961 [@defontaine]." Add a ledger row with that bibliography line as the excerpt.
-  - Also add a ledger row for the 1948 publication (bion-1948, bibliographic record: Human Relations, volume 1, issue 3, pages 314-320, 1948). The entry states the date, and no row holds it.
-- **Definition: pass.** Names the kind (a group in a state), the level (group), and the features (shared, unknowing, emotional, competing with the task). Not circular. Defontaine has "unconscious, pathic, and affective levels" and "Competing with the model of the work ( W ) group". The chemistry origin of "valency" is covered.
-- **Claims: pass.** 27 of 27 rows.
-- **Sources: pass.** All eight exist, and authors, volumes, and pages match the OpenAlex records.
+- **Definition: pass.** Unchanged since round 1. Names the kind (a group in a state), the level (group), and the features (shared, unknowing, emotional, competing with the task). Not circular.
+- **Claims: pass.** 30 of 30 rows. Defontaine's bibliography has "Bion, Wilfred R. (1961). Experiences in groups . London: Tavistock Publications." The bion-1948 record gives 1948, volume 1, issue 3, pages 314-320. The de Felice abstract has "Lawrence, Bain and Gould, 1996". The Karterud and Foss abstract has "4,343 verbal statements revealed an overall agreement of 77".
+- **Summary: pass.** 48 words. It now dates the series of papers, not the idea, to 1948.
+- **Sources: pass.** All eight were confirmed in round 1. The four that changed rows rely on were reopened and match.
+- **Coverage: pass.** Both round 1 failures are fixed: the book sentence now claims only the 1961 publication, and the 1948 date has a row.
 - **Filler: pass.** None found.
 
 Notes (not failures):
-- karterud-1989: the abstract prints "overall agreement of 77" with no unit, beside "57 to .67" and ".80", so .77 is probably meant. The entry repeats the printed figure. Safer wording: "reported the overall agreement among ratings".
 - defontaine: the page opened does not show the year 2005. Confirm it from a catalog record.
-- lawrence-2020 is a 2020 Russian publication. The de Felice abstract dates the Lawrence, Bain, and Gould proposal to 1996, which the entry could add.
+- The bion-1948 row's excerpt is a summary of bibliographic fields, not a quotation. It is labeled "bibliographic record", which is accurate.
 
-Opened: https://www.encyclopedia.com/psychology/dictionaries-thesauruses-pictures-and-press-releases/basic-assumption ; https://api.openalex.org/works/doi:10.1177/001872674800100303 ; https://api.openalex.org/works/W2117721639 ; https://api.openalex.org/works/doi:10.1177/0533316418791117 ; https://api.openalex.org/works/W3197384151 ; https://api.openalex.org/works/doi:10.11606/issn.1981-0490.v17i1espp97-110 ; https://api.openalex.org/works/doi:10.1177/104649648902000201 ; https://api.openalex.org/works/doi:10.4324/9780429478079-10
+Opened in round 2: https://www.encyclopedia.com/psychology/dictionaries-thesauruses-pictures-and-press-releases/basic-assumption ; https://api.openalex.org/works/doi:10.1177/001872674800100303 ; https://api.openalex.org/works/doi:10.1177/0533316418791117 ; https://api.openalex.org/works/doi:10.1177/104649648902000201

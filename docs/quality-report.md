@@ -2,12 +2,12 @@
 
 Generated 2026-12-25 by `npm run audit`. Do not edit by hand.
 
-Entries: 216. With no flags: 45.
+Entries: 228. With no flags: 46.
 
 | Flag | Count |
 | --- | --- |
 | Citation needed | 12 |
-| Gaps | 394 |
+| Gaps | 414 |
 | Uncited passages | 19 |
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |
@@ -96,6 +96,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Year Weisbord's contract article first appeared
 - Gaps: Tested effects of contracting on results
 
+### `concept:espoused-theory-and-theory-in-use`
+
+- Gaps: Reliability of inferring a theory-in-use
+
 ### `concept:feedback`
 
 - Citation needed: 3 statement(s) marked [citation needed]
@@ -153,6 +157,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Date German co-determination was introduced
 - Gaps: Guild socialism and G. D. H. Cole's version of the idea
 - Gaps: Meta-analytic evidence on workplace democracy
+
+### `concept:internal-and-external-consulting`
+
+- Gaps: Who first used the terms internal and external consultant
+- Gaps: Whether internal or external consultants get better results
 
 ### `concept:intervention`
 
@@ -536,10 +545,6 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Contingency-theory critiques of System 4
 - Gaps: Origin and meaning of "System 4T"
 
-### `model:lippitt-watson-westley-phases`
-
-- Gaps: The authors' own names for the phases
-
 ### `model:managerial-grid`
 
 - Gaps: Year the model was first called the Leadership Grid
@@ -591,6 +596,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 
 - Sources not confirmed by reading: [@tuckman-1965] supports text, but what was read is not recorded (set consulted)
 - Sources not confirmed by reading: [@tuckman-jensen-1977] supports text, but what was read is not recorded (set consulted)
+
+### `organization:a-k-rice-institute`
+
+- Gaps: Date of the board's reparation statement
 
 ### `organization:esalen-institute`
 
@@ -961,6 +970,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 
 - Gaps: Birth year and place
 
+### `person:morton-deutsch`
+
+- Gaps: Exact birth date
+
 ### `person:norbert-wiener`
 
 - Gaps: Direct use of Wiener's feedback idea in Organization Development methods
@@ -1101,12 +1114,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 
 ### `study:general-motors-tarrytown`
 
-- Gaps: Full citation of Guest's 1979 account of the program
-- Gaps: Full name and role of Guest, the program's chronicler
-- Gaps: Years the program ran and how it ended
-- Gaps: Identity of the outside party that trained supervisors and workers
+- Gaps: Guest's full name and role
+- Gaps: Year the program ended
+- Gaps: Who trained the supervisors and workers
 - Gaps: Number of employees taking part
-- Gaps: Union-side critiques of the program
+- Gaps: Union criticisms of the program
 
 ### `study:harwood-studies`
 
