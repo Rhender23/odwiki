@@ -6,7 +6,7 @@ summary: Organization design is the deliberate choosing and fitting together of 
 aliases: [organizational design, organisation design, org design]
 domains: [od]
 tags: [structure, design]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }

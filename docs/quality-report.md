@@ -2,12 +2,12 @@
 
 Generated 2026-12-25 by `npm run audit`. Do not edit by hand.
 
-Entries: 226. With no flags: 45.
+Entries: 199. With no flags: 42.
 
 | Flag | Count |
 | --- | --- |
 | Citation needed | 12 |
-| Gaps | 415 |
+| Gaps | 366 |
 | Uncited passages | 19 |
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |
@@ -864,11 +864,6 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Year of his MIT doctorate
 - Gaps: Years at Esso, Case Western, and Yale
 - Gaps: Neutral account of his role in the Esso Bayway work
-
-### `person:isabel-menzies-lyth`
-
-- Gaps: Replication of the hospital findings in other settings
-- Gaps: Years of the Tavistock Institute posts
 
 ### `person:jack-gibb`
 

@@ -73,7 +73,7 @@ In the same year, the institute launched the journal *Human Relations*. It was f
 
 **Sociotechnical systems.** [[person:eric-trist|Eric Trist]] and Ken Bamforth's 1951 study of British coal mining showed that work must be designed as a joint social and technical system. It founded the [[concept:sociotechnical-systems|sociotechnical]] tradition [@trist-bamforth-1951].
 
-**Group relations and open systems.** The institute developed an approach that combined psychoanalytic ideas about groups with open systems thinking, later formalized by Eric Miller, A. K. Rice, and others [@tavistock-our-story].
+**Group relations and open systems.** The institute developed an approach that combined psychoanalytic ideas about groups with open systems thinking, later formalized by [[person:eric-miller|Eric Miller]], A. K. Rice, and others [@tavistock-our-story].
 
 **[[concept:action-research|Action research]].** Tavistock projects in industry, health care, and public services combined research with practical change, and were documented in the institute's anthologies [@trist-murray-1990].
 

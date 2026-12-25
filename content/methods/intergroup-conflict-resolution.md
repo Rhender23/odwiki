@@ -6,7 +6,7 @@ summary: Intergroup conflict resolution is a method in which members of differen
 aliases: [Intergroup laboratory, Intergroup problem solving, Intergroup intervention]
 domains: [od]
 tags: [conflict, intergroup, intervention]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }

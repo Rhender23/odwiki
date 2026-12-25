@@ -2,14 +2,18 @@
 
 Generated 2026-12-25 by `npm run links`. Do not edit by hand.
 
-Published entries: 193. Planned entries: 219. Links between entries: 2256.
+Published entries: 199. Planned entries: 213. Links between entries: 2310.
 
 ## Most-wanted pages
 
 Planned entries that published entries already link to, most-linked first. Content runs build these first.
 
-1. `person:david-kolb` (David Kolb): linked from 1
-2. `study:rushton-mining-experiment` (Rushton Mining Experiment): linked from 1
+1. `person:a-k-rice` (A K Rice): linked from 1
+2. `person:isabel-menzies-lyth` (Isabel Menzies Lyth): linked from 1
+3. `model:gibb-trust-model` (Gibb Trust Model): linked from 1
+4. `person:david-kolb` (David Kolb): linked from 1
+5. `person:jay-galbraith` (Jay Galbraith): linked from 1
+6. `study:rushton-mining-experiment` (Rushton Mining Experiment): linked from 1
 
 ## Unlinked mentions
 
@@ -42,11 +46,12 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `person:michael-beer`: 1 in, 3 out
 - `person:peter-vaill`: 1 in, 4 out
 - `person:richard-walton`: 1 in, 3 out
-- `person:thomas-cummings`: 1 in, 5 out
+- `person:thomas-cummings`: 1 in, 6 out
 - `model:johari-window`: 1 in, 3 out
 - `model:kotter-eight-steps`: 1 in, 3 out
+- `method:confrontation-meeting`: 1 in, 6 out
+- `method:intergroup-conflict-resolution`: 1 in, 7 out
 - `organization:esalen-institute`: 1 in, 6 out
-- `study:ahmedabad-textile-experiments`: 1 in, 5 out
 - `study:volvo-uddevalla`: 1 in, 6 out
 - `work:open-space-technology-a-users-guide`: 1 in, 3 out
 - `work:the-reflective-practitioner`: 1 in, 2 out
@@ -90,6 +95,8 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `person:edwin-nevis`: Who trained him in Gestalt therapy (Wikipedia, Nakamura (2012), the Routledge bio, and the Italian CV page name no teachers. Nakamura names Richard Wallen as the first to join Gestalt therapy and OD but does not say he taught Nevis.)
 - `person:edwin-nevis`: Years and fields of his degrees (Wikipedia names the three institutions only. The Cape Cod Times and Cape Codder obituaries (June 2011) were not reachable.)
 - `person:edwin-nevis`: Published critiques of his consulting model (Nakamura (2012) notes the 1987 book gives few techniques; no fuller critique was found.)
+- `person:eric-miller`: Birthplace and full birth date (The Whitwell obituary and the Lawlor and Sher abstract give neither.)
+- `person:eric-miller`: Academic degrees and their years (Lawlor and Sher call Miller a Cambridge scholar only; the full chapter or the Neumann and Sama handbook chapter may answer.)
 - `person:eric-trist`: Birth year (Not yet added with a source.)
 - `person:eric-trist`: Death year (Not yet added with a source.)
 - `person:floyd-mann`: Birth year (Searched university obituaries and the Institute for Social Research archives without success.)
@@ -122,6 +129,8 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `person:herbert-shepard`: Year of his MIT doctorate (The PDI tribute names the degree but not the year or dissertation.)
 - `person:herbert-shepard`: Years at Esso, Case Western, and Yale (Case Western's department page dates its first doctoral program to 1964 but does not name Shepard.)
 - `person:herbert-shepard`: Neutral account of his role in the Esso Bayway work (Blake and Mouton (1979) and the PDI tribute disagree. Histories by Bennis (1969) and French and Bell were not opened.)
+- `person:jack-gibb`: Birthplace (The memorial page offers both Magrath, Alberta, and a Lehi, Utah, passage; no second source opened.)
+- `person:jack-gibb`: Exact birth date (The memorial page is inconsistent; no second source opened.)
 - `person:jane-mouton`: Exact birth date (Cai, Fink, and Walker give the year only. Wikipedia gives April 15, 1930, citing Contemporary Authors, which was not opened.)
 - `person:jane-mouton`: Place of death (No source opened names it.)
 - `person:jane-mouton`: Year of her Florida State degree (Cai, Fink, and Walker name the degree without a year. Wikipedia's 1951 is not confirmed.)
@@ -254,6 +263,7 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `concept:open-systems`: Katz and Kahn's own list of the characteristics of open systems (The Social Psychology of Organizations (1966) was not opened; only secondary accounts were read.)
 - `concept:open-systems`: Critiques of the organism analogy in organization theory (Burrell and Morgan (1979) and similar works were not opened.)
 - `concept:open-systems`: Use of the concept by Miller and Rice and the Tavistock group (Not found in the sources opened.)
+- `concept:organization-design`: Who first used the phrase "organization design" (No opened source gives a first use.)
 - `concept:organizational-climate`: Who first used the phrase "organizational climate" (SAGE International Encyclopedia of Organization Studies (2008) says the term was coined in 1939 after the Lewin studies; Schneider et al. (2017) say the 1939 term was "social climate." No source read names the first user of the exact phrase. Argyris (1958) is a lead but no text was opened.)
 - `concept:organizational-climate`: Year the term "organizational climate" was introduced (Depends on the first use, which the sources read do not settle. Ostroff et al. (2013) say climate was formally introduced in the 1960s but give no single year.)
 - `concept:organizational-climate`: Forehand and Gilmer's 1964 definition of climate (Psychological Bulletin 62(6), 361-382, DOI 10.1037/h0045960. Only a catalog record and a 2002 reprint page were found.)
@@ -326,6 +336,8 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `model:punctuated-equilibrium`: Year the model was first applied to organizations (Romanelli and Tushman (1994) cite both Miller and Friesen (1980) and Tushman and Romanelli (1985) as organizational versions; neither was opened, so no first date is settled.)
 - `model:punctuated-equilibrium`: Main features of Tushman and Romanelli's 1985 metamorphosis model (Known only through Romanelli and Tushman (1994). The 1985 chapter in Research in Organizational Behavior was not opened.)
 - `model:situational-leadership`: A meta-analysis of the model's predictions (Individual tests were read in abstract. Graeff (1997) and Thompson and Vecchio (2009) were found, but their abstracts were not available.)
+- `method:confrontation-meeting`: Why Beckhard chose the name confrontation meeting (No opened source explains it; the 1967 article was not opened.)
+- `method:confrontation-meeting`: Controlled studies of results (Only a self-evaluated school system case was opened.)
 - `method:dialogue`: Originator of the method and the year it was introduced (Bohm, Factor, and Garrett's 1991 proposal is the earliest opened statement. Bohm's book On Dialogue and earlier seminars were not opened, so no first year is recorded.)
 - `method:dialogue`: Founding year of the MIT Dialogue Project (Isaacs (1993) names the project and its director. No opened source gives its start date.)
 - `method:dialogue`: Controlled or comparative evidence on outcomes (Opened sources give practitioner accounts and one transcript study of how learning happens. No outcome study was found.)
@@ -333,6 +345,8 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `method:dialogue`: Ethical guidance for dialogue groups, such as consent and power (No opened source sets out ethical rules or a power critique of the method.)
 - `method:gestalt-od-practice`: Year Gestalt OD emerged as a distinct approach (Sources mark stages (Wallen's Cleveland work in the 1950s, institute programs from 1966, Nevis's book in 1987) but none names a starting year.)
 - `method:gestalt-od-practice`: Who first described the cycle of experience (Nevis (1987) and Nakamura (2012) use it; neither opened source names its originator.)
+- `method:intergroup-conflict-resolution`: Full steps of the Blake, Shepard, and Mouton method (The 1964 book was not opened.)
+- `method:intergroup-conflict-resolution`: Controlled evaluation in organizations (Fisher 1983 finds research weak; no controlled organizational study opened.)
 - `method:large-group-interventions`: Who first used the term "large group intervention," and when (Bunker and Alban's 1997 book carries the title, but a 1992 JABS special issue they edited was seen only as a catalog record. No source opened names the first use.)
 - `method:large-group-interventions`: Originators of the family as a whole (Sources name originators of single methods and the people who catalogued the family, but no single originator.)
 - `method:large-group-interventions`: Controlled or comparative evidence on outcomes (Bartunek, Balogun and Do (2011) report mostly practitioner and case evidence. No meta-analysis was found.)
@@ -344,6 +358,8 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `method:search-conference`: Independent evaluations of search conference outcomes (Opened sources rest on the developers' own cases or evaluate future search. A 1997 Emerald article on search conferences could not be opened.)
 - `method:search-conference`: Place, length, and participants of the Bristol/Siddeley conference (Opened sources say only that it served the merger of two aero-engine companies.)
 - `method:self-managing-teams`: First use of the term "self-managing team" (Trist (1981) uses "autonomous groups" for 1949; Hackman (1976) uses "self-managing work groups" and credits sociotechnical theorists. Searched OpenAlex and the web for an earlier first use; none confirmed.)
+- `method:team-building`: First use of the term team building (Searched histories and reviews; Wesner abstract gives periods only.)
+- `method:team-building`: Long-term effects on teams (NRC 1994 says they are rarely studied; no later long-term evidence opened.)
 - `method:whole-scale-change`: Year the name Whole-Scale Change was adopted (Dannemiller Tyson Associates (2010, p. 5) give the sequence of names (Ford early 1980s, Boeing early 1990s, then United Airlines) but no year for "Whole-Scale." Bartunek et al. (2011) give none either.)
 - `organization:esalen-institute`: Direct influence on Organization Development practice (Batista (2018) links encounter groups to the NTL T-group, and Schutz later wrote on organizations, but no opened source assesses Esalen's effect on OD practitioners. Kripal (2007) and Anderson (1983) were not reachable.)
 - `organization:esalen-institute`: Current chief executive (Esalen's Our Story page and Wikipedia were opened; neither names the current leader.)

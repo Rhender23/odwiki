@@ -90,7 +90,7 @@ sources:
     consulted: excerpt
 ---
 
-Thomas G. Cummings is a professor of management and organization at the Marshall School of Business, University of Southern California [@usc-cummings]. Cummings is best known for the text *Organization Development and Change*, widely referred to as "the bible of OD" [@adler-2017]. Cummings's areas of expertise include organizational design, strategic change, and strategy development [@usc-cummings].
+Thomas G. Cummings is a professor of management and organization at the Marshall School of Business, University of Southern California [@usc-cummings]. Cummings is best known for the text *Organization Development and Change*, widely referred to as "the bible of OD" [@adler-2017]. Cummings's areas of expertise include [[concept:organization-design|organizational design]], strategic change, and strategy development [@usc-cummings].
 
 ## Ideas and contributions
 

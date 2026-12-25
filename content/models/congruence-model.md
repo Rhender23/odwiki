@@ -67,7 +67,7 @@ The model's core claim is that the better the fit, or congruence, among the four
 
 ## Use in practice
 
-Practitioners use the model to diagnose performance problems, design organizations, and plan change. Nadler and Tushman later extended it into a broader approach to organizational design [@nadler-tushman-1997].
+Practitioners use the model to diagnose performance problems, design organizations, and plan change. Nadler and Tushman later extended it into a broader approach to [[concept:organization-design|organizational design]] [@nadler-tushman-1997].
 
 ## Limitations and critiques
 

@@ -115,7 +115,7 @@ Emery was a senior research fellow at the Australian National University (ANU) f
 
 ## Contributions
 
-**Sociotechnical systems.** Trist credited a 1959 monograph by Emery with the first generalized model of the dimensions of social and technical systems [@trist-1981]. He wrote that Emery reformulated the matching of the two as the joint optimization of the social and technical systems [@trist-1981]. Crombie names this body of work "open socio-technical systems theory," an alternative paradigm for organizational design [@crombie-1997]. See [[concept:sociotechnical-systems|sociotechnical systems]].
+**Sociotechnical systems.** Trist credited a 1959 monograph by Emery with the first generalized model of the dimensions of social and technical systems [@trist-1981]. He wrote that Emery reformulated the matching of the two as the joint optimization of the social and technical systems [@trist-1981]. Crombie names this body of work "open socio-technical systems theory," an alternative paradigm for [[concept:organization-design|organizational design]] [@crombie-1997]. See [[concept:sociotechnical-systems|sociotechnical systems]].
 
 **Industrial democracy in Norway.** Crombie writes that the theory was field-tested on a national scale in Norway, in partnership with [[person:einar-thorsrud|Einar Thorsrud]] [@crombie-1997]. See [[concept:industrial-democracy|industrial democracy]].
 

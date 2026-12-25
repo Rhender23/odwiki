@@ -6,7 +6,7 @@ summary: The confrontation meeting is a short meeting, about one day long, in wh
 aliases: [Beckhard confrontation meeting, The confrontation meeting]
 domains: [od]
 tags: [intervention, large-group]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }
@@ -111,7 +111,7 @@ Zand writes that the confrontation meeting, together with Zand's own "parallel m
 
 The York County organizers reported several problems [@croft-barker-1971]:
 
-- Team building was mixed with problem solving, and they later judged the two should have been kept apart.
+- [[method:team-building|Team building]] was mixed with problem solving, and they later judged the two should have been kept apart.
 - The makeup of the information-collecting groups was not carefully monitored, so people clustered with their own work groups.
 - Participants felt little freedom to be honest.
 - The first follow-up meeting was intense and tiring.

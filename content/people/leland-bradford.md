@@ -66,7 +66,7 @@ After Lewin's death in early 1947, Bradford, Lippitt, and Benne went ahead with 
 
 **Laboratory training.** Bradford championed the [[method:t-groups|T-group]] as the core of a residential learning program that combined experience, feedback, and reflection [@bradford-gibb-benne-1964].
 
-**Theory of the method.** With Jack Gibb and Kenneth Benne, he edited *T-Group Theory and Laboratory Method* (1964), the standard account of the method's purposes, design, and theory [@bradford-gibb-benne-1964].
+**Theory of the method.** With [[person:jack-gibb|Jack Gibb]] and Kenneth Benne, he edited *T-Group Theory and Laboratory Method* (1964), the standard account of the method's purposes, design, and theory [@bradford-gibb-benne-1964].
 
 **Spreading the practice.** Under his leadership, NTL programs reached industry as well as education and community leadership. Scott Highhouse traces how these programs shaped early management development in American companies [@highhouse-2002].
 

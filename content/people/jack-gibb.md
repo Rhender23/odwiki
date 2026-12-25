@@ -6,7 +6,7 @@ summary: Jack Gibb (1914 to 1995) was a psychologist who studied trust and defen
 aliases: [Jack R. Gibb]
 domains: [od]
 tags: [groups, communication, trust]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }

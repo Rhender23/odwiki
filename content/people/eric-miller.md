@@ -6,7 +6,7 @@ summary: Eric J. Miller (1924 to 2002) was a social scientist who worked as a fi
 aliases: [Eric J. Miller]
 domains: [od]
 tags: [scholar, consultant, sociotechnical, group relations]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }
