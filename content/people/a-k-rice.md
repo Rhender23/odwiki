@@ -6,7 +6,7 @@ summary: A. K. (Ken) Rice worked at the Tavistock Institute from 1948 to 1969. R
 aliases: [Albert Kenneth Rice, Ken Rice]
 domains: [od]
 tags: [scholar, sociotechnical, group relations]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }

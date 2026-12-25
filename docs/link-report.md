@@ -2,25 +2,24 @@
 
 Generated 2026-12-25 by `npm run links`. Do not edit by hand.
 
-Published entries: 215. Planned entries: 197. Links between entries: 2459.
+Published entries: 216. Planned entries: 196. Links between entries: 2475.
 
 ## Most-wanted pages
 
 Planned entries that published entries already link to, most-linked first. Content runs build these first.
 
-1. `person:a-k-rice` (A K Rice): linked from 2
-2. `concept:social-defenses` (Social Defenses): linked from 2
-3. `concept:espoused-theory-and-theory-in-use` (Espoused Theory And Theory In Use): linked from 1
-4. `concept:group-relations` (Group Relations): linked from 1
-5. `concept:basic-assumption-groups` (Basic Assumption Groups): linked from 1
-6. `model:gibb-trust-model` (Gibb Trust Model): linked from 1
-7. `model:tannenbaum-schmidt-continuum` (Tannenbaum Schmidt Continuum): linked from 1
-8. `model:requisite-organization` (Requisite Organization): linked from 1
-9. `study:glacier-metal-project` (Glacier Metal Project): linked from 1
-10. `study:trw-systems-od` (Trw Systems OD): linked from 1
-11. `person:jay-galbraith` (Jay Galbraith): linked from 1
-12. `person:reg-revans` (Reg Revans): linked from 1
-13. `person:melanie-klein` (Melanie Klein): linked from 1
+1. `concept:social-defenses` (Social Defenses): linked from 2
+2. `concept:espoused-theory-and-theory-in-use` (Espoused Theory And Theory In Use): linked from 1
+3. `concept:group-relations` (Group Relations): linked from 1
+4. `concept:basic-assumption-groups` (Basic Assumption Groups): linked from 1
+5. `model:gibb-trust-model` (Gibb Trust Model): linked from 1
+6. `model:tannenbaum-schmidt-continuum` (Tannenbaum Schmidt Continuum): linked from 1
+7. `model:requisite-organization` (Requisite Organization): linked from 1
+8. `study:glacier-metal-project` (Glacier Metal Project): linked from 1
+9. `study:trw-systems-od` (Trw Systems OD): linked from 1
+10. `person:jay-galbraith` (Jay Galbraith): linked from 1
+11. `person:reg-revans` (Reg Revans): linked from 1
+12. `person:melanie-klein` (Melanie Klein): linked from 1
 
 ## Unlinked mentions
 
@@ -35,7 +34,6 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `content/people/marvin-weisbord.md` mentions "Future Search": link to `work:future-search`
 - `content/people/michael-tushman.md` mentions "Paul R. Lawrence": link to `person:paul-lawrence`
 - `content/people/robert-tannenbaum.md` mentions "Sensitivity training": link to `concept:laboratory-training`
-- `content/concepts/double-loop-learning.md` mentions "Single-loop learning": link to `concept:single-loop-learning`
 - `content/concepts/od-ethics.md` mentions "OD Network": link to `organization:od-network`
 - `content/concepts/organizational-effectiveness.md` mentions "Lewin": link to `person:kurt-lewin`
 - `content/concepts/organizational-effectiveness.md` mentions "search": link to `method:search-conference`
@@ -54,7 +52,7 @@ Entries that name another entry without linking to it. Linking runs add these li
 
 ## Weakly connected entries (fewer than 2 links in or out)
 
-- `person:elliott-jaques`: 1 in, 2 out
+- `person:elliott-jaques`: 1 in, 3 out
 - `person:john-kotter`: 1 in, 3 out
 - `person:mary-parker-follett`: 0 in, 1 out
 - `person:michael-beer`: 1 in, 3 out
@@ -66,7 +64,6 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `person:wilfred-bion`: 0 in, 2 out
 - `concept:intervention`: 1 in, 14 out
 - `concept:process-vs-content`: 1 in, 5 out
-- `concept:single-loop-learning`: 1 in, 4 out
 - `model:johari-window`: 1 in, 3 out
 - `model:kotter-eight-steps`: 1 in, 3 out
 - `model:lippitt-watson-westley-phases`: 0 in, 7 out
@@ -86,6 +83,8 @@ Entries that name another entry without linking to it. Linking runs add these li
 
 Facts that entries leave out because no published source has been found yet. Each is shown on its page under "Not yet confirmed." Editors fill these with a source, then remove the gap.
 
+- `person:a-k-rice`: Birth year and birthplace (Searched the web for Rice biographies; no opened source gave a birth year.)
+- `person:a-k-rice`: Academic degrees and their years (The IIMA Archives page gives the subjects studied at Cambridge only.)
 - `person:alvin-zander`: Birth year and place (Birth year not found. Birthplace not found. A University of Michigan Faculty History memoir may give them; that site could not be opened.)
 - `person:alvin-zander`: Death year, if deceased (No source read confirms his death. Searched the University Record obituaries, ISR history pages, and web search for an obituary; none found. He was described as professor emeritus in 1997. Treated as living under the living-persons policy until a source settles it.)
 - `person:alvin-zander`: Education and degrees (No source opened names his degrees or schools.)
