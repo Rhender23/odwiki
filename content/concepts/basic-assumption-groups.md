@@ -6,7 +6,7 @@ summary: A basic-assumption group is one acting on a shared, unspoken belief ins
 aliases: [Basic assumptions, Basic assumption mentality, Basic assumption group]
 domains: [od]
 tags: [psychoanalysis, groups]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }

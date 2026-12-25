@@ -6,7 +6,7 @@ summary: Morton Deutsch (1920 to 2017) was an American social psychologist who s
 aliases: []
 domains: [od]
 tags: [scholar, group dynamics, conflict]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }

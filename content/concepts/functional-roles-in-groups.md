@@ -6,7 +6,7 @@ summary: Functional roles in groups sort what members do into three kinds, helpi
 aliases: [Benne and Sheats roles, Task and maintenance roles, Group member roles]
 domains: [od]
 tags: [groups, group-dynamics]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }
@@ -81,7 +81,7 @@ Functional roles in groups are a classification of what members do in a group [@
 
 ## Origins
 
-The scheme came out of the First National Training Laboratory in Group Development in 1947 [@libretexts-2019]. [[person:kenneth-benne|Benne]] and Sheats published it in 1948 as [[work:functional-roles-of-group-members|"Functional Roles of Group Members"]] in the *Journal of Social Issues* [@book-galvin-1975]. It was reprinted in 2007 [@heinimaki-2020].
+The scheme came out of the [[study:national-training-laboratory-bethel-1947|First National Training Laboratory]] in Group Development in 1947 [@libretexts-2019]. [[person:kenneth-benne|Benne]] and Sheats published it in 1948 as [[work:functional-roles-of-group-members|"Functional Roles of Group Members"]] in the *Journal of Social Issues* [@book-galvin-1975]. It was reprinted in 2007 [@heinimaki-2020].
 
 A role, in the general sense used in small-group study, has been described as a pattern of behavior that marks a person's place in a group [@book-galvin-1975]. Which role a person takes depends on their background, abilities, and needs, and on their own and others' expectations [@book-galvin-1975].
 

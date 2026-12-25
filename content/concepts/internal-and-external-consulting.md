@@ -6,7 +6,7 @@ summary: Internal and external consulting are two positions for helping an organ
 aliases: [Internal consultant, External consultant, Internal change agent, External change agent]
 domains: [od]
 tags: [consulting, change]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }
@@ -107,7 +107,7 @@ Nordvall lists several strengths of an insider [@nordvall-1982]. The insider kno
 
 The limits mirror these strengths. An insider may lack objectivity, respect from colleagues, or the power to get things done [@nordvall-1982]. The person's existing job may limit flexibility and blur into the new change role [@nordvall-1982].
 
-Virginia Bianco, writing in 1985, reported agreement among human resource and Organization Development (OD) professionals that the internal role is harder [@bianco-1985]. Citing Peter Block, Bianco noted that line managers often see the insider as subject to the same forces as themselves [@bianco-1985]. A cautious insider risks being treated as an extra pair of hands, while one who challenges the status quo can seem disloyal [@bianco-1985]. Yet the insider usually has better access to resources, powerful people, history, and data [@bianco-1985].
+Virginia Bianco, writing in 1985, reported agreement among human resource and [[concept:organization-development|Organization Development]] (OD) professionals that the internal role is harder [@bianco-1985]. Citing Peter Block, Bianco noted that line managers often see the insider as subject to the same forces as themselves [@bianco-1985]. A cautious insider risks being treated as an extra pair of hands, while one who challenges the status quo can seem disloyal [@bianco-1985]. Yet the insider usually has better access to resources, powerful people, history, and data [@bianco-1985].
 
 B. Kim Barnes and Beverly Scott add that internal consultants cannot mandate change, so skill at influencing others is essential [@barnes-scott-2012]. They also note that in many organizations, support staff and subject experts are now expected to act as consultants [@barnes-scott-2012].
 

@@ -6,7 +6,7 @@ summary: Social defenses are ways an organization is set up and works that help 
 aliases: [Social defences, Social defense systems, Social systems as a defence against anxiety]
 domains: [od]
 tags: [psychoanalysis, groups]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }
@@ -173,7 +173,7 @@ Social defenses are features of an organization's structure, culture, and ways o
 
 ## Jaques and the first statement
 
-Jaques noticed how much members use institutions to reinforce their own defenses against anxiety [@jaques-1955]. Jaques tied these anxieties to the early paranoid and depressive anxieties that [[person:melanie-klein|Melanie Klein]] had described [@jaques-1955]. The paper cited Wilfred Bion's suggestion that a group's emotional life can be understood only through psychotic mechanisms [@jaques-1955]. It set out to show how projective and introjective identification link individual and social behavior [@jaques-1955].
+Jaques noticed how much members use institutions to reinforce their own defenses against anxiety [@jaques-1955]. Jaques tied these anxieties to the early paranoid and depressive anxieties that [[person:melanie-klein|Melanie Klein]] had described [@jaques-1955]. The paper cited [[person:wilfred-bion|Wilfred Bion]]'s suggestion that a group's emotional life can be understood only through psychotic mechanisms [@jaques-1955]. It set out to show how projective and introjective identification link individual and social behavior [@jaques-1955].
 
 Jaques added a limit. The paper did not suggest that social relationships serve only a defensive purpose [@jaques-1955].
 
