@@ -6,10 +6,10 @@ summary: The General Motors Tarrytown program was a quality of work life effort 
 aliases: [GM Tarrytown, Tarrytown plant, Tarrytown QWL, North Tarrytown Assembly]
 domains: [od]
 tags: [history, participation, labor-management]
-status: draft
+status: published
 created: 2026-12-11
-updated: 2026-12-11
-review: { status: automated, last_reviewed: 2026-12-11, reviewer: automated }
+updated: 2026-12-25
+review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }
 moderation: { locked: false }
 researchers: []
 researcher_names: []
@@ -164,4 +164,4 @@ A study of 18 plants in one GM division from 1970 to 1979 found strong links bet
 
 ## Significance
 
-Richard Walton wrote that the dramatic turnaround at Tarrytown in the mid-1970s helped stimulate local managers and union officials to sponsor QWL or employee involvement activities [@walton-1985]. Walton added that after GM saw the potential of its joint QWL program with the UAW, it signed a neutrality clause in 1976 [@walton-1985]. The National Research Council report cited the Tarrytown experience as showing that considerable progress had been made [@nrc-1982]. Shareef called the approach a "Guest Model" that became a prototype for introducing QWL [@shareef-1989].
+[[person:richard-walton|Richard Walton]] wrote that the dramatic turnaround at Tarrytown in the mid-1970s helped stimulate local managers and union officials to sponsor QWL or employee involvement activities [@walton-1985]. Walton added that after GM saw the potential of its joint QWL program with the UAW, it signed a neutrality clause in 1976 [@walton-1985]. The National Research Council report cited the Tarrytown experience as showing that considerable progress had been made [@nrc-1982]. Shareef called the approach a "Guest Model" that became a prototype for introducing QWL [@shareef-1989].
