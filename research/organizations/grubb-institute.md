@@ -41,8 +41,9 @@ claims:
   - { claim: "Isabel Menzies Lyth's thinking influenced new approaches to events in the institute's group relations conferences.", source: kish-irvine-2010, location: "abstract", excerpt: "influence of the thinking of Isabel Menzies Lyth on the development of new approaches to events within group relations conferences", read: abstract }
   - { claim: "The institute's approach drew upon open systems and psychoanalytic models.", source: sutoris-2000, location: "abstract", excerpt: "The approach developed by the Grubb Institute, drawing upon open systems and psychoanalytic models", read: abstract }
   - { claim: "The approach understands school processes through the concepts of aim and role.", source: sutoris-2000, location: "abstract", excerpt: "offers a way of understanding school processes and the emotional experience of school life through the concepts of aim and role", read: abstract }
-  - { claim: "The Charity Commission lists the charity as removed and in liquidation.", source: charity-313460, location: "charity overview", excerpt: "Removed charity", read: excerpt }
+  - { claim: "The Charity Commission lists the charity as removed and in liquidation.", source: charity-313460, location: "charity overview", excerpt: "IN LIQUIDATION", read: excerpt }
   - { claim: "The charity's last figures shown are for the year ending 31 October 2013.", source: charity-313460, location: "financial data", excerpt: "year ending 31 October 2013", read: excerpt }
+  - { claim: "Organisational Role Analysis became the institute's way of working one-to-one with people who lead working systems.", source: reframing-2018, location: "chapter, ORA", excerpt: "Organisational Role Analysis, which is now the Institute's way of working experientially in a one-to-one setting", read: excerpt }
 ---
 
 ## Scope plan
@@ -79,7 +80,7 @@ Bruce Reed founded the institute and Harle calls Reed its key figure. John Bazal
 
 ## Influence
 
-The institute's authors claim Christian Teamwork was the first organisation to adopt the Tavistock group relations method; this is the authors' own claim. Harle says its consultancy had a significant impact for many years. Sutoris applied its ideas to schools, and Kish Irvine reports Menzies Lyth's influence on its conferences. No independent scholarly history or critique was found.
+The institute's authors claim Christian Teamwork was the first organisation to adopt the Tavistock group relations method; this is the authors' own claim. Harle says its consultancy had a significant impact for many years. Sutoris applied its ideas to schools, and Irvine reports Menzies Lyth's influence on its conferences. No independent scholarly history or critique was found.
 
 ## Current status
 

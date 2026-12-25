@@ -2,7 +2,7 @@
 id: organization:roffey-park
 title: Roffey Park Institute
 slug: roffey-park
-summary: Roffey Park Institute is an educational charity near Horsham, England, that teaches leadership, management, and Organization Development. It grew out of a rehabilitation centre opened in 1943 for workers under mental strain. Its early courses brought ideas about mental health and human relations to managers.
+summary: Roffey Park Institute is an educational charity in Horsham, England, that teaches leadership, management, and Organization Development. It grew out of a rehabilitation centre opened in 1943 for workers under mental strain. Its early courses brought ideas about mental health and human relations to managers.
 aliases: [Roffey Park, Roffey Park Management College]
 domains: [od]
 tags: [research institute, management education]
@@ -58,7 +58,7 @@ sources:
     consulted: excerpt
   - id: personneltoday-2006
     type: web
-    authors: [Personnel Today]
+    authors: [Nic Paton]
     year: 2006
     title: "Roffey Park: sixty years of shaping HR"
     url: https://www.personneltoday.com/hr/roffey-park-sixty-years-of-shaping-hr/
@@ -89,11 +89,11 @@ Roffey Park Institute is an English educational charity and company that provide
 
 ## The rehabilitation centre
 
-Roffey Park opened in 1943 as a rehabilitation centre for workers with what was then called industrial neurosis [@whorrall-2025]. Thomas Ling, a psychiatrist at the chemical company ICI, first conceived it and approached Lord Horder [@whorrall-2025]. A national council raised over £73,000 from 180 organizations and individuals, mostly employers [@whorrall-2025]. Stays of six to eight weeks combined occupational therapy, exercise, diet, and psychiatry [@whorrall-2025]. At least four patients received a leucotomy, a form of brain surgery, in the first three years [@whorrall-2025].
+Roffey Park opened in 1943 as a rehabilitation centre for workers with what was then called industrial neurosis [@whorrall-2025]. Thomas Ling first envisaged it and approached Lord Horder, physician to King George VI [@whorrall-2025]. A national council raised over £73,000 from 180 organizations and individuals, mostly employers [@whorrall-2025]. Stays of six to eight weeks combined occupational therapy, exercise, diet, and psychiatry [@whorrall-2025]. In the first three years, at least four patients were sent to Sussex General Hospital for a leucotomy, a form of brain surgery [@whorrall-2025].
 
 ## Training and management education
 
-The institute dates its formation to 1946 [@roffey-history]. In 1947 a residential school opened with short courses for doctors, managers, trade union officials, and social workers [@whorrall-2025]. The first program was titled "Health and Human Relations in Industry" [@roffey-history]. Its syllabus included [[person:elton-mayo|Elton Mayo]]'s Hawthorne studies, fatigue, morale, and joint consultation [@whorrall-2025], themes of the [[concept:human-relations-movement|human relations movement]].
+The institute dates its formation to 1946 [@roffey-history]. In 1947 a residential school opened with short courses for doctors, managers, trade union officials, and social workers [@whorrall-2025]. The first program was titled "Health and Human Relations in Industry" [@roffey-history]. Its syllabus included [[person:elton-mayo|Elton Mayo]]'s Hawthorne studies, fatigue, morale, group consultation, and participation [@whorrall-2025], themes of the [[concept:human-relations-movement|human relations movement]].
 
 In 1950 the rehabilitation centre was separated from the training institute, and the hospital closed in 1983 [@whorrall-2025]. In the 1950s the institute ran its first bespoke and international programs [@roffey-history]. It says it became an educational charity in 1967 [@roffey-history], and the charity was registered in February 1968 [@charity-254591]. In 1971 it became Roffey Park Management College, teaching managers only [@whorrall-2025].
 
@@ -101,7 +101,7 @@ The institute published its first *Management Agenda* report, a yearly picture o
 
 ## A critical view
 
-The historian Grace Whorrall-Campbell argues that industrial democracy at the centre was limited: patient committees and joint consultation did not redistribute power [@whorrall-2025]. The same study argues that the idea of industrial neurosis could not address how gendered work, including women's double burden, caused distress [@whorrall-2025].
+The historian Grace Whorrall-Campbell argues that democracy at the centre was limited: the patients' committee had little power to challenge medical and managerial authority, and power was not materially redistributed [@whorrall-2025]. The same study argues that the idea of industrial neurosis could not address how the gendered division of labor caused distress [@whorrall-2025].
 
 ## Today
 

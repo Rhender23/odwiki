@@ -40,7 +40,7 @@ claims:
   - { claim: "Argyris published Integrating the Individual and the Organization in 1964.", source: wikipedia-argyris, location: "Career and publications", excerpt: "Argyris, C. 1964. Integrating the Individual and the Organization . New York: Wiley.", read: full-text }
   - { claim: "Stoyanov describes the book as addressing the lack of congruence between the needs and expectations of employees and organizations.", source: stoyanov-2018, location: "abstract", excerpt: "the lack of congruence between the needs and expectations of individual employees and the organisations that employ them", read: abstract }
   - { claim: "Stoyanov says Argyris holds that the resulting frustration harms productivity and causes conflict.", source: stoyanov-2018, location: "abstract", excerpt: "This frustration, he contends, is detrimental to productivity, increases the chance of failure and causes conflict.", read: abstract }
-  - { claim: "In a 1973 exchange, Argyris defended a self-actualizing view against Simon's rational-man theory of administration.", source: argyris-1973, location: "opening of the text available as abstract", excerpt: "Given the rational-man theory of administration", read: abstract }
+  - { claim: "In 1973, Argyris replied to criticism from Herbert Simon in Public Administration Review.", source: argyris-1973, location: "text available as abstract", excerpt: "Professor Simon's rebuttal contains several undocumented generalizations", read: abstract }
   - { claim: "Argyris said Simon rebutted and that Argyris was aware of the need for scientific empirical evidence, presenting one study as anecdotal.", source: argyris-1973, location: "abstract", excerpt: "The Levin work was presented only as anecdotal evidence", read: abstract }
   - { claim: "OpenStax describes Argyris as arguing that many jobs conflict with the basic growth needs of adults.", source: openstax-ob, location: "section 2.5", excerpt: "many jobs in our technological society are structured in such a way that they conflict with the basic growth needs", read: excerpt }
   - { claim: "OpenStax says the responses employees make do not alleviate the situation causing the problem.", source: openstax-ob, location: "section 2.5", excerpt: "they do not alleviate the basic situation that is causing the problem", read: excerpt }
@@ -90,7 +90,7 @@ Argyris wrote Personality and Organization while helping to establish behavioral
 
 ## Development over time
 
-1924: Follett's integration. 1957: Argyris on incongruence and fusion. 1960: McGregor's Theory Y. 1964: Argyris's Integrating the Individual and the Organization. 1973: exchange between Argyris and Simon on rational and self-actualizing views. The sources show a shift from a general social idea to a specific question about formal work organizations.
+1924: Follett's integration. 1957: Argyris on incongruence and fusion. 1960: McGregor's Theory Y. 1964: Argyris's Integrating the Individual and the Organization. 1973: Argyris replied to criticism from Simon. The sources show a shift from a general social idea to a specific question about formal work organizations.
 
 ## Scope and boundaries
 

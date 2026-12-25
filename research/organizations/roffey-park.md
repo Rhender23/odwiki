@@ -19,19 +19,27 @@ sources_read:
   - { id: charity-254591, tier: primary, read: excerpt, note: "Charity Commission register page." }
   - { id: annual-review-2025, tier: primary, read: excerpt, note: "The institute's Annual Review 2024-25 with summary accounts." }
 claims:
-  - { claim: "Roffey Park opened in 1943 as a rehabilitation centre for industrial neurosis.", source: whorrall-2025, location: "p. 77", excerpt: "opened in 1943, offered short-term psychiatric treatment for workers suffering from ‘industrial neurosis’", read: excerpt }
+  - { claim: "Roffey Park opened in 1943 as a rehabilitation centre for industrial neurosis.", source: whorrall-2025, location: "abstract", excerpt: "opened in 1943, offered short-term psychiatric treatment for workers suffering from ‘industrial neurosis’", read: excerpt }
   - { claim: "The 1947 training institute instructed doctors, managers and trade unionists in occupational mental health and human relations.", source: whorrall-2025, location: "abstract", excerpt: "to instruct doctors, managers, and trade unionists in occupational mental health and human relations", read: excerpt }
-  - { claim: "Thomas Ling, a psychiatrist at ICI, first envisioned the centre and approached Lord Horder.", source: whorrall-2025, location: "p. 79", excerpt: "Ling, an ICI psychiatrist, first envisioned it and approached Lord Horder", read: excerpt }
-  - { claim: "The National Council for the Rehabilitation of Industrial Workers raised over £73,000 from 180 donors, mainly employers.", source: whorrall-2025, location: "p. 79", excerpt: "raised over £73,000 from 180 organisations and individuals, including Unilever, ICI, and Boots", read: excerpt }
-  - { claim: "Stays lasted six to eight weeks and combined occupational therapy, exercise, diet and psychiatry.", source: whorrall-2025, location: "pp. 77, 84", excerpt: "six to eight weeks and combined occupational therapy, exercise, dietetics, and experimental social and physical psychiatry", read: excerpt }
-  - { claim: "At least four patients received a leucotomy in the first three years.", source: whorrall-2025, location: "p. 87", excerpt: "At least four patients received a frontal leucotomy in the centre's first three years", read: excerpt }
+  - { claim: "Thomas Ling first envisaged Roffey Park out of concern about breakdowns at work.", source: whorrall-2025, location: "pp. 79-80", excerpt: "Thomas Ling first envisaged Roffey Park after becoming concerned about the numbers of people suffering breakdowns at work", read: excerpt }
+  - { claim: "Ling approached Lord Horder, physician to King George VI.", source: whorrall-2025, location: "p. 79", excerpt: "Thomas Ling approached Lord Horder, physician to King George VI", read: excerpt }
+  - { claim: "The council raised over £73,000.", source: whorrall-2025, location: "pp. 79-80", excerpt: "raised over £73,000", read: excerpt }
+  - { claim: "The money came from 180 organisations and private individuals.", source: whorrall-2025, location: "p. 79", excerpt: "in total from 180 organisations and private individuals", read: excerpt }
+  - { claim: "Employers were the main source of income.", source: whorrall-2025, location: "pp. 79-80", excerpt: "wealthy industrialists and firms were Roffey Park's main source of income", read: excerpt }
+  - { claim: "Stays lasted six to eight weeks.", source: whorrall-2025, location: "p. 82", excerpt: "Patients stayed at Roffey Park for six to eight weeks.", read: excerpt }
+  - { claim: "Treatment combined psychiatry with physical activity, diet and occupational therapy.", source: whorrall-2025, location: "p. 84", excerpt: "short-term treatment complemented by physical activity, dietetics, and occupational therapy", read: excerpt }
+  - { claim: "At least four patients were sent to Sussex General Hospital for a leucotomy in the first three years.", source: whorrall-2025, location: "pp. 86-87", excerpt: "at least four patients were sent to Sussex General Hospital for a frontal leucotomy", read: excerpt }
   - { claim: "A residential school opened in 1947 with short courses for doctors, managers, trade union officials and social workers.", source: whorrall-2025, location: "p. 88", excerpt: "doctors, works managers, personnel managers, trade union officials, and social workers", read: excerpt }
-  - { claim: "The syllabus included Mayo's Hawthorne studies, fatigue research, morale and joint consultation.", source: whorrall-2025, location: "p. 89", excerpt: "The syllabus mixed Elton Mayo's Hawthorne studies, fatigue research, morale, and joint consultation", read: excerpt }
-  - { claim: "The institute became Roffey Park Management College in 1971 and then taught managers only.", source: whorrall-2025, location: "p. 91", excerpt: "the institute became Roffey Park Management College in 1971", read: excerpt }
-  - { claim: "In 1950 Bevan separated the rehabilitation centre from the training institute.", source: whorrall-2025, location: "p. 91", excerpt: "In 1950, Aneurin Bevan separated the rehabilitation centre from the training institute", read: excerpt }
-  - { claim: "The hospital closed in December 1983.", source: whorrall-2025, location: "p. 92", excerpt: "the hospital closed in December 1983 during deinstitutionalisation", read: excerpt }
-  - { claim: "Whorrall-Campbell argues that industrial democracy at Roffey Park was limited and did not redistribute power.", source: whorrall-2025, location: "pp. 87-88", excerpt: "Patients' committees and joint consultation did not redistribute power", read: excerpt }
-  - { claim: "Whorrall-Campbell argues the category of industrial neurosis could not address how gendered labour caused distress.", source: whorrall-2025, location: "pp. 85-86, 93", excerpt: "could not address how gendered labour, especially women's double burden, caused distress", read: excerpt }
+  - { claim: "The syllabus included a discussion of morale, group consultation and participation.", source: whorrall-2025, location: "p. 89", excerpt: "including a discussion of morale, group consultation, and participation", read: excerpt }
+  - { claim: "The syllabus included Mayo's Hawthorne study.", source: whorrall-2025, location: "p. 89", excerpt: "Elton Mayo's study of the social organisation and psychic needs of workers at the Hawthorne plant", read: excerpt }
+  - { claim: "The syllabus included fatigue.", source: whorrall-2025, location: "p. 89", excerpt: "the influence of fatigue", read: excerpt }
+  - { claim: "The training institute was renamed Roffey Park Management College in 1971.", source: whorrall-2025, location: "p. 92", excerpt: "In 1971, the training institute was renamed Roffey Park Management College", read: excerpt }
+  - { claim: "The college was aimed only at managers.", source: whorrall-2025, location: "p. 92", excerpt: "aimed exclusively at managers", read: excerpt }
+  - { claim: "In 1950 the rehabilitation centre was formally separated from the training institute.", source: whorrall-2025, location: "pp. 91-92", excerpt: "formally separated the rehabilitation centre from the training institute", read: excerpt }
+  - { claim: "The hospital closed in December 1983.", source: whorrall-2025, location: "p. 93", excerpt: "In December 1983, the hospital closed", read: excerpt }
+  - { claim: "The patients' committee had little power to challenge medical and managerial authority.", source: whorrall-2025, location: "p. 87", excerpt: "The patients' committee also had little power to challenge medical and managerial authority", read: excerpt }
+  - { claim: "The centre's democratic organisation came without material redistribution of power.", source: whorrall-2025, location: "p. 94", excerpt: "without any material redistribution of power", read: excerpt }
+  - { claim: "Whorrall-Campbell argues the idea of industrial neurosis could not address how the gendered division of labour caused distress.", source: whorrall-2025, location: "p. 94", excerpt: "without a language to understand how the gendered division of labour created psychological distress", read: excerpt }
   - { claim: "The institute says Roffey Park Institute was formed in 1946 to provide training.", source: roffey-history, location: "history", excerpt: "Roffey Park Institute was formed in 1946 both to provide training", read: excerpt }
   - { claim: "The institute says it became an educational charity in 1967.", source: roffey-history, location: "history", excerpt: "became an educational charity in 1967", read: excerpt }
   - { claim: "The first programme in 1947 was Health and Human Relations in Industry.", source: roffey-history, location: "history, 1947", excerpt: "Health and Human Relations in Industry", read: excerpt }
@@ -39,8 +47,8 @@ claims:
   - { claim: "The institute says it delivers learning in leadership, management, OD and HR.", source: roffey-about, location: "About Us", excerpt: "delivers high impact learning in leadership, management, OD and HR.", read: excerpt }
   - { claim: "It offers qualifications from Diploma to Masters.", source: roffey-about, location: "About Us", excerpt: "qualifications from Diploma to Masters", read: excerpt }
   - { claim: "The registered office is at Forest Road, Horsham, West Sussex.", source: roffey-about, location: "About Us", excerpt: "Forest Road", read: excerpt }
-  - { claim: "The first Management Agenda report was published in 1998.", source: personneltoday-2006, location: "article", excerpt: "The first Management Agenda report was published in 1998", read: excerpt }
-  - { claim: "The charity was registered on 7 February 1968 as a charitable company.", source: charity-254591, location: "governance", excerpt: "Registration date: 07 February 1968", read: excerpt }
+  - { claim: "The first Management Agenda report, a yearly picture of work, was published in 1998.", source: personneltoday-2006, location: "article", excerpt: "Publication of first Management Agenda research report, providing an annual snapshot of the world of work.", read: excerpt }
+  - { claim: "The charity was registered on 7 February 1968.", source: charity-254591, location: "governance", excerpt: "07 February 1968: Standard registration", read: excerpt }
   - { claim: "A cohort completed the Masters in People and Organisational Development, as reported in the 2024-25 review.", source: annual-review-2025, location: "p. 6", excerpt: "Cohort 3 of the Masters in People & Organisational Development completed the programme", read: excerpt }
   - { claim: "The principal activities are management education and development.", source: annual-review-2025, location: "p. 10", excerpt: "The principal activities of the Institute are to provide management education and development", read: excerpt }
 ---
@@ -70,11 +78,11 @@ English institute for management and organization development near Horsham, Suss
 
 ## History
 
-Roffey Park began in 1943 as a rehabilitation centre for workers with industrial neurosis, first envisioned by the ICI psychiatrist Thomas Ling and funded mainly by employers. A training school followed; the institute says it was formed in 1946, and Whorrall-Campbell dates the residential school to 1947. The centre passed into the NHS from 1948, was separated from the training institute in 1950 and closed in 1983. The institute became Roffey Park Management College in 1971.
+Roffey Park began in 1943 as a rehabilitation centre for workers with industrial neurosis, first envisaged by Thomas Ling and funded mainly by employers. A training school followed; the institute says it was formed in 1946, and Whorrall-Campbell dates the residential school to 1947. The centre passed into the NHS from 1948, was formally separated from the training institute in 1950 and closed in 1983. The institute became Roffey Park Management College in 1971.
 
 ## Programs and work
 
-The school taught short courses mixing Hawthorne research, fatigue, morale and joint consultation. In the 1950s it ran bespoke and international programmes. It now teaches leadership, management, OD and HR, with qualifications up to a Masters in People and Organisational Development. It has published The Management Agenda since 1998.
+The school taught short courses mixing Hawthorne research, fatigue, morale, group consultation and participation. In the 1950s it ran bespoke and international programmes. It now teaches leadership, management, OD and HR, with qualifications up to a Masters in People and Organisational Development. It has published The Management Agenda since 1998.
 
 ## People
 

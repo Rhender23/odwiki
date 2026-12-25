@@ -2,7 +2,7 @@
 id: concept:high-performance-work-systems
 title: High-Performance Work Systems
 slug: high-performance-work-systems
-summary: A high-performance work system is a set of ways of organizing work and managing people, such as teams, involvement, and training, meant to raise performance. One account traces the name to a 1990 report. It is often called high-involvement or high-commitment work, and critics ask whether employees benefit.
+summary: A high-performance work system is a set of ways of organizing work and managing people, such as teams, involvement, and skill-building, meant to raise performance. The name reflects a belief that these practices raise productivity. It is often called high-involvement or high-commitment work, and critics ask whether employees benefit.
 aliases: [HPWS, High-performance work practices, High-performance work organization]
 domains: [od]
 tags: [work design, human resource management]
@@ -15,8 +15,6 @@ related: [concept:sociotechnical-systems, concept:quality-of-work-life, method:s
 gaps:
   - item: Who first used the phrase high-performance work system
     note: Handel and Gittleman trace the naming to the 1990 NCEE report; earlier uses were not checked.
-  - item: Historical link to sociotechnical work design
-    note: No opened source states the link.
 sources:
   - id: sienknecht-1999
     type: article
@@ -177,7 +175,7 @@ The names vary. The same kind of work system is also called high involvement, tr
 
 ## Origins
 
-The model came to be called high performance because it was also believed to raise productivity [@handel-gittleman-1999]. Handel and Gittleman cite a 1990 report by the National Center on Education and the Economy for the name [@handel-gittleman-1999]. In 1993, Eileen Appelbaum and Rosemary Batt described two models of the new American workplace: American versions of team production and of lean production [@appelbaum-batt-1993].
+The model came to be called high performance because it was also believed to raise productivity [@handel-gittleman-1999]. Handel and Gittleman cite a 1990 report by the National Center on Education and the Economy in making this point [@handel-gittleman-1999]. In 1993, Eileen Appelbaum and Rosemary Batt described two models of the new American workplace: American versions of team production and of lean production [@appelbaum-batt-1993]. Their team production model combines sociotechnical principles with quality engineering [@appelbaum-batt-1993].
 
 Peter Butler and colleagues name the quality movement of the late 1980s as the direct intellectual forerunner of what they call high performance management [@butler-2004]. They see it as combining three areas: production management, work organization, and employee relations [@butler-2004].
 
@@ -197,4 +195,4 @@ A 2006 meta-analysis pooled 92 studies and estimated an overall correlation of .
 
 One rival view holds that any gains come from harder work, offloaded task controls, and more job strain [@ramsay-2000]. Harvie Ramsay, Dora Scholarios, and Bill Harley tested it against the high-performance account using data from the WERS98 workplace survey [@ramsay-2000]. They found both models wanting [@ramsay-2000].
 
-Andy Danford and colleagues studied partnership combined with these practices [@danford-2008]. They found a negative effect on workplace stress and questioned the idea that both sides necessarily gain [@danford-2008]. Some critics argue that so-called high-performance practices are in fact "mean" or coercive [@frost-handbook]. Handel and Gittleman found little consistent evidence that the practices raise workers' wages [@handel-gittleman-1999].
+Andy Danford and colleagues studied partnership combined with these practices [@danford-2008]. They found a negative impact on both workplace stress and employees' ratings of union performance, and questioned the idea that both sides necessarily gain [@danford-2008]. Ann Frost reports a more critical view: in some cases, so-called high-performance practices are "mean" or coercive [@frost-handbook]. Handel and Gittleman found little consistent evidence that the practices raise workers' wages [@handel-gittleman-1999].

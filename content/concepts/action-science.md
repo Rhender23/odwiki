@@ -2,7 +2,7 @@
 id: concept:action-science
 title: Action Science
 slug: action-science
-summary: Action science is a way of studying how people act while helping them change. Researchers and participants test the often unspoken theories behind their actions. Chris Argyris and Donald Schön developed it. In Organization Development, it builds on action research and is often compared with it.
+summary: Action science is a way of studying how people act while helping them change. Researchers and participants test the often unspoken theories behind their actions. Chris Argyris and Donald Schön developed it. It grew out of action research and has been used to study change in organizations.
 aliases: [Action-science]
 domains: [od]
 tags: [research method, learning]
@@ -105,6 +105,7 @@ sources:
     container: Marquette Law Review
     volume: "87"
     issue: "4"
+    pages: "649"
     url: https://scholarship.law.marquette.edu/cgi/viewcontent.cgi?article=1185&context=mulr
     accessed: 2026-12-25
     verified: true
@@ -148,7 +149,7 @@ The aim is a setting marked by valid information, informed choice, and internal 
 
 ## Ways of defining it
 
-Accounts differ on what kind of thing it is. Coghlan calls it an inquiry into how people design and carry out action toward one another [@coghlan-1994]. Victor Friedman calls it a meta-theory, meaning a theory about how to build theories, that emerged from action research [@friedman-2011]. Coghlan also stresses that it is concerned with producing hard data [@coghlan-1994].
+Accounts differ on what kind of thing it is. A definition by Argyris, Putnam, and Smith, quoted by Coghlan, calls it an inquiry into how people design and carry out action toward one another [@coghlan-1994]. Victor Friedman calls it a meta-theory, meaning a theory about how to build theories, that emerged from action research [@friedman-2011]. Coghlan also says that it is concerned with producing hard data [@coghlan-1994].
 
 ## Use in practice
 

@@ -2,17 +2,17 @@
 
 Generated 2026-12-25 by `npm run audit`. Do not edit by hand.
 
-Entries: 226. With no flags: 45.
+Entries: 243. With no flags: 46.
 
 | Flag | Count |
 | --- | --- |
 | Citation needed | 12 |
-| Gaps | 413 |
+| Gaps | 443 |
 | Uncited passages | 19 |
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |
 | Long sentences | 9 |
-| Stock phrases | 0 |
+| Stock phrases | 2 |
 
 How to clear a flag: find a published source you can open and read, cite it, and record what you read in `consulted`. If no source can be found, mark the statement `[citation needed]` or remove it, and record missing facts under `gaps`. Never fill a flag from memory.
 
@@ -152,7 +152,6 @@ How to clear a flag: find a published source you can open and read, cite it, and
 ### `concept:high-performance-work-systems`
 
 - Gaps: Who first used the phrase high-performance work system
-- Gaps: Historical link to sociotechnical work design
 
 ### `concept:human-relations-movement`
 
@@ -515,6 +514,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@burke-2014] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: burke-2014 is not marked verified
 
+### `model:change-curve`
+
+- Gaps: First use of the name change curve
+- Gaps: Tests of the stage order among employees
+
 ### `model:competing-values-framework`
 
 - Uncited passages: No citation: "| | Internal focus | External focus | | --- | --- | --- | | **Flexibility** | Clan: collab…"
@@ -537,6 +541,17 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: A validated measure of the five disciplines
 - Gaps: Changes made in the 2006 second edition
 - Gaps: Content of Robert Flood's critique of the model
+
+### `model:galbraith-star-model`
+
+- Gaps: Year the star diagram first appeared
+- Gaps: Tests of whether alignment improves performance
+
+### `model:greiner-growth-model`
+
+- Gaps: Tests of the model in public and nonprofit organizations
+- Gaps: Tests of the proposed sixth phase
+- Stock phrases: uses "revolutionary"
 
 ### `model:johari-window`
 
@@ -580,6 +595,12 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Instrument used to place managers on the Grid, and its reliability and validity
 - Gaps: Independent empirical tests of the Grid
 - Gaps: Findings of Blake, Mouton, Barnes, and Greiner (1964) in Harvard Business Review
+
+### `model:mckinsey-7s`
+
+- Gaps: Date of the San Francisco meeting
+- Gaps: Tests of whether alignment of the elements improves performance
+- Stock phrases: uses "genius"
 
 ### `model:open-systems-model`
 

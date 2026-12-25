@@ -23,7 +23,7 @@ claims:
   - { claim: "The Center dates its founding to 1970.", source: ccl-about, location: "About Us", excerpt: "Ever since our founding in 1970", read: excerpt }
   - { claim: "The Smith Richardson Foundation founded the Center in Greensboro, North Carolina, in 1970.", source: sohp-ccl, location: "project description", excerpt: "founded in Greensboro, North Carolina, in 1970 by the Smith Richardson Foundation", read: excerpt }
   - { claim: "The Center's stated purpose is to advance the understanding, practice and development of leadership.", source: ccl-about, location: "mission", excerpt: "to advance the understanding, practice, and development of leadership for the benefit of society worldwide", read: excerpt }
-  - { claim: "The Smith Richardson Foundation was started in 1935 by the North Carolina businessman H. Smith Richardson.", source: moore-2006, location: "article", excerpt: "an independent organization started in 1935 by North Carolinia businessman H. Smith Richardson", read: excerpt }
+  - { claim: "The Smith Richardson Foundation was started in 1935 by the North Carolina businessman H. Smith Richardson and his wife, Grace Jones Richardson.", source: moore-2006, location: "article", excerpt: "started in 1935 by North Carolinia businessman H. Smith Richardson and his wife, Grace Jones Richardson", read: excerpt }
   - { claim: "The foundation established the Center to study and teach creativity and leadership.", source: moore-2006, location: "article", excerpt: "established the Center for Creative Leadership to study and teach creativity and leadership.", read: excerpt }
   - { claim: "The Southern Oral History Program completed a detailed oral history of the Center in early 1999.", source: sohp-ccl, location: "project description", excerpt: "In early 1999, the SOHP completed a detailed oral history examination of the Center for Creative Leadership", read: excerpt }
   - { claim: "The Center describes itself as a nonprofit provider of leadership development.", source: ccl-about, location: "About Us", excerpt: "a top-ranked, global, nonprofit provider of leadership development.", read: excerpt }
@@ -35,7 +35,7 @@ claims:
   - { claim: "The rule assigns 20% to developmental relationships.", source: ccl-702010, location: "rule", excerpt: "20% developmental relationships", read: excerpt }
   - { claim: "The rule assigns 10% to coursework and training.", source: ccl-702010, location: "rule", excerpt: "10% coursework and training.", read: excerpt }
   - { claim: "The Center says the original findings were rooted in U.S.-based corporations.", source: ccl-702010, location: "caveats", excerpt: "rooted in U.S.-based corporations", read: excerpt }
-  - { claim: "A 2016 Center paper says it had been asking senior executives about key developmental experiences for four decades.", source: gurvis-2016, location: "p. 3", excerpt: "the four decades that CCL has been asking senior executives about the key developmental experiences in their careers.", read: excerpt }
+  - { claim: "A 2016 Center paper says it had been asking senior executives about key developmental experiences for four decades.", source: gurvis-2016, location: "p. 4", excerpt: "the four decades that CCL has been asking senior executives about the key developmental experiences in their careers.", read: excerpt }
   - { claim: "Its first study of key events in executives' lives also identified hardships and personal life experiences.", source: gurvis-2016, location: "p. 2", excerpt: "CCL's first study of key events in executive's lives, which also identified hardships and personal life experiences", read: excerpt }
   - { claim: "The 70:20:10 framework has been adopted globally.", source: johnson-2018, location: "abstract", excerpt: "Although the framework has been adopted globally in both private and public sectors", read: abstract }
   - { claim: "Johnson and colleagues studied how the 70:20:10 framework was implemented in the Australian public sector.", source: johnson-2018, location: "abstract", excerpt: "Using qualitative data from the Australian public sector, this study explores how the framework is being implemented", read: abstract }
@@ -68,7 +68,7 @@ Nonprofit leadership development and research institute based in Greensboro, Nor
 
 ## History
 
-The Smith Richardson Foundation, started in 1935 by the businessman H. Smith Richardson, founded the Center in Greensboro, North Carolina, in 1970. The foundation set it up to study and teach creativity and leadership. In 1999 the Southern Oral History Program completed an oral history of the Center, with interest in its growth as a nonprofit institution. The names of the first leaders were not established from the sources opened.
+The Smith Richardson Foundation, started in 1935 by the businessman H. Smith Richardson and Grace Jones Richardson, founded the Center in Greensboro, North Carolina, in 1970. The foundation set it up to study and teach creativity and leadership. In 1999 the Southern Oral History Program completed an oral history of the Center, with interest in its growth as a nonprofit institution. The names of the first leaders were not established from the sources opened.
 
 ## Programs and work
 
@@ -76,7 +76,7 @@ The Center studies and develops leadership. It says it pioneered the use of 360 
 
 ## People
 
-The Smith Richardson Foundation founded the Center, and H. Smith Richardson had started that foundation in 1935. Authors of the Center's 2016 white paper on experience are Joan Gurvis, Cindy McCauley and Milynn Swofford. An opened oral history excerpt names staff but gives no titles or dates, so no first director or president is stated here.
+The Smith Richardson Foundation founded the Center, and H. Smith Richardson and Grace Jones Richardson had started that foundation in 1935. Authors of the Center's 2016 white paper on experience are Joan Gurvis, Cindy McCauley and Milynn Swofford. An opened oral history excerpt names staff but gives no titles or dates, so no first director or president is stated here.
 
 ## Influence
 

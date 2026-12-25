@@ -17,7 +17,7 @@ org_status: active
 website: https://odc.aom.org/about-us
 related: [listing:aom-odc-division, concept:organization-development]
 fact_sources:
-  founded: [aom-2021, zand-2009]
+  founded: [aom-2021]
   org_status: [aom-call-2027]
   website: [odc-about]
 gaps:
@@ -56,10 +56,13 @@ sources:
     consulted: excerpt
   - id: pavez-2021
     type: article
-    authors: [Ignacio Pavez, Lindsey N. Godwin]
+    authors: [Ignacio Pavez, Lindsey N. Godwin, Gretchen Spreitzer]
     year: 2021
     title: "Generative Scholarship Through Prospective Theorizing: Appreciating the Roots and Legacy of Organization Development and Change to Build a Bright Future"
     container: The Journal of Applied Behavioral Science
+    volume: "57"
+    issue: "4"
+    pages: 459-470
     doi: 10.1177/00218863211049836
     url: https://doi.org/10.1177/00218863211049836
     accessed: 2026-12-25
@@ -81,7 +84,7 @@ sources:
     year: 2026
     title: "Call for Submissions: ODC Scholarly Program"
     publisher: Academy of Management
-    url: https://www.aom.org/events/annual-meeting/submitting/call-for-submissions/call-for-submissions-odc-scholarly/
+    url: https://www.aom.org/?p=15252
     accessed: 2026-12-25
     verified: true
     consulted: excerpt
@@ -91,7 +94,7 @@ The Organization Development and Change (ODC) Division is a division of the Acad
 
 ## History
 
-The Academy officially announced its first professional divisions in January 1971, and Organizational Development was one of them [@aom-2021] [@greenwood-2015]. The Academy states that all of those divisions still exist, though several have changed their names [@aom-2021].
+The Academy officially announced its first professional divisions in January 1971, and Organizational Development was one of them [@aom-2021] [@greenwood-2015]. A passage the Academy reprinted in 2021 from a 1986 anniversary publication says that all of those divisions still existed, though several had changed their names [@aom-2021].
 
 [[person:wendell-french|Wendell French]] was the founding chairman, according to Dale Zand, who chaired the division in 1975 [@zand-2009]. Zand credits French with bringing the theory, practice, and literature of [[concept:organization-development|Organization Development]] into the Academy [@zand-2009]. Zand also notes that events in the field's earlier history took place outside the Academy, before the division was formed [@zand-2009].
 
@@ -99,8 +102,8 @@ Zand marked the thirtieth anniversary of the division's founding in a reflection
 
 ## Work
 
-The division runs a scholarly program at the Academy's annual meeting [@aom-call-2027]. Its call for the 2027 meeting in Vienna asks for work on how organizations can become flourishing human systems [@aom-call-2027]. It invites new approaches that move the field away from linear, top-down models of change management [@aom-call-2027].
+The division runs a scholarly program at the Academy's annual meeting [@aom-call-2027]. Its call for the 2027 meeting in Vienna starts from how organizations can become flourishing human systems [@aom-call-2027]. It invites new approaches that move the field away from linear, top-down models of change management [@aom-call-2027].
 
 ## Ideas about the field's future
 
-Ignacio Pavez and Lindsey Godwin wrote in connection with the fiftieth anniversary [@pavez-2021]. They argue for theory that aims to co-create a better future, built on the field's legacy, and does not only describe the past [@pavez-2021].
+Ignacio Pavez, Lindsey Godwin, and Gretchen Spreitzer wrote in connection with the fiftieth anniversary [@pavez-2021]. They argue for theory that aims to co-create a better future, built on the field's legacy, and does not only describe the past [@pavez-2021].

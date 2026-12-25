@@ -147,7 +147,7 @@ Eoyang was its founding executive director [@adaptive-action-2013]. The 2013 boo
 
 ## Work and programs
 
-The Institute offers certification as an HSD Professional [@hsdi-take-action]. It reports a network of more than 600 certified professionals [@hsdi-story]. Its Adaptive Action Labs combine consulting and training in one event [@hsdi-take-action]. Its page of offerings also lists free monthly online workshops hosted by Eoyang [@hsdi-take-action].
+The Institute offers certification as an HSD Professional [@hsdi-take-action]. It reports a network of more than 600 certified professionals [@hsdi-story]. Its Adaptive Action Labs combine consulting and training in one event [@hsdi-take-action]. In 2024, its page of offerings also listed free monthly online workshops hosted by Eoyang [@hsdi-take-action].
 
 The Institute says clients around the world use Adaptive Action and a companion approach it calls Pattern Logic [@hsdi-story].
 
@@ -155,8 +155,8 @@ The Institute says clients around the world use Adaptive Action and a companion 
 
 A 2025 article by Holladay and Kerry Priest presents HSD to leadership educators as both a framework and a set of tools [@holladay-priest-2025].
 
-Researchers outside the Institute have used the framework as well. Kai Lehmann applied ideas from complexity and HSD to European Union efforts against violence in Central America [@lehmann-2021]. Lehmann argued that current policies reinforce the conditions that sustain violence [@lehmann-2021].
+The framework has also been applied to public policy [@lehmann-2021]. Kai Lehmann applied ideas from complexity and HSD to European Union efforts against violence in Central America [@lehmann-2021]. Lehmann argued that current policies reinforce the conditions that sustain violence [@lehmann-2021].
 
 ## A wider debate
 
-The CDE Model rests on the idea of self-organization [@wikipedia-eoyang]. Not all researchers accept that organizations naturally behave this way [@houchin-maclean-2005]. After a four-year study of a public-sector organization, K. Houchin and D. MacLean questioned the claim that organizations are naturally complex adaptive systems producing new forms of order [@houchin-maclean-2005]. They proposed that in social systems, behavior that seeks equilibrium is the norm [@houchin-maclean-2005]. Their study addressed complexity theory in general, not the Institute [@houchin-maclean-2005].
+The CDE Model rests on the idea of self-organization [@wikipedia-eoyang]. Some research questions how far complexity theory fits organizations [@houchin-maclean-2005]. After a four-year study of a public-sector organization, K. Houchin and D. MacLean questioned the claim that organizations are naturally complex adaptive systems producing new forms of order [@houchin-maclean-2005]. They proposed that in social systems, behavior that seeks equilibrium is the norm, and that such systems can organize themselves into a hierarchy [@houchin-maclean-2005].

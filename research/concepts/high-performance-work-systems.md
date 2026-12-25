@@ -31,13 +31,13 @@ claims:
   - { claim: "Handel and Gittleman say jobs in high performance workplaces have greater variety and skill than Taylorized jobs.", source: handel-gittleman-1999, location: "definition", excerpt: "job tasks in high performance workplaces have greater variety and skill than traditional Taylorized jobs", read: excerpt }
   - { claim: "Employees take part in problem solving and decisions, particularly through formal teams.", source: handel-gittleman-1999, location: "definition", excerpt: "employees participate in problem solving and organizational decision making, particularly through formal teams", read: excerpt }
   - { claim: "Pay includes pay for skills, bonuses, gain sharing and profit sharing.", source: handel-gittleman-1999, location: "definition", excerpt: "pay for skills mastered on the job, performance bonuses, productivity gain sharing, and profit sharing", read: excerpt }
-  - { claim: "The model came to be called high performance because it was believed to raise productivity, citing a 1990 report by the National Center on Education and the Economy.", source: handel-gittleman-1999, location: "background", excerpt: "has come to be called high performance because it is also believed to raise productivity", read: excerpt }
+  - { claim: "The model came to be called high performance because it was believed to raise productivity; the authors cite a 1990 NCEE report in making this point.", source: handel-gittleman-1999, location: "background", excerpt: "has come to be called high performance because it is also believed to raise productivity", read: excerpt }
   - { claim: "Butler and colleagues quote Lloyd and Payne that there is no clear definition of the model and a lack of agreement.", source: butler-2004, location: "p. 3", excerpt: "not only is there no clear definition of the model", read: excerpt }
   - { claim: "Butler and colleagues say the direct intellectual antecedent of high performance management was the quality movement of the late 1980s.", source: butler-2004, location: "p. 17", excerpt: "The direct intellectual antecedent of HPM was the quality movement (QM) of the late 1980s", read: excerpt }
   - { claim: "Butler and colleagues describe three spheres: production management, work organization and employee relations.", source: butler-2004, location: "p. 5", excerpt: "composite of three now relatively well embedded spheres of the production process", read: excerpt }
   - { claim: "They distinguish high commitment management, expressed through HRM, from the high performance work systems framing.", source: butler-2004, location: "p. 3", excerpt: "high commitment management, given formal theoretical expression via the concept of human resource management", read: excerpt }
   - { claim: "Frost notes that the work system is also called high involvement, transformed, mutual gains or high commitment.", source: frost-handbook, location: "p. 420", excerpt: "is called high involvement, transformed, mutual gains, or high commitment", read: excerpt }
-  - { claim: "Frost reports the critics' view that so-called high performance practices are mean or coercive.", source: frost-handbook, location: "p. 421", excerpt: "so-called high performance practices are in fact 'mean' or coercive in nature", read: excerpt }
+  - { claim: "Frost reports a more critical view: in some cases, so-called high performance practices are mean or coercive.", source: frost-handbook, location: "p. 421", excerpt: "In some cases, so-called high performance practices are in fact 'mean' or coercive in nature", read: excerpt }
   - { claim: "Appelbaum and Batt (Cornell University Press, 1993) describe two models of the new American workplace: team production and lean production.", source: appelbaum-batt-1993, location: "publisher description", excerpt: "Their findings reveal two distinct and coherent models of the new American workplace.", read: excerpt }
   - { claim: "One model is an American version of team production.", source: appelbaum-batt-1993, location: "publisher description", excerpt: "One is an American version of team production", read: excerpt }
   - { claim: "The other is an American version of lean production.", source: appelbaum-batt-1993, location: "publisher description", excerpt: "The other is an American version of lean production", read: excerpt }
@@ -50,9 +50,10 @@ claims:
   - { claim: "Boxall argues for mapping which work systems perform in which contexts and analyzing the black box of HRM, including effects on people.", source: boxall-2012, location: "abstract", excerpt: "mapping the diversity that exists in work systems, and understanding which ones perform in which contexts and why", read: abstract }
   - { claim: "Ramsay, Scholarios and Harley tested a high-performance model against a labor process model that expects gains from work intensification and job strain.", source: ramsay-2000, location: "abstract", excerpt: "expects performance gains from new management practices to arise instead from work intensification", read: abstract }
   - { claim: "Using the WERS98 survey, they found both models wanting.", source: ramsay-2000, location: "abstract", excerpt: "we tested models based on high-performance work systems and labour process approaches. Both were found wanting", read: abstract }
-  - { claim: "Danford and colleagues found that partnership with high performance practices had a negative impact on workplace stress.", source: danford-2008, location: "abstract", excerpt: "it does, however, have a negative impact on both workplace stress", read: abstract }
+  - { claim: "Danford and colleagues found that partnership with high performance practices had a negative impact on workplace stress and evaluations of union performance.", source: danford-2008, location: "abstract", excerpt: "a negative impact on both workplace stress and employee evaluations of union performance", read: abstract }
   - { claim: "They question assumptions about inevitable mutual gain.", source: danford-2008, location: "abstract", excerpt: "questions common assumptions about the inevitability of", read: abstract }
   - { claim: "Handel and Gittleman found little consistent evidence that high performance practices raise wages.", source: handel-gittleman-1999, location: "conclusion", excerpt: "do not provide much consistent evidence that high performance work practices raise workers' wages", read: excerpt }
+  - { claim: "Appelbaum and Batt's American team production model combines sociotechnical systems principles with quality engineering.", source: appelbaum-batt-1993, location: "publisher description", excerpt: "combines the principles of sociotechnical systems with those of quality engineering", read: excerpt }
 working_definition: "A high-performance work system is a combination of work design and human resource practices, such as teams, employee involvement and skill-building, managed together to raise organizational performance."
 definition_tests: { not_circular: pass, not_defined_by_effects_or_causes: pass, says_what_it_is_not_only_what_it_is_not: pass, not_too_broad: pass, not_too_narrow: pass }
 ---
@@ -85,11 +86,11 @@ Sienknecht and Van Aken: a systemic approach to organizational design that align
 
 ## Word history
 
-Handel and Gittleman say the model came to be called high performance because it was believed to raise productivity, citing a 1990 report of the National Center on Education and the Economy. Related names are high involvement, high commitment, mutual gains, transformed work system and high-performance work practices.
+Handel and Gittleman say the model came to be called high performance because it was believed to raise productivity, and cite a 1990 report of the National Center on Education and the Economy in making this point. Related names are high involvement, high commitment, mutual gains, transformed work system and high-performance work practices.
 
 ## Intellectual lineage
 
-Butler and coauthors name the quality movement of the late 1980s, linked to lean production, as the direct antecedent. They distinguish a high commitment management tradition expressed through human resource management. A direct link to sociotechnical design is likely but was not confirmed in any opened source.
+Butler and coauthors name the quality movement of the late 1980s, linked to lean production, as the direct antecedent. They distinguish a high commitment management tradition expressed through human resource management. The publisher description of Appelbaum and Batt says American team production combines sociotechnical systems principles with quality engineering.
 
 ## Historical context
 
@@ -97,7 +98,7 @@ The label spread in United States debate about work reorganization around 1990, 
 
 ## Development over time
 
-1990: the naming traced to a national report. 1993: Appelbaum and Batt. 1995: Huselid links practices to firm outcomes. 2000: Ramsay and coauthors test it against a labor process account. 2006 and 2012: meta-analyses. 2012: Boxall calls for attention to context and mechanisms.
+1990: a national report cited on the productivity rationale. 1993: Appelbaum and Batt. 1995: Huselid links practices to firm outcomes. 2000: Ramsay and coauthors test it against a labor process account. 2006 and 2012: meta-analyses. 2012: Boxall calls for attention to context and mechanisms.
 
 ## Scope and boundaries
 
@@ -129,8 +130,8 @@ Critics report mean or coercive use of such practices (Frost). Ramsay and coauth
 
 ## Open questions
 
-Who first used the exact phrase; its direct link to sociotechnical plant design and to Organization Development practice.
+Who first used the exact phrase; its link to Organization Development practice.
 
 ## Proposed links and relations
 
-concept:sociotechnical-systems, concept:quality-of-work-life, concept:industrial-democracy, method:self-managing-teams, concept:organization-design. The sources read do not state a direct historical link to these, so they appear only as related entries.
+concept:sociotechnical-systems, concept:quality-of-work-life, concept:industrial-democracy, method:self-managing-teams, concept:organization-design. Apart from the stated use of sociotechnical principles in team production, the sources read do not state a direct historical link to these, so they appear only as related entries.

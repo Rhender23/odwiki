@@ -56,7 +56,7 @@ sources:
     type: report
     authors: [Charles Wesley Sappington]
     year: 1972
-    title: "The Interrelationship of Certain Assumptions about Man and Management"
+    title: "The Interrelationship of Certain Assumptions about People, Sources of Job Satisfaction-Dissatisfaction, and Administrative Effectiveness of County Leaders of the Cooperative Extension Service"
     publisher: Florida State University
     url: https://files.eric.ed.gov/fulltext/ED078287.pdf
     accessed: 2026-12-25
@@ -67,7 +67,7 @@ sources:
     authors: [Stoyan Stoyanov]
     year: 2018
     title: "Chris Argyris's Integrating the Individual and the Organization"
-    publisher: Macat Library, Routledge
+    publisher: CRC/Taylor & Francis Group (The Macat Library)
     url: https://strathprints.strath.ac.uk/id/eprint/65237
     accessed: 2026-12-25
     verified: true
@@ -114,9 +114,9 @@ In 1924, [[person:mary-parker-follett|Mary Parker Follett]] wrote about integrat
 
 In *Personality and Organization* (1957), Argyris concluded that the needs of a healthy personality and the requirements of formal organization are at odds [@argyris-1957]. Argyris called this a fundamental incongruence between the organization's demands and healthy people's needs [@argyris-1957]. The larger the gap, the larger the disturbance it creates [@argyris-1957].
 
-People adapt in ways that can deepen the problem [@argyris-1957]. Some form informal groups to reduce their dependence on management [@argyris-1957]. Others respond with apathy and disinterest, which leads management to act in ways that reinforce dependence [@argyris-1957].
+People adapt in ways that can deepen the problem [@argyris-1957]. Some form informal groups to reduce their dependence on management [@argyris-1957]. Others respond with apathy and disinterest, which leads management to act in ways that reinforce dependence [@argyris-1957]. These responses do not relieve the underlying problem [@openstax-ob].
 
-Argyris used the idea of **fusion**: the fullest joint expression of the individual and the organization [@argyris-1957]. Reaching it, Argyris argued, calls for "reality-centered" leadership that diagnoses the situation before acting [@argyris-1957]. Argyris suggested [[method:job-enrichment|job enlargement]], combining separate tasks into one job, and leadership centered on employees [@sappington-1972].
+Argyris used the idea of **fusion**: the best joint expression of the individual and the organization [@argyris-1957]. Reaching it, Argyris argued, calls for "reality-centered" leadership that diagnoses the situation before acting [@argyris-1957]. Argyris suggested job enlargement and leadership centered on employees [@sappington-1972]. A study quoted in the 1957 book describes job enlargement as combining two or more separate jobs into one [@argyris-1957].
 
 In 1964, Argyris published *Integrating the Individual and the Organization* [@wikipedia-argyris]. A later summary says it addresses the mismatch between what employees need and expect and what their organizations ask [@stoyanov-2018]. In that account, the resulting frustration harms productivity and causes conflict [@stoyanov-2018].
 
@@ -126,6 +126,6 @@ McGregor's [[model:theory-x-and-theory-y|Theory Y]] rests on assumptions that le
 
 ## Debates and critiques
 
-In 1973, Argyris argued in *Public Administration Review* against Herbert Simon's "rational-man" theory of administration [@argyris-1973]. Argyris maintained that researchers share responsibility for the models that managers put into practice [@argyris-1973]. In the same piece, Argyris acknowledged that one study cited was offered only as anecdotal evidence [@argyris-1973].
+In 1973, Argyris replied to criticism from Herbert Simon in *Public Administration Review* [@argyris-1973]. Argyris maintained that researchers share responsibility for the models that managers put into practice [@argyris-1973].
 
 Theory Y has also been criticized as too idealistic [@cmi-mcgregor]. The Chartered Management Institute reports that [[person:abraham-maslow|Abraham Maslow]] found an organization driven solely by Theory Y could not succeed [@cmi-mcgregor].

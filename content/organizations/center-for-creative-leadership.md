@@ -38,8 +38,8 @@ sources:
   - id: sohp-ccl
     type: web
     authors: [Southern Oral History Program]
-    year: 1999
-    title: "Davis Benefaction"
+    year: 2026
+    title: "Center for Creative Leadership"
     publisher: University of North Carolina at Chapel Hill
     url: https://www.ibiblio.org/sohp/projects/other/ccl.html
     accessed: 2026-12-25
@@ -80,6 +80,9 @@ sources:
     year: 2018
     title: "The 70:20:10 framework and the transfer of learning"
     container: Human Resource Development Quarterly
+    volume: "29"
+    issue: "4"
+    pages: 383-402
     doi: 10.1002/hrdq.21330
     url: https://doi.org/10.1002/hrdq.21330
     accessed: 2026-12-25
@@ -91,6 +94,9 @@ sources:
     year: 2018
     title: "70-20-10 and the Dominance of Informal Learning: A Fact in Search of Evidence"
     container: Human Resource Development Review
+    volume: "17"
+    issue: "2"
+    pages: 153-178
     doi: 10.1177/1534484318759399
     url: https://doi.org/10.1177/1534484318759399
     accessed: 2026-12-25
@@ -102,7 +108,7 @@ The Center for Creative Leadership (CCL) is a nonprofit organization that studie
 
 ## History
 
-H. Smith Richardson, a North Carolina businessman, started the Smith Richardson Foundation in 1935 [@moore-2006]. The foundation established the Center to study and teach creativity and leadership [@moore-2006]. In early 1999, the Southern Oral History Program completed a detailed oral history of the Center [@sohp-ccl].
+H. Smith Richardson, a North Carolina businessman, and Grace Jones Richardson, his wife, started the Smith Richardson Foundation in 1935 [@moore-2006]. The foundation established the Center to study and teach creativity and leadership [@moore-2006]. In early 1999, the Southern Oral History Program completed a detailed oral history of the Center [@sohp-ccl].
 
 ## Research on experience
 

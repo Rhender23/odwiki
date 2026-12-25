@@ -2,7 +2,7 @@
 id: organization:grubb-institute
 title: Grubb Institute of Behavioural Studies
 slug: grubb-institute
-summary: The Grubb Institute was a British institute that applied the study of group behaviour to people's roles at work. It began in 1957 as the Christian Teamwork Trust and took the Grubb name in 1969. Its work led to a method called Organisational Role Analysis.
+summary: The Grubb Institute was a British institute that sponsored conferences on group relations, the study of how groups behave, and did consultancy work. It began in 1957 as the Christian Teamwork Trust and took the Grubb name in 1969. Its work led to a method called Organisational Role Analysis.
 aliases: [The Grubb Institute, Christian Teamwork Trust]
 domains: [od]
 tags: [research institute, group relations]
@@ -30,6 +30,7 @@ sources:
     title: "Reframing reality in human experience: the relevance of the Grubb Institute's contributions as a Christian foundation to group relations in the post-9/11 world"
     container: Transforming Experience in Organisations
     publisher: Routledge
+    pages: 107-134
     doi: 10.4324/9780429484254-4
     url: https://www.academia.edu/69140985/Reframing_reality_in_human_experience_the_relevance_of_the_Grubb_Institute_s_contributions_as_a_Christian_foundation_to_group_relations_in_the_post_9_11_world_
     accessed: 2026-12-25
@@ -74,6 +75,9 @@ sources:
     authors: [David Lawlor, Mannie Sher]
     year: 2023
     title: "David Armstrong"
+    container: Systems Psychodynamics
+    publisher: Routledge
+    pages: 57-70
     doi: 10.4324/9781003434276-8
     url: https://doi.org/10.4324/9781003434276-8
     accessed: 2026-12-25
@@ -81,7 +85,7 @@ sources:
     consulted: abstract
   - id: kish-irvine-2010
     type: article
-    authors: [B. J. Kish Irvine]
+    authors: [Bruce Irvine]
     year: 2010
     title: "Remembering the Foundations and Building for the Future"
     container: British Journal of Psychotherapy
@@ -118,7 +122,7 @@ sources:
     consulted: excerpt
 ---
 
-The Grubb Institute of Behavioural Studies was a British institute that grew from a Christian foundation and worked on group behaviour and roles in working life [@tna-grubb]. It was established in 1957 as the Christian Teamwork Trust and took its later name in 1969 [@tna-grubb]. Bruce Reed is credited with founding the institute in 1969 [@reframing-2018].
+The Grubb Institute of Behavioural Studies was a British institute that grew from a Christian foundation [@tna-grubb]. It sponsored conferences on group relations [@kish-irvine-2010] and worked one-to-one with people on their roles in organizations [@reframing-2018]. It was established in 1957 as the Christian Teamwork Trust and took its later name in 1969 [@tna-grubb]. A chapter that Bruce Reed co-wrote says Reed founded the institute in 1969 [@reframing-2018].
 
 ## From Christian Teamwork to a research institute
 

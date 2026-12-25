@@ -50,6 +50,7 @@ claims:
   - { claim: "Lehmann argued that current policies entrench the conditions that lead to violence.", source: lehmann-2021, location: "abstract", excerpt: "current policies actually entrench the pattern of conditions which lead to, and sustain, violence.", read: abstract }
   - { claim: "Houchin and MacLean question the assertion that organizations are naturally complex adaptive systems producing novel order.", source: houchin-maclean-2005, location: "abstract", excerpt: "question the assertion that organizations are naturally complex adaptive systems producing novel forms of order", read: abstract }
   - { claim: "They propose that equilibrium-seeking behavior is the norm in social systems.", source: houchin-maclean-2005, location: "abstract", excerpt: "in social systems, equilibrium-seeking behaviour is the norm", read: abstract }
+  - { claim: "They propose that such social systems can self-organize into hierarchy.", source: houchin-maclean-2005, location: "abstract", excerpt: "such systems can self-organize into hierarchy", read: abstract }
 ---
 
 ## Scope plan
@@ -88,7 +89,7 @@ Glenda Eoyang founded the Institute and was its founding executive director. Roy
 
 ## Influence
 
-The Institute reports more than 600 certified professionals. Outside the Institute, Kai Lehmann used the HSD framework in a 2021 study of European Union policy on violence in Central America. No independent evaluation of the Institute or of the CDE model was found in the OpenAlex and web searches.
+The Institute reports more than 600 certified professionals. Kai Lehmann used the HSD framework in a 2021 study of European Union policy on violence in Central America. No independent evaluation of the Institute or of the CDE model was found in the OpenAlex and web searches.
 
 ## Current status
 
