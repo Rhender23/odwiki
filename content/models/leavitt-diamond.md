@@ -6,7 +6,7 @@ summary: 'Leavitt''s diamond describes an organization as four linked parts: tas
 aliases: [Leavitt's model, Diamond model, Leavitt diamond]
 domains: [od]
 tags: [structure, change]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }

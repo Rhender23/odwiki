@@ -6,7 +6,7 @@ summary: 'The Denison model describes an organization''s culture through four tr
 aliases: [Denison model, Denison Organizational Culture Survey, DOCS]
 domains: [od]
 tags: [culture, assessment]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }
@@ -175,7 +175,7 @@ Denison published *Corporate Culture and Organizational Effectiveness* in 1990 [
 
 ## Relation to other models
 
-Wang and coauthors say the model rests on almost the same assumption as the work of Kim Cameron and colleagues, that organizations face choices between internal or external and flexible or stable [@wang-2024]. A review by Boon Seng Tan says the DOCS and the OCAI are converging on similar traits despite different terms [@tan-2019]. The OCAI comes from Kim Cameron and Robert Quinn's book based on the [[model:competing-values-framework|Competing Values Framework]] [@wang-2024][@wikipedia-culture].
+Wang and coauthors say the model rests on almost the same assumption as the work of [[person:kim-cameron|Kim Cameron]] and colleagues, that organizations face choices between internal or external and flexible or stable [@wang-2024]. A review by Boon Seng Tan says the DOCS and the OCAI are converging on similar traits despite different terms [@tan-2019]. The OCAI comes from Kim Cameron and [[person:robert-quinn|Robert Quinn]]'s book based on the [[model:competing-values-framework|Competing Values Framework]] [@wang-2024][@wikipedia-culture].
 
 ## Cases and outcomes
 
