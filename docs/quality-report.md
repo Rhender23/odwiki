@@ -2,12 +2,12 @@
 
 Generated 2026-12-25 by `npm run audit`. Do not edit by hand.
 
-Entries: 238. With no flags: 46.
+Entries: 246. With no flags: 46.
 
 | Flag | Count |
 | --- | --- |
 | Citation needed | 12 |
-| Gaps | 433 |
+| Gaps | 451 |
 | Uncited passages | 19 |
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |
@@ -166,6 +166,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Date German co-determination was introduced
 - Gaps: Guild socialism and G. D. H. Cole's version of the idea
 - Gaps: Meta-analytic evidence on workplace democracy
+
+### `concept:integration-of-individual-and-organization`
+
+- Gaps: McGregor's own wording of the principle of integration
+- Gaps: Who first used the phrase
 
 ### `concept:internal-and-external-consulting`
 
@@ -509,6 +514,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@burke-2014] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: burke-2014 is not marked verified
 
+### `model:change-curve`
+
+- Gaps: First use of the name change curve
+- Gaps: Tests of the stage order among employees
+
 ### `model:competing-values-framework`
 
 - Uncited passages: No citation: "| | Internal focus | External focus | | --- | --- | --- | | **Flexibility** | Clan: collab…"
@@ -525,12 +535,28 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@nadler-tushman-1997] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: nadler-tushman-1997 is not marked verified
 
+### `model:denison-culture-model`
+
+- Gaps: Year the model was first published
+- Gaps: Year the culture survey was first issued
+- Gaps: Evidence that changing culture improves performance
+
 ### `model:five-disciplines`
 
 - Gaps: Thinkers and traditions Senge drew on for the model
 - Gaps: A validated measure of the five disciplines
 - Gaps: Changes made in the 2006 second edition
 - Gaps: Content of Robert Flood's critique of the model
+
+### `model:galbraith-star-model`
+
+- Gaps: Year the star diagram first appeared
+- Gaps: Tests of whether alignment improves performance
+
+### `model:greiner-growth-model`
+
+- Gaps: Tests of the model in public and nonprofit organizations
+- Gaps: Tests of the proposed sixth phase
 
 ### `model:johari-window`
 
@@ -548,6 +574,12 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@appelbaum-2012] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: kotter-1995 is not marked verified
 - Unverified sources: kotter-1996 is not marked verified
+
+### `model:leavitt-diamond`
+
+- Gaps: Year the model was first published
+- Gaps: Origin of the diamond name
+- Gaps: Tested results of using the model
 
 ### `model:lewins-change-model`
 
@@ -574,6 +606,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Instrument used to place managers on the Grid, and its reliability and validity
 - Gaps: Independent empirical tests of the Grid
 - Gaps: Findings of Blake, Mouton, Barnes, and Greiner (1964) in Harvard Business Review
+
+### `model:mckinsey-7s`
+
+- Gaps: Date of the San Francisco meeting
+- Gaps: Tests of whether alignment of the elements improves performance
 
 ### `model:open-systems-model`
 
@@ -616,6 +653,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Unverified sources: mcgregor-1960 is not marked verified
 - Unverified sources: mcgregor-1957 is not marked verified
 - Unverified sources: heil-bennis-stephens-2000 is not marked verified
+
+### `model:tpc-framework`
+
+- Gaps: How Tichy first defined each of the three systems
+- Gaps: Tests of the framework beyond one hospital
 
 ### `model:tuckman-stages`
 
