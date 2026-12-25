@@ -22,7 +22,7 @@ same_as: [https://en.wikipedia.org/wiki/David_A._Kolb]
 fact_sources:
   born: [wikipedia-kolb]
   roles: [weatherhead-kolb]
-  known_for: [weatherhead-kolb]
+  known_for: [kolb-kolb-2005, morris-2019]
   influenced_by: [kolb-kolb-2005]
 gaps:
   - item: Doctoral adviser
@@ -129,7 +129,7 @@ David Kolb (born 1939) is an American scholar of organizational behavior, best k
 
 ## Contributions
 
-**Experiential learning theory.** The theory was first stated in 1971, by Kolb and by Kolb with Rubin and McIntyre [@kolb-kolb-2005]. Alice Kolb and David Kolb define learning as "the process whereby knowledge is created through the transformation of experience" [@kolb-kolb-2005]. In this view, learning is a process rather than a set of outcomes, and all learning is relearning [@kolb-kolb-2005]. It also requires resolving conflicts between opposed ways of adapting to the world [@kolb-kolb-2005].
+**Experiential learning theory.** The theory was first stated in 1971, by Kolb and by Kolb with Rubin and McIntyre [@kolb-kolb-2005]. Learning is "the process whereby knowledge is created through the transformation of experience," in words the 2005 article quotes from Kolb's 1984 book [@kolb-kolb-2005]. In this view, learning is a process rather than a set of outcomes, and all learning is relearning [@kolb-kolb-2005]. It also requires resolving conflicts between opposed ways of adapting to the world [@kolb-kolb-2005].
 
 The theory draws on [[person:john-dewey|John Dewey]], [[person:kurt-lewin|Kurt Lewin]], Jean Piaget, William James, Carl Jung, Paulo Freire, [[person:carl-rogers|Carl Rogers]], and others [@kolb-kolb-2005]. Kolb's book *Experiential Learning* appeared in 1984, with a second edition in 2015 [@kolb-cv-2022].
 
@@ -137,19 +137,19 @@ The theory draws on [[person:john-dewey|John Dewey]], [[person:kurt-lewin|Kurt L
 
 **Consulting and change.** In 1970 Kolb and Alan Frohman published an OD approach to consulting [@kolb-cv-2022]. Their working paper of that year sets out [[concept:planned-change|planned change]] in seven stages: scouting, entry, diagnosis, planning, action, evaluation, and termination [@kolb-frohman-1970]. It treats the [[concept:entry-and-contracting|contract]] between consultant and client as something to renegotiate continually as the relationship develops [@kolb-frohman-1970].
 
-On personal change, with Boyatzis, Kolb published a study of goal setting and self-directed behavior change in 1970 [@kolb-cv-2022]. With Schwitzgebel, Kolb wrote *Changing Human Behavior: Principles of Planned Intervention* (1974) [@kolb-cv-2022].
+On personal change, with Boyatzis, Kolb published an article on goal setting and self-directed behavior change in 1970 [@kolb-cv-2022]. With Schwitzgebel, Kolb wrote *Changing Human Behavior: Principles of Planned Intervention* (1974) [@kolb-cv-2022].
 
 ## Life and career
 
 Kolb studied psychology, philosophy, and religion at Knox College, graduating in 1961 [@kolb-cv-2022] [@weatherhead-kolb]. Harvard awarded Kolb an M.A. in 1964 and a Ph.D. in social psychology in 1967 [@kolb-cv-2022].
 
-Kolb taught at the MIT Sloan School from 1965 to 1975, first as assistant and then as associate professor [@kolb-cv-2022]. From 1976 Kolb was a professor of organizational behavior at Case Western Reserve [@kolb-cv-2022]. There Kolb chaired the Department of Organizational Behavior from 1984 to 1990 and held the deWindt Professorship from 1992 to 1997 [@kolb-cv-2022]. Kolb also worked as a senior associate of Development Research Associates from 1966 to 1980 [@kolb-cv-2022].
+Kolb taught at the Massachusetts Institute of Technology from 1965 to 1975, first as assistant and then as associate professor [@kolb-cv-2022]. From 1976 Kolb was a professor of organizational behavior at Case Western Reserve [@kolb-cv-2022]. There Kolb chaired the Department of Organizational Behavior from 1984 to 1990 and held the deWindt Professorship from 1992 to 1997 [@kolb-cv-2022]. Kolb also worked as a senior associate of Development Research Associates from 1966 to 1980 [@kolb-cv-2022].
 
 In 1980 Kolb founded Experience Based Learning Systems to advance research and practice on experiential learning [@weatherhead-kolb]. Honors include four honorary degrees [@weatherhead-kolb] and the 1991 Morris T. Keeton Adult and Experiential Learning Award [@kolb-cv-2022].
 
 ## Assessment
 
-T. H. Morris, in a 2019 systematic review, called the cycle perhaps the most influential and cited model of experiential learning among scholars [@morris-2019]. Morris also found it unclear what counts as a concrete experience [@morris-2019]. Morris proposed a revised model that still needs empirical testing [@morris-2019].
+T. H. Morris, in a 2019 systematic review, called the cycle perhaps the most influential and cited model of experiential learning among scholars [@morris-2019]. Morris also said it was unclear what counts as a concrete experience [@morris-2019]. Morris proposed a revised model that still needs empirical testing [@morris-2019].
 
 Reijo Miettinen describes Kolb's book as a kind of consultancy literature and says it is misleading to call the model Lewinian [@miettinen-2000]. Miettinen concludes that Kolb does not give an adequate account of Dewey's concept of experience [@miettinen-2000]. In Miettinen's view, the individual focus leads away from the cultural and social conditions of learning [@miettinen-2000].
 

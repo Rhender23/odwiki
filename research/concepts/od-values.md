@@ -22,16 +22,16 @@ claims:
   - { claim: "The values named are respect for human dignity, integrity, freedom, justice and responsibility.", source: garrow-2009, location: "p. 3", excerpt: "its underpinning humanistic values: respect for human dignity; integrity; freedom; justice and responsibility.", read: excerpt }
   - { claim: "Garrow says humanistic values distinguish OD from general change management consultancy.", source: garrow-2009, location: "p. 3", excerpt: "distinguishes OD from general change management consultancy is its underpinning humanistic values", read: excerpt }
   - { claim: "Garrow cites Porras and Bradford (2004) as saying OD has tried to impose its own humanistic values instead of working with organizations' own.", source: garrow-2009, location: "p. 11", excerpt: "OD has tried to impose its own humanistic values instead of working with organisations' own values.", read: excerpt }
-  - { claim: "Gutknecht describes OD's value orientation as humanistic, holistic and multi-disciplinary.", source: gutknecht-1984, location: "p. 95", excerpt: "Its value orientation is humanistic, holistic, and multi-disciplinary", read: excerpt }
-  - { claim: "Gutknecht refers to a surviving commitment to the belief that workplaces can function democratically.", source: gutknecht-1984, location: "p. 96", excerpt: "a surviving commitment to the essential belief that organizations and the workplace can function democratically", read: excerpt }
-  - { claim: "Gutknecht names decentralized power, just reward systems and democratic decision making among normative values.", source: gutknecht-1984, location: "p. 97", excerpt: "decentralized power, just reward systems, democratic decision making", read: excerpt }
+  - { claim: "Gutknecht refers to a surviving commitment to the belief that workplaces can function democratically.", source: gutknecht-1984, location: "p. 95", excerpt: "a surviving commitment to the essential belief that organizations and the workplace can function democratically", read: excerpt }
+  - { claim: "Under what Gutknecht, citing Burke, calls a minority view, consultants press for decentralized power, just reward systems and democratic decision making.", source: gutknecht-1984, location: "p. 97", excerpt: "minority view (Burke 1982:111-12) ... bargain for open, humanistic, organization-wide changes: decentralized power, just reward systems, democratic decision making", read: excerpt }
   - { claim: "Gutknecht says many OD consultants support contingent intervention, or whatever works for management.", source: gutknecht-1984, location: "p. 98", excerpt: "Many OD consultants support contingent intervention or 'whatever works for management'", read: excerpt }
-  - { claim: "Gutknecht says the view that puts organizational needs first can be criticized as one-dimensional and elitist.", source: gutknecht-1984, location: "p. 99", excerpt: "This 'organizational imperative' view can be criticized as one-dimensional and elitist.", read: excerpt }
-  - { claim: "Bowers stated that the author and colleagues adhere to humanistic values.", source: bowers-1970, location: "p. 5", excerpt: "we adhere to a set of humanistic values", read: excerpt }
+  - { claim: "Gutknecht says a view favoring management control and worker subordination can be criticized as one-dimensional and elitist.", source: gutknecht-1984, location: "p. 98", excerpt: "values conducive to management control and worker subordination ... view can be criticized as one-dimensional and elitist.", read: excerpt }
+  - { claim: "Gutknecht says many OD consultants ignore humanistic and democratic values.", source: gutknecht-1984, location: "p. 98", excerpt: "they ignore humanistic and democratic values", read: excerpt }
+  - { claim: "Bowers wrote that measures such as satisfaction and morale may reflect how well society works, if society is judged by humanistic values.", source: bowers-1970, location: "p. 5", excerpt: "it is because we adhere to a set of humanistic values and define society's 'work' at least in part in these terms", read: excerpt }
   - { claim: "Bowers called the people criteria penultimate, not ultimate.", source: bowers-1970, location: "p. 5", excerpt: "they are penultimate, not ultimate, criteria", read: excerpt }
   - { claim: "Bowers described OD as increasing an organization's ability to do more effectively what it exists to do.", source: bowers-1970, location: "p. 2", excerpt: "increasing the ability of an organization to do more effectively what it is in existence to do", read: excerpt }
-  - { claim: "Bowers warned that some change agents confuse being democratic and participative with being permissive and non-directive.", source: bowers-1970, location: "p. 6", excerpt: "democratic, participative, and not given to status pretentiousness", read: excerpt }
-  - { claim: "Bowers refers to T-groups developing democratic personal values and goals.", source: bowers-1970, location: "p. 23", excerpt: "clarification and development of democratic personal values and goals", read: excerpt }
+  - { claim: "Bowers warned that some change agents confuse being democratic and participative with being permissive and non-directive.", source: bowers-1970, location: "p. 6", excerpt: "some change agents frequently confuse the advisability of being democratic, participative, and not given to status pretentiousness with being permissive, non-directive, and non-committal", read: excerpt }
+  - { claim: "Bowers, summarizing earlier writers, lists developing democratic personal values and goals among the purposes of T-group training.", source: bowers-1970, location: "p. 23", excerpt: "clarification and development of democratic personal values and goals", read: excerpt }
   - { claim: "Church, Burke and Van Eynde mailed a survey to 1,500 people from three professional organizations; 416 (27.7%) returned it.", source: church-1994, location: "abstract", excerpt: "Overall, 416 practitioners (27.7%) returned the questionnaire.", read: abstract }
   - { claim: "Respondents saw the field as focused more on business effectiveness and productivity than in the past, relative to humanistic concerns.", source: church-1994, location: "abstract", excerpt: "practitioners perceive the field today to be focused more on business effectiveness and productivity issues", read: abstract }
   - { claim: "Church, Hurley and Burke interviewed 12 experienced OD practitioners.", source: church-1992, location: "abstract", excerpt: "conducted with 12 experienced Organization Development (OD) practitioners", read: abstract }
@@ -57,7 +57,7 @@ definition_tests: { not_circular: pass, not_defined_by_effects_or_causes: pass, 
 
 ## Definitions compared
 
-Garrow (2009) treats them as humanistic values that underpin OD and names respect for human dignity, integrity, freedom, justice and responsibility. Gutknecht (1984) calls the value orientation humanistic, holistic and multi-disciplinary, and names democratic commitments such as decentralized power and democratic decision making. Bowers (1970) speaks of a set of humanistic values held by people working in OD, tied to criteria about people. All three treat them as beliefs about what ought to be, held at the level of a field or its practitioners. Church and colleagues (1992, 1994) treat them as perceptions that can shift over time.
+Garrow (2009) treats them as humanistic values that underpin OD and names respect for human dignity, integrity, freedom, justice and responsibility. Gutknecht (1984) speaks of a surviving commitment to democratic workplaces and, under a minority view, names decentralized power and democratic decision making. Bowers (1970) ties criteria about people to humanistic values by which society's work may be judged. All three treat them as beliefs about what ought to be, held at the level of a field or its practitioners. Church and colleagues (1992, 1994) treat them as perceptions that can shift over time.
 
 Working definition: the genus is beliefs; the object is how people should be treated and organizations run; the level is a professional field. It avoids the word values, names no results, excludes codes of conduct and techniques, and is wider than any one list.
 
@@ -67,7 +67,7 @@ Not found: searched for the first use of the phrase and for the Tannenbaum and D
 
 ## Intellectual lineage
 
-Garrow ties the humanistic strand to psychologists and social scientists concerned with alienation at work, and places it against scientific management and the image of the organization as a machine. Bowers connects democratic personal values with T-group training. No opened source traced the values to particular philosophers.
+Garrow ties the humanistic strand to psychologists and social scientists concerned with alienation at work, and places it against scientific management and the image of the organization as a machine. Bowers, summarizing earlier writers, connects democratic personal values with T-group training. No opened source traced the values to particular philosophers.
 
 ## Historical context
 
@@ -75,7 +75,7 @@ Garrow says OD is generally considered a post-war response to the dehumanising e
 
 ## Development over time
 
-1970: Bowers holds humanistic values but ranks people criteria as penultimate. 1984: Gutknecht finds a surviving democratic commitment and attacks expediency. 1992: interviews report humanistic values still central alongside more business focus. 1994: survey respondents see business effectiveness gaining over humanistic concerns. 2009: Garrow presents humanistic values as what distinguishes OD.
+1970: Bowers appeals to humanistic values but ranks people criteria as penultimate. 1984: Gutknecht finds a surviving democratic commitment and attacks expediency. 1992: interviews report humanistic values still central alongside more business focus. 1994: survey respondents see business effectiveness gaining over humanistic concerns. 2009: Garrow presents humanistic values as what distinguishes OD.
 
 ## Scope and boundaries
 

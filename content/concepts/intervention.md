@@ -22,11 +22,12 @@ sources:
   - id: herrmann-intervenability
     type: chapter
     authors: [Thomas Herrmann]
-    year: 2026
+    year: 2025
     title: "Intervenability as a Design Requirement for Autonomy and Oversight within Human-Centered AI"
     container: The Design of Human-Centered Artificial Intelligence for the Workplace
     publisher: Springer
     pages: 143-166
+    doi: 10.1007/978-3-031-83512-4_9
     url: https://arxiv.org/pdf/2607.10322
     accessed: 2026-12-25
     verified: true
@@ -114,11 +115,12 @@ sources:
     consulted: excerpt
   - id: svyantek-1999
     type: article
-    authors: [D. J. Svyantek, S. A. Goodman, L. L. Benz]
+    authors: [D. J. Svyantek, S. A. Goodman, L. L. Benz, J. A. Gard]
     year: 1999
     title: "The Relationship Between Organizational Characteristics and Team Building Success"
     container: Journal of Business and Psychology
     volume: "14"
+    issue: "2"
     pages: 265-283
     doi: 10.1023/A:1022195209163
     url: https://link.springer.com/article/10.1023/A:1022195209163
@@ -137,7 +139,7 @@ sources:
     consulted: excerpt
 ---
 
-In Organization Development (OD), an intervention is an action, or planned set of actions, by which a consultant or other [[concept:change-agent|change agent]] enters the working life of a [[concept:client-system|client system]] [@herrmann-intervenability] [@schein-1995]. The term ranges from a single question to a designed program [@schein-1995] [@ifhe-od-block3].
+In Organization Development (OD), an intervention is an action, or planned set of actions, by which a consultant or other [[concept:change-agent|change agent]] enters the working life of a [[concept:client-system|client system]] [@herrmann-intervenability] [@schein-1995]. Some writers apply the term to everything a consultant does [@schein-1995]; others reserve it for a planned sequence of activities [@ifhe-od-block3].
 
 ## Definitions
 
@@ -151,22 +153,22 @@ Cummings and Worley, as quoted in a university course text, stress planning and 
 
 The verb comes from Latin *intervenire*, to come between [@etymonline-intervene]. The noun appears in English in the early 15th century, meaning intercession on someone's behalf [@etymonline-intervene]. It later came to mean interference of any kind and was often used in international relations [@etymonline-intervene].
 
-The word was part of OD by 1969. Richard Beckhard's definition of OD that year speaks of "planned interventions in the organization's processes" [@sage-od-2008]. In 1970 David Kolb and Alan Frohman also used it for the action stage of [[concept:planned-change|planned change]] [@kolb-frohman-1970].
+The word was part of OD by 1969. Richard Beckhard's definition of OD that year, as quoted in a SAGE encyclopedia, speaks of "planned interventions in the organization's processes" [@sage-od-2008]. In 1970 David Kolb and Alan Frohman also used it for the action stage of [[concept:planned-change|planned change]] [@kolb-frohman-1970].
 
 ## How interventions are classified
 
-**By effect on the client.** Schein sorts a consultant's first moves into four classes of inquiry [@schein-1995]. Pure inquiry interferes least with how clients tell their story [@schein-1995]. Diagnostic inquiry interferes with the client's thinking [@schein-1995]. Action-oriented inquiry and confrontive inquiry go further; the last can introduce ideas the client has never considered [@schein-1995].
+**By effect on the client.** Schein sorts a consultant's first moves into four classes of inquiry [@schein-1995]. Pure inquiry interferes least with how clients tell their story [@schein-1995]. Diagnostic inquiry and action-oriented inquiry both interfere with the client's thinking [@schein-1995]. Confrontive inquiry goes further and can introduce ideas the client has never considered [@schein-1995].
 
 **By lever and target.** Kolb and Frohman classify action interventions on two dimensions: the source of power used and the part of the organization addressed [@kolb-frohman-1970]. Their sources of power are legitimate authority, expertise, coercion, and trust [@kolb-frohman-1970].
 
-**By mechanism or family.** Blake and Mouton proposed nine categories based on how change is caused, such as discrepancy, theory, procedural, and cultural interventions [@ifhe-od-block3]. A later grouping has four families: human process, techno-structural, human resource management, and strategic [@ifhe-od-block3].
+**By mechanism or family.** As summarized in a university course text, Blake and Mouton proposed nine categories based on how change is caused, such as discrepancy, theory, procedural, and cultural interventions [@ifhe-od-block3]. The same text gives another grouping with four families: human process, techno-structural, human resource management, and strategic [@ifhe-od-block3].
 
 ## Diagnosis and dialogue
 
 Kolb and Frohman's model places diagnosis before planning and action [@kolb-frohman-1970]. For Schein, however, gathering data is already an intervention [@schein-1995]. Schein also holds that each intervention should be jointly owned by the consultant and the client involved [@schein-1995].
 
-Gervase Bushe and Robert Marshak draw a related contrast. In [[concept:diagnostic-od|diagnostic OD]], consultants prescribe interventions or treatments from an "objective" diagnosis [@bushe-marshak-2009]. In [[concept:dialogic-od|dialogic OD]], interventions are choreographed events that create a "container" for interaction [@bushe-marshak-2009]. Dialogic practice also avoids changes rolled down the hierarchy step by step [@bushe-marshak-2009].
+Gervase Bushe and Robert Marshak draw a related contrast. In [[concept:diagnostic-od|diagnostic OD]], consultants prescribe interventions or treatments from an "objective" diagnosis [@bushe-marshak-2009]. In [[concept:dialogic-od|dialogic OD]], interventions are choreographed events that create a "container" for interaction [@bushe-marshak-2009]. Newer OD interventions, they write, are more likely to favor such containers than "waterfall interventions" that follow the hierarchy [@bushe-marshak-2009].
 
 ## Evidence
 
-Robertson, Roberts, and Porras pooled field studies to test a model of planned change [@robertson-1993]. The results gave considerable support to the model as a whole [@robertson-1993]. The authors cautioned that this is not proof that the model is valid [@robertson-1993]. For one kind of intervention, team building, a 1999 meta-analysis found a positive effect on workgroup productivity [@svyantek-1999].
+Robertson, Roberts, and Porras used meta-analysis to test a model of planned change [@robertson-1993]. The results gave considerable support to the model as a whole [@robertson-1993]. The authors cautioned that this is not proof that the model is valid [@robertson-1993]. For one kind of intervention, team building, a 1999 meta-analysis found a positive effect on workgroup productivity [@svyantek-1999].

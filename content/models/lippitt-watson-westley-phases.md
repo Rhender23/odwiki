@@ -2,7 +2,7 @@
 id: model:lippitt-watson-westley-phases
 title: Lippitt, Watson, and Westley's phases of planned change
 slug: lippitt-watson-westley-phases
-summary: This model describes planned change as a series of phases in which an outside helper works with a person, group, organization, or community. Ronald Lippitt, Jeanne Watson, and Bruce Westley published it in 1958, building on Kurt Lewin's ideas. Later textbooks describe seven steps, more detailed than Lewin's three.
+summary: This model describes planned change as a series of phases in which an outside helper works with a person, group, organization, or community. Ronald Lippitt, Jeanne Watson, and Bruce Westley published it in 1958, building on Kurt Lewin's ideas. It has seven phases, expanding Lewin's three.
 aliases: [Lippitt's change theory, Phases of Change Theory, Seven-phase model of planned change]
 domains: [od]
 tags: [change]
@@ -19,9 +19,7 @@ same_as: []
 fact_sources:
   originators: [lippitt-watson-westley-1958]
   introduced: [lippitt-watson-westley-1958]
-gaps:
-  - item: The authors' own names for the phases
-    note: Chapter 6 of the 1958 book was not reached in the Internet Archive text, which cuts off earlier.
+gaps: []
 sources:
   - id: lippitt-watson-westley-1958
     type: book
@@ -91,7 +89,7 @@ sources:
     consulted: abstract
 ---
 
-Lippitt, Watson, and Westley's phases of planned change is a model that describes [[concept:planned-change|planned change]] as a sequence of phases in the work of an outside [[concept:change-agent|change agent]] with a [[concept:client-system|client system]] [@lippitt-watson-westley-1958] [@barrow-statpearls]. [[person:ronald-lippitt|Ronald Lippitt]], Jeanne Watson, and Bruce Westley published the work behind it in *The Dynamics of Planned Change* in 1958 [@lippitt-watson-westley-1958].
+Lippitt, Watson, and Westley's phases of planned change is a model that describes [[concept:planned-change|planned change]] as a sequence of phases in the work of an outside [[concept:change-agent|change agent]] with a [[concept:client-system|client system]] [@lippitt-watson-westley-1958] [@barrow-statpearls]. [[person:ronald-lippitt|Ronald Lippitt]], Jeanne Watson, and Bruce Westley published it in *The Dynamics of Planned Change* in 1958 [@lippitt-watson-westley-1958].
 
 The authors defined planned change as change from a purposeful decision to improve a personality or social system [@lippitt-watson-westley-1958]. Professional guidance helps achieve it [@lippitt-watson-westley-1958].
 
@@ -107,29 +105,31 @@ They discussed four kinds of system: the individual personality, the face-to-fac
 
 ## The phases
 
-The book devotes a chapter to the phases of planned change, followed by chapters on starting change, working toward it, and transferring and stabilizing it [@lippitt-watson-westley-1958].
+The authors said they expanded Lewin's three phases [@lippitt-watson-westley-1958]. They proposed five general phases and split the third into three, making seven [@lippitt-watson-westley-1958]:
 
-A health care reference, StatPearls, gives seven phases [@barrow-statpearls]:
+1. A need for change develops, sometimes prompted by the change agent [@lippitt-watson-westley-1958].
+2. The helping relationship is established and defined [@lippitt-watson-westley-1958].
+3. The change problem is identified and clarified [@lippitt-watson-westley-1958].
+4. Alternatives are examined, and goals or intentions are set [@lippitt-watson-westley-1958].
+5. Change efforts are attempted [@lippitt-watson-westley-1958].
+6. Change is generalized and stabilized [@lippitt-watson-westley-1958].
+7. The helping relationship ends or is redefined [@lippitt-watson-westley-1958].
 
-1. Increasing awareness of the need for change [@barrow-statpearls].
-2. Developing a relationship between the system and the change agent [@barrow-statpearls].
-3. Defining the change problem [@barrow-statpearls].
-4. Setting goals and action plans [@barrow-statpearls].
-5. Implementing the change [@barrow-statpearls].
-6. Gaining staff acceptance and stabilizing the change [@barrow-statpearls].
-7. Redefining the relationship between the change agent and the system [@barrow-statpearls].
+The book then has chapters on starting change, working toward it, and transferring and stabilizing it [@lippitt-watson-westley-1958].
 
-Sonia Udod and Joan Wagner also describe it as a seven-step process that expands [[model:lewins-change-model|Lewin's change model]] [@udod-wagner-2018].
+StatPearls gives a similar seven-phase list for health care [@barrow-statpearls]. Sonia Udod and Joan Wagner also describe a seven-step process that expands [[model:lewins-change-model|Lewin's change model]], but their steps differ from the authors' own [@udod-wagner-2018] [@lippitt-watson-westley-1958].
 
 ## Later development
 
-Lippitt and Lippitt set out a consulting version in 1975 [@spencer-cullen-1978]. Its phases included entry, contract formulation, planning for problem solving, and taking action [@spencer-cullen-1978]. Lyle Spencer and Bernard Cullen called it "an interesting variation" that treats interventions as stages in a dynamic process rather than static types [@spencer-cullen-1978].
+Lippitt and Lippitt set out a consulting model in 1975 [@spencer-cullen-1978]. Its phases included entry, contract formulation, planning for problem solving, and taking action [@spencer-cullen-1978]. Lyle Spencer and Bernard Cullen called it "an interesting variation" that treats interventions as stages in a dynamic process rather than static types [@spencer-cullen-1978].
 
 ## Cases and outcomes
 
 A 2012 student thesis by Tommy Wells applied the phases to a software replacement at a technology firm [@wells-2012]. It was a case study that added performance indicators to each phase [@wells-2012].
 
 ## Limitations and critiques
+
+The authors themselves did not claim that all planned change moves through the phases in order [@lippitt-watson-westley-1958]. They wrote that most change probably moves in cycles, and that more than one phase can usually be seen going on at once [@lippitt-watson-westley-1958].
 
 Spencer and Cullen noted that the 1975 version assumes one sequence of phases can describe any method of intervention [@spencer-cullen-1978]. They also warned that the dominant phase approaches assume a linearity that oversimplifies reality [@spencer-cullen-1978].
 

@@ -85,7 +85,7 @@ sources:
     consulted: excerpt
 ---
 
-Process and content is a distinction between what a group or client is working on and what happens among people as they work on it [@schein-2010] [@mcelvaney-1967]. Content is the subject matter of the work. Process covers the human and group processes through which the work gets done [@schein-2010].
+Process and content is a distinction between what a group or client is working on and what happens among people as they work on it [@schein-2010]. Content is what the people are working on [@schein-2010]. Process covers human and group processes [@schein-2010].
 
 ## Origins
 
@@ -99,6 +99,6 @@ In Schein's account, a process consultant steers the process without adding new 
 
 ## Limitations and critiques
 
-Kasper and Claus Elmholdt studied a process consulting case in which the consultant also altered content together with the client [@elmholdt-2017]. Changing the program's content proved an important way of showing and building expertise [@elmholdt-2017].
+Kasper and Claus Elmholdt studied a process consulting case in which the consultants also altered content together with the client [@elmholdt-2017]. Changing the program's content proved an important way of showing and building expertise [@elmholdt-2017].
 
 Robbert Masselink's doctoral thesis argues that the relationships within a team or organization come before the content, especially where power differences are active [@masselink-2018]. Citing Bouwen, Masselink notes that people define and position one another while they define the content of an issue [@masselink-2018].

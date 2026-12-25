@@ -84,7 +84,7 @@ OD values are the beliefs, chiefly humanistic and democratic, about how people s
 
 ## Origins
 
-OD is generally considered a post-war response to the dehumanizing effects of scientific management [@garrow-2009]. David Bowers, writing in 1970, also linked [[method:t-groups|T-groups]] with developing democratic personal values [@bowers-1970].
+OD is generally considered a post-war response to the dehumanizing effects of scientific management [@garrow-2009]. David Bowers, summarizing earlier writers in 1970, listed developing democratic personal values among the purposes of [[method:t-groups|T-groups]] [@bowers-1970].
 
 ## What the values are
 
@@ -98,18 +98,18 @@ Valerie Garrow's 2009 review of the field names five:
 
 In Garrow's account, such humanistic values are what distinguish OD from general change management consulting [@garrow-2009].
 
-Douglas Gutknecht, writing in 1984, called OD's value orientation humanistic, holistic, and multi-disciplinary [@gutknecht-1984]. Gutknecht saw a surviving commitment to the belief that workplaces can function democratically [@gutknecht-1984]. The normative values named included decentralized power, just reward systems, and democratic decision making [@gutknecht-1984].
+Douglas Gutknecht, writing in 1984, saw a surviving commitment to the belief that workplaces can function democratically [@gutknecht-1984]. Under what Gutknecht, citing Burke, called a minority view, consultants press for decentralized power, just reward systems, and democratic decision making [@gutknecht-1984].
 
 ## Values and effectiveness
 
-In a 1970 University of Michigan report, Bowers wrote of holding a set of humanistic values [@bowers-1970]. Yet Bowers treated criteria about people as "penultimate, not ultimate" [@bowers-1970]. Bowers described OD as raising an organization's ability to do what it exists to do more effectively [@bowers-1970]. Bowers cautioned that some change agents confuse being democratic and participative with being permissive and non-directive [@bowers-1970].
+In a 1970 University of Michigan report, Bowers wrote that measures such as satisfaction and morale may reflect how well society works, if society is judged by humanistic values [@bowers-1970]. Yet Bowers treated criteria about people as "penultimate, not ultimate" [@bowers-1970]. Bowers described OD as raising an organization's ability to do what it exists to do more effectively [@bowers-1970]. Bowers cautioned that some change agents confuse being democratic and participative with being permissive and non-directive [@bowers-1970].
 
 Allan Church, Robert Hurley, and W. Warner Burke interviewed 12 experienced practitioners for a 1992 article [@church-1992]. One theme was that humanistic values remained at the core of OD work [@church-1992]. Another was a greater focus on [[concept:organizational-effectiveness|business effectiveness]] [@church-1992].
 
-Church, Burke, and Donald Van Eynde then mailed a survey to 1,500 people drawn from three professional organizations [@church-1994]. Of these, 416 replied [@church-1994]. Respondents saw the field as focused more on business effectiveness and productivity than on humanistic concerns, a change from the past [@church-1994]. The survey records what practitioners perceived, not what their work achieved.
+Church, Burke, and Donald Van Eynde then mailed a survey to 1,500 people drawn from three professional organizations [@church-1994]. Of these, 416 replied [@church-1994]. Respondents saw the field as focused more on business effectiveness and productivity than on humanistic concerns, a change from the past [@church-1994]. The survey records what practitioners perceived, not what their work achieved [@church-1994].
 
 ## Limitations and critiques
 
-Gutknecht argued that many OD consultants had come to support whatever works for management [@gutknecht-1984]. A view that puts the organization's needs first, Gutknecht wrote, can be criticized as one-dimensional and elitist [@gutknecht-1984].
+Gutknecht argued that many OD consultants support whatever works for management [@gutknecht-1984]. A view that favors management control and worker subordination, Gutknecht wrote, can be criticized as one-dimensional and elitist [@gutknecht-1984].
 
 A different complaint is that OD pressed its values on clients. Garrow reports Porras and Bradford's 2004 criticism that OD tried to impose its own humanistic values instead of working with organizations' own [@garrow-2009].

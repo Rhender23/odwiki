@@ -69,7 +69,9 @@ claims:
   - { claim: "Armstrong considered Bion's contribution to group relations in light of Bion's later writing.", source: armstrong-2005, location: "abstract", excerpt: "consider Wilfred Bion's contribution to this field in the light of his later psychoanalytic preoccupations", read: abstract }
   - { claim: "Moxnes built an expanded theory of deep roles on the three basic assumption groups.", source: moxnes-1998, location: "abstract", excerpt: "deep roles, divided into good and bad, are proposed", read: abstract }
   - { claim: "De Felice and colleagues identified five main basic assumptions and five subsets in work by Bion and later authors.", source: de-felice-2018, location: "abstract", excerpt: "The analysis evinced five main ba(s) and five subsets", read: abstract }
-  - { claim: "Bion's best-known book on groups is Experiences in Groups (1961).", source: talamo-dictionary, location: "works", excerpt: "Experiences in Groups (1961)", read: excerpt }
+  - { claim: "The dictionary lists Experiences in Groups (1961) among Bion's most important publications.", source: talamo-dictionary, location: "works", excerpt: "His other most important publications are Experiences in Groups (1961)", read: excerpt }
+  - { claim: "Another account says Bion qualified as an associate member of the British Psychoanalytical Society in 1950.", source: talamo-dictionary, location: "biography", excerpt: "qualified as an associate member of the British Psychoanalytical Society in 1950.", read: excerpt }
+  - { claim: "The Society says the inspiration was especially among Tavistock Clinic circles.", source: bpas-northfield, location: "page", excerpt: "especially among the Tavistock Clinic circles", read: excerpt }
 ---
 
 ## Scope plan
@@ -86,7 +88,7 @@ History at Queen's College, Oxford (1919 to 1921); medicine at University Colleg
 
 ## Career and affiliations
 
-Army psychiatrist in the Second World War, including Northfield (Hollymoor Hospital) and officer selection. Chaired the Tavistock Clinic executive committee in 1945. Joined the British Psychoanalytical Society in 1950, directed the London Clinic of Psychoanalysis 1956 to 1962, and was Society president 1962 to 1965. Later taught in Latin America and worked in Los Angeles.
+Army psychiatrist in the Second World War, including Northfield (Hollymoor Hospital) and officer selection. Chaired the Tavistock Clinic executive committee in 1945. Became a member of the British Psychoanalytical Society in 1950 (full member by the Society's account, associate member by Talamo's), directed the London Clinic of Psychoanalysis 1956 to 1962, and was Society president 1962 to 1965. Later taught in Latin America and worked in Los Angeles.
 
 ## Teachers, collaborators, and students
 
@@ -94,7 +96,7 @@ John Rickman was Bion's analyst and Northfield collaborator. Melanie Klein was B
 
 ## Contributions
 
-Leaderless group selection methods; the First Northfield Experiment with Rickman; group theory developed from 1943 to 1952 and collected in Experiences in Groups; the work group and basic assumptions of dependency, fight-flight and pairing; the term valency taken from chemistry; later psychoanalytic works on thinking.
+Leaderless group selection methods; the First Northfield Experiment with Rickman; group theory developed from 1943 to 1952 (Experiences in Groups, 1961, is listed among Bion's most important publications); the work group and basic assumptions of dependency, fight-flight and pairing; the term valency taken from chemistry; later psychoanalytic works on thinking.
 
 ## Reception and critique
 

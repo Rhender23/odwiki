@@ -70,6 +70,7 @@ sources:
     year: 2015
     title: "Entering, Readiness, and Contracting for Dialogic Organization Development"
     container: Dialogic Organization Development
+    pages: 219-244
     url: https://jicc.org.il/heb/wp-content/uploads/2016/02/Averbuch-entry.pdf
     accessed: 2026-12-25
     verified: true
@@ -91,7 +92,7 @@ sources:
   - id: mitchell-model
     type: web
     authors: [Rex C. Mitchell]
-    year: 2026
+    year: 2006
     title: "Model of the Organization Development Process"
     publisher: California State University, Northridge
     url: https://www.csun.edu/~hfmgt001/odmodel.htm
@@ -116,7 +117,7 @@ Entry and contracting is the work by which a consultant and a client come into a
 
 To enter, in Tova Averbuch's words, is to come "from outside in, crossing a threshold, a boundary" [@averbuch-2015]. Consultants may be asked in, want in, or be sent in [@block-2023].
 
-In 1970 [[person:david-kolb|David Kolb]] and Alan Frohman placed scouting and entry at the start of seven stages of [[concept:planned-change|planned change]] [@kolb-frohman-1970]. In scouting, the consultant looks for the best point at which to enter the system [@kolb-frohman-1970]. The person met first may not be the one who owns the problem [@alvesson-2009].
+In 1970 [[person:david-kolb|David Kolb]] and Alan Frohman placed scouting and entry at the start of seven stages of [[concept:planned-change|planned change]] [@kolb-frohman-1970]. In scouting, the consultant looks for the best point at which to enter the system [@kolb-frohman-1970]. In Edgar Schein's typology, as reported by Alvesson and colleagues, the client met first may not be the one who owns the problem [@alvesson-2009].
 
 ## Contracting
 

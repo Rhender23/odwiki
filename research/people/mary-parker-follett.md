@@ -47,14 +47,19 @@ claims:
   - { claim: "Follett advised uniting all concerned in studying the situation to discover its law and obey it (quoted by Brown).", source: brown-2021, location: "p. 429", excerpt: "to unite all concerned in a study of the situation, to discover the law of the situation and obey that", read: excerpt }
   - { claim: "Brown describes Follett as a pragmatist-idealist in a vein similar to Josiah Royce.", source: brown-2021, location: "p. 426", excerpt: "a pragmatist-idealist in a vein similar to Josiah Royce", read: excerpt }
   - { claim: "Brown says Follett was clearly influenced by Royce and William James.", source: brown-2021, location: "note 1", excerpt: "Follett was clearly influenced by Royce and William James.", read: excerpt }
-  - { claim: "After The New State, Follett consulted with business leaders to resolve labor disputes.", source: brown-2021, location: "p. 429", excerpt: "after the book's publication, Follett consulted with business leaders to resolve labor disputes", read: excerpt }
-  - { claim: "From 1925 to 1933 Follett lectured on management at conferences of the Bureau of Personnel Administration in New York.", source: norris-wwh, location: "biography", excerpt: "at annual conferences of the Bureau of Personnel Administration in New York", read: excerpt }
-  - { claim: "The lecture period ran from 1925 to 1933 and included business organization and management.", source: norris-wwh, location: "biography", excerpt: "at annual conferences of the Bureau of Personnel Administration in New York", read: excerpt }
+  - { claim: "After Creative Experience (1924), Follett consulted with business leaders to resolve labor disputes.", source: brown-2021, location: "p. 429", excerpt: "after the book's publication, Follett consulted with business leaders to resolve labor disputes", read: excerpt }
+  - { claim: "The book named just before that sentence is Creative Experience, published in 1924.", source: brown-2021, location: "p. 429", excerpt: "her 1924 publication of Creative Experience", read: excerpt }
+  - { claim: "The VCU page dates The Speaker of the House of Representatives to 1909.", source: vcu-follett, location: "main article", excerpt: "her first book, The Speaker of the House of Representatives (1909).", read: excerpt }
+  - { claim: "The biography on the VCU page is supplied by the Mary Parker Follett Foundation.", source: vcu-follett, location: "source line", excerpt: "Source: Mary Parker Follett Foundation, Boise, ID 83701", read: excerpt }
+  - { claim: "The author of the Witt review is Matthew Witt.", source: witt-2017, location: "byline", excerpt: "Reviewed by Matthew Witt", read: excerpt }
+  - { claim: "Norris's article dates the New York lectures between 1925 and 1932.", source: norris-wwh, location: "biography", excerpt: "at annual conferences of the Bureau of Personnel Administration in New York between 1925 and 1932", read: excerpt }
+  - { claim: "From 1925 into the early 1930s Follett lectured at conferences of the Bureau of Personnel Administration in New York.", source: norris-wwh, location: "biography", excerpt: "at annual conferences of the Bureau of Personnel Administration in New York", read: excerpt }
+  - { claim: "Norris's summary dates the lectures on business organization and management 1925-33.", source: norris-wwh, location: "biography", excerpt: "lectured on business organization and management (1925–33)", read: excerpt }
   - { claim: "Follett lectured in England, including a series at the London School of Economics.", source: norris-wwh, location: "biography", excerpt: "including a series at the London School of Economics", read: excerpt }
   - { claim: "Follett's lectures were later collected in Dynamic Administration.", source: norris-wwh, location: "biography", excerpt: "Follett's lectures were later collected in the book Dynamic Administration", read: excerpt }
   - { claim: "The VCU page says Follett is increasingly recognized as originator of ideas now common in organizational theory.", source: vcu-follett, location: "main article", excerpt: "Follett is increasingly recognized today as the originator, at least in the 20th century, of ideas", read: excerpt }
   - { claim: "The VCU page credits Follett with ideas now common in organizational theory and public administration, including diversity, situational leadership and process.", source: vcu-follett, location: "main article", excerpt: "strength in human diversity, situational leadership, and a focus on process.", read: excerpt }
-  - { claim: "Brown writes that academic philosophers have left Follett out of the canon and underappreciated.", source: brown-2021, location: "p. 425", excerpt: "has been absent from the canon and underappreciated by academic philosophers", read: excerpt }
+  - { claim: "Brown writes that, until recently, Follett was absent from the canon and underappreciated by academic philosophers.", source: brown-2021, location: "p. 425", excerpt: "until recently, has been absent from the canon and underappreciated by academic philosophers", read: excerpt }
   - { claim: "Witt notes a perennial criticism that the praxis of Follett and kindred pragmatists takes too little account of power asymmetry.", source: witt-2017, location: "p. 58", excerpt: "takes too little consideration of power asymmetry and the propensity for elites to subvert the will of the demos", read: excerpt }
   - { claim: "Witt calls this a perennial criticism of Follett and kindred pragmatist thinking.", source: witt-2017, location: "p. 58", excerpt: "allay a perennial criticism of Follett and kindred pragmatist thinking", read: excerpt }
   - { claim: "Feldheim, as reported by Witt, finds Follett's popularity rises and falls inversely with militarism.", source: witt-2017, location: "p. 58", excerpt: "Feldheim (1994) finds that Follett's cyclical popularity corresponds inversely with geopolitical militarism", read: excerpt }
@@ -85,7 +90,7 @@ Thayer Academy (finished 1884); the Harvard annex that became Radcliffe College;
 
 ## Career and affiliations
 
-Social work in Roxbury (1900 to 1908), school social centers from 1911, vocational guidance, the Massachusetts Minimum Wage Board and other boards, consulting with business leaders on labor disputes, and lectures to the Bureau of Personnel Administration (1925 to 1933) and in England. The encyclopedia also reports a stay studying the Rowntree firm in York, left out for lack of precise dating.
+Social work in Roxbury (1900 to 1908), school social centers from 1911, vocational guidance, the Massachusetts Minimum Wage Board and other boards, consulting with business leaders on labor disputes, and lectures to the Bureau of Personnel Administration (from 1925 into the early 1930s) and in England. The encyclopedia also reports a stay studying the Rowntree firm in York, left out for lack of precise dating.
 
 ## Teachers, collaborators, and students
 
@@ -93,11 +98,11 @@ Not found: students or close collaborators documented in enough detail to report
 
 ## Contributions
 
-The New State (1918) argues for group organization as the method of politics, and describes a group process that integrates differences rather than compromising or counting votes. Creative Experience (1924) speaks of cooperating experience. Brown reports the distinction between coercive power and power-with, and the law of the situation from the posthumous collection. The first book, on the Speaker of the House, is dated 1896 by the encyclopedia and 1909 by the VCU page; the entry uses 1896 from the signed encyclopedia entry and notes nothing further.
+The New State (1918) argues for group organization as the method of politics, and describes a group process that integrates differences rather than compromising or counting votes. Creative Experience (1924) speaks of cooperating experience. Brown reports the distinction between coercive power and power-with, and the law of the situation from the posthumous collection. The first book, on the Speaker of the House, is dated 1896 by the encyclopedia and 1909 by the VCU page; the entry gives both dates, each attributed.
 
 ## Reception and critique
 
-Brown says academic philosophy has neglected Follett. The VCU page says Follett is increasingly credited with ideas now common in organization theory. Witt records a long-standing criticism that Follett and kindred pragmatists give too little weight to unequal power, and reports Feldheim on cyclical popularity and Parker and Ritson on appropriation by fads. Feldheim and Parker and Ritson were not opened, so their views are second-hand.
+Brown says academic philosophy neglected Follett until recently. The VCU page says Follett is increasingly credited with ideas now common in organization theory. Witt records a long-standing criticism that Follett and kindred pragmatists give too little weight to unequal power, and reports Feldheim on cyclical popularity and Parker and Ritson on appropriation by fads. Feldheim and Parker and Ritson were not opened, so their views are second-hand.
 
 ## Open questions
 

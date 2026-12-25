@@ -24,7 +24,8 @@ claims:
   - { claim: "Schein says the process consultant steers the process but does not add new content.", source: schein-1990, location: "section on process consultation", excerpt: "The helper is steering the process, but not adding new content.", read: excerpt }
   - { claim: "Schein says new information is most easily given as alternatives, hypotheses or possibilities.", source: schein-1990, location: "section on process consultation", excerpt: "provide the new information or ideas in the form of alternatives, hypotheses, or possibilities", read: excerpt }
   - { claim: "Schein warns against withholding advice when the client is about to make an error.", source: schein-1990, location: "section on when to supply expertise", excerpt: "withhold advice if the helper realizes that the client is about to make an error", read: excerpt }
-  - { claim: "Schein was a trainer in National Training Laboratories workshops.", source: schein-1990, location: "section on group experience", excerpt: "National Training Laboratories for Group Development", read: excerpt }
+  - { claim: "Schein was a trainer in National Training Laboratories workshops.", source: schein-1990, location: "section on group experience", excerpt: "for fifteen years I served as a trainer ... National Training Laboratories for Group Development", read: excerpt }
+  - { claim: "Schein contrasts human and group processes with the content of what people are working on.", source: schein-2010, location: "interview", excerpt: "dealt with the human and group processes rather than the content of what the people were working on", read: excerpt }
   - { claim: "Schein said the name process consultation reflected dealing with human and group processes rather than content.", source: schein-2010, location: "interview", excerpt: "dealt with the human and group processes rather than the content", read: excerpt }
   - { claim: "Schein said the consultant does not have to be an expert in the client's content.", source: schein-2010, location: "interview", excerpt: "the consultant doesn't have to be an expert in the client's content", read: excerpt }
   - { claim: "A 1967 human relations laboratory for school administrators asked members to rate concern with content and with process.", source: mcelvaney-1967, location: "Appendix C, item 7", excerpt: "TO WHAT EXTENT WAS THE GROUP CONCERNED WITH CONTENT AND TO WHAT EXTENT WAS THE GROUP CONCERNED WITH PROCESS", read: excerpt }
@@ -98,11 +99,11 @@ Not found: no study testing that attending to process changes group results was 
 
 ## Downstream consequences
 
-The distinction is basic to Schein's process consultation. Later writers use it to argue about the consultant's expertise, with Elmholdt and Elmholdt describing content changes by a process consultant. Elmholdt and Elmholdt build on it in analyzing how expertise is shown in a consulting case.
+The distinction is basic to Schein's process consultation. Later writers use it to argue about the consultant's expertise, with Elmholdt and Elmholdt describing content changes by process consultants. Elmholdt and Elmholdt build on it in analyzing how expertise is shown in a consulting case.
 
 ## Debates and critiques
 
-Elmholdt and Elmholdt show a process consultant also altering content, and treat expertise as something enacted in networks. Masselink argues that relational orientation comes before content, especially under power differences. Schein allows content when the client needs it, offered tentatively.
+Elmholdt and Elmholdt show process consultants also altering content, and treat expertise as something enacted in networks. Masselink argues that relational orientation comes before content, especially under power differences. Schein allows content when the client needs it, offered tentatively as alternatives.
 
 ## Open questions
 

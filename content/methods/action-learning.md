@@ -192,17 +192,17 @@ Revans had a background in physics research, which continued in the United State
 
 Revans summed up the approach as L = P + Q, where L stands for learning [@rigg-2012]. P is programmed knowledge, and Q is the questioning at the heart of the method [@boak-2022].
 
-The method also separates two kinds of difficulty [@rigg-2012]. A puzzle has a correct solution that a specialist can supply [@rigg-2012]. A problem has no single solution [@rigg-2012]. Revans's stated objective was to make progress on "real problems or opportunities" [@rigg-2012].
+The method also separates two kinds of difficulty [@rigg-2012]. A puzzle has a correct solution that a specialist can supply [@rigg-2012]. A problem has no single solution [@rigg-2012]. As Rigg and Trehan report it, one of Revans's objectives was to make useful progress on "real problems or opportunities" [@rigg-2012].
 
 ## How it works
 
-A set typically has four to eight people, though the number may vary [@rigg-2012]. The set takes responsibility for organizing itself [@rigg-2012]. Revans called sets the "cutting edge of every action learning programme" [@boak-2022]. The ideal is a group that grows to direct itself [@rigg-2012].
+A set typically has four to eight people, though the number may vary [@rigg-2012]. The set takes responsibility for organizing itself [@rigg-2012]. Revans called sets the "cutting edge of every action learning programme," as quoted by Boak [@boak-2022]. The ideal is a group that grows to direct itself [@rigg-2012].
 
 ## Cases and outcomes
 
 The Hospital Internal Communications Project of the 1960s was Revans's brainchild [@brook-2013]. Cheryl Brook argues that this early work followed the goals and tools of administrative rationalism [@brook-2013]. Over time, Brook says, Revans grew disillusioned with experts producing solutions to management problems [@brook-2013].
 
-From 1969 to 1972, Revans led a project in services for people with learning disabilities across seven British local authorities [@brook-2020]. Brook draws from it the need to equip staff with tools to investigate and evaluate their own services [@brook-2020]. Revans also ran international projects in Belgium, Egypt, and India [@boak-2024].
+From 1969 to 1972, Revans led a project in services for people with learning disabilities across seven local authorities in the United Kingdom [@brook-2020]. Brook draws from it the need to equip staff with tools to investigate and evaluate their own services [@brook-2020]. Revans also undertook international projects in Belgium, Egypt, and India [@boak-2024].
 
 ## Action learning and action research
 
@@ -210,7 +210,7 @@ Action learning has many parallels with [[concept:action-research|action researc
 
 ## Critical action learning
 
-Critical action learning is a later variant. Boak reports, citing others, that the term was first coined in 1994 by Willmott [@boak-2024]. It gives steady attention to emotions, politics, and power relations [@boak-2024]. The facilitator helps the set engage with these, which can both promote and prevent learning [@hauser-2023].
+Critical action learning is a later variant. Boak reports, citing others, that the term was first coined in 1994 by Willmott [@boak-2024]. Boak quotes Hauser and colleagues, who say it gives steady attention to emotions, politics, and power relations [@boak-2024]. The facilitator helps the set engage with these, which can both promote and prevent learning [@hauser-2023].
 
 ## Evidence
 

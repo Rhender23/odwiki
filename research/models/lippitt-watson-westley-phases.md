@@ -13,7 +13,7 @@ searches:
   - { where: "OpenAlex", query: "Dynamics of Planned Change book review 1959" }
   - { where: "OpenAlex", query: "linear phase models of planned change critique" }
 sources_read:
-  - { id: lippitt-watson-westley-1958, tier: primary, read: excerpt, note: "Originating book, OCR scan on the Internet Archive; preface, contents and early chapters. The chapter on phases was not reached." }
+  - { id: lippitt-watson-westley-1958, tier: primary, read: excerpt, note: "Originating book, OCR scan on the Internet Archive; preface, contents, early chapters, and the passages listing the phases (pp. 123, 130) and chapter 6." }
   - { id: barrow-statpearls, tier: tertiary, read: excerpt, note: "StatPearls health care reference; brief summary of the phases." }
   - { id: udod-wagner-2018, tier: tertiary, read: excerpt, note: "Open nursing leadership textbook chapter." }
   - { id: spencer-cullen-1978, tier: secondary, read: excerpt, critical: true, note: "Army Research Institute literature review; covers the 1975 Lippitt and Lippitt version and criticizes phase models." }
@@ -51,6 +51,21 @@ claims:
   - { claim: "Cummings and colleagues argue Lewin never developed the three-step model and that it took form after Lewin's death.", source: cummings-2016, location: "abstract", excerpt: "he never developed such a model and it took form after his death", read: abstract }
   - { claim: "A 2012 study applied the phases to a software replacement at a technology firm, as a case study with performance indicators.", source: wells-2012, location: "abstract", excerpt: "studied using a case study method, which implemented key performance indicators to the change theory", read: abstract }
   - { claim: "StatPearls says applying change theories does not guarantee success.", source: barrow-statpearls, location: "limitations", excerpt: "does not guarantee success", read: excerpt }
+  - { claim: "The authors said they expanded Lewin's three phases and proposed five general phases of change.", source: lippitt-watson-westley-1958, location: "p. 130", excerpt: "we have expanded Lewin's three phases and propose below a list of five general phases of change process.", read: excerpt }
+  - { claim: "The third of the five phases divides into three, making seven phases in all.", source: lippitt-watson-westley-1958, location: "p. 130", excerpt: "This, therefore, makes a total of seven phases in all.", read: excerpt }
+  - { claim: "The authors called them the seven phases of planned change which they had identified.", source: lippitt-watson-westley-1958, location: "p. 123", excerpt: "The seven phases of planned change which we have identified", read: excerpt }
+  - { claim: "Phase 1: the client system discovers the need for help, sometimes prompted by the change agent.", source: lippitt-watson-westley-1958, location: "p. 123", excerpt: "The client system discovers the need for help, sometimes with stimulation by the change agent", read: excerpt }
+  - { claim: "Phase 2: the helping relationship is established and defined.", source: lippitt-watson-westley-1958, location: "p. 123", excerpt: "The helping relationship is established and defined", read: excerpt }
+  - { claim: "Phase 3: the change problem is identified and clarified.", source: lippitt-watson-westley-1958, location: "p. 123", excerpt: "The change problem is identified and clarified", read: excerpt }
+  - { claim: "Phase 4: alternatives are examined and change goals or intentions are established.", source: lippitt-watson-westley-1958, location: "p. 123", excerpt: "Alternative possibilities for change are examined, change goals or intentions are established", read: excerpt }
+  - { claim: "Phase 5: change efforts are attempted.", source: lippitt-watson-westley-1958, location: "p. 123", excerpt: "Change efforts in the reality situation are attempted", read: excerpt }
+  - { claim: "Phase 6: change is generalized and stabilized.", source: lippitt-watson-westley-1958, location: "p. 123", excerpt: "Change is generalized and stabilized", read: excerpt }
+  - { claim: "Phase 7: the helping relationship ends or a different continuing relationship is defined.", source: lippitt-watson-westley-1958, location: "p. 123", excerpt: "The helping relationship ends or a different type of continuing relationship is defined", read: excerpt }
+  - { claim: "The authors did not suggest that all planned change progresses through the phases in order.", source: lippitt-watson-westley-1958, location: "p. 130", excerpt: "We do not suggest that all planned change necessarily progresses in an orderly sequential way through each of these stages of change.", read: excerpt }
+  - { claim: "They wrote that more than one phase can usually be seen going on at once.", source: lippitt-watson-westley-1958, location: "p. 130", excerpt: "one can usually see more than one phase going on at the same time.", read: excerpt }
+  - { claim: "They wrote that most change processes probably proceed by a kind of cyclic motion.", source: lippitt-watson-westley-1958, location: "p. 130", excerpt: "Most change processes probably proceed by a kind of cyclic motion", read: excerpt }
+  - { claim: "Udod and Wagner's seven steps include assessing motivation and capacity for change, unlike the authors' own phases.", source: udod-wagner-2018, location: "chapter 9, Lippitt section", excerpt: "assessing the motivation and capacity for change in the system", read: excerpt }
+  - { claim: "Udod and Wagner's steps also include determining the role of the change agent, unlike the authors' own phases.", source: udod-wagner-2018, location: "chapter 9, Lippitt section", excerpt: "determining the role of the change agent", read: excerpt }
 working_definition: "A model that describes planned change as a sequence of phases in the work of an outside change agent with a client system."
 definition_tests: { not_circular: pass, not_defined_by_effects_or_causes: pass, says_what_it_is_not_only_what_it_is_not: pass, not_too_broad: pass, not_too_narrow: pass }
 ---
@@ -61,7 +76,7 @@ definition_tests: { not_circular: pass, not_defined_by_effects_or_causes: pass, 
 
 ## Definitions compared
 
-The authors defined planned change, not the model: change from a purposeful decision to improve a personality or social system, with professional guidance. StatPearls calls it the Phases of Change Theory, expanding Lewin: a theory of steps. Udod and Wagner call it a seven-step process. Spencer and Cullen describe the 1975 version as stages in a dynamic process: a sequence applying to any intervention. The working definition names a model, a sequence of phases, and the relationship it applies to. It does not say the phases work.
+The authors defined planned change as change from a purposeful decision to improve a personality or social system, with professional guidance, and set out seven phases of it. StatPearls calls it the Phases of Change Theory, expanding Lewin: a theory of steps. Udod and Wagner call it a seven-step process. Spencer and Cullen describe the 1975 version as stages in a dynamic process: a sequence applying to any intervention. The working definition names a model, a sequence of phases, and the relationship it applies to. It does not say the phases work.
 
 ## Word history
 
@@ -77,7 +92,7 @@ The book was published in 1958 by Harcourt, Brace and World. It was a comparativ
 
 ## Development over time
 
-1958: the book. 1975: Lippitt and Lippitt set out a consultation version with phases including entry, contract formulation, planning for problem solving and taking action, as reported by Spencer and Cullen. Later textbooks in nursing list seven steps. The sources show no other revision.
+1958: the book, with five general phases, the third split into three to make seven (pp. 123, 130). 1975: Lippitt and Lippitt set out a consultation version with phases including entry, contract formulation, planning for problem solving and taking action, as reported by Spencer and Cullen. Later summaries in health care and nursing give seven steps, not all matching the authors' phases. The sources show no other revision.
 
 ## Scope and boundaries
 
@@ -93,7 +108,7 @@ It belongs to planned change theory in the applied behavioral sciences, assuming
 
 ## Mechanism, measurement, and practice
 
-A change agent works with a client system through phases from awareness of need to redefining the relationship. No validated measure of phase progress was found. Nursing education teaches it, and one thesis used indicators for each phase. Evaluation is left to users.
+A change agent works with a client system through phases from the development of a need for change to ending or redefining the relationship. The authors said the phases need not run in order and that change usually moves in cycles (p. 130). No validated measure of phase progress was found. Nursing education teaches it, and one thesis used indicators for each phase. Evaluation is left to users.
 
 ## Evidence
 
@@ -105,11 +120,11 @@ The terms change agent and client system, used in the book, carried on. Lippitt 
 
 ## Debates and critiques
 
-Spencer and Cullen criticize phase approaches for assuming linearity, citing Argyris. They note the 1975 sequence is assumed adequate for any method. Cummings and colleagues question whether Lewin ever built the three-step model that accounts say this one expands. StatPearls notes change theories do not guarantee success. The published lists of seven phases do not match each other.
+The authors did not claim all planned change moves through the phases in order (p. 130). Spencer and Cullen criticize phase approaches for assuming linearity, citing Argyris. They note the 1975 sequence is assumed adequate for any method. Cummings and colleagues question whether Lewin ever built the three-step model that accounts say this one expands. StatPearls notes change theories do not guarantee success. The published lists of seven phases do not match each other.
 
 ## Open questions
 
-The names and count of phases in chapter 6 of the 1958 book, which was not reached. Any controlled test of the model. Watson's and Westley's later work.
+Any controlled test of the model. Watson's and Westley's later work.
 
 ## Proposed links and relations
 
@@ -117,4 +132,4 @@ originators: person:ronald-lippitt (lippitt-watson-westley-1958). related: model
 
 ## Components and dimensions
 
-Two parties, a change agent and a client system, and a sequence of phases. In StatPearls the seven are awareness of need, relationship, problem definition, goals and plans, implementation, acceptance and stabilizing, and redefining the relationship. Udod and Wagner also count seven.
+Two parties, a change agent and a client system, and seven phases. The authors' phases (p. 123): a need for help is discovered; the helping relationship is established; the problem is identified; alternatives are examined and goals set; change efforts are attempted; change is generalized and stabilized; the relationship ends or is redefined. On p. 130 they group these as five general phases, the third split into three. StatPearls gives a similar list; Udod and Wagner give a different seven steps.

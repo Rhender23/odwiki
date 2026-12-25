@@ -1,42 +1,43 @@
 ---
 id: person:jack-gibb
-round: 1
-verdict: fail
+round: 2
+verdict: pass
 reviewed: 2026-12-25
-reviewer_model: claude-opus-5-6
+reviewer_model: "claude-opus-5-6"
 entry_hash: 50845826caf30904
 research_hash: deb004a717825a3f
-checks: { definition: pending, claims: fail, summary: pending, sources: pending, coverage: pending, filler: pass }
-claims_checked: 18
-claims_failed: 10
+checks: { definition: pass, claims: pass, summary: pass, sources: pass, coverage: pass, filler: pass }
+claims_checked: 28
+claims_failed: 0
 ---
 
 ## Findings
 
-**INCOMPLETE REVIEW.** The memorial page (tori-memorial) could not be opened: WebFetch reported its shared budget exhausted on three spaced attempts, and the host is not readable directly. Under the brief, its 10 ledger rows count as failed. That is a limit of this review, not evidence of an error in the entry.
+Round 2. The entry and research file have not changed. Round 1 passed 18 rows and could not open the memorial page. That page opened this round.
 
-Checked 18 of 28 rows; all 18 passed. claims_failed: 10 is made up only of the unopened rows.
+**Checks**
 
-### Not checked (10 rows, all tori-memorial)
+- Claims: pass. 28 rows: 18 carry forward from round 1, and the 10 memorial page rows were checked on the page.
+  - Life dates: the heading gives "(December 20, 1914-January 10, 1995)".
+  - Doctorate: "He holds a doctorate in psychology from Stanford".
+  - Teaching: "has taught at Brigham Young, Michigan State, and the University of Colorado".
+  - Colorado: "also directed the Group Process Laboratory".
+  - NTL (three rows): "served as Director of Research"; co-authored two books with the three NTL founders, one of them *T-Group Theory and Laboratory Method*; "one of the first and most highly regarded T-Group (training group) leaders".
+  - Theory (two rows): "the originator of Trust Level theory"; applied TORI theory "to all forms of organizations".
+  - Association for Humanistic Psychology: "past President".
+- Definition: pass. The opening says who Gibb was, the field, and the NTL role, all supported.
+- Summary: pass. 41 words. The dates and the NTL work are now confirmed.
+- Sources: pass. All four exist, and `consulted` matches the research file.
+- Coverage: pass. Every body sentence traces to a ledger row. `born`, `died`, `roles`, `affiliations`, and `known_for` are supported by the memorial page, as `fact_sources` says.
+- Filler: pass. None found.
 
-Life dates; Stanford doctorate; teaching posts; Group Process Laboratory; director of research and two books; book title; T-group leadership; Trust Level theory; TORI in organizations; Association for Humanistic Psychology presidency. These carry the dates, roles, affiliation, known_for, most of the opening, and the whole Career section. No rewrite is asked for; the next round needs to open https://www.geocities.ws/toritrust/jack_r_gibb.htm.
+**Notes (not failures)**
 
-### Verified
+- The page gives the birthday as December 10 in a later passage. The entry uses years only and records the exact date as a gap, which is right.
+- The memoir on the page says Gibb was born in Magrath, Alberta ("where I was born in 1914"). The birthplace gap could be filled from this after a check of the Lehi, Utah, passage.
+- The memorial page is undated and names no author for the biography. The entry's 2026 follows the repository's use of the access year for web pages.
+- Carried from round 1: Gibb's definition covers a person who "perceives threat or anticipates threat in the group"; the `gibb-1961` address is an edited transcription, not the journal text; and the two faculty studies may share one survey.
 
-- Claims: 11 gibb-1961 rows match, including all six pairs in Table 1. The 4 forward-2011 and 3 czech-2010 rows match the OpenAlex abstracts.
-- Sources: gibb-1961, forward-2011, and czech-2010 exist and match their details. The Forward abstract confirms the 1961 journal citation.
-- Coverage: every body sentence maps to a ledger row; those resting on the memorial page are unconfirmed.
-- Summary: 41 words; the dates and NTL statement are unconfirmed.
-- Filler: none.
+**Opened this round**
 
-### Notes (not failures)
-
-- "what occurs when a person perceives threat": Gibb's sentence continues "or anticipates threat in the group". Better: "what occurs when a person perceives or anticipates threat in a group".
-- The gibb-1961 URL is a transcription of a mimeographed copy, edited to reduce gender-specific wording. It is not the journal text. Say so in the research file.
-- Both studies report 202 randomly selected faculty members, and the 2011 abstract says "part of a larger project". They may share one survey, so do not present them as independent evidence.
-
-### Opened
-
-- https://reagle.org/joseph/2010/conflict/media/gibb-defensive-communication.html
-- https://api.openalex.org/works/doi:10.1080/08824096.2011.541360 (abstract)
-- https://api.openalex.org/works/doi:10.1080/01463373.2010.525158 (abstract)
+- https://www.geocities.ws/toritrust/jack_r_gibb.htm
