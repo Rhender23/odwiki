@@ -2,12 +2,12 @@
 
 Generated 2026-12-25 by `npm run audit`. Do not edit by hand.
 
-Entries: 225. With no flags: 45.
+Entries: 226. With no flags: 45.
 
 | Flag | Count |
 | --- | --- |
 | Citation needed | 12 |
-| Gaps | 411 |
+| Gaps | 413 |
 | Uncited passages | 19 |
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |
@@ -57,6 +57,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Direct influence of cybernetics on early Organization Development practice
 - Gaps: Independent empirical tests of the Viable System Model
 - Gaps: Year of the National Physical Laboratory symposium where Beer presented his paper
+
+### `concept:defensive-routines`
+
+- Gaps: First use of the term
+- Gaps: Relation to psychoanalytic ideas of defense
 
 ### `concept:diagnostic-od`
 

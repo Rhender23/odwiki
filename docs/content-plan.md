@@ -249,6 +249,7 @@ Runs do not choose by hand. `npm run workflow -- pick` applies the order below a
 - concept:od-competencies
 - person:morton-deutsch
 - study:general-motors-tarrytown
+- concept:defensive-routines
 
 ## Phase 10: Directory
 
@@ -279,7 +280,7 @@ The most fundamental, most connected pages, in priority order. Build these first
 ## Phase 1: Founders and foundations
 
 , person:alex-bavelas, organization:a-k-rice-institute, organization:academy-of-management-odc-division, organization:center-for-creative-leadership, organization:grubb-institute, organization:roffey-park, organization:human-systems-dynamics-institute
-, concept:defensive-routines, concept:action-science, concept:high-performance-work-systems, concept:integration-of-individual-and-organization
+, concept:action-science, concept:high-performance-work-systems, concept:integration-of-individual-and-organization
 ## Phase 2: Models
 
 model:organizational-transitions-model, model:bridges-transition-model, model:adkar, model:change-curve, model:greiner-growth-model, model:galbraith-star-model, model:mckinsey-7s, model:leavitt-diamond, model:tpc-framework, model:denison-culture-model, model:hofstede-cultural-dimensions, model:cultural-web, model:firo, model:gibb-trust-model, model:bases-of-social-power, model:model-i-and-model-ii, model:ladder-of-inference, model:immunity-to-change, model:tannenbaum-schmidt-continuum, model:mintzberg-configurations, model:requisite-organization, model:stacey-matrix, model:cynefin, model:theory-u, model:complex-responsive-processes, model:generativity
