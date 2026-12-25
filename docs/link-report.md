@@ -2,7 +2,7 @@
 
 Generated 2026-12-25 by `npm run links`. Do not edit by hand.
 
-Published entries: 246. Planned entries: 166. Links between entries: 2707.
+Published entries: 246. Planned entries: 166. Links between entries: 2709.
 
 ## Most-wanted pages
 
@@ -43,8 +43,6 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `content/concepts/od-ethics.md` mentions "OD Network": link to `organization:od-network`
 - `content/concepts/organizational-effectiveness.md` mentions "Lewin": link to `person:kurt-lewin`
 - `content/concepts/organizational-effectiveness.md` mentions "search": link to `method:search-conference`
-- `content/models/denison-culture-model.md` mentions "Kim Cameron": link to `person:kim-cameron`
-- `content/models/denison-culture-model.md` mentions "Robert Quinn": link to `person:robert-quinn`
 - `content/methods/appreciative-inquiry-summit.md` mentions "Dialogue": link to `method:dialogue`
 - `content/methods/appreciative-inquiry-summit.md` mentions "Future Search": link to `work:future-search`
 - `content/methods/dialogue.md` mentions "search": link to `method:search-conference`
@@ -79,7 +77,7 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `concept:process-vs-content`: 1 in, 5 out
 - `model:adkar`: 1 in, 4 out
 - `model:change-curve`: 0 in, 4 out
-- `model:denison-culture-model`: 0 in, 4 out
+- `model:denison-culture-model`: 0 in, 6 out
 - `model:greiner-growth-model`: 0 in, 2 out
 - `model:johari-window`: 1 in, 3 out
 - `model:leavitt-diamond`: 0 in, 4 out
@@ -312,7 +310,7 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `concept:industrial-democracy`: Date German co-determination was introduced (Herzog describes co-determination and the steel and mining model but gives no dates in the parts read.)
 - `concept:industrial-democracy`: Guild socialism and G. D. H. Cole's version of the idea (In the scope plan; no source opened.)
 - `concept:industrial-democracy`: Meta-analytic evidence on workplace democracy (None opened. Herzog reports Levine and Tyson (1990); Jäger et al. (2021) is a single natural experiment.)
-- `concept:integration-of-individual-and-organization`: McGregor's own statement of the principle (The Human Side of Enterprise was not readable on archive.org; ERIC and web searches gave only paraphrases.)
+- `concept:integration-of-individual-and-organization`: McGregor's own wording of the principle of integration (The Human Side of Enterprise was not readable on archive.org; ERIC and web searches gave only paraphrases.)
 - `concept:integration-of-individual-and-organization`: Who first used the phrase (Not established in any source read.)
 - `concept:internal-and-external-consulting`: Who first used the terms internal and external consultant (Searched OpenAlex, the web and the Internet Archive; the opened sources use the terms without giving a first use.)
 - `concept:internal-and-external-consulting`: Whether internal or external consultants get better results (Pinto and Noah's abstract reports differences in roles, not outcomes; Jones (1969), known only through Nordvall, was not opened.)

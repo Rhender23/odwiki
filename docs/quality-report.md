@@ -2,12 +2,12 @@
 
 Generated 2026-12-25 by `npm run audit`. Do not edit by hand.
 
-Entries: 238. With no flags: 46.
+Entries: 246. With no flags: 46.
 
 | Flag | Count |
 | --- | --- |
 | Citation needed | 12 |
-| Gaps | 433 |
+| Gaps | 451 |
 | Uncited passages | 19 |
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |
@@ -169,7 +169,7 @@ How to clear a flag: find a published source you can open and read, cite it, and
 
 ### `concept:integration-of-individual-and-organization`
 
-- Gaps: McGregor's own statement of the principle
+- Gaps: McGregor's own wording of the principle of integration
 - Gaps: Who first used the phrase
 
 ### `concept:internal-and-external-consulting`
@@ -537,6 +537,7 @@ How to clear a flag: find a published source you can open and read, cite it, and
 
 ### `model:denison-culture-model`
 
+- Gaps: Year the model was first published
 - Gaps: Year the culture survey was first issued
 - Gaps: Evidence that changing culture improves performance
 

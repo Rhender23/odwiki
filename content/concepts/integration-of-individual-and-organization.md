@@ -13,7 +13,7 @@ review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }
 moderation: { locked: false }
 related: [person:chris-argyris, person:douglas-mcgregor, person:mary-parker-follett, model:theory-x-and-theory-y, method:job-enrichment]
 gaps:
-  - item: McGregor's own statement of the principle
+  - item: McGregor's own wording of the principle of integration
     note: The Human Side of Enterprise was not readable on archive.org; ERIC and web searches gave only paraphrases.
   - item: Who first used the phrase
     note: Not established in any source read.
