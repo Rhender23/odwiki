@@ -1,37 +1,30 @@
 ---
 id: person:isabel-menzies-lyth
-round: 1
-verdict: fail
+round: 2
+verdict: pass
 reviewed: 2026-12-25
 reviewer_model: claude-opus-5-6
-entry_hash: b7ec7e9ae4e0935e
-research_hash: 3e7a6312fe10ba1c
-checks: { definition: pass, claims: fail, summary: pass, sources: pass, coverage: pass, filler: pass }
-claims_checked: 25
-claims_failed: 1
+entry_hash: 520d2f9284592e6c
+research_hash: fef355a80c8cbf71
+checks: { definition: pass, claims: pass, summary: pass, sources: pass, coverage: pass, filler: pass }
+claims_checked: 26
+claims_failed: 0
 ---
 
 ## Findings
 
-Required fix:
+All 26 ledger rows count as checked. The changed and new rows, and the lawlor-2009 and lyth-children rows, were read this round. The rest are unchanged and were confirmed in round 1. The one round 1 failure is fixed.
 
-1. **Claims (second-hand quotation).** 'A patient might be spoken of as "the liver in bed 10" rather than by name [@payne-review]' gives a phrase from the 1959 study without saying it comes through a reviewer. The original was not opened. Payne reports it as a phrase Menzies Lyth heard used in place of a patient's name. Replace with: 'William Payne, reviewing the study, reports that Menzies heard a patient spoken of as "the liver in bed 10" rather than by name [@payne-review].' Change the ledger claim to match.
+- **Definition: pass.** Unchanged since round 1.
+- **Claims: pass.**
+  - Payne: "Instead of referring to patients by name even, Menzies Lyth heard such references as 'the liver in bed 10'." The entry now presents this as Payne's report.
+  - lyth-montreal: the abstract says "Non-psycho-analytically oriented consultants may do only role and structure analysis and suggest changes that cannot effectively be implemented because parallel changes in work culture have not been achieved." The entry now keeps the qualifier.
+  - lawlor-2009: the abstract cites the paper as "[1960] ... Human Relations, 13, 95-121", which supports the added year.
+- **Summary: pass.** 45 words. Unchanged since round 1.
+- **Sources: pass.** All ten were confirmed in round 1. `fact_sources.roles` now includes whitwell-2002, the source for the consultant role.
+- **Coverage: pass.** Every changed sentence has a ledger row.
+- **Filler: pass.** None found.
 
-Checks:
+Note (not a failure): the records disagree on the year of `lyth-children`. OpenAlex gives 1995, which the entry now uses. Crossref gives September 11, 2002, for the same DOI, whose ISBN is marked electronic. Both have support; the research file should record the difference.
 
-- **Definition: pass.** "A psychoanalyst who studied how institutions handle anxiety" matches Wikipedia ("known for her work on unconscious mechanisms in institutional settings") and the 1990 Montreal abstract.
-- **Claims: fail.** All 25 rows were checked. Every excerpt was found; one row fails for the reason above.
-- **Summary: pass.** 46 words, plain, and supported.
-- **Sources: pass.** All ten exist, and `consulted` matches the research file.
-- **Coverage: pass.** Every sentence traces to a ledger row, and the frontmatter facts are supported.
-- **Filler: pass.** No praise or stock phrases found.
-
-Notes (not failures):
-
-- `fact_sources.roles` should add `whitwell-2002`. It is the source that calls Menzies Lyth an organizational consultant from the Tavistock Institute. The Times obituary says "a group-relations consultant".
-- The body never dates the nursing study. The Lawlor abstract gives 1960 for the *Human Relations* article: "The report appeared in *Human Relations* in 1960 as...". The ledger already has the year.
-- The Montreal abstract limits its point to "Non-psycho-analytically oriented consultants". The entry says "Consultants who analyze only roles and structures", which is fair but drops that qualifier.
-- `lyth-children` is dated 2002. OpenAlex gives 1995, and Crossref returned nothing. Confirm the year.
-- The Payne PDF prints the issue number (249) but no date, as the research file says.
-
-Opened: https://en.wikipedia.org/wiki/Isabel_Lyth ; https://www.johnwhitwell.co.uk/child-care-scrapbook/isabel-menzies-lyth/ ; https://www.johnwhitwell.co.uk/cotswold-community-scrapbook/milestones-eric-miller-1924-2002/ ; https://blogs.bmj.com/bmj/2014/01/09/richard-smith-work-from-the-1950s-that-can-help-us-reform-healthcare-today ; https://www.crimeandjustice.org.uk//sites/default/files/2025-05/PSJ%20249%20Social%20systems_0.pdf (these four through WebFetch); OpenAlex records (with abstracts) for 10.4324/9780429479076-5, 10.4324/9780203135129-24, 10.1177/1359104509339545, 10.4324/9780429480300-10, 10.1177/1350508416668191.
+Opened this round: https://www.crimeandjustice.org.uk//sites/default/files/2025-05/PSJ%20249%20Social%20systems_0.pdf (WebFetch); OpenAlex abstracts for 10.4324/9780429479076-5, 10.4324/9780203135129-24, and 10.1177/1359104509339545; Crossref record for 10.4324/9780203135129-24.

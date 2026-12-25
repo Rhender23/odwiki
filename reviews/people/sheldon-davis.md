@@ -1,47 +1,39 @@
 ---
 id: person:sheldon-davis
-round: 1
-verdict: fail
+round: 2
+verdict: pass
 reviewed: 2026-12-25
 reviewer_model: claude-opus-5-6
-entry_hash: 203e3ce3ee3f9301
-research_hash: 54aeb646088846e0
-checks: { definition: pass, claims: fail, summary: fail, sources: pass, coverage: fail, filler: pass }
-claims_checked: 17
-claims_failed: 2
+entry_hash: b17a9dcb7689ac25
+research_hash: b361d2b77872df3b
+checks: { definition: pass, claims: pass, summary: pass, sources: pass, coverage: pass, filler: pass }
+claims_checked: 15
+claims_failed: 0
 ---
 
 ## Findings
 
-Checked all 17 ledger rows; 2 failed. The living-person rules were applied strictly.
+All 15 ledger rows count as checked. The 8 davis-1967 rows were re-read, and both new rows were checked against their sources. The 5 vollmer-1968 rows are unchanged and were confirmed in round 1. All three round 1 failures are fixed: the 1969 paper, the Nord material, and "a California company" are gone.
 
-### Living-person check
+**Living-person check: pass.** The entry states only a published 1967 affiliation, one article and its content, and a citation of that article. It has no birth date, family, health, finances, contact details, or photo. It does not say that Davis led the effort. Title, years, and education are listed as gaps. The unverified lead about a later employer is gone from the research file.
 
-- Private life: nothing found. The entry has no birth date, family, health, finances, contact details, or photo.
-- Career: the only sourced career fact is the 1967 affiliation, "Industrial Relations, TRW Systems Redondo Beach, California". The entry claims no job title, years, education, or leadership of the effort, and lists the first three as gaps. Failures 1 and 2 are the unsupported statements that remain.
+**New sources**
 
-### Failures
+- golembiewski-blumberg-1967: title, journal, volume, issue, pages, and authors match Crossref. The abstract says "Numerous observers have cited the necessity and positive consequences of 'confronting' in organizations (Davis,:1967; Greiner, 1967 ...; Lorsch, 1965 ...)". The abstract gives only a surname, so the identity was tested: the article's Crossref reference list includes DOI 10.1177/002188636700300101, which is this person's article.
+- wikipedia-shepard: the page says Shepard "served as principal consultant to TRW Systems in the applications of behavioral science to organizations and teams". The entry's sentence matches. It is about Shepard and claims no tie to Davis.
 
-1. **Claims, summary.** "With [[person:robert-tannenbaum|Robert Tannenbaum]], Davis wrote "Values, Man, and Organizations" (1969) [@worley-2020]." and, in the summary, "In 1969, Davis co-wrote a paper on values with Robert Tannenbaum." The opened sources (Springer reference list, Nord abstract) name the co-author only as "S. A. Davis". The research file says the match to Sheldon A. Davis of TRW was made "by name and initial". No opened source makes that match. For a living person this is an unsourced attribution. Open a source that gives the full name or the TRW affiliation for the 1969 paper, and add a ledger row. Otherwise cut the whole Values section, the summary sentence, person:robert-tannenbaum from related, and the worley-2020 and nord-1978 sources.
-2. **Summary, coverage.** "Sheldon A. Davis worked in industrial relations at TRW Systems, a California company." The source gives a Redondo Beach address for the author's department. It does not say TRW Systems was a California company. Replace with: "Sheldon A. Davis worked in industrial relations at TRW Systems in Redondo Beach, California, as of 1967."
-3. **Claims.** "Walter Nord later said that many of the values the two summarized were worth promoting [@nord-1978]." The Nord abstract says: "In many ways the values summarized by Tannenbaum and Davis ... are values I would like to promote." That is not a statement that many (some, but not all) of the values are worth promoting. If the section stays, replace with: "Walter Nord later said that in many ways the values the two summarized were ones Nord would like to promote [@nord-1978]."
+**Checks**
 
-### Verified
+- **Definition: pass.** Rests on the 1967 article record and its printed affiliation.
+- **Claims: pass.** See above.
+- **Summary: pass.** 42 words, all supported by the 1967 record.
+- **Sources: pass.** All four exist, and `consulted` matches the research file.
+- **Coverage: pass.** Every sentence and frontmatter fact has a ledger row.
+- **Filler: pass.** None found.
 
-- Definition: names Davis by the 1967 article and affiliation; both are in the article record.
-- Claims: 8 davis-1967 rows match the Crossref and OpenAlex record. The 5 vollmer-1968 rows match printed pp. 19-21 and note 6. The other 2 nord-1978 rows match.
-- Sources: all four exist and match their descriptions.
-- Filler: none.
+Notes (not failures):
 
-### Notes (not failures)
+- The Shepard sentence gives no date, because the source gives none. No opened source says Shepard and Davis worked together, so later edits should not imply it.
+- The research file could record that the Crossref reference list confirms which Davis is cited.
 
-- "written from the company's industrial relations function" reads more into an affiliation line than it says. Better: "The article lists Davis's affiliation as Industrial Relations, TRW Systems, Redondo Beach, California [@davis-1967]."
-- If the Values section is cut, two independent sources remain (davis-1967 and vollmer-1968), though the report relies partly on the article.
-- The research file carries an unverified lead about a later employer. It is marked unused and is not in the entry. Consider removing it, since this is a living person.
-
-### Opened
-
-- https://api.crossref.org/works/10.1177/002188636700300101 and the OpenAlex record for the same DOI
-- https://apps.dtic.mil/sti/pdfs/AD0684168.pdf
-- https://link.springer.com/chapter/10.1007/978-3-319-49820-1_25-3
-- https://api.openalex.org/works/doi:10.1287/inte.8.2.61 (abstract)
+Opened this round: OpenAlex abstracts for 10.1177/002188636700300101 and 10.1177/002188636700300407; https://api.crossref.org/works/10.1177/002188636700300407 (record and reference list); https://en.wikipedia.org/wiki/Herbert_A._Shepard.
