@@ -1,13 +1,13 @@
 # Quality report
 
-Generated 2026-12-23 by `npm run audit`. Do not edit by hand.
+Generated 2026-12-25 by `npm run audit`. Do not edit by hand.
 
-Entries: 193. With no flags: 42.
+Entries: 204. With no flags: 42.
 
 | Flag | Count |
 | --- | --- |
 | Citation needed | 12 |
-| Gaps | 355 |
+| Gaps | 382 |
 | Uncited passages | 19 |
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |
@@ -81,6 +81,12 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Unverified sources: argyris-1977 is not marked verified
 - Long sentences: 45 words: "Double-loop learning describes the moment an individual or organizatio…"
 
+### `concept:entry-and-contracting`
+
+- Gaps: Who first used these terms in Organization Development
+- Gaps: Year Weisbord's contract article first appeared
+- Gaps: Tested effects of contracting on results
+
 ### `concept:feedback`
 
 - Citation needed: 3 statement(s) marked [citation needed]
@@ -129,6 +135,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Guild socialism and G. D. H. Cole's version of the idea
 - Gaps: Meta-analytic evidence on workplace democracy
 
+### `concept:intervention`
+
+- Gaps: Who first used the term in Organization Development
+- Gaps: French and Bell's definition
+
 ### `concept:laboratory-training`
 
 - Gaps: Why the training was called a laboratory
@@ -157,12 +168,20 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Authors and revision history of the OD Institute code
 - Gaps: Current OD Network ethics guidance
 
+### `concept:od-values`
+
+- Gaps: Who first set out the values of Organization Development
+
 ### `concept:open-systems`
 
 - Gaps: Year Bertalanffy first published the open-system concept
 - Gaps: Katz and Kahn's own list of the characteristics of open systems
 - Gaps: Critiques of the organism analogy in organization theory
 - Gaps: Use of the concept by Miller and Rice and the Tavistock group
+
+### `concept:organization-design`
+
+- Gaps: Who first used the phrase "organization design"
 
 ### `concept:organization-development`
 
@@ -229,6 +248,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 ### `concept:planned-change`
 
 - Gaps: First known use of the term
+
+### `concept:process-vs-content`
+
+- Gaps: Who first paired the terms "process" and "content" for groups
 
 ### `concept:psychological-safety`
 
@@ -306,6 +329,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Unverified sources: cooperrider-srivastva-1987 is not marked verified
 - Unverified sources: cooperrider-whitney-2005 is not marked verified
 
+### `method:confrontation-meeting`
+
+- Gaps: Why Beckhard chose the name confrontation meeting
+- Gaps: Controlled studies of results
+
 ### `method:dialogue`
 
 - Gaps: Originator of the method and the year it was introduced
@@ -333,6 +361,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 
 - Gaps: Year Gestalt OD emerged as a distinct approach
 - Gaps: Who first described the cycle of experience
+
+### `method:intergroup-conflict-resolution`
+
+- Gaps: Full steps of the Blake, Shepard, and Mouton method
+- Gaps: Controlled evaluation in organizations
 
 ### `method:large-group-interventions`
 
@@ -388,6 +421,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@marrow-1969] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: bradford-gibb-benne-1964 is not marked verified
 - Unverified sources: marrow-1969 is not marked verified
+
+### `method:team-building`
+
+- Gaps: First use of the term team building
+- Gaps: Long-term effects on teams
 
 ### `method:whole-scale-change`
 
@@ -640,6 +678,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: His role in the farmworker movement and other social movements
 - Gaps: Year the World Café Community Foundation was founded
 - Gaps: Independent assessments of his work
+
+### `person:david-kolb`
+
+- Gaps: Doctoral adviser
+- Gaps: Independent tests of the Learning Style Inventory
 
 ### `person:donald-schon`
 
@@ -975,6 +1018,15 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Whether the Managerial Grid was developed in these programs
 - Gaps: Whether the Humble Oil field research was part of these programs
 
+### `study:general-motors-tarrytown`
+
+- Gaps: Full citation of Guest's 1979 account of the program
+- Gaps: Full name and role of Guest, the program's chronicler
+- Gaps: Years the program ran and how it ended
+- Gaps: Identity of the outside party that trained supervisors and workers
+- Gaps: Number of employees taking part
+- Gaps: Union-side critiques of the program
+
 ### `study:harwood-studies`
 
 - Sources not confirmed by reading: [@burnes-2007] supports text, but what was read is not recorded (set consulted)
@@ -1021,6 +1073,14 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Names of the wire drawing, mechanical assembly, and fertilizer sites
 - Gaps: Measured productivity and job results at each site
 - Gaps: Year the program ended
+
+### `study:rushton-mining-experiment`
+
+- Gaps: Names and institution of the external research team
+- Gaps: Whether Trist, Susman, and Brown (1977) and Trist (1981) describe this mine
+- Gaps: Year and manner in which the project ended
+- Gaps: Federal agency that funded the research team
+- Gaps: Findings of Goodman's 1979 book-length evaluation
 
 ### `study:volvo-uddevalla`
 

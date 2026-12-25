@@ -1,6 +1,6 @@
 # Link report
 
-Generated 2026-12-23 by `npm run links`. Do not edit by hand.
+Generated 2026-12-25 by `npm run links`. Do not edit by hand.
 
 Published entries: 193. Planned entries: 219. Links between entries: 2256.
 
