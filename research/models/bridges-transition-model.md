@@ -2,14 +2,60 @@
 id: model:bridges-transition-model
 kind: model
 living: false
-status: in-progress
-researcher_model: ""
+status: complete
+researcher_model: claude-sonnet-5-6
 researched: 2026-12-25
-searches: []
-sources_read: []
-claims: []
-working_definition: ""
-definition_tests: { not_circular: fail, not_defined_by_effects_or_causes: fail, says_what_it_is_not_only_what_it_is_not: fail, not_too_broad: fail, not_too_narrow: fail }
+searches:
+  - { where: "OpenAlex", query: "William Bridges managing organizational transitions" }
+  - { where: "OpenAlex", query: "Bridges neutral zone van Gennep liminality transition model" }
+  - { where: "OpenAlex", query: "Bridges transition model critique neutral zone; Bridges transition model nursing" }
+  - { where: "Crossref", query: "William Bridges transitions managing" }
+  - { where: "web search", query: "William Bridges neutral zone van Gennep rites of passage transition model interview obituary" }
+  - { where: "archive.org", query: "creator:(William Bridges) title:transition" }
+sources_read:
+  - { id: bridges-interview, tier: primary, read: excerpt, note: "Interview with Bridges on Tom Peters's site; Bridges's own words; undated. Read through short quotations." }
+  - { id: bridges-bio, tier: tertiary, read: excerpt, note: "Biography on the site of Bridges's firm; promotional." }
+  - { id: atd-obituary-2013, tier: secondary, read: excerpt, note: "Obituary from the training profession's association." }
+  - { id: wikipedia-bridges, tier: tertiary, read: full-text, note: "Short encyclopedia page with few inline citations." }
+  - { id: wikipedia-change-management, tier: tertiary, read: full-text, note: "Encyclopedia article; used for one publication fact." }
+  - { id: lamm-2018, tier: secondary, read: full-text, note: "Peer-reviewed study of change in land-grant universities, with a review of change theories." }
+  - { id: aagaard-2022, tier: secondary, read: full-text, note: "First-person account of a curriculum change by a participant; not an independent evaluation." }
+  - { id: copson-eaton-2024, tier: secondary, read: full-text, note: "Peer-reviewed theoretical discussion applying the model; no outcome data." }
+  - { id: phillips-klein-2022, tier: secondary, read: full-text, critical: true, note: "Peer-reviewed comparison of 16 change models; cautions are about change models generally." }
+claims:
+  - { claim: "Bridges was an American author, speaker, and organizational consultant who lived from 1933 to 2013.", source: wikipedia-bridges, location: "lead", excerpt: "William Bridges (1933 – February 17, 2013) was an American author, speaker, and organizational consultant.", read: full-text }
+  - { claim: "Bridges says a transition is the psychological process of adapting to change.", source: wikipedia-bridges, location: "lead", excerpt: "transition is the psychological process of adapting to change.", read: full-text }
+  - { claim: "Transition has three phases: letting go of the past, the neutral zone, and making the new beginning.", source: wikipedia-bridges, location: "lead", excerpt: "Transition consists of three phases: letting go of the past, the \"neutral zone\"", read: full-text }
+  - { claim: "Bridges distinguished change from transition.", source: bridges-interview, location: "interview", excerpt: "I distinguish between change and transition.", read: excerpt }
+  - { claim: "Bridges said change involved doing the new thing while transition involved letting go of the old.", source: bridges-interview, location: "interview", excerpt: "Whereas change involved finding the new, doing the new thing, transition involved letting go of the old.", read: excerpt }
+  - { claim: "Bridges called the middle phase a neutral zone, an in-between phase.", source: bridges-interview, location: "interview", excerpt: "this neutral zone, this in-between phase", read: excerpt }
+  - { claim: "Bridges described it as a time when you do not have an identity.", source: bridges-interview, location: "interview", excerpt: "when you don't have an identity.", read: excerpt }
+  - { claim: "The obituary says Bridges held that change was situational while transition was psychological.", source: atd-obituary-2013, location: "body", excerpt: "while change was situational, transition was psychological.", read: excerpt }
+  - { claim: "Bridges published Transitions in 1979, by the obituary's account.", source: atd-obituary-2013, location: "body", excerpt: "in 1979, published Transitions: Making Sense of Life’s Changes.", read: excerpt }
+  - { claim: "The firm's biography dates Transitions to 1980.", source: bridges-bio, location: "books", excerpt: "Transitions: Making Sense of Life's Changes, 1980", read: excerpt }
+  - { claim: "Managing Transitions was first published in 1991.", source: wikipedia-change-management, location: "history", excerpt: "The first edition of Managing Transitions: Making the Most of Change by William Bridges was published in 1991.", read: full-text }
+  - { claim: "Bridges taught literature at Mills College and resigned in the mid-1970s to write.", source: atd-obituary-2013, location: "body", excerpt: "In the mid-70s he resigned from his position at Mills College to continue writing", read: excerpt }
+  - { claim: "Bridges taught a course called Being in Transition.", source: atd-obituary-2013, location: "body", excerpt: "decided to teach a course called “Being in Transition.”", read: excerpt }
+  - { claim: "The obituary says the human potential movement around Esalen and Berkeley influenced Bridges.", source: atd-obituary-2013, location: "body", excerpt: "He was influenced by the human potential movement, then developing around The Esalen Institute and at Berkeley", read: excerpt }
+  - { claim: "The firm's biography says Bridges's own experience with transitions started the investigation.", source: bridges-bio, location: "biography", excerpt: "trying to negotiate significant transitions in his own life was the catalyst", read: excerpt }
+  - { claim: "Bridges held that Western culture offers few rites of passage for these stages.", source: bridges-bio, location: "biography", excerpt: "few rituals or rites of passage to mark the passage through these stages", read: excerpt }
+  - { claim: "Bridges called the neutral zone a threshold state between the old life and the new.", source: bridges-bio, location: "biography", excerpt: "a threshold state that exists between the old life and the new.", read: excerpt }
+  - { claim: "Lamm and coauthors describe the model as cyclical, with the end of one cycle the start of the next.", source: lamm-2018, location: "p. 207", excerpt: "change can be conceived as cyclical, with the end of one cycle serving as the start for the next.", read: full-text }
+  - { claim: "Lamm and coauthors write that organizations are most vulnerable in the neutral zone.", source: lamm-2018, location: "p. 207", excerpt: "This neutral zone is when organizations are most vulnerable", read: full-text }
+  - { claim: "Lamm and coauthors report that, per Bridges, the new beginning should rest on purpose, a clear vision, a plan, and roles for everyone.", source: lamm-2018, location: "p. 207", excerpt: "the new beginning should be grounded in the purpose behind the experienced change, a clear vision", read: full-text }
+  - { claim: "Lamm and coauthors say the model is less prescriptive and highlights the disquiet to expect in change, citing Cameron and Green.", source: lamm-2018, location: "p. 207", excerpt: "instead it tends to highlight the disquiet that one should expect during change", read: full-text }
+  - { claim: "Washington University School of Medicine began a curriculum transformation in 2018 informed by Kotter and Bridges.", source: aagaard-2022, location: "abstract", excerpt: "informed by the change leadership principles of James Kotter and William Bridges.", read: full-text }
+  - { claim: "Kotter's steps guided the strategic plan and Bridges guided the human side.", source: aagaard-2022, location: "process", excerpt: "served as an important guidepost for managing the human elements of change.", read: full-text }
+  - { claim: "The school identified those with the most to lose and tried to engage and support them.", source: aagaard-2022, location: "process", excerpt: "We proactively identified those individuals with the most to lose and attempted to engage them", read: full-text }
+  - { claim: "The school reported that the neutral zone lasted from 2018 to 2020 and was filled with anxiety and disorientation.", source: aagaard-2022, location: "process", excerpt: "lasted from 2018–2020, and was filled with anxiety and disorientation.", read: full-text }
+  - { claim: "The school launched the new curriculum in September 2020 despite the pandemic.", source: aagaard-2022, location: "abstract", excerpt: "we were able to launch the new curriculum in September 2020.", read: full-text }
+  - { claim: "Copson and Eaton applied the model to newly qualified paramedics entering primary care.", source: copson-eaton-2024, location: "body", excerpt: "Bridges’ Transition Model is applied to NQP transition to primary care", read: full-text }
+  - { claim: "Phillips and Klein included Bridges among 16 change models and frameworks.", source: phillips-klein-2022, location: "Method and Table 1", excerpt: "shows the 16 models and frameworks that we analyzed", read: full-text }
+  - { claim: "Phillips and Klein reported little empirical evidence for preferring any change management model.", source: phillips-klein-2022, location: "Introduction", excerpt: "There is little empirical evidence that supports a preferred change management model", read: full-text }
+  - { claim: "Phillips and Klein noted that stakeholders may complete steps at different times.", source: phillips-klein-2022, location: "Introduction", excerpt: "Different stakeholders within an organization may complete steps at different times", read: full-text }
+  - { claim: "In the neutral zone the past is gone but the new is not yet fully present.", source: wikipedia-bridges, location: "lead", excerpt: "where the past is gone but the new isn't fully present", read: full-text }
+working_definition: "A model, set out by William Bridges, of the inner psychological transition people go through during a change, in three phases: an ending, a neutral zone, and a new beginning."
+definition_tests: { not_circular: pass, not_defined_by_effects_or_causes: pass, says_what_it_is_not_only_what_it_is_not: pass, not_too_broad: pass, not_too_narrow: pass }
 ---
 
 ## Scope plan
@@ -38,60 +84,61 @@ definition_tests: { not_circular: fail, not_defined_by_effects_or_causes: fail, 
 
 ## Definitions compared
 
-TODO: Every major definition, side by side and attributed. For each: what kind of thing it calls the concept, what it applies to (person, group, organization), essential features, dimensions, stability. End with the working definition and why it passes the tests.
+Bridges, as summarized on Wikipedia: transition is the psychological process of adapting to change, in three phases. Bridges in interview: transition is letting go of the old, change is doing the new thing. The obituary: change is situational, transition psychological. Lamm and coauthors: an organizational model about managing the transitions that go with change, cyclical, describing the disquiet to expect. The working definition names a model of an inner process with three phases, which excludes models of organizational states and steps.
 
 ## Word history
 
-TODO: Who coined the term, first known use, the field and meaning it was borrowed from (if any), and how the meaning shifted. Aliases and older names.
+Bridges taught a course called "Being in Transition" and published Transitions (1979 or 1980), then Managing Transitions (1991). The middle phase is the "neutral zone." No opened source says where the term neutral zone was borrowed from. The phrase "rites of passage" appears in the firm biography as something Western culture mostly lacks.
 
 ## Intellectual lineage
 
-TODO: The earlier ideas, disciplines, and thinkers it grew from.
+The obituary names the human potential movement at Esalen and Berkeley as an influence, along with Emerson. The firm biography says Bridges's own experience of transitions started the work. Not found: any opened source tying the neutral zone to van Gennep or Turner.
 
 ## Historical context
 
-TODO: When and where it emerged, at which institutions, and what problem it was answering.
+Bridges taught literature at Mills College and left in the mid-1970s. A 1970 training program in humanistic and depth psychology and the Being in Transition course came before the books. The obituary places Bridges among the human potential movement of that period.
 
 ## Development over time
 
-TODO: Key works in order, revisions, and splits.
+1979 or 1980: Transitions, about personal change. 1986: an Organizational Dynamics article (not opened). 1991: Managing Transitions, applying the idea to organizations. Later editions include a fourth with Susan Bridges in 2017, per the paramedic article's reference list. No opened source describes changes between editions.
 
 ## Scope and boundaries
 
-TODO: Where the concept applies and where it does not.
+The model concerns what happens to people inwardly during change. It has been applied to individuals (career moves of paramedics) and to organizations (a medical school). It does not describe the tasks of planning the external change; the medical school used Kotter for that.
 
 ## Neighboring concepts
 
-TODO: How it differs from the concepts it is most often confused with.
+External change is the situation; transition is the inner process (Bridges). Kotter's steps were used alongside it for planning (Aagaard). Schlossberg's transition model is a separate model that the paramedic article used first. Lewin's stages are not compared in the opened sources.
 
 ## Theoretical fit
 
-TODO: The theory it belongs to and the assumptions that come with it.
+It is a stage or phase account of adjusting to change, with loss and ambiguity central. The opened sources do not tie it to a formal theory. The paramedic article treats it as one of several transition theories. It assumes people need time to let go before they can take on something new.
 
 ## Mechanism, measurement, and practice
 
-TODO: How it works, how it has been measured, how it is used.
+People end the old, pass through an in-between period, and begin the new. In practice users identify what is being lost, support people through the in-between period, and mark the new beginning. Not found: an instrument that measures the phases.
 
 ## Evidence
 
-TODO: What empirical support exists and how strong it is (a meta-analysis outweighs a case study).
+Not found: a controlled test of the phases. The medical school account is a participant's report and the paramedic article is theoretical. Phillips and Klein report little empirical evidence for preferring any change management model.
 
 ## Downstream consequences
 
-TODO: Later concepts, methods, and practices it led to, and its spread into everyday language.
+The model is used in education, healthcare, and change management reviews: a medical school curriculum, newly qualified paramedics, land-grant universities. It appears among 16 models in Phillips and Klein's review. Its spread into everyday language about change was not traced to an opened source.
 
 ## Debates and critiques
 
-TODO: Competing views, each cited. Where sources disagree, say so.
+No critique aimed only at this model was opened. Lamm and coauthors note it is less prescriptive than other models. Phillips and Klein caution that change models lack strong evidence and that stakeholders may move at different times. The year of Transitions differs between accounts.
 
 ## Open questions
 
-TODO: What no source you opened can settle. These become gaps on the page.
+The first edition year of Transitions (1979 or 1980) is unsettled. The source of the term neutral zone was not found. The books and the 1986 article were not opened. No controlled evaluation was found.
 
 ## Proposed links and relations
 
-TODO: Entries to link and relation fields to fill, each with the supporting source.
+originators: person:william-bridges (planned). related: model:organizational-transitions-model, model:lewins-change-model, model:kotter-eight-steps, model:adkar, organization:esalen-institute (atd-obituary-2013).
 
 ## Components and dimensions
 
-TODO
+Three phases: ending (letting go of the past), neutral zone (in-between period), and new beginning. Lamm and coauthors add that the sequence repeats: a new beginning becomes the ending state of the next cycle. One dimension separates external change from inner transition.
+

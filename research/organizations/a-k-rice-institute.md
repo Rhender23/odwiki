@@ -33,6 +33,7 @@ claims:
   - { claim: "Miller supported the formation of the A. K. Rice Institute and sustained Rice's tradition after Rice's death.", source: lawlor-sher-2026, location: "chapter abstract", excerpt: "influencing programmes across Europe, Israel, Africa, Australia, India and the USA, and supporting the formation of the A.K. Rice Institute.", read: abstract }
   - { claim: "Fraher wrote that the institute was developed to work within the Tavistock tradition in America.", source: fraher-2002, location: "abstract", excerpt: "the evolution of the A. K. Rice Institute (AKRI) that was developed to work within the Tavistock tradition in America.", read: excerpt }
   - { claim: "Fraher wrote that the institute had maintained limited primary sources and generated few historical records.", source: fraher-2002, location: "abstract", excerpt: "Since the AKRI has maintained limited primary sources and generated few historical records", read: excerpt }
+  - { claim: "Fraher's study followed the export of the Tavistock method to the United States and the evolution of the institute.", source: fraher-2002, location: "abstract", excerpt: "It follows the exportation of the Tavistock method to the United States and the evolution of the A. K. Rice Institute", read: excerpt }
   - { claim: "The institute's board acknowledged a failure to address systemic racism in the organization and a history of ignoring harms to people of African descent within it.", source: akri-reparation-2023, location: "p. 1", excerpt: "Our history of ignoring the harms done to people of African descent within AKRI", read: excerpt }
   - { claim: "The board acknowledged that people of African descent had been sparse in positions of power in the institute until the past few years.", source: akri-reparation-2023, location: "p. 4", excerpt: "prior to the past few years, their presence in positions of power within the institute have been sparse", read: excerpt }
   - { claim: "The board apologized for not actively addressing the psychological harm experienced by people of African descent.", source: akri-reparation-2023, location: "p. 2", excerpt: "We apologize for not actively addressing the psychological harm experienced by people of African descent", read: excerpt }
@@ -57,7 +58,7 @@ Margaret Rioch (1907 to 1996), American psychotherapist, founder (wikipedia-rioc
 
 ## Influence
 
-The institute calls itself the largest group relations organization in the world, a claim not checked by an outside source. Fraher (2002) traces how it carried the Tavistock method in America, and notes that it kept few historical records. The later chapters of that study were not read.
+The institute calls itself the largest group relations organization in the world, a claim not checked by an outside source. Fraher (2002) follows the export of the Tavistock method to the United States and the evolution of the institute, and notes that it kept few historical records. The later chapters of that study were not read.
 
 ## Current status
 

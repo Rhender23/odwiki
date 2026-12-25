@@ -103,7 +103,7 @@ The institute's approach rests mainly on the work of the British psychoanalyst [
 
 ## Influence
 
-The institute describes itself as the largest group relations organization in the world [@akri-about]. A doctoral study of the movement followed how the Tavistock method moved to the United States through the institute. It noted that the institute had kept limited primary sources and produced few historical records [@fraher-2002].
+The institute describes itself as the largest group relations organization in the world [@akri-about]. A doctoral study of the movement followed the export of the Tavistock method to the United States and the evolution of the institute. It noted that the institute had kept limited primary sources and produced few historical records [@fraher-2002].
 
 ## Race and reparation
 

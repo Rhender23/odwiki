@@ -1,39 +1,30 @@
 ---
 id: concept:defensive-routines
-round: 2
-verdict: fail
+round: 3
+verdict: pass
 reviewed: 2026-12-25
 reviewer_model: claude-opus-5-6
 entry_hash: a82717fe8e274709
-research_hash: 3b2bb2d3421a6aad
-checks: { definition: pass, claims: fail, summary: pass, sources: pass, coverage: pass, filler: pass }
-claims_checked: 27
-claims_failed: 1
+research_hash: f19c2cc9a677a6e8
+checks: { definition: pass, claims: pass, summary: pass, sources: pass, coverage: pass, filler: pass }
+claims_checked: 28
+claims_failed: 0
 ---
 
 ## Findings
 
-Round 2. One ledger row fails. The entry text itself needs no change. Unchanged rows confirmed in round 1 carry forward; the changed excerpts were checked against freshly opened text.
+Round 3. All 28 ledger rows pass. The five argyris-1991 rows were checked again against the opened article. The other 23 rows are unchanged since round 2 and carry forward from rounds 1 and 2.
 
-- **Claims: fail (1 row).** argyris-1991, "In Argyris's consulting-firm case, a team met after a project and laid the fault with others, including clients and managers."
-  - The excerpt reads: "The team's own managers were unavailable and poorly prepared. The professionals kept insisting that the fault lay with others." It is printed as one passage, but the source has no such passage. The sentence after "poorly prepared." is "At times, our managers were not up to speed before they walked into the client meetings." The second sentence comes several paragraphs later, on another page.
-  - The excerpt also shows nothing about clients, which the claim and the entry both name.
-  - The claim is true. The source says "The clients were uncooperative and arrogant." and "The team's own managers were unavailable and poorly prepared."
-  - Replace the one row with two:
-    - claim "In Argyris's consulting-firm case, a team reviewing a project blamed clients."; excerpt "The clients were uncooperative and arrogant."
-    - claim "The same team blamed its own managers."; excerpt "The team's own managers were unavailable and poorly prepared."
-  - Leave the next row ("The team repeatedly refused to examine its own role.") as it is. Its excerpt, "The professionals kept insisting that the fault lay with others.", is real text.
+- **Claims: pass.** The round 2 failure is fixed: the joined excerpt is now two rows, and each excerpt is one real sentence. Confirmed at the pages given:
+  - p. 6: "The clients were uncooperative and arrogant."
+  - p. 6: "The team's own managers were unavailable and poorly prepared."
+  - p. 7: "The professionals kept insisting that the fault lay with others."
+  - p. 8: "encourages individuals to keep private the premises, inferences, and conclusions that shape their behavior"
+  - p. 8: "a closed loop, remarkably impervious to conflicting points of view."
 - **Definition: pass.** Names the kind (actions and policies), the level (people and units), and the purpose. Not circular.
 - **Summary: pass.** 46 words, supported by Yang and Clark. Unchanged.
-- **Sources: pass.** All five exist and are described accurately. The new yang-2025 link opens the published article.
-- **Coverage: pass.** The Argyris definition is now marked as quoted by Yang and colleagues and dated 1993, which p. 974 supports. The employee silence sentence is now limited to individual-level routines, as p. 981 says.
+- **Sources: pass.** All five exist and are described accurately. Unchanged.
+- **Coverage: pass.** The entry text is unchanged since round 2. The article confirms that the example team met to review a recent consulting project.
 - **Filler: pass.** None found.
 
-Changed excerpts confirmed as real text:
-- clark-2021, p. 37: "It appears that Model I is learned through socialization in childhood and is later reinforced throughout society." This is one continuous sentence as printed.
-- yang-2025: the causes of the threat (p. 974), psychological safety (p. 982), job satisfaction (p. 982), and discriminant validity (p. 981).
-
-Note (not a failure):
-- argyris-1991 page numbers: this reading placed the managers and clients sentences on p. 6 and "kept insisting" on p. 7. Round 1 read pp. 7 and 8. Check the printed page numbers when fixing the row.
-
-Opened in round 2 (all WebFetch): https://scholar.valpo.edu/cgi/viewcontent.cgi?article=1042&context=mssj ; https://findresearcher.sdu.dk/ws/files/320915047/ijpsm-02-2024-0050en.pdf ; the argyris-1991 PDF at med.uio.no
+Opened in round 3 (WebFetch): the argyris-1991 PDF at med.uio.no
