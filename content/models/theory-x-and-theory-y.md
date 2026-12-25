@@ -69,7 +69,7 @@ McGregor argued that Theory X assumptions are self-fulfilling. When managers des
 
 ## Use in practice
 
-The model is widely used in leadership development to help managers examine their own assumptions. It supported the humanistic values of Organization Development and later work on participation, empowerment, and self-managing teams [@heil-bennis-stephens-2000].
+The model is widely used in leadership development to help managers examine their own assumptions. It supported the [[concept:od-values|humanistic values]] of Organization Development and later work on participation, empowerment, and self-managing teams [@heil-bennis-stephens-2000].
 
 ## Limitations and critiques
 

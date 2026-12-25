@@ -6,10 +6,10 @@ summary: The Rushton mining experiment was a quality of work life project at a P
 aliases: [Rushton quality of work experiment, Rushton Coal Mine experiment, Rushton project]
 domains: [od]
 tags: [history, research, design]
-status: draft
+status: published
 created: 2026-12-11
-updated: 2026-12-11
-review: { status: automated, last_reviewed: 2026-12-11, reviewer: automated }
+updated: 2026-12-25
+review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }
 moderation: { locked: false }
 researchers: []
 researcher_names: []
@@ -21,16 +21,14 @@ fact_sources:
 gaps:
   - item: Names and institution of the external research team
     field: researcher_names
-    note: Goodman (1980) mentions an external research team without naming it. The 1977 Human Relations report by Trist, Susman, and Brown does not name the mine in its abstract, and no opened source ties it to Rushton by name.
-  - item: Whether Trist, Susman, and Brown (1977) and Trist (1981) describe this mine
-    note: "The 1977 Human Relations abstract describes an unnamed underground coal mine begun in summer 1973; Trist (1981, pp. 17-18) describes an unnamed 1970s American mine experiment evaluated by Goodman. Neither names Rushton, so both are left out."
-  - item: Year and manner in which the project ended
+    note: Goodman (1980) mentions an external research team without naming it. The 1977 Human Relations report by Trist, Susman, and Brown and Trist (1981) do not name the mine in the text read, so neither is used.
+  - item: When and how the project ended
     field: years
     note: No opened source states when or how the project ended. Searched for a union vote or termination; nothing found.
   - item: Federal agency that funded the research team
     note: Goodman (1980) says only that federal funds gave initial support.
-  - item: Findings of Goodman's 1979 book-length evaluation
-    note: Assessing Organizational Change (Wiley, 1979) was not opened; catalog pages were blocked or empty.
+  - item: Results of the full independent evaluation
+    note: Goodman's Assessing Organizational Change (Wiley, 1979) was not opened; catalog pages were blocked or empty.
 sources:
   - id: goodman-1980
     type: report
@@ -84,7 +82,7 @@ Responsibility for daily production and for directing the work force was delegat
 
 ## Findings
 
-The evaluations covered different periods and reached different results. A first-year analysis by D. Epple, E. Fidler, and P. Goodman found no general sign of a productivity increase in the experimental section [@epple-fidler-goodman-1977]. Writing in 1980, Goodman reported slight productivity improvements over a three-year period [@goodman-1980]. He also reported positive shifts in attitudes and improvements in safety practices [@goodman-1980].
+The evaluations covered different periods and reached different results. A first-year analysis by Epple, Fidler, and Goodman found no general sign of a productivity increase in the experimental section [@epple-fidler-goodman-1977]. Writing in 1980, Goodman reported slight productivity improvements over a three-year period [@goodman-1980]. Goodman also reported positive shifts in attitudes and improvements in safety practices [@goodman-1980].
 
 ## Critiques
 
@@ -92,4 +90,4 @@ Epple, Fidler, and Goodman said the mine's sections were not matched, so the des
 
 ## Significance
 
-Goodman used Rushton as his example of a QWL project [@goodman-1980]. In a later labor-management summary, he placed the Rushton project in the context of experiments in new forms of work organization [@goodman-1987]. He wrote that such experiments had proliferated in the United States since 1970 [@goodman-1987]. In 1978 Trist held a contract with the National Institute for Occupational Safety and Health to review the results of the Rushton experiment [@trist-1978-niosh]. The contract also searched for another underground mine to take part. The search did not locate one, which the report attributed to uncertainty within the UMWA [@trist-1978-niosh].
+Goodman used Rushton as an example of a QWL project [@goodman-1980]. In a later labor-management summary, Goodman placed the Rushton project in the context of experiments in new forms of work organization [@goodman-1987]. Goodman wrote that such experiments had proliferated in the United States since 1970 [@goodman-1987]. A 1978 report by [[person:eric-trist|Eric Trist]] for the National Institute for Occupational Safety and Health describes a contract to review the results of the Rushton experiment [@trist-1978-niosh]. A search for another underground mine to take part did not locate one, which the report attributed to uncertainty within the UMWA [@trist-1978-niosh].

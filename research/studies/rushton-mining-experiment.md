@@ -17,7 +17,7 @@ searches:
   - { where: Scilit, query: "A Reappraisal of Sociotechnical Systems Theory", note: "Fetch blocked by a permission request; not used." }
 sources_read:
   - { id: trist-1978-niosh, tier: primary, read: abstract, note: "Eric L. Trist, A Search Process to Locate an Underground Coal Mine to Participate in the Development of a Labor-Management Experiment in Socio-Technical Innovations, NIOSH open-file report OFR-21-79, 1978. Abstract read on OneMine. A contract report by a project researcher." }
-  - { id: epple-fidler-goodman-1977, tier: primary, read: full-text, critical: true, note: "Dennis Epple, Eric Fidler, and Paul Goodman, Estimating Economic Consequences in Organizational Effectiveness Experiments, Carnegie-Mellon University technical report for the Office of Naval Research, March 1977 (DTIC). An independent statistical evaluation of the first experimental year. The OCR text is garbled in places. Questions the productivity gains and the design." }
+  - { id: epple-fidler-goodman-1977, tier: primary, read: full-text, critical: true, note: "D. Epple, E. Fidler, and P. Goodman, Estimating Economic Consequences in Organizational Effectiveness Experiments, Carnegie-Mellon University technical report for the Office of Naval Research, March 1977 (DTIC). An independent statistical evaluation of the first experimental year. The OCR text is garbled in places. Questions the productivity gains and the design." }
   - { id: goodman-1980, tier: secondary, read: full-text, note: "Paul S. Goodman, Quality of Work Projects in the 1980's, Carnegie-Mellon University, August 1980 (DTIC AD-A123 012); presented at an IMRA meeting and published in Labor Law Journal, August 1980. Uses Rushton as an example. Goodman led the independent evaluation, so he is close to the case but not one of its designers. OCR garbled in places." }
   - { id: goodman-1987, tier: secondary, read: excerpt, note: "Paul S. Goodman, The Rushton Quality of Work Experiment: Labor-Management Summary, Carnegie Mellon University repository (KiltHub), dated 1987-01-01 on the page. Only the opening description was read. Written by the project's independent evaluator." }
 claims:
@@ -67,7 +67,7 @@ Accounts differ. Goodman (1980, p. 5) reports, over a three-year period, slight 
 
 ## Context
 
-The project was jointly sponsored by the company and the UMWA (goodman-1980, p. 3). Goodman (1980) used Rushton as his example of a QWL project in a paper on QWL projects in the 1980s. The Ford Foundation sponsored the independent evaluation (goodman-1980, p. 3), and the Office of Naval Research funded the Carnegie-Mellon evaluation reports (epple-fidler-goodman-1977, cover). In 1978 Trist held a NIOSH contract to review the results of the Rushton experiment and look for another underground mine to take part (trist-1978-niosh, abstract).
+The project was jointly sponsored by the company and the UMWA (goodman-1980, p. 3). Goodman (1980) used Rushton as his example of a QWL project in a paper on QWL projects in the 1980s. The Ford Foundation sponsored the independent evaluation (goodman-1980, p. 3), and the Office of Naval Research funded the Carnegie-Mellon evaluation reports (epple-fidler-goodman-1977, cover). A 1978 NIOSH report by Trist describes a contract to review the results of the Rushton experiment and reports a search for another underground mine to take part (trist-1978-niosh, abstract).
 
 ## Replications and critiques
 

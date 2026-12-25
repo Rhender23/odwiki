@@ -2,12 +2,12 @@
 
 Generated 2026-12-25 by `npm run audit`. Do not edit by hand.
 
-Entries: 199. With no flags: 42.
+Entries: 213. With no flags: 45.
 
 | Flag | Count |
 | --- | --- |
 | Citation needed | 12 |
-| Gaps | 366 |
+| Gaps | 388 |
 | Uncited passages | 19 |
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |
@@ -81,6 +81,12 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Unverified sources: argyris-1977 is not marked verified
 - Long sentences: 45 words: "Double-loop learning describes the moment an individual or organizatio…"
 
+### `concept:entry-and-contracting`
+
+- Gaps: Who first used these terms in Organization Development
+- Gaps: Year Weisbord's contract article first appeared
+- Gaps: Tested effects of contracting on results
+
 ### `concept:feedback`
 
 - Citation needed: 3 statement(s) marked [citation needed]
@@ -129,6 +135,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Guild socialism and G. D. H. Cole's version of the idea
 - Gaps: Meta-analytic evidence on workplace democracy
 
+### `concept:intervention`
+
+- Gaps: Who first used the term in Organization Development
+- Gaps: French and Bell's definition
+
 ### `concept:laboratory-training`
 
 - Gaps: Why the training was called a laboratory
@@ -156,6 +167,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: The five categories of ethical dilemmas named by White and Wooten (1983)
 - Gaps: Authors and revision history of the OD Institute code
 - Gaps: Current OD Network ethics guidance
+
+### `concept:od-values`
+
+- Gaps: Who first set out the values of Organization Development
 
 ### `concept:open-systems`
 
@@ -234,6 +249,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 
 - Gaps: First known use of the term
 
+### `concept:process-vs-content`
+
+- Gaps: Who first paired the terms "process" and "content" for groups
+
 ### `concept:psychological-safety`
 
 - Sources not confirmed by reading: [@edmondson-1999] supports text, but what was read is not recorded (set consulted)
@@ -300,6 +319,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 
 - Gaps: Whether the society plans a conference for 2026 or 2027
 - Gaps: Location of the society's headquarters
+
+### `method:action-learning`
+
+- Gaps: Year the name "action learning" was first used
 
 ### `method:appreciative-inquiry`
 
@@ -660,6 +683,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Year the World Café Community Foundation was founded
 - Gaps: Independent assessments of his work
 
+### `person:david-kolb`
+
+- Gaps: Doctoral adviser
+- Gaps: Independent tests of the Learning Style Inventory
+
 ### `person:donald-schon`
 
 - Gaps: Doctoral adviser at Harvard
@@ -698,6 +726,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Who trained him in Gestalt therapy
 - Gaps: Years and fields of his degrees
 - Gaps: Published critiques of his consulting model
+
+### `person:elliott-jaques`
+
+- Gaps: Year of qualification as a psychoanalyst
+- Gaps: Independent tests of the time-span theory
 
 ### `person:elton-mayo`
 
@@ -775,6 +808,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Year of his MIT doctorate
 - Gaps: Years at Esso, Case Western, and Yale
 - Gaps: Neutral account of his role in the Esso Bayway work
+
+### `person:isabel-menzies-lyth`
+
+- Gaps: Replication of the hospital findings in other settings
+- Gaps: Years of the Tavistock Institute posts
 
 ### `person:jack-gibb`
 
@@ -963,6 +1001,12 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Publication details of Lead More, Control Less
 - Gaps: Published evaluations of Future Search
 
+### `person:sheldon-davis`
+
+- Gaps: Job title at TRW Systems
+- Gaps: Years at TRW Systems
+- Gaps: Education
+
 ### `person:stanley-seashore`
 
 - Gaps: Undergraduate major
@@ -989,6 +1033,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@bennis-1969] supports text, but only its catalog record was read
 - Sources not confirmed by reading: [@bennis-shepard-1956] supports text, but only its catalog record was read
 - Sources not confirmed by reading: [@schein-bennis-1965] supports text, but only its catalog record was read
+
+### `person:wilfred-bion`
+
+- Gaps: When and why the first Northfield experiment ended
 
 ### `study:ahmedabad-textile-experiments`
 
@@ -1050,6 +1098,13 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Names of the wire drawing, mechanical assembly, and fertilizer sites
 - Gaps: Measured productivity and job results at each site
 - Gaps: Year the program ended
+
+### `study:rushton-mining-experiment`
+
+- Gaps: Names and institution of the external research team
+- Gaps: When and how the project ended
+- Gaps: Federal agency that funded the research team
+- Gaps: Results of the full independent evaluation
 
 ### `study:volvo-uddevalla`
 

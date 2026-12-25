@@ -69,4 +69,4 @@ In 2009, [[person:gervase-bushe|Gervase Bushe]] and [[person:robert-marshak|Robe
 
 ## Limitations and critiques
 
-Writers within the field have long debated how OD's humanistic values fit with organizations' pressure for results, and how strong the evidence is for particular interventions. The diagnostic-dialogic distinction itself arose partly from concern that classic models no longer described how many practitioners actually work [@bushe-marshak-2009].
+Writers within the field have long debated how OD's [[concept:od-values|humanistic values]] fit with organizations' pressure for results, and how strong the evidence is for particular interventions. The diagnostic-dialogic distinction itself arose partly from concern that classic models no longer described how many practitioners actually work [@bushe-marshak-2009].

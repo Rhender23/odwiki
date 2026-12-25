@@ -1,28 +1,33 @@
 ---
 id: study:rushton-mining-experiment
-round: 2
-verdict: fail
-reviewed: 2026-12-11
-reviewer_model: claude-sonnet-5-5
-entry_hash: 995ca641ff2d114e
-research_hash: 9f82a2410bec665e
-checks: { definition: pass, claims: pass, summary: pass, sources: pass, coverage: fail, filler: pass }
+round: 3
+verdict: pass
+reviewed: 2026-12-25
+reviewer_model: claude-opus-5-6
+entry_hash: 7b6ee0f4062c9f1b
+research_hash: 4185119746081da2
+checks: { definition: pass, claims: pass, summary: pass, sources: pass, coverage: pass, filler: pass }
 claims_checked: 20
 claims_failed: 0
 ---
 
 ## Findings
 
-Round 2 recheck from scratch. All 20 ledger rows checked; none failed. The entry fails on coverage because two statements in the text have no ledger row and are not supported by the opened sources.
+Round 3. Both round 2 coverage failures are fixed.
 
-Failures (coverage):
-1. "In 1978 Trist held a contract with the National Institute for Occupational Safety and Health to review the results of the Rushton experiment." The OneMine record (OFR-21-79) gives only a publication date of January 1, 1978 and says nothing about when the contract was held. The ledger row for this source has no year. A publication date is not the date of the contract, and the open-file number (21-79) points to a later filing. Remove the year or write "A 1978 NIOSH report by Trist".
-2. "A first-year analysis by Dennis Epple, Eric Fidler, and Paul Goodman". The report's authors appear in the source as "D. Epple, E. Fidler, P. Goodman" (the entry's own sources block says so). The first names Dennis and Eric are not in any opened source and have no ledger row. Use the initials or surnames.
+- Claims: 20 of 20 rows, 0 failed. No ledger row changed, so rows carry forward from round 2. The rows behind changed sentences were opened again: the NIOSH abstract (contract to review the Rushton results; no mine site located; "because of the uncertainty within the UMWA") and Goodman 1980 (slight productivity improvements, attitudes and safety practices over three years).
+- Coverage: pass. "A 1978 report by Eric Trist" matches the record's date (January 1, 1978) and author and no longer dates the contract. The first names Dennis and Eric are gone from the entry and the research file.
+- Definition: pass. A quality of work life project at a named mine.
+- Summary: pass, exactly 60 words, unchanged and supported.
+- Sources: pass. All four exist and are described accurately.
+- Current rules: pass. The entry has no back-office talk. The gap item that named sources and a search question is gone, and the four that remain are short and plain.
+- Filler: none found.
 
-Passed:
-- Claims: Goodman 1980 (found): north-central Pennsylvania, 1973 presidents agreed to sponsor jointly, labor-management committee with external research team, federal funds, Ford Foundation, 18-month design, delegation to crew, top rate, 75-day committee of 5 union and 3 management, slight productivity improvements, attitudes, safety over three years, Rushton as the example. Epple et al. (found): 1973 entry, outside consultants created autonomous teams, first week of December 1973, no increase in productivity in the first experimental year, "not truly an experimental design" because sections not perfectly matched, "Bosses ... might have wanted to make that section look better". Goodman 1987 KiltHub description (found): "Before beginning it is useful to know the context in which the Rushton project developed" and "Experiments in new forms of work organization have proliferated in the United States since 1970". Trist NIOSH abstract: "review the results of the Rushton Mining experiment" and "uncertainty within the UMWA" found.
-- Earlier failures confirmed fixed: the entry no longer ties the 1977 Trist, Susman, and Brown report or the 1981 Trist passage to the mine; the Goodman 1987 source exists and supports its one claim.
-- Definition: a quality of work life project at a named mine, with its sponsors and design; acceptable. Summary: 60 words, plain, accurate.
-- Sources: all four exist; consulted levels match (the 1987 record is a catalog description, correctly marked excerpt).
-- Filler: none.
-- Note only: the gap item "Whether Trist, Susman, and Brown (1977) and Trist (1981) describe this mine" names sources and a search question, which rule 9 says should not appear in `item`; phrase it as a plain missing fact.
+**Note (not a failure)**
+
+- Summary, last sentence: "found anything from no productivity gain" is awkward. A later edit could say "Evaluations found no productivity gain in the first year and slight gains over three years."
+
+**Opened this round**
+
+- https://onemine.org/documents/ofr-21-79-a-search-process-to-locate-an-underground-coal-mine-to-participate-in-the-development-of-a-labor-management-experiment-in-socio-technical-innovations (WebFetch)
+- https://apps.dtic.mil/sti/pdfs/ADA123012.pdf (WebFetch)

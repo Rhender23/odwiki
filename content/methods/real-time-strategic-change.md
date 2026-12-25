@@ -102,7 +102,7 @@ In 1992 Dannemiller and Jacobs described the technology's history, uses, and pos
 
 ## Procedure
 
-- **Design team.** A team that represents the whole organization develops the content and process [@silverman-2000].
+- **Design team.** A team that represents the whole organization develops the [[concept:process-vs-content|content and process]] [@silverman-2000].
 - **Logistics.** A logistics team, led by a "logistics czar," is set up during design [@silverman-2000].
 - **Consultants.** At least one outside facilitator and one or more internal consultants work with the design team [@silverman-2000].
 - **Common information.** Participants receive a shared database of information to work from [@silverman-2000].
