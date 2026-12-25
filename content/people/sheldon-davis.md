@@ -2,7 +2,7 @@
 id: person:sheldon-davis
 title: Sheldon Davis
 slug: sheldon-davis
-summary: Sheldon A. Davis worked in industrial relations at TRW Systems, a California company. In 1967, Davis described its Organization Development effort, which put heavy emphasis on confrontation and used sensitivity training as part of improving company culture. In 1969, Davis co-wrote a paper on values with Robert Tannenbaum.
+summary: Sheldon A. Davis worked in industrial relations at TRW Systems in Redondo Beach, California, as of 1967. That year, Davis described an Organization Development effort there, which put heavy emphasis on confrontation and used sensitivity training as part of improving company culture.
 aliases: [Sheldon A. Davis]
 domains: [od]
 tags: [industry, team-building]
@@ -15,7 +15,7 @@ living: true
 roles: ["Industrial Relations, TRW Systems (as of 1967)"]
 affiliations: []
 known_for: [study:trw-systems-od]
-related: [person:robert-tannenbaum, method:team-building]
+related: [method:team-building, person:herbert-shepard]
 fact_sources:
   roles: [davis-1967]
   known_for: [davis-1967]
@@ -48,36 +48,33 @@ sources:
     accessed: 2026-12-25
     verified: true
     consulted: excerpt
-  - id: worley-2020
-    type: chapter
-    authors: [Christopher G. Worley, Anthony Petrella, Linda Thorne]
-    year: 2020
-    title: "Tannenbaum, Robert: An Examined Life"
-    container: The Palgrave Handbook of Organizational Change Thinkers
-    publisher: Springer International Publishing
-    pages: "1-17"
-    doi: 10.1007/978-3-319-49820-1_25-3
-    url: https://link.springer.com/chapter/10.1007/978-3-319-49820-1_25-3
-    accessed: 2026-12-25
-    verified: true
-    consulted: abstract
-  - id: nord-1978
+  - id: golembiewski-blumberg-1967
     type: article
-    authors: [Walter R. Nord]
-    year: 1978
-    title: "Behavioral Science: Theory Y Assumptions in a Non-Theory Y World"
-    container: Interfaces
-    volume: "8"
-    issue: "2"
-    pages: "61-66"
-    doi: 10.1287/inte.8.2.61
-    url: https://doi.org/10.1287/inte.8.2.61
+    authors: [Robert T. Golembiewski, Arthur Blumberg]
+    year: 1967
+    title: "Confrontation as a Training Design in Complex Organizations: Attitudinal Changes in a Diversified Population of Managers"
+    container: The Journal of Applied Behavioral Science
+    volume: "3"
+    issue: "4"
+    pages: "525-547"
+    doi: 10.1177/002188636700300407
+    url: https://doi.org/10.1177/002188636700300407
     accessed: 2026-12-25
     verified: true
     consulted: abstract
+  - id: wikipedia-shepard
+    type: web
+    authors: [Wikipedia contributors]
+    year: 2026
+    title: "Herbert A. Shepard"
+    publisher: Wikimedia Foundation
+    url: https://en.wikipedia.org/wiki/Herbert_A._Shepard
+    accessed: 2026-12-25
+    verified: true
+    consulted: excerpt
 ---
 
-Sheldon A. Davis is the author of a 1967 account of [[concept:organization-development|Organization Development]] (OD) at TRW Systems, written from the company's industrial relations function in Redondo Beach, California [@davis-1967].
+Sheldon A. Davis is the author of a 1967 account of [[concept:organization-development|Organization Development]] (OD) at TRW Systems, and the article lists Davis's affiliation as Industrial Relations, TRW Systems, Redondo Beach, California [@davis-1967].
 
 ## The TRW Systems effort
 
@@ -85,10 +82,10 @@ Davis argued that behavioral science writing gave too little weight to confronta
 
 The article described an extensive development effort within TRW Systems [@davis-1967]. It put heavy emphasis on confrontation and used sensitivity training as part of improving the company's culture [@davis-1967]. The focus was the quality of working relationships between people and groups who depend on each other [@davis-1967]. Davis set out the elements of this "organic" approach and a general model of its phases over time [@davis-1967].
 
+Also in 1967, Robert Golembiewski and Arthur Blumberg cited Davis among observers who had pointed to the need for and benefits of "confronting" in organizations [@golembiewski-blumberg-1967].
+
 ## Cases and outcomes
 
 A Stanford Research Institute report of 1968 described TRW Systems as organized in a matrix form [@vollmer-1968]. The company used sensitivity training for key executives, but this was only 10 to 15 percent of its OD activity [@vollmer-1968]. It also used task-oriented [[method:team-building|team building]] exercises to join up the work of project teams [@vollmer-1968]. The report pointed readers to Davis's article for a detailed account of the approach [@vollmer-1968].
 
-## Values
-
-With [[person:robert-tannenbaum|Robert Tannenbaum]], Davis wrote "Values, Man, and Organizations" (1969) [@worley-2020]. Walter Nord later said that many of the values the two summarized were worth promoting [@nord-1978]. Nord doubted the strategies behavioral scientists hoped would support them, because those strategies made incomplete or inaccurate assumptions about people and organizations [@nord-1978].
+[[person:herbert-shepard|Herbert Shepard]] served as principal consultant to TRW Systems in applying behavioral science to organizations and teams [@wikipedia-shepard].

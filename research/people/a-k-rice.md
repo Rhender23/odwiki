@@ -34,7 +34,8 @@ claims:
   - { claim: "Rice directed the Tavistock Group Relations Programme until 1969.", source: iima-rice, location: "biography", excerpt: "directed Tavistock Institute's Group Relations Programme till 1969.", read: excerpt }
   - { claim: "Rice worked in the Organizational Behavior Area at IIM Ahmedabad from October 1968 to January 1969.", source: iima-rice, location: "opening line", excerpt: "Professor A Ken Rice worked in the Organizational Behavior Area from October 1968 to January 1969.", read: excerpt }
   - { claim: "Rice directed the first Group Relations Conference in the United States, at Holyoke, in 1965.", source: iima-rice, location: "biography", excerpt: "directed the first Group Relations Conference in the United States at Holyoke in 1965.", read: excerpt }
-  - { claim: "Margaret Rioch set up the A. K. Rice Institute in the United States.", source: iima-rice, location: "biography", excerpt: "The A K Rice Institute in the United States was set up by Margaret Rioch", read: excerpt }
+  - { claim: "Margaret Rioch, Eric Miller, and other colleagues set up the A. K. Rice Institute in the United States in memory of Rice.", source: iima-rice, location: "biography", excerpt: "The A K Rice Institute in the United States was set up by Margaret Rioch, Eric Miller and other colleagues", read: excerpt }
+  - { claim: "The institute was set up in memory of Rice.", source: iima-rice, location: "biography", excerpt: "in the memory of Prof. Rice.", read: excerpt }
   - { claim: "Rice first visited Ahmedabad early in 1953.", source: rice-1958-management, location: "p. 197", excerpt: "On my first visit to Ahmedabad, early in 1953", read: excerpt }
   - { claim: "The Ahmedabad work was done with the Ahmedabad Manufacturing and Calico Printing Company.", source: rice-1958-intro, location: "p. 19", excerpt: "in collaboration with the Ahmedabad Manufacturing and Calico Printing Company Ltd. in India.", read: excerpt }
   - { claim: "Rice placed the work in the field of operational or action research.", source: rice-1958-intro, location: "p. 19", excerpt: "The work, which falls within the field of 'operational' or 'action' research", read: excerpt }
@@ -44,7 +45,7 @@ claims:
   - { claim: "Semi-autonomous work groups took responsibility for production and routine maintenance on a group of looms.", source: miller-1975, location: "abstract", excerpt: "semi-autonomous work-groups were established with responsibility for production and routine maintenance on a group of looms.", read: abstract }
   - { claim: "A 1970 follow-up found the original non-automatic shed virtually unchanged after 16 years.", source: miller-1975, location: "abstract", excerpt: "work organization and levels of performance had remained virtually unchanged over the 16 years", read: abstract }
   - { claim: "The follow-up found group working largely gone in a newer automatic loom shed.", source: miller-1975, location: "abstract", excerpt: "in a newer automatic loom-shed group working had largely disappeared.", read: abstract }
-  - { claim: "Miller concluded that Rice's original assumptions were substantially confirmed and his innovations more radical than recognized.", source: miller-1975, location: "abstract", excerpt: "Rice's innovations were more radical than was recognized at the time.", read: abstract }
+  - { claim: "Miller suggested that the lasting group system in at least one area substantially confirmed the assumptions of Rice.", source: miller-1975, location: "abstract", excerpt: "suggests that the effective persistence of the 'group system' in at least one area implies that the assumptions in Rice's original experiment were substantially confirmed.", read: abstract }
   - { claim: "Banerjee argues that success came through erasing the lowest caste spinners and silencing the labor union.", source: banerjee-2026, location: "abstract", excerpt: "erasure of the needs and voices of the lowest caste workers ... and the silencing of the Labour Union.", read: abstract }
   - { claim: "The conference design used the primary task and a theory of organization based on open-system theory.", source: rice-1965-design, location: "chapter summary", excerpt: "describes the concept of the primary task and a theory of organization based on open-system theory.", read: excerpt }
   - { claim: "The conference organization used an import-conversion-export model derived from open-system theory.", source: rice-1965-design, location: "pp. 9-27", excerpt: "an import-conversion-export model derived from open-system theory.", read: excerpt }
@@ -52,10 +53,12 @@ claims:
   - { claim: "The primary task is the task an organization or institution must perform to survive.", source: rioch-1975, location: "p. 3", excerpt: "that task which an organization or institution must perform in order to survive.", read: excerpt }
   - { claim: "Rioch calls primary task one of Rice's central concepts.", source: rioch-1975, location: "p. 3", excerpt: "'Primary task' is one of Rice's central concepts", read: excerpt }
   - { claim: "Rice assumed the primary task of the residential conferences was to give opportunities to learn about leadership.", source: rioch-1975, location: "p. 2, quoting Rice 1965", excerpt: "to provide those who attend with opportunities to learn about leadership", read: excerpt }
-  - { claim: "During Rice's directorship the conference model shifted toward leadership and authority.", source: rioch-1975, location: "p. 2", excerpt: "The first has to do with leadership and authority.", read: excerpt }
+  - { claim: "During Rice's directorship the conference focus moved from leadership toward authority.", source: rioch-1975, location: "p. 2", excerpt: "The first has to do with leadership and authority.", read: excerpt }
+  - { claim: "Rioch wrote that the conferences had more recently been described as being about authority.", source: rioch-1975, location: "p. 2", excerpt: "More recently the conferences have been described as being about authority", read: excerpt }
   - { claim: "The second shift was away from the small group to the institution as a whole.", source: rioch-1975, location: "p. 2", excerpt: "a shift in emphasis away from the small group to the institution as a whole", read: excerpt }
   - { claim: "Neumann and Sama call Rice an essential co-creator of the institute's fields of study and practice.", source: neumann-sama-2020, location: "page text", excerpt: "an essential co-creator", read: excerpt }
   - { claim: "Neumann and Sama call Rice a forgotten giant.", source: neumann-sama-2020, location: "page text", excerpt: "a forgotten giant upon whose shoulders stand both an institute and school of thought.", read: excerpt }
+  - { claim: "The site of the original automatic loom experiment had regressed considerably.", source: miller-1975, location: "abstract", excerpt: "Considerable regression had occured in the site of the automatic loom experiment", read: abstract }
 ---
 
 ## Scope plan
@@ -88,7 +91,7 @@ Kenya for several years, then industrial work and the Industrial Welfare Society
 
 ## Teachers, collaborators, and students
 
-Eric Miller collaborated on several projects (iima-rice) and later followed up the Ahmedabad work (miller-1975). Margaret Rioch brought the conference model to the United States and set up the institute named for Rice (iima-rice). No teachers or students are documented in the opened sources.
+Eric Miller collaborated on several projects (iima-rice) and later followed up the Ahmedabad work (miller-1975). Margaret Rioch, Eric Miller, and other colleagues set up the institute named for Rice in the United States (iima-rice). No teachers or students are documented in the opened sources.
 
 ## Contributions
 

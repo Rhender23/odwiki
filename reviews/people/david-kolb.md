@@ -6,51 +6,47 @@ reviewed: 2026-12-25
 reviewer_model: claude-opus-5-6
 entry_hash: 039a2b9b26e07faf
 research_hash: 748cc3036b260726
-checks: { definition: pass, claims: fail, summary: pending, sources: pending, coverage: fail, filler: pass }
-claims_checked: 27
-claims_failed: 5
+checks: { definition: pass, claims: fail, summary: pass, sources: pass, coverage: fail, filler: pass }
+claims_checked: 42
+claims_failed: 6
 ---
 
 ## Findings
 
-**INCOMPLETE REVIEW, but the failures below are confirmed.** WebFetch returned "budget exhausted" (shared limit), again after a 10-minute wait, and told agents to stop retrying. The sources listed as NOT OPENED were therefore not checked. That is a limit of this review, not evidence of an error in the entry.
-
-Checked 27 of 42 ledger rows. `claims_failed` counts only confirmed failures; the 15 unchecked rows are not in it.
+Checked all 42 ledger rows; 6 failed. Round 1 complete. Pages read through WebFetch were seen as quoted fragments, not as raw text.
 
 ### Failures
 
-1. **Coverage.** "Kolb taught at the MIT Sloan School from 1965 to 1975, first as assistant and then as associate professor [@kolb-cv-2022]." The CV appointment lines say "Massachusetts Institute of Technology" and do not name Sloan; the ledger says only MIT. Replace with: "Kolb taught at the Massachusetts Institute of Technology from 1965 to 1975, first as assistant and then as associate professor [@kolb-cv-2022]."
-2. **Coverage.** "These form the [[model:kolb-learning-cycle|learning cycle]] [@kolb-kolb-2005]." No ledger row says the four modes form a cycle. Add a row with an excerpt from kolb-kolb-2005 that says so. Otherwise use morris-2019, whose abstract refers to "Kolb's experiential learning cycle" and to its concrete experience, reflective observation, abstract conceptualization, and active experimentation, and add a ledger row for it.
-3. **Coverage (frontmatter).** `fact_sources.known_for: [weatherhead-kolb]` supports `model:kolb-learning-cycle`. The Weatherhead page does not mention a learning cycle. Replace with `known_for: [morris-2019]` and add the ledger row.
-4. **Claims (research file, five rows).** The weatherhead-kolb facts are right, but the ledger excerpts are not the page's words. Replace the excerpts:
+1. **Claims: definition quoted second-hand.** "Alice Kolb and David Kolb define learning as "the process whereby knowledge is created through the transformation of experience" [@kolb-kolb-2005]." The 2005 article quotes this from Kolb (1984: 41). Replace with: "Learning is "the process whereby knowledge is created through the transformation of experience," in words the 2005 article quotes from Kolb's 1984 book [@kolb-kolb-2005]." In the ledger, change the claim to match and the location from p. 196 to p. 194.
+2. **Coverage.** "Kolb taught at the MIT Sloan School from 1965 to 1975, first as assistant and then as associate professor [@kolb-cv-2022]." The CV lines name only the Massachusetts Institute of Technology, not Sloan. Replace with: "Kolb taught at the Massachusetts Institute of Technology from 1965 to 1975, first as assistant and then as associate professor [@kolb-cv-2022]."
+3. **Coverage.** "These form the [[model:kolb-learning-cycle|learning cycle]] [@kolb-kolb-2005]." No ledger row. The source supports it, so keep the sentence and add a row: source kolb-kolb-2005, p. 194, excerpt "an idealized learning cycle or spiral".
+4. **Coverage (frontmatter).** `fact_sources.known_for: [weatherhead-kolb]` supports `model:kolb-learning-cycle`, but the Weatherhead page does not mention a learning cycle. Replace with `known_for: [kolb-kolb-2005, morris-2019]`.
+5. **Claims (research file, five rows).** The weatherhead-kolb facts are right, but the ledger excerpts are not the page's words. Replace the excerpts:
    - Knox subjects: "psychology, philosophy, and religion at Knox College"
    - Emeritus: "where he is currently Emeritus Professor of Organizational Behavior"
    - Founding: "an organization that he founded in 1980 to advance research and practice on experiential learning"
    - Best known: "He is best known for his research on experiential learning and learning styles"
    - Honorary degrees: "four honorary degrees recognizing his contributions to experiential learning in higher education"
 
-### Not checked (15 rows)
-
-- kolb-kolb-2005 (10 rows) and miettinen-2000 (4 rows): NOT OPENED. Crossref confirms both works' authors, volume, issue, and pages.
-- Kolb and Fry 1975 (CV): not looked up; the entry does not use it.
-- When opening kolb-kolb-2005, check whether the definition of learning is quoted there from Kolb (1984). If so, the entry must say it is quoted from the earlier book.
-
 ### Verified
 
 - Definition: name, field, and "American" agree with Wikipedia and Weatherhead.
-- Claims: degrees, posts, dates, award, and publications agree with the CV; 1939 with Wikipedia; seven stages and contract renegotiation with the working paper; Kayes and Morris with their abstracts.
-- Summary: under 60 words. "First stated in 1971" rests on kolb-kolb-2005, not opened.
+- Claims: the other nine kolb-kolb-2005 rows (1971 first statement p. 195; scholars, propositions, and modes p. 194; styles p. 197; inventory p. 196; learning space p. 193); all four Miettinen rows (pp. 55, 57, 70, 71), each the author's own statement; Kolb and Fry 1975 in the CV; degrees, posts, dates, award, and publications in the CV; 1939 in Wikipedia; seven stages and renegotiation in the working paper; Kayes and Morris in their abstracts.
+- Summary: under 60 words; the 1971 date is supported.
+- Sources: Crossref confirms kolb-kolb-2005 and miettinen-2000.
 - Filler: none found.
 
 ### Notes (not failures)
 
 - The two MIT ledger excerpts are reformatted. The CV reads "1965-'70 Assistant Professor of Organizational Psychology and Management, Massachusetts Institute of Technology", and likewise "1970-'75 Associate Professor". Other CV rows were checked for fact, not exact wording.
-- "Morris also found it unclear": the abstract gives this as the problem behind the review, not a finding. Suggested: "Morris also said it was unclear".
+- "Morris also found it unclear": the abstract gives this as the problem behind the review. Suggested: "Morris also said it was unclear".
 - "a study of goal setting": the CV shows only a title. "an article on goal setting" is safer.
 - The working paper text shows no date; 1970 is inferred from its number, 453-70.
 
 ### Opened
 
+- https://ourtlc.commons.gc.cuny.edu/wp-content/blogs.dir/20588/files/2023/01/IMPORTANT-Learning-Styles-and-Learning-Spaces....-Enhancing-Experiential-Learning-in-Higher-Education.pdf
+- https://core.ac.uk/download/14903828.pdf
 - https://learningfromexperience.com/about/David-Kolb-2022-curriculum-vitae.pdf
 - https://weatherhead.case.edu/executive-education/instructors/david-kolb
 - https://en.wikipedia.org/wiki/David_A._Kolb

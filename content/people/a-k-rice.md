@@ -2,7 +2,7 @@
 id: person:a-k-rice
 title: A. K. Rice
 slug: a-k-rice
-summary: A. K. (Ken) Rice was a researcher and consultant at the Tavistock Institute from 1948 to 1969. Rice reorganized work into groups in textile mill experiments at Ahmedabad, India, and shaped group relations conferences, where members learn about leadership and authority.
+summary: A. K. (Ken) Rice worked at the Tavistock Institute from 1948 to 1969. Rice reorganized work into groups in textile mill experiments at Ahmedabad, India, and shaped group relations conferences, where members learn about leadership and authority.
 aliases: [Albert Kenneth Rice, Ken Rice]
 domains: [od]
 tags: [scholar, consultant, sociotechnical, group relations]
@@ -13,7 +13,7 @@ review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }
 moderation: { locked: false }
 living: false
 died: 1969
-roles: ["Researcher and consultant, Tavistock Institute of Human Relations", "Director, Group Relations Programme, Tavistock Institute"]
+roles: ["Staff member, Tavistock Institute of Human Relations", "Director, Group Relations Programme, Tavistock Institute"]
 affiliations: [organization:tavistock-institute]
 known_for: [study:ahmedabad-textile-experiments]
 related: [concept:sociotechnical-systems, concept:open-systems, person:eric-miller]
@@ -136,7 +136,7 @@ sources:
     consulted: excerpt
 ---
 
-Albert Kenneth Rice, known as A. K. or Ken Rice, was a researcher and consultant at the [[organization:tavistock-institute|Tavistock Institute of Human Relations]] [@neumann-sama-2020] [@iima-rice]. Rice worked there from 1948 until death in 1969 [@iima-rice].
+Albert Kenneth Rice, known as A. K. or Ken Rice, worked at the [[organization:tavistock-institute|Tavistock Institute of Human Relations]] [@neumann-sama-2020] [@iima-rice]. Rice was there from 1948 until death in 1969 [@iima-rice].
 
 ## Ideas
 
@@ -150,7 +150,7 @@ Rice first visited Ahmedabad, India, early in 1953 [@rice-1958-management]. The 
 
 The experiments set up semi-autonomous work groups [@miller-1975]. Each group was responsible for production and routine maintenance on a set of looms [@miller-1975]. Rice held that the underlying concepts and assumptions were not specific to Indian industry [@rice-1958-tasks]. The work is part of the history of [[concept:sociotechnical-systems|sociotechnical systems]] theory [@banerjee-2026].
 
-[[person:eric-miller|Eric Miller]] followed up the changes in 1970 [@miller-1975]. One original non-automatic loom shed had barely changed in work organization or performance over 16 years [@miller-1975]. Group working had largely disappeared in a newer automatic shed [@miller-1975]. Miller concluded that Rice's assumptions were substantially confirmed [@miller-1975].
+[[person:eric-miller|Eric Miller]] followed up the changes in 1970 [@miller-1975]. One original non-automatic loom shed had barely changed in work organization or performance over 16 years [@miller-1975]. Group working had largely disappeared in a newer automatic shed [@miller-1975]. The original automatic loom site had regressed considerably [@miller-1975]. Miller suggested that the lasting group system in at least one area substantially confirmed Rice's assumptions [@miller-1975].
 
 Anindita Banerjee argues that the success was achieved by erasing the needs and voices of the lowest-caste spinning workers and silencing the labor union [@banerjee-2026].
 
@@ -158,7 +158,7 @@ Anindita Banerjee argues that the success was achieved by erasing the needs and 
 
 Rice directed the Tavistock Group Relations Programme until 1969 [@iima-rice]. Rice's working assumption was that the primary task of the residential conferences was to give members opportunities to learn about leadership [@rioch-1975]. Conference events were meant to help members notice latent aspects of group life and learn to deal with them [@rice-1965-design].
 
-During Rice's directorship, the Tavistock-Leicester conference model shifted in two ways [@rioch-1975]. It gave more weight to leadership and authority, and it moved attention from the small group to the institution as a whole [@rioch-1975]. Rice directed the first such conference in the United States, held at Holyoke in 1965 [@iima-rice].
+During Rice's directorship, the Tavistock-Leicester conference model shifted in two ways [@rioch-1975]. The focus moved from leadership toward authority [@rioch-1975]. Attention also moved from the small group to the institution as a whole [@rioch-1975]. Rice directed the first such conference in the United States, held at Holyoke in 1965 [@iima-rice].
 
 ## Life and career
 
@@ -166,4 +166,4 @@ Rice won a scholarship to Gonville and Caius College, Cambridge, and began in ma
 
 ## Legacy
 
-Rioch set up the A. K. Rice Institute in the United States [@iima-rice]. Jean Neumann and Antonio Sama, writing for the Tavistock Institute, call Rice an essential co-creator of its fields of study and practice [@neumann-sama-2020]. They also describe Rice as "a forgotten giant" [@neumann-sama-2020].
+Margaret Rioch, Eric Miller, and other colleagues set up the A. K. Rice Institute in the United States in Rice's memory [@iima-rice]. Jean Neumann and Antonio Sama, writing for the Tavistock Institute, call Rice an essential co-creator of its fields of study and practice [@neumann-sama-2020]. They also describe Rice as "a forgotten giant" [@neumann-sama-2020].

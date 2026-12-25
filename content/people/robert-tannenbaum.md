@@ -2,7 +2,7 @@
 id: person:robert-tannenbaum
 title: Robert Tannenbaum
 slug: robert-tannenbaum
-summary: Robert Tannenbaum (1915 to 2003) was a UCLA professor and a founder of Organization Development. With Warren Schmidt, Tannenbaum described a range of leadership styles, from deciding alone to letting staff decide. Tannenbaum also helped found a training lab known for Sensitivity Training.
+summary: Robert Tannenbaum (1915 to 2003) was a UCLA professor and is considered one of the founders of Organization Development. With Warren Schmidt, Tannenbaum described a range of leadership styles, from deciding alone to letting staff decide. Tannenbaum also helped found a training lab known for Sensitivity Training.
 aliases: [Bob Tannenbaum]
 domains: [od]
 tags: [leadership, sensitivity-training]
@@ -17,7 +17,7 @@ died: 2003
 roles: ["Professor of human systems development, UCLA"]
 affiliations: [organization:ntl-institute]
 known_for: [model:tannenbaum-schmidt-continuum]
-related: [person:sheldon-davis, concept:od-values, method:t-groups]
+related: [concept:od-values, method:t-groups]
 fact_sources:
   born: [uc-memorial]
   died: [uc-memorial]
@@ -93,7 +93,7 @@ Robert Tannenbaum (1915 to March 15, 2003) was a UCLA professor of human systems
 
 **Sensitivity training.** Tannenbaum helped found the Western Training Lab [@uc-memorial]. The lab spread a form of [[method:t-groups|T-groups]] that became known as Sensitivity Training [@uc-memorial].
 
-**Values.** With [[person:sheldon-davis|Sheldon Davis]], Tannenbaum wrote "Values, Man, and Organizations" (1969) which summarized a set of values for work in organizations [@worley-2020] [@nord-1978].
+**Values.** With S. A. Davis, Tannenbaum wrote "Values, Man, and Organizations" (1969) which summarized a set of values for work in organizations [@worley-2020] [@nord-1978].
 
 ## Career
 
@@ -107,4 +107,4 @@ Other works include *Leadership and Organization* (1961), with Irving Weschler a
 
 Samuel Culbert, a colleague, recalled that Tannenbaum saw each person as a distinct individual and never put anyone in a category [@bruin-2003].
 
-The values in the 1969 paper drew a challenge from a sympathetic reader [@nord-1978]. Walter Nord said that many of them were values worth promoting [@nord-1978]. Nord argued that the strategies behavioral scientists hoped would support them were doomed to fail [@nord-1978]. Those strategies rested on incomplete or inaccurate assumptions about people and organizations, Nord held [@nord-1978]. Social, political, and economic changes were needed as well [@nord-1978].
+Walter Nord supported the values in the 1969 paper but questioned the strategies meant to advance them [@nord-1978]. Nord said that in many ways they were values Nord would like to promote [@nord-1978]. Nord argued that the strategies behavioral scientists hoped would support them were doomed to fail [@nord-1978]. Those strategies rested on incomplete or inaccurate assumptions about people and organizations, Nord held [@nord-1978]. Nord held that social, political, and economic changes were needed [@nord-1978].

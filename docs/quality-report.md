@@ -2,12 +2,12 @@
 
 Generated 2026-12-25 by `npm run audit`. Do not edit by hand.
 
-Entries: 224. With no flags: 44.
+Entries: 226. With no flags: 45.
 
 | Flag | Count |
 | --- | --- |
 | Citation needed | 12 |
-| Gaps | 412 |
+| Gaps | 415 |
 | Uncited passages | 19 |
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |
@@ -663,6 +663,12 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Year the Michigan election study began
 - Gaps: Current staff size and budget
 - Gaps: Independent history of the center
+
+### `organization:taos-institute`
+
+- Gaps: Founding year
+- Gaps: Location of the institute's headquarters
+- Gaps: Independent history of the institute
 
 ### `organization:tavistock-institute`
 

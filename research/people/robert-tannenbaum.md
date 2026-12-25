@@ -52,6 +52,7 @@ claims:
   - { claim: "Nord's reason was that the strategies assume incomplete or inaccurate things about people and organizations.", source: nord-1978, location: "abstract", excerpt: "these strategies embody implicit assumptions about the nature of people and organizations which are incomplete and/or inaccurate.", read: abstract }
   - { claim: "Nord held that social, political and economic changes are needed.", source: nord-1978, location: "abstract", excerpt: "social, political, and economic changes are needed", read: abstract }
   - { claim: "Sam Culbert said Tannenbaum saw everyone as a distinct individual and never put anyone in a category.", source: bruin-2003, location: "article", excerpt: "He saw everyone as a distinct individual and never put anyone in a category.", read: excerpt }
+  - { claim: "Nord supported the values in the 1969 paper and questioned the management strategies meant to support them.", source: nord-1978, location: "abstract", excerpt: "I am not suggesting that these values are too idealistic to be achievable.", read: abstract }
 ---
 
 ## Scope plan
@@ -84,7 +85,7 @@ Accounting instructor at Oklahoma A and M (1937 to 1939), Navy radar instruction
 
 ## Teachers, collaborators, and students
 
-Collaborators: Irving Weschler and Fred Massarik (1961 book), Warren Schmidt (1958 and 1960 articles), Sheldon Davis (1969 paper, listed as S. A. Davis in the handbook chapter's references; Nord cites it as S. A. Davis too). Newton Margulies co-edited Human Systems Development. Teachers: Not found in the opened memorial or abstract.
+Collaborators: Irving Weschler and Fred Massarik (1961 book), Warren Schmidt (1958 and 1960 articles), S. A. Davis (1969 paper, so listed in the handbook chapter's references and by Nord; no opened source gives the full name). Newton Margulies co-edited Human Systems Development. Teachers: Not found in the opened memorial or abstract.
 
 ## Contributions
 
@@ -100,4 +101,4 @@ Exact birth date; the contents of the 1969 paper beyond what Nord and the refere
 
 ## Proposed links and relations
 
-known_for: model:tannenbaum-schmidt-continuum, method:t-groups (memorial). Related: person:sheldon-davis (1969 co-author), concept:od-values, organization:ntl-institute.
+known_for: model:tannenbaum-schmidt-continuum, method:t-groups (memorial). Related: concept:od-values (the 1969 values paper) and organization:ntl-institute (workshops, per the memorial).

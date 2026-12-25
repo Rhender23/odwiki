@@ -101,6 +101,7 @@ sources:
     authors: ["Guillermo Julio Montero"]
     year: 2020
     title: "Mid-life"
+    container: "Psychoanalysis of Aging and Maturity"
     publisher: "Routledge"
     pages: "1-13"
     doi: "10.4324/9781003081883-1"
@@ -134,7 +135,7 @@ Elliott Jaques (January 18, 1917, to March 8, 2003) was a Canadian-born psychoan
 
 ## Glacier and social analysis
 
-Jaques was a founding member of the [[organization:tavistock-institute|Tavistock Institute of Human Relations]] in 1946 [@wikipedia-jaques]. The [[study:glacier-metal-project|Glacier study]] examined worker relations at the Glacier Metal Company [@encyclopedia-jaques]. Its chairman and chief executive, Wilfred Brown, had long wanted to develop the company into a first-class institution [@kirsner-jaques]. Jaques reported the early work in *The Changing Culture of a Factory* (1951) [@encyclopedia-jaques].
+Jaques was a founding member of the [[organization:tavistock-institute|Tavistock Institute of Human Relations]] [@wikipedia-jaques]. The [[study:glacier-metal-project|Glacier study]] examined worker relations at the Glacier Metal Company [@encyclopedia-jaques]. Its chairman and chief executive was Wilfred Brown [@kirsner-jaques]. Jaques reported the early work in *The Changing Culture of a Factory* (1951) [@encyclopedia-jaques].
 
 The method, called social analysis, took the approach of psychoanalysis to the study of social institutions [@kirsner-jaques]. Kirsner reports that the Tavistock pressed Jaques to get Glacier to employ its consultants part time [@kirsner-jaques]. Jaques left the institute in 1952 [@kirsner-jaques]. The work with Glacier continued through 1977 [@wikipedia-jaques].
 
@@ -142,7 +143,7 @@ The method, called social analysis, took the approach of psychoanalysis to the s
 
 Jaques measured work by the time span for completing it [@jaques-1986]. From this came a stratified hierarchy of organization [@jaques-1986]. Each level of the hierarchy has its own distinctive time span [@wikipedia-jaques]. The idea was first known as stratified systems theory and grew into [[model:requisite-organization|requisite organization]], a total system of managerial organization [@wikipedia-jaques].
 
-Jaques also tied levels to human capability [@jaques-1986]. People reach different states of cognitive functioning, marked by the time horizons they can handle rather than by age [@jaques-1986]. Not everyone matures along the same track [@jaques-1986].
+Jaques also tied levels to human capability [@jaques-1986]. Jaques proposed that people reach different states of cognitive functioning, marked by the time horizons they can handle rather than by age [@jaques-1986]. Jaques also hypothesized that not everyone matures along the same track [@jaques-1986].
 
 On structure, Jaques argued in 1965 that firms need two to seven levels, depending on size [@jaques-1965]. Extra levels put managers and subordinates too close to work efficiently and may hold back the development of managers [@jaques-1965].
 
@@ -164,4 +165,4 @@ In 1964, Jaques founded the School of Social Sciences at Brunel University of Lo
 
 ## Assessment
 
-Douglas Kirsner expects history to judge Jaques's ideas as major contributions to many fields [@kirsner-jaques].
+Douglas Kirsner expects history to judge Jaques's ideas as major contributions to many fields [@kirsner-jaques]. An obituary notice reports that the theory of pay by time span was adopted at only a few factories and businesses, and that some experts criticized it as elitist [@encyclopedia-jaques].

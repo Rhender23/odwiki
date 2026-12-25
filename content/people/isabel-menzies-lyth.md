@@ -21,7 +21,7 @@ related: [concept:social-defenses, person:elliott-jaques, person:eric-miller]
 fact_sources:
   born: [wikipedia-lyth]
   died: [wikipedia-lyth]
-  roles: [times-2008, wikipedia-lyth]
+  roles: [times-2008, wikipedia-lyth, whitwell-2002]
   affiliations: [times-2008]
 gaps:
   - { item: "Replication of the hospital findings in other settings", note: "No opened source reports a repeat study." }
@@ -43,7 +43,7 @@ sources:
   - id: lyth-children
     type: chapter
     authors: ["Isabel Menzies Lyth"]
-    year: 2002
+    year: 1995
     title: "The Development of the Self in Children in Institutions"
     container: "The Emotional Needs of Young Children and Their Families"
     publisher: "Routledge"
@@ -152,13 +152,13 @@ Isabel Menzies Lyth (September 12, 1917, to January 13, 2008), born Isabel Menzi
 
 ## The nursing study
 
-The Tavistock Institute was asked to investigate why nurses were being lost at a London teaching hospital [@times-2008]. The question was why the nursing service was on the point of breakdown [@smith-2014]. The report appeared in *Human Relations* as "A case-study in the functioning of social systems as a defence against anxiety" [@lawlor-2009].
+The Tavistock Institute was asked to investigate why nurses were being lost at a London teaching hospital [@times-2008]. The question was why the nursing service was on the point of breakdown [@smith-2014]. The report appeared in *Human Relations* in 1960 as "A case-study in the functioning of social systems as a defence against anxiety" [@lawlor-2009].
 
-The study described [[concept:social-defenses|social defenses]]: the institutional form of very primitive psychic defense mechanisms [@payne-review]. Nursing work followed a rigid task list, with each task minutely prescribed [@payne-review]. A patient might be spoken of as "the liver in bed 10" rather than by name [@payne-review]. Another defense was to avoid decisions by performing ritual tasks [@smith-2014].
+The study described [[concept:social-defenses|social defenses]]: the institutional form of very primitive psychic defense mechanisms [@payne-review]. Nursing work followed a rigid task list, with each task minutely prescribed [@payne-review]. William Payne, reviewing the study, reports that Menzies heard a patient spoken of as "the liver in bed 10" rather than by name [@payne-review]. Another defense was to avoid decisions by performing ritual tasks [@smith-2014].
 
 ## Institutions and change
 
-Menzies Lyth held that anxiety and the defenses against it matter both to how institutions function and to the health of their members [@lyth-montreal]. Consultants who analyze only roles and structures may propose changes that cannot work [@lyth-montreal]. The reason is that the matching changes in work culture have not been made [@lyth-montreal].
+Menzies Lyth held that anxiety and the defenses against it matter both to how institutions function and to the health of their members [@lyth-montreal]. Consultants who are not psychoanalytically oriented and analyze only roles and structures may propose changes that cannot work [@lyth-montreal]. The reason is that the matching changes in work culture have not been made [@lyth-montreal].
 
 Menzies Lyth also wrote about children in institutions [@lyth-children]. Healthy development depends greatly on suitable models for the child to identify with, such as the adults who provide care [@lyth-children].
 
