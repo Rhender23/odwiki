@@ -20,7 +20,7 @@ fact_sources:
   roles: [davis-1967]
   known_for: [davis-1967]
 gaps:
-  - { item: "Job title at TRW Systems", field: "roles", note: "The 1967 affiliation gives only a department; no source on a title was found." }
+  - { item: "Job title at TRW Systems", note: "The 1967 affiliation gives only a department; no source on a title was found." }
   - { item: "Years at TRW Systems", note: "Searched Crossref, OpenAlex and the web." }
   - { item: "Education", note: "No opened source states it." }
 sources:
