@@ -2,12 +2,12 @@
 
 Generated 2026-12-25 by `npm run audit`. Do not edit by hand.
 
-Entries: 215. With no flags: 45.
+Entries: 216. With no flags: 45.
 
 | Flag | Count |
 | --- | --- |
 | Citation needed | 12 |
-| Gaps | 392 |
+| Gaps | 394 |
 | Uncited passages | 19 |
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |
@@ -637,6 +637,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@loveridge-willman-deery-2007] supports text, but what was read is not recorded (set consulted)
 - Sources not confirmed by reading: [@trist-bamforth-1951] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: trist-murray-1990 is not marked verified
+
+### `person:a-k-rice`
+
+- Gaps: Birth year and birthplace
+- Gaps: Academic degrees and their years
 
 ### `person:alfred-marrow`
 

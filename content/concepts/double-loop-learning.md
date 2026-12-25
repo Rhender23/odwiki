@@ -51,7 +51,7 @@ Double-loop learning describes the moment an individual or organization stops as
 
 Argyris used the example of a thermostat. A thermostat that turns the heat on when the room drops below a set temperature is learning in a single loop: it detects and corrects errors against a fixed standard. A thermostat that asked whether that temperature was the right one would be learning in a double loop [@argyris-1977].
 
-- **Single-loop learning** corrects actions while leaving the underlying goals, values, and assumptions unchanged.
+- **[[concept:single-loop-learning|Single-loop learning]]** corrects actions while leaving the underlying goals, values, and assumptions unchanged.
 - **Double-loop learning** examines and changes those governing values and assumptions themselves [@argyris-1976].
 
 ## Why it is rare

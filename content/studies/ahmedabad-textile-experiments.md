@@ -82,7 +82,7 @@ sources:
     consulted: excerpt
 ---
 
-The Ahmedabad textile experiments were a reorganization of weaving work around semi-autonomous groups at the Calico Mills in Ahmedabad, India [@banerjee-2026] [@miller-1975]. These [[concept:autonomous-work-groups|semi-autonomous groups]] held responsibility for production and routine maintenance [@miller-1975]. A. K. Rice of the [[organization:tavistock-institute|Tavistock Institute]] led the consultancy, later joined by [[person:eric-miller|Eric Miller]] [@banerjee-2026]. The consultancy is dated from 1953 to 1963 [@banerjee-2026].
+The Ahmedabad textile experiments were a reorganization of weaving work around semi-autonomous groups at the Calico Mills in Ahmedabad, India [@banerjee-2026] [@miller-1975]. These [[concept:autonomous-work-groups|semi-autonomous groups]] held responsibility for production and routine maintenance [@miller-1975]. [[person:a-k-rice|A. K. Rice]] of the [[organization:tavistock-institute|Tavistock Institute]] led the consultancy, later joined by [[person:eric-miller|Eric Miller]] [@banerjee-2026]. The consultancy is dated from 1953 to 1963 [@banerjee-2026].
 
 ## Design and setting
 
