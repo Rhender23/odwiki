@@ -217,6 +217,12 @@ Runs do not choose by hand. `npm run workflow -- pick` applies the order below a
 - concept:od-and-power
 - model:kolb-learning-cycle
 - person:martin-buber
+- concept:organization-design
+- method:team-building
+- method:intergroup-conflict-resolution
+- method:confrontation-meeting
+- person:jack-gibb
+- person:eric-miller
 
 ## Phase 10: Directory
 
@@ -243,10 +249,10 @@ Programs: degree and certificate programs are built as `program` entries (Phase 
 
 The most fundamental, most connected pages, in priority order. Build these first, top to bottom.
 
-, concept:intervention, concept:entry-and-contracting, concept:od-values, concept:process-vs-content, concept:organization-design, method:team-building, method:intergroup-conflict-resolution, method:confrontation-meeting, method:action-learning, model:lippitt-watson-westley-phases, person:wilfred-bion, person:mary-parker-follett, person:robert-tannenbaum
+, concept:intervention, concept:entry-and-contracting, concept:od-values, concept:process-vs-content, method:action-learning, model:lippitt-watson-westley-phases, person:wilfred-bion, person:mary-parker-follett, person:robert-tannenbaum
 ## Phase 1: Founders and foundations
 
-person:jack-gibb, person:a-k-rice, person:eric-miller, person:elliott-jaques, person:isabel-menzies-lyth, person:sheldon-davis, person:alex-bavelas, person:morton-deutsch, organization:a-k-rice-institute, organization:taos-institute, organization:academy-of-management-odc-division, organization:center-for-creative-leadership, organization:grubb-institute, organization:roffey-park, organization:human-systems-dynamics-institute
+, person:a-k-rice, person:elliott-jaques, person:isabel-menzies-lyth, person:sheldon-davis, person:alex-bavelas, person:morton-deutsch, organization:a-k-rice-institute, organization:taos-institute, organization:academy-of-management-odc-division, organization:center-for-creative-leadership, organization:grubb-institute, organization:roffey-park, organization:human-systems-dynamics-institute
 , concept:single-loop-learning, concept:espoused-theory-and-theory-in-use, concept:defensive-routines, concept:action-science, concept:high-performance-work-systems, concept:social-defenses, concept:group-relations, concept:basic-assumption-groups, concept:internal-and-external-consulting, concept:od-competencies, concept:integration-of-individual-and-organization, concept:functional-roles-in-groups
 
 ## Phase 2: Models

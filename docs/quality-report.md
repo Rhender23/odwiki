@@ -1,13 +1,13 @@
 # Quality report
 
-Generated 2026-12-23 by `npm run audit`. Do not edit by hand.
+Generated 2026-12-25 by `npm run audit`. Do not edit by hand.
 
-Entries: 193. With no flags: 42.
+Entries: 199. With no flags: 42.
 
 | Flag | Count |
 | --- | --- |
 | Citation needed | 12 |
-| Gaps | 355 |
+| Gaps | 366 |
 | Uncited passages | 19 |
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |
@@ -164,6 +164,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Critiques of the organism analogy in organization theory
 - Gaps: Use of the concept by Miller and Rice and the Tavistock group
 
+### `concept:organization-design`
+
+- Gaps: Who first used the phrase "organization design"
+
 ### `concept:organization-development`
 
 - Sources not confirmed by reading: [@french-bell-1999] supports text, but what was read is not recorded (set consulted)
@@ -306,6 +310,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Unverified sources: cooperrider-srivastva-1987 is not marked verified
 - Unverified sources: cooperrider-whitney-2005 is not marked verified
 
+### `method:confrontation-meeting`
+
+- Gaps: Why Beckhard chose the name confrontation meeting
+- Gaps: Controlled studies of results
+
 ### `method:dialogue`
 
 - Gaps: Originator of the method and the year it was introduced
@@ -333,6 +342,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 
 - Gaps: Year Gestalt OD emerged as a distinct approach
 - Gaps: Who first described the cycle of experience
+
+### `method:intergroup-conflict-resolution`
+
+- Gaps: Full steps of the Blake, Shepard, and Mouton method
+- Gaps: Controlled evaluation in organizations
 
 ### `method:large-group-interventions`
 
@@ -388,6 +402,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@marrow-1969] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: bradford-gibb-benne-1964 is not marked verified
 - Unverified sources: marrow-1969 is not marked verified
+
+### `method:team-building`
+
+- Gaps: First use of the term team building
+- Gaps: Long-term effects on teams
 
 ### `method:whole-scale-change`
 
@@ -684,6 +703,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 
 - Citation needed: 1 statement(s) marked [citation needed]
 
+### `person:eric-miller`
+
+- Gaps: Birthplace and full birth date
+- Gaps: Academic degrees and their years
+
 ### `person:eric-trist`
 
 - Gaps: Birth year
@@ -751,6 +775,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Year of his MIT doctorate
 - Gaps: Years at Esso, Case Western, and Yale
 - Gaps: Neutral account of his role in the Esso Bayway work
+
+### `person:jack-gibb`
+
+- Gaps: Birthplace
+- Gaps: Exact birth date
 
 ### `person:jane-mouton`
 

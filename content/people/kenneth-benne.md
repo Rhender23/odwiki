@@ -75,7 +75,7 @@ Benne was a staff member of the 1946 Connecticut workshop led by [[person:kurt-l
 
 **Functional roles in groups.** In 1948, Benne and Paul Sheats classified the roles members play in groups into three families: task roles that move the work forward, maintenance roles that build and sustain the group, and individual roles that serve personal needs at the group's expense. The classification remains a standard tool for observing and developing teams [@benne-sheats-1948].
 
-**Laboratory method.** With Bradford and Jack Gibb, Benne edited *T-Group Theory and Laboratory Method* (1964), the defining account of the method [@bradford-gibb-benne-1964].
+**Laboratory method.** With Bradford and [[person:jack-gibb|Jack Gibb]], Benne edited *T-Group Theory and Laboratory Method* (1964), the defining account of the method [@bradford-gibb-benne-1964].
 
 **Planned change.** With [[person:warren-bennis|Warren Bennis]] and Robert Chin, Benne edited *The Planning of Change* (1961), an influential collection that framed change as a field of applied behavioral science [@bennis-benne-chin-1961].
 

@@ -54,7 +54,7 @@ Richard Beckhard was among the practitioners who gave Organization Development i
 
 **Defining OD.** In *Organization Development: Strategies and Models* (1969), part of a landmark Addison-Wesley series on the new field, Beckhard defined OD as a planned, organization-wide effort, managed from the top, to increase organizational effectiveness and health through planned interventions informed by behavioral science. The definition remains one of the most widely cited [@beckhard-1969]. See [[concept:organization-development]].
 
-**The confrontation meeting.** In 1967, Beckhard described a one-day meeting design in which a management group identifies its organization's problems, sets priorities, and commits to action. It was one of the first published large-group interventions [@beckhard-1967].
+**The confrontation meeting.** In 1967, Beckhard described a [[method:confrontation-meeting|one-day meeting design]] in which a management group identifies its organization's problems, sets priorities, and commits to action. It was one of the first published large-group interventions [@beckhard-1967].
 
 **Managing transitions.** With [[person:reuben-harris|Reuben Harris]], Beckhard described change as a movement from a present state, through a transition state, to a desired future state, and argued that the transition itself needs its own management. Their book also popularized a formula stating that change happens when dissatisfaction, vision, and practical first steps together outweigh the cost of changing [@beckhard-harris-1977].
 

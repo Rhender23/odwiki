@@ -80,7 +80,7 @@ sources:
     consulted: abstract
 ---
 
-Self-managing teams are a work-design method in which a small group of employees takes collective responsibility for a whole piece of work and the authority to plan and carry it out. [[person:j-richard-hackman|J. Richard Hackman]] described the team as under 20 members, given major responsibility for planning and executing a whole piece of work [@hackman-1976]. In [[person:eric-trist|Eric Trist]]'s account, the function of supervision is to manage the boundary conditions in the group's environment [@trist-1981]. Hackman credited the idea to the [[concept:sociotechnical-systems|sociotechnical systems]] approach to organizational design [@hackman-1976].
+Self-managing teams are a work-design method in which a small group of employees takes collective responsibility for a whole piece of work and the authority to plan and carry it out. [[person:j-richard-hackman|J. Richard Hackman]] described the team as under 20 members, given major responsibility for planning and executing a whole piece of work [@hackman-1976]. In [[person:eric-trist|Eric Trist]]'s account, the function of supervision is to manage the boundary conditions in the group's environment [@trist-1981]. Hackman credited the idea to the [[concept:sociotechnical-systems|sociotechnical systems]] approach to [[concept:organization-design|organizational design]] [@hackman-1976].
 
 ## Origins
 
