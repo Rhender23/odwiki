@@ -1,36 +1,34 @@
 ---
 id: model:greiner-growth-model
-round: 1
-verdict: fail
+round: 2
+verdict: pass
 reviewed: 2026-12-25
-reviewer_model: claude-opus-5-6
-entry_hash: 8fd744435c16f9e4
-research_hash: 203d953a3c957d05
-checks: { definition: pass, claims: fail, summary: pass, sources: pass, coverage: fail, filler: pass }
-claims_checked: 38
-claims_failed: 1
+reviewer_model: "claude-opus-5-6"
+entry_hash: c47f01116d0ee226
+research_hash: 13e30398e1efe7f6
+checks: { definition: pass, claims: pass, summary: pass, sources: pass, coverage: pass, filler: pass }
+claims_checked: 39
+claims_failed: 0
 ---
 
 ## Findings
 
-- Definition: pass. It names a stage model of organizational growth and its distinguishing feature, evolution followed by revolution. It is not circular. The two borrowed-sounding terms, evolution and revolution, are explained as Greiner uses them.
-- Claims: fail. All 38 rows were checked; 1 failed because the entry says more than the source.
-  1. Failed sentence: "The model belongs to a family of life cycle models that picture organizations moving through stages from birth to maturity [@phelps-2007]." The Phelps abstract, the only part read, describes growth in "organismic terms describing transitions through a series of stages, from birth to maturity" but never mentions Greiner. The Greiner article does not call its own model a life cycle model either.
-     Replace with: "Life cycle models of organizations also picture growth as a series of stages, from birth to maturity [@phelps-2007]."
-- Summary: pass. 53 words, plain, with definition, origin, and key idea, each supported by the Greiner article.
-- Sources: pass. All four exist and are described accurately. `consulted` matches the research file.
-- Coverage: fail, for the sentence above only: no ledger row places Greiner's model in the life cycle family. `originators` and `introduced` are supported by the headnote and are listed in `fact_sources`.
-- Filler: pass. None found.
+The round 1 failure is fixed: the entry no longer places Greiner's model in the life cycle family on the strength of a source that does not mention it.
+
+- Claims: pass. 39 rows: 36 unchanged rows carry forward from round 1. Three were re-read:
+  - Phelps abstract: "organismic terms describing transitions through a series of stages, from birth to maturity". This supports "Life cycle models of organizations also picture growth as a series of stages, from birth to maturity".
+  - Changed row: the article prints "cookie-cutter" with a hyphen, as the entry now does.
+  - New row: the phase headings are Creativity, Direction, Delegation, Coordination, and Collaboration, as in the entry's table.
+- Definition: pass. A stage model of organizational growth, distinguished by evolution followed by revolution. Only a link was removed from the wording.
+- Summary: pass. 53 words, unchanged and supported.
+- Sources: pass. Unchanged since round 1, when all four were confirmed.
+- Coverage: pass. The replaced sentence and the phase names now have ledger rows.
+- Filler: pass. None in the new text.
 
 Notes (not failures):
-- "cookie cutter solution or panacea": the reading tool reports the PDF as printing "cookie-cutter", with a line break at the hyphen. Use "cookie-cutter" in the entry and ledger, or drop the quotation marks.
-- The five phase names in the table (Creativity, Direction, Delegation, Coordination, Collaboration) were confirmed in the article, but no ledger row lists them. Add one.
-- The commentary also says later research found the phases in professional service firms. The entry reports only that the article was mainly about industrial and consumer goods companies; adding the later finding would balance it.
-- "[[concept:organization-design|organizational]] growth" links a word that does not name the target.
-- The Greiner article was checked through a page-summarizing tool that confirmed each passage with short quotations.
+- "also" in the new life cycle sentence is the entry's own comparison. The source does not name Greiner, and the entry does not say that it does.
+- The 1998 commentary says later research found the phases in professional service firms. Adding this would balance the remark about industrial and consumer goods companies.
 
-URLs opened:
+Opened this round (the first through a page-summarizing tool, from a stored copy; the second read directly):
 - https://naturalsciences.ucmerced.edu/sites/g/files/ufvvjh1296/f/page/documents/evolution_and_revolution_as_organizations_grow.pdf
-- https://api.openalex.org/works/doi: and https://api.crossref.org/works/ for 10.1111/j.1468-2370.2007.00200.x, 10.15728/bbr.2024.2060.en
-- An OpenAlex title search for the Greiner article (volume 76, issue 3)
-- https://en.wikipedia.org/wiki/Larry_E._Greiner
+- https://api.openalex.org/works/doi:10.1111/j.1468-2370.2007.00200.x

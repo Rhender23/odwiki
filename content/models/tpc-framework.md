@@ -63,10 +63,21 @@ sources:
     consulted: abstract
   - id: hsmc-tichy
     type: web
-    authors: [Health Services Management Centre, University of Birmingham]
-    year: 2026
-    title: "Change approaches and management tools"
+    authors: [Jon Glasby, Robin Miller, Deborah Davidson, Timothy Freeman]
+    year: 2015
+    title: "An adult social care compendium of approaches and tools for organisational change"
+    publisher: Health Services Management Centre, University of Birmingham
     url: https://download.bham.ac.uk/socsci/hsmc/hsmc-flip-book/files/basic-html/page118.html
+    accessed: 2026-12-25
+    verified: true
+    consulted: excerpt
+  - id: hsmc-tichy-117
+    type: web
+    authors: [Jon Glasby, Robin Miller, Deborah Davidson, Timothy Freeman]
+    year: 2015
+    title: "An adult social care compendium of approaches and tools for organisational change"
+    publisher: Health Services Management Centre, University of Birmingham
+    url: https://www.download.bham.ac.uk/socsci/hsmc/hsmc-flip-book/files/basic-html/page117.html
     accessed: 2026-12-25
     verified: true
     consulted: excerpt
@@ -82,7 +93,7 @@ sources:
     consulted: abstract
   - id: rossman-1985
     type: report
-    authors: [Gretchen B. Rossman]
+    authors: [Gretchen B. Rossman, H. Dickson Corbett, William A. Firestone]
     year: 1985
     title: "Professional Cultures, Improvement Efforts and Effectiveness: Findings from a Study of Three High Schools"
     publisher: Research for Better Schools
@@ -106,9 +117,9 @@ The TPC framework is a way of analyzing an organization that faces strategic cha
 
 ## The strategic rope
 
-Tichy pictured the three as strands of a "strategic rope." From a distance the strands cannot be told apart, but if they come unravelled, the organization is weakened [@keating-1999]. A guide from the University of Birmingham puts the working rule this way: the three systems must be aligned with each other for change to be effective [@hsmc-tichy].
+Tichy pictured the three as strands of a "strategic rope." From a distance the strands cannot be told apart, but if they come unravelled, the organization is weakened [@keating-1999]. A University of Birmingham guide for managers in adult social care puts the working rule this way: the three systems must be aligned with each other for change to be effective [@hsmc-tichy].
 
-The same guide describes the framework as an [[concept:open-systems|open system]] model of change management [@hsmc-tichy].
+The same guide describes the framework as an [[concept:open-systems|open system]] model of change management [@hsmc-tichy-117].
 
 ## Using it
 
@@ -116,14 +127,12 @@ The guide describes a diagnosis in which the three dynamics are laid over each o
 
 ## Origins
 
-Tichy was a professor at Columbia University from 1972 to 1980 and moved to the University of Michigan in 1981 [@wikipedia-tichy]. In an article that year, Tichy wrote that organizations faced major, discontinuous change that made strategic management harder and more complex [@tichy-1983]. The same year Tichy published *Managing Strategic Change* with Wiley [@rossman-1985]. The book treats technical, political, and cultural change strategies separately, and also covers diagnosis, transition management, and monitoring [@walter-1985].
+Tichy was a professor at Columbia University from 1972 to 1980 and moved to the University of Michigan in 1981 [@wikipedia-tichy]. In a 1983 article, Tichy wrote that organizations faced major, discontinuous change that made strategic management harder and more complex [@tichy-1983]. Also in 1983, Tichy published *Managing Strategic Change* with Wiley [@rossman-1985]. The book treats technical, political, and cultural change strategies separately, and also covers diagnosis, transition management, and monitoring [@walter-1985].
 
 ## Cases and outcomes
 
 **A community hospital.** Patricia Clement studied an acute care hospital in Connecticut that was going through large-scale change [@clement-1997]. Department heads who saw senior managers stressing the three dimensions were more likely to rate them as effective at managing change [@clement-1997].
 
-**School cultures.** A study of three high schools listed Tichy among authors who describe how leaders shape organizational culture [@rossman-1985].
-
 ## Critiques and limits
 
-Clement's other two expectations, linking managers' own attitudes and reported behavior to how others rated them, were not supported by the survey data [@clement-1997]. Clement also called for more research on the political dimension [@clement-1997]. The findings come from a single hospital [@clement-1997].
+Clement's other two expectations were not supported by the survey data. These were that senior managers' attitudes would be reflected in their self-reported behavior, and that this reported behavior would lead department heads to see them as effective [@clement-1997]. Clement also called for more research on the political dimension [@clement-1997]. The findings come from a single hospital [@clement-1997].

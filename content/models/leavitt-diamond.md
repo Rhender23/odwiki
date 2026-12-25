@@ -68,7 +68,7 @@ sources:
     url: https://doi.org/10.29119/1641-3466.2026.245.11
     accessed: 2026-12-25
     verified: true
-    consulted: excerpt
+    consulted: abstract
   - id: penn-state-leavitt
     type: web
     authors: [Penn State World Campus]
@@ -109,11 +109,11 @@ Kalle Lyytinen and Mike Newman describe the parts as follows [@lyytinen-newman-2
 - **Task:** why the organization exists and how the work gets done.
 - **Actors:** members and main stakeholders who carry out or influence the work.
 - **Structure:** systems of communication, authority, and work flow.
-- **Technology:** tools, in Leavitt's words "problem solving inventions like work measurement, computers, and drill presses" [@lyytinen-newman-2006].
+- **Technology:** tools, which the authors describe with a quoted phrase, "problem solving inventions like work measurement, computers, and drill presses" [@lyytinen-newman-2006].
 
 ## How the parts connect
 
-The four variables are linked, so a change to one spreads. Lyytinen and Newman quote Leavitt: "Changing one component will result in compensatory or retaliatory adaptive changes in the others" [@lyytinen-newman-2006]. A Penn State lesson draws these links as arrows between the variables [@penn-state-leavitt]. Catherine Smith and coauthors put the practical warning this way: changing only one or two variables will cause problems [@smith-norton-ellis-1992].
+The four variables are linked, so a change to one spreads. Lyytinen and Newman, citing Leavitt, write: "Changing one component will result in compensatory or retaliatory adaptive changes in the others" [@lyytinen-newman-2006]. A Penn State lesson draws these links as arrows between the variables [@penn-state-leavitt]. Catherine Smith and coauthors put the practical warning this way: changing only one or two variables will cause problems [@smith-norton-ellis-1992].
 
 ## Origins
 

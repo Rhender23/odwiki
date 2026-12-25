@@ -13,9 +13,8 @@ review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }
 moderation: { locked: false }
 family: culture
 related: [concept:organizational-culture, concept:organizational-climate, model:competing-values-framework, model:schein-culture-model]
-fact_sources:
-  introduced: [denison-mishra-1995]
 gaps:
+  - { item: "Year the model was first published", field: introduced, note: "1995 paper develops it; the 1990 book and a 1984 model cited by Abane and coauthors were not read." }
   - { item: "Year the culture survey was first issued", note: "Searched OpenAlex and Wikipedia." }
   - { item: "Evidence that changing culture improves performance", note: "Opened studies are cross-sectional." }
 sources:
@@ -176,7 +175,7 @@ Denison published *Corporate Culture and Organizational Effectiveness* in 1990 [
 
 ## Relation to other models
 
-Wang and coauthors say the model rests on almost the same assumption as the work of Kim Cameron and colleagues, that organizations face choices between internal or external and flexible or stable [@wang-2024]. A review by Boon Seng Tan says the DOCS and the OCAI, the instrument of the [[model:competing-values-framework|Competing Values Framework]], are converging on similar traits despite different terms [@tan-2019].
+Wang and coauthors say the model rests on almost the same assumption as the work of Kim Cameron and colleagues, that organizations face choices between internal or external and flexible or stable [@wang-2024]. A review by Boon Seng Tan says the DOCS and the OCAI are converging on similar traits despite different terms [@tan-2019]. The OCAI comes from Kim Cameron and Robert Quinn's book based on the [[model:competing-values-framework|Competing Values Framework]] [@wang-2024][@wikipedia-culture].
 
 ## Cases and outcomes
 
@@ -188,6 +187,6 @@ Wang and coauthors say the model rests on almost the same assumption as the work
 
 The 1995 paper found that all four traits predicted effectiveness as people rated it. Involvement and adaptability predicted growth, and consistency and mission better predicted profitability. For objective measures such as return on assets, the traits were strong predictors only in larger firms [@denison-mishra-1995].
 
-Later results are mixed. A doctoral study of 104 publicly traded companies, using data from Denison Consulting, found no correlation between return on assets and the four traits [@slaughter-2015]. A study of 132 local government staff in Ghana found the model less effective at explaining productivity when the traits were combined [@abane-2022].
+Later results are mixed. A doctoral study of 104 publicly traded companies, using data from Denison Consulting, found no correlation between return on assets and the four traits. It did find that a company's level of innovation affected the link [@slaughter-2015]. A study of 132 local government staff in Ghana found the model less effective at explaining productivity when the traits were combined [@abane-2022].
 
 Denison and two coauthors wrote in 2012 that most surveys linking culture to effectiveness had quite limited reliability and validity [@denison-2012]. Using DOCS data, they showed three open problems: testing nested models, combining individual answers into organization-level scores, and establishing that scores relate to outcomes [@denison-2012]. Tan questions survey data because how people interpret items is unseen, and notes that claims of a culture-performance link met skepticism by the 1990s [@tan-2019].
