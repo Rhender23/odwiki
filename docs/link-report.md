@@ -2,30 +2,30 @@
 
 Generated 2026-12-25 by `npm run links`. Do not edit by hand.
 
-Published entries: 216. Planned entries: 196. Links between entries: 2475.
+Published entries: 224. Planned entries: 188. Links between entries: 2557.
 
 ## Most-wanted pages
 
 Planned entries that published entries already link to, most-linked first. Content runs build these first.
 
-1. `concept:social-defenses` (Social Defenses): linked from 2
-2. `concept:espoused-theory-and-theory-in-use` (Espoused Theory And Theory In Use): linked from 1
-3. `concept:group-relations` (Group Relations): linked from 1
-4. `concept:basic-assumption-groups` (Basic Assumption Groups): linked from 1
-5. `model:gibb-trust-model` (Gibb Trust Model): linked from 1
-6. `model:tannenbaum-schmidt-continuum` (Tannenbaum Schmidt Continuum): linked from 1
-7. `model:requisite-organization` (Requisite Organization): linked from 1
-8. `study:glacier-metal-project` (Glacier Metal Project): linked from 1
-9. `study:trw-systems-od` (Trw Systems OD): linked from 1
+1. `person:melanie-klein` (Melanie Klein): linked from 3
+2. `concept:defensive-routines` (Defensive Routines): linked from 1
+3. `model:gibb-trust-model` (Gibb Trust Model): linked from 1
+4. `model:model-i-and-model-ii` (Model I And Model Ii): linked from 1
+5. `model:tannenbaum-schmidt-continuum` (Tannenbaum Schmidt Continuum): linked from 1
+6. `model:requisite-organization` (Requisite Organization): linked from 1
+7. `study:glacier-metal-project` (Glacier Metal Project): linked from 1
+8. `study:trw-systems-od` (Trw Systems OD): linked from 1
+9. `work:functional-roles-of-group-members` (Functional Roles Of Group Members): linked from 1
 10. `person:jay-galbraith` (Jay Galbraith): linked from 1
 11. `person:reg-revans` (Reg Revans): linked from 1
-12. `person:melanie-klein` (Melanie Klein): linked from 1
 
 ## Unlinked mentions
 
 Entries that name another entry without linking to it. Linking runs add these links (never in locked entries).
 
 - `content/people/charles-seashore.md` mentions "Feedback": link to `concept:feedback`
+- `content/people/chris-argyris.md` mentions "Theories of action": link to `concept:espoused-theory-and-theory-in-use`
 - `content/people/david-kolb.md` mentions "Intervention": link to `concept:intervention`
 - `content/people/edith-whitfield-seashore.md` mentions "Lewin": link to `person:kurt-lewin`
 - `content/people/edith-whitfield-seashore.md` mentions "Feedback": link to `concept:feedback`
@@ -46,23 +46,27 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `content/methods/real-time-strategic-change.md` mentions "Participation": link to `concept:participation`
 - `content/methods/search-conference.md` mentions "Future Search": link to `work:future-search`
 - `content/organizations/isodc.md` mentions "OD Network": link to `organization:od-network`
+- `content/organizations/tavistock-institute.md` mentions "Group relations": link to `concept:group-relations`
 - `content/studies/rushton-mining-experiment.md` mentions "search": link to `method:search-conference`
 - `content/works/future-search.md` mentions "search": link to `method:search-conference`
 - `content/works/organizational-learning-a-theory-of-action-perspective.md` mentions "Intervention": link to `concept:intervention`
 
 ## Weakly connected entries (fewer than 2 links in or out)
 
-- `person:elliott-jaques`: 1 in, 3 out
 - `person:john-kotter`: 1 in, 3 out
 - `person:mary-parker-follett`: 0 in, 1 out
 - `person:michael-beer`: 1 in, 3 out
+- `person:morton-deutsch`: 0 in, 3 out
 - `person:peter-vaill`: 1 in, 4 out
 - `person:richard-walton`: 1 in, 3 out
 - `person:robert-tannenbaum`: 0 in, 4 out
 - `person:sheldon-davis`: 0 in, 4 out
 - `person:thomas-cummings`: 1 in, 6 out
-- `person:wilfred-bion`: 0 in, 2 out
+- `concept:espoused-theory-and-theory-in-use`: 1 in, 6 out
+- `concept:functional-roles-in-groups`: 0 in, 5 out
+- `concept:internal-and-external-consulting`: 0 in, 6 out
 - `concept:intervention`: 1 in, 14 out
+- `concept:od-competencies`: 0 in, 8 out
 - `concept:process-vs-content`: 1 in, 5 out
 - `model:johari-window`: 1 in, 3 out
 - `model:kotter-eight-steps`: 1 in, 3 out
@@ -194,6 +198,7 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `person:marvin-weisbord`: Published critiques of the Six-Box Model and Future Search (Goldberg (2017) discusses limits of his legacy, but only the abstract was read. Burke and Bunker and Alban were planned but not opened.)
 - `person:michael-beer`: Birth year (Checked the HBS profile, Conference Board bio and National Academy of HR directory.)
 - `person:michael-tushman`: Birth year and place (Harvard directory page gives none.)
+- `person:morton-deutsch`: Exact birth date (Sources disagree, February 4 or March 4, 1920.)
 - `person:norbert-wiener`: Direct use of Wiener's feedback idea in Organization Development methods (Searched for Lewin and T-group borrowing of the term from cybernetics; no readable source traced it.)
 - `person:peter-senge`: Academic posts at MIT between 1978 and 1990 (Senge (2016) covers his years on Forrester's team; Fisher (2005) calls him an MIT instructor in 1990. No source read gives his titles or dates in between, or when he became senior lecturer.)
 - `person:rensis-likert`: Role in developing survey feedback (No opened source names Likert as a developer of survey feedback. His 1961 and 1967 books may say more; only their catalog records were read.)
@@ -245,6 +250,7 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `concept:autonomous-work-groups`: Evaluations of the Volvo Kalmar and Uddevalla plants (Planned in the scope but not found in the sources opened.)
 - `concept:autonomous-work-groups`: Meta-analytic evidence on outcomes (No meta-analysis was opened. The evidence here is one field comparison and one quasi-experiment.)
 - `concept:autonomous-work-groups`: Differences from quality circles and participative management (No source opened compares them.)
+- `concept:basic-assumption-groups`: Field evidence from working teams (Opened studies are method or theory work; searched OpenAlex for empirical tests.)
 - `concept:change-agent`: Who first used the term (Lippitt, Watson and Westley say National Training Laboratory staff adopted it in 1947; the passages read do not name a person or say whether it was used earlier.)
 - `concept:client-system`: Who first used the term (Lippitt, Watson and Westley (1958) introduce it as their term; the passages read do not say whether it was used earlier.)
 - `concept:critiques-of-appreciative-inquiry`: How Appreciative Inquiry compares with problem-focused methods in controlled tests (No controlled comparison was found in the searches run.)
@@ -259,9 +265,12 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `concept:entry-and-contracting`: Who first used these terms in Organization Development (Kolb and Frohman (1970) use them; no source read says who did so first. Lippitt, Watson and Westley (1958), in the chapters on initiating change, is the place to look.)
 - `concept:entry-and-contracting`: Year Weisbord's contract article first appeared (Only a publisher preview of a 2012 reprint was read.)
 - `concept:entry-and-contracting`: Tested effects of contracting on results (Searched for studies; an Emerald article, "Some Issues in Contracting" (10.1108/eb053478), could not be opened.)
+- `concept:espoused-theory-and-theory-in-use`: Reliability of inferring a theory-in-use (Clark says theories-in-use can only be inferred from behavior; no opened source tests how well observers agree.)
 - `concept:field-theory`: Year the theory was introduced (The papers read date from 1940 to 1944. Lewin's books of 1935 and 1936 were not opened.)
 - `concept:field-theory`: First use of the phrase "field theory" for Lewin's psychology (No source opened says who first used the phrase or when.)
 - `concept:field-theory`: Comparison with Bourdieu's field theory in sociology (No source opened compares the two.)
+- `concept:functional-roles-in-groups`: Why the roles are called functional (Opened sources use the term without explaining its origin; the 1948 article itself was not opened.)
+- `concept:functional-roles-in-groups`: How well the three categories hold in work teams (Mudrack and Farrell studied classroom groups; no test in work organizations was opened.)
 - `concept:general-systems-theory`: Year of Bertalanffy's first published statement of general system theory (Bertalanffy (1972) says it was formulated orally in the 1930s and in publications after World War II; his 1945 German paper and 1951 article were not opened.)
 - `concept:general-systems-theory`: Lilienfeld's critique of systems theory (The Rise of Systems Theory (1978) was not opened.)
 - `concept:general-systems-theory`: Direct influence of general systems theory on early Organization Development (No opened source traces the link; the open systems entry covers the related concept.)
@@ -269,6 +278,8 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `concept:gestalt-psychology`: Founding year of the journal Psychologische Forschung (The Gale entry on Wertheimer lists volume 1 under 1922. No other opened source gives a year.)
 - `concept:gestalt-psychology`: Koffka's own wording of the whole-and-parts dictum (Kihlstrom gives "greater than"; Dewey's Psych Web gives "other than," citing Heider (1977). Koffka's 1935 Principles of Gestalt Psychology was not opened.)
 - `concept:gestalt-psychology`: Links to Brentano, Husserl, and Mach (Named as possible roots in the scope plan; no opened source discusses them.)
+- `concept:group-relations`: Difference from T-group training in detail (Tavistock Primer II and NTL comparisons not opened.)
+- `concept:group-relations`: Evidence that conference learning changes workplace behavior (Opened studies rely on self-report; searched OpenAlex for outcome studies.)
 - `concept:here-and-now`: Who first used "here and now" as a term for group work, and when (T-group writers used it by 1964 and Yalom traces it in therapy to Fritz Perls. No source read names a first user or date.)
 - `concept:here-and-now`: Whether the T-group use of the term came from Lewin's principle of contemporaneity (No opened source links the two or contrasts them directly. The entry presents them side by side only.)
 - `concept:human-relations-movement`: Year the movement began (Sources read give only the period between World War I and the New Deal. Needs a history that dates the movement's start.)
@@ -278,6 +289,8 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `concept:industrial-democracy`: Date German co-determination was introduced (Herzog describes co-determination and the steel and mining model but gives no dates in the parts read.)
 - `concept:industrial-democracy`: Guild socialism and G. D. H. Cole's version of the idea (In the scope plan; no source opened.)
 - `concept:industrial-democracy`: Meta-analytic evidence on workplace democracy (None opened. Herzog reports Levine and Tyson (1990); Jäger et al. (2021) is a single natural experiment.)
+- `concept:internal-and-external-consulting`: Who first used the terms internal and external consultant (Searched OpenAlex, the web and the Internet Archive; the opened sources use the terms without giving a first use.)
+- `concept:internal-and-external-consulting`: Whether internal or external consultants get better results (Pinto and Noah's abstract reports differences in roles, not outcomes; Jones (1969), known only through Nordvall, was not opened.)
 - `concept:intervention`: Who first used the term in Organization Development (Searched etymology and OD history. Beckhard (1969) and Argyris (1970) are early uses found, not shown to be first.)
 - `concept:intervention`: French and Bell's definition (Not opened. See their Organization Development (1973 and later editions).)
 - `concept:laboratory-training`: Why the training was called a laboratory (Searched web, ERIC, and DTIC; the works opened use the word without explaining it.)
@@ -289,6 +302,8 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `concept:learning-organization`: How Pedler, Burgoyne and Boydell define the learning company (Their definition is quoted here through Smith on infed. The book was not opened.)
 - `concept:od-and-power`: Who first raised the charge that OD neglects power (Searched web and OpenAlex; the works opened report the criticism without naming its first author.)
 - `concept:od-and-power`: Argument of Larry Greiner and Virginia Schein's 1988 book on power and OD (Only a catalog record was seen.)
+- `concept:od-competencies`: Who drew up the first competency list for OD (The earliest list met in the opened sources is Partin (1973), known only through Varney; no claim of priority was found.)
+- `concept:od-competencies`: Whether listed competencies predict results for client organizations (The opened studies measure perceptions, behavior ratings or the structure of an assessment.)
 - `concept:od-ethics`: Earliest use of the term "OD ethics" (Walton and Warwick's 1973 JABS article titled "The Ethics of Organization Development" appeared in search results but could not be opened. Earliest dated sources read are Connor (1977) and White and Wooten (1983).)
 - `concept:od-ethics`: Originator of the concept (No source opened credits one person or group with introducing OD ethics as a concept.)
 - `concept:od-ethics`: Year the concept was introduced (No source opened dates the concept.)
@@ -342,6 +357,7 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `concept:social-constructionism`: Berger and Luckmann's statement of the thesis (The Social Construction of Reality (1966) could not be opened. Its content here comes from Hacking (1999) and Andrews (2012).)
 - `concept:social-constructionism`: Burr's definition (Burr's An Introduction to Social Constructionism (1995) is widely cited, including by Andrews (2012), but was not opened.)
 - `concept:social-constructionism`: Constructionist basis of appreciative inquiry in Cooperrider and Srivastva (1987) (Not opened. The OD link here rests on Bushe and Marshak (2009) and Marshak and Grant (2008).)
+- `concept:social-defenses`: Systematic tests of the theory across organizations (Opened sources are single cases; searched OpenAlex for social defence theory empirical.)
 - `concept:systems-thinking`: First known use of the phrase "systems thinking" (Searches for Richmond's System Dynamics Review papers found no openable text; no opened source names a first use.)
 - `concept:systems-thinking`: Senge's definition of systems thinking (The Fifth Discipline was not opened; only Flood's abstract and a colloquium report were read.)
 - `concept:systems-thinking`: Content of Flood's critique of Senge (Only the abstract of Flood (1998) was read.)

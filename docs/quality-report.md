@@ -2,12 +2,12 @@
 
 Generated 2026-12-25 by `npm run audit`. Do not edit by hand.
 
-Entries: 216. With no flags: 45.
+Entries: 224. With no flags: 45.
 
 | Flag | Count |
 | --- | --- |
 | Citation needed | 12 |
-| Gaps | 394 |
+| Gaps | 406 |
 | Uncited passages | 19 |
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |
@@ -33,6 +33,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Evaluations of the Volvo Kalmar and Uddevalla plants
 - Gaps: Meta-analytic evidence on outcomes
 - Gaps: Differences from quality circles and participative management
+
+### `concept:basic-assumption-groups`
+
+- Gaps: Field evidence from working teams
 
 ### `concept:change-agent`
 
@@ -87,6 +91,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Year Weisbord's contract article first appeared
 - Gaps: Tested effects of contracting on results
 
+### `concept:espoused-theory-and-theory-in-use`
+
+- Gaps: Reliability of inferring a theory-in-use
+
 ### `concept:feedback`
 
 - Citation needed: 3 statement(s) marked [citation needed]
@@ -97,6 +105,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Year the theory was introduced
 - Gaps: First use of the phrase "field theory" for Lewin's psychology
 - Gaps: Comparison with Bourdieu's field theory in sociology
+
+### `concept:functional-roles-in-groups`
+
+- Gaps: Why the roles are called functional
+- Gaps: How well the three categories hold in work teams
 
 ### `concept:general-systems-theory`
 
@@ -116,6 +129,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Citation needed: 1 statement(s) marked [citation needed]
 - Sources not confirmed by reading: [@cartwright-zander-1953] supports text, but only its catalog record was read
 
+### `concept:group-relations`
+
+- Gaps: Difference from T-group training in detail
+- Gaps: Evidence that conference learning changes workplace behavior
+
 ### `concept:here-and-now`
 
 - Gaps: Who first used "here and now" as a term for group work, and when
@@ -134,6 +152,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Date German co-determination was introduced
 - Gaps: Guild socialism and G. D. H. Cole's version of the idea
 - Gaps: Meta-analytic evidence on workplace democracy
+
+### `concept:internal-and-external-consulting`
+
+- Gaps: Who first used the terms internal and external consultant
+- Gaps: Whether internal or external consultants get better results
 
 ### `concept:intervention`
 
@@ -157,6 +180,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 
 - Gaps: Who first raised the charge that OD neglects power
 - Gaps: Argument of Larry Greiner and Virginia Schein's 1988 book on power and OD
+
+### `concept:od-competencies`
+
+- Gaps: Who drew up the first competency list for OD
+- Gaps: Whether listed competencies predict results for client organizations
 
 ### `concept:od-ethics`
 
@@ -284,6 +312,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Berger and Luckmann's statement of the thesis
 - Gaps: Burr's definition
 - Gaps: Constructionist basis of appreciative inquiry in Cooperrider and Srivastva (1987)
+
+### `concept:social-defenses`
+
+- Gaps: Systematic tests of the theory across organizations
 
 ### `concept:sociotechnical-systems`
 
@@ -928,6 +960,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 ### `person:michael-tushman`
 
 - Gaps: Birth year and place
+
+### `person:morton-deutsch`
+
+- Gaps: Exact birth date
 
 ### `person:norbert-wiener`
 

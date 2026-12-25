@@ -158,7 +158,7 @@ Anindita Banerjee argues that the success was achieved by erasing the needs and 
 
 Rice directed the Tavistock Group Relations Programme until 1969 [@iima-rice]. Rice's working assumption was that the primary task of the residential conferences was to give members opportunities to learn about leadership [@rioch-1975]. Conference events were meant to help members notice latent aspects of group life and learn to deal with them [@rice-1965-design].
 
-During Rice's directorship, the Tavistock-Leicester conference model shifted in two ways [@rioch-1975]. The focus moved from leadership toward authority [@rioch-1975]. Attention also moved from the small group to the institution as a whole [@rioch-1975]. Rice directed the first such conference in the United States, held at Holyoke in 1965 [@iima-rice].
+During Rice's directorship, the Tavistock-[[concept:group-relations|Leicester conference]] model shifted in two ways [@rioch-1975]. The focus moved from leadership toward authority [@rioch-1975]. Attention also moved from the small group to the institution as a whole [@rioch-1975]. Rice directed the first such conference in the United States, held at Holyoke in 1965 [@iima-rice].
 
 ## Life and career
 
