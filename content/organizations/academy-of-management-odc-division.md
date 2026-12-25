@@ -6,7 +6,7 @@ summary: The Organization Development and Change Division is the part of the Aca
 aliases: [ODC Division, Organization Development and Change Division, AOM OD Division]
 domains: [od]
 tags: [professional association]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }

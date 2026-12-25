@@ -6,7 +6,7 @@ summary: Action science is a way of studying how people act while helping them c
 aliases: [Action-science]
 domains: [od]
 tags: [research method, learning]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }

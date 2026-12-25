@@ -6,7 +6,7 @@ summary: The Grubb Institute was a British institute that sponsored conferences 
 aliases: [The Grubb Institute, Christian Teamwork Trust]
 domains: [od]
 tags: [research institute, group relations]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }

@@ -2,12 +2,12 @@
 
 Generated 2026-12-25 by `npm run audit`. Do not edit by hand.
 
-Entries: 246. With no flags: 46.
+Entries: 237. With no flags: 46.
 
 | Flag | Count |
 | --- | --- |
 | Citation needed | 12 |
-| Gaps | 450 |
+| Gaps | 430 |
 | Uncited passages | 19 |
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |

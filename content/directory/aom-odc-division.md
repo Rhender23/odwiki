@@ -43,7 +43,7 @@ sources:
     consulted: full-text
 ---
 
-The ODC Division brings together researchers and practitioners in the Academy of Management who work on organizational change and development [@odc-about].
+The [[organization:academy-of-management-odc-division|ODC Division]] brings together researchers and practitioners in the Academy of Management who work on organizational change and development [@odc-about].
 
 ## About
 

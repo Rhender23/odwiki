@@ -6,7 +6,7 @@ summary: The Center for Creative Leadership is a nonprofit that studies and teac
 aliases: [CCL]
 domains: [od]
 tags: [research center, leadership development]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }

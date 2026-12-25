@@ -92,7 +92,7 @@ Peter B. Vaill (November 5, 1936, to March 24, 2020) was a scholar whose work sp
 
 ## Contributions
 
-**High-performing systems.** In 1972, Vaill launched the study of organizational excellence, or high-performing systems, with 47 descriptive characteristics [@dent-2020-od]. The Center for Creative Leadership calls that essay the first contemporary description of organizational excellence [@ccl-2003]. Vaill wrote that conventional research to keep validating the characteristics did not interest him [@dent-2020-od].
+**High-performing systems.** In 1972, Vaill launched the study of organizational excellence, or high-performing systems, with 47 descriptive characteristics [@dent-2020-od]. The [[organization:center-for-creative-leadership|Center for Creative Leadership]] calls that essay the first contemporary description of organizational excellence [@ccl-2003]. Vaill wrote that conventional research to keep validating the characteristics did not interest him [@dent-2020-od].
 
 **Managing as a performing art.** Vaill argued that managing is a performing art, and set out the idea in a 1989 book with that title [@dent-2020-od].
 
