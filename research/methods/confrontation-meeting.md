@@ -38,13 +38,19 @@ claims:
   - { claim: "He was adjunct professor at the MIT Sloan School from 1963 to 1984.", source: mit-2000, location: "obituary", excerpt: "adjunct professor at the Sloan School from 1963-1984.", read: full-text }
   - { claim: "York County, a merged school system, ran an expanded version renamed the Organizational Inventory Meeting.", source: croft-barker-1971, location: "p. 8", excerpt: "applied to this expanded version of a Confrontation Meeting.", read: full-text }
   - { claim: "It ran August 23 to 27, 1970, at Geneva Park with 97 administrators and one trustee.", source: croft-barker-1971, location: "p. 8", excerpt: "August 23-27, 1970", read: full-text }
-  - { claim: "Participants rated the confrontation meeting session: 25 percent valuable.", source: croft-barker-1971, location: "p. 40", excerpt: "Confrontation Meeting ( unday and Monday evening) valuable 23 (25%)", read: full-text }
-  - { claim: "59 percent rated it of some value.", source: croft-barker-1971, location: "p. 40", excerpt: "some value", read: full-text }
+  - { claim: "In the organizers' evaluation, 25 percent marked the confrontation meeting session valuable.", source: croft-barker-1971, location: "p. 40", excerpt: "valuable 23 (25%)", read: full-text }
+  - { claim: "59 percent marked it of some value.", source: croft-barker-1971, location: "p. 40", excerpt: "some value 55 (59%)", read: full-text }
+  - { claim: "The percentages count people who gave no response.", source: croft-barker-1971, location: "p. 40", excerpt: "no response 5 (5%)", read: full-text }
   - { claim: "The authors later held team building should have been separated from problem solving.", source: croft-barker-1971, location: "p. 13", excerpt: "the team-building should have been dissociated from the problem-solving", read: full-text }
-  - { claim: "Information-collecting groups were not carefully monitored.", source: croft-barker-1971, location: "p. 10", excerpt: "was not carefully monitored", read: full-text }
+  - { claim: "The makeup of the information-collecting groups was not carefully monitored, so people clustered with their own work groups.", source: croft-barker-1971, location: "p. 10", excerpt: "the composition of the groups that formed was not carefully monitored", read: full-text }
+  - { claim: "Participants had clustered into their work groups.", source: croft-barker-1971, location: "p. 10", excerpt: "the participants had clustered into their work cliques", read: full-text }
   - { claim: "Participants' feeling of freedom to be honest was low.", source: croft-barker-1971, location: "p. 10", excerpt: "their feeling of freedom to be honest was low", read: full-text }
   - { claim: "The first follow-up meeting produced strain from intense activity.", source: croft-barker-1971, location: "p. 26", excerpt: "produced by the intensity and strain of activity", read: full-text }
-  - { claim: "The authors doubted the shift in norms was sustained.", source: croft-barker-1971, location: "p. 31", excerpt: "it would be questionable whether this shift in norms was sustained at all", read: full-text }
+  - { claim: "The follow-up meetings showed the difficulty of sustaining the new norms.", source: croft-barker-1971, location: "pp. 30-31", excerpt: "The brief accounts of the follow-up meetings illustrate the difficulty in sustaining such altered norms.", read: full-text }
+  - { claim: "Data from other interventions suggested a shift toward better teamwork; without them it would be questionable whether the shift in norms was sustained.", source: croft-barker-1971, location: "pp. 30-31", excerpt: "were it not for data on outcomes from other interventions ... it would be questionable whether this shift in norms was sustained", read: full-text }
+  - { claim: "York County is in Ontario.", source: croft-barker-1971, location: "title page", excerpt: "York County Board of Education, Aurora, Ontario", read: full-text }
+  - { claim: "Croft and Barker date Beckhard's design to 1967.", source: croft-barker-1971, location: "p. 7", excerpt: "In 1967 Richard Beckhard, an organizational development specialist devised what he termed a Confrontation Meeting", read: full-text }
+  - { claim: "A condition is that very little time is available for the analysis.", source: croft-barker-1971, location: "p. 7", excerpt: "but very little time is available for such an analysis", read: full-text }
   - { claim: "A Mindtools guide gives six stages: climate setting, information collecting, sharing, a lunch break with a master list, priority setting and action planning, and review.", source: mindtools-2025, location: "article", excerpt: "create a master list of problems that eliminates duplication", read: full-text }
   - { claim: "The guide says discussion groups have five to fifteen people.", source: mindtools-2025, location: "article", excerpt: "participants will be split into smaller discussion groups of between five and fifteen", read: full-text }
   - { claim: "The guide advises that no one be in a group with their boss.", source: mindtools-2025, location: "article", excerpt: "no one should be in the same group as their boss", read: full-text }
@@ -108,7 +114,7 @@ Information is collected from the management group, shared, ranked, and turned i
 
 ## Evidence
 
-Thin. One case opened: York County, where 25 percent rated the confrontation session valuable and 59 percent of some value, within a longer multi-day event. It was self-evaluated, with no comparison group. The authors doubted the new norms were sustained. No controlled study was found.
+Thin. One case opened: York County, where 25 percent marked the confrontation session valuable and 59 percent of some value (shares that count non-responses), within a longer multi-day event. It was self-evaluated, with no comparison group. The authors found the new norms hard to sustain, though data from other interventions suggested a shift toward better teamwork. No controlled study was found.
 
 ## Downstream consequences
 
@@ -116,7 +122,7 @@ Zand says the meeting, with Zand's parallel mode, evolved into GE's workout meet
 
 ## Debates and critiques
 
-Croft and Barker report practical problems: mixing team building with problem solving, unmonitored groups, low trust, tiring follow-up, and doubt about lasting change. Sources also differ on the date (1964 or 1967) and the length (one day, or one to two days).
+Croft and Barker report practical problems: mixing team building with problem solving, unmonitored group makeup, low trust, tiring follow-up, and difficulty sustaining new norms. Sources also differ on the date (1964 or 1967) and the length (one day, or one to two days).
 
 ## Open questions
 

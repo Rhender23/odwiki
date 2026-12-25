@@ -37,9 +37,8 @@ claims:
   - { claim: "They say design theories have a strong intra-firm bias.", source: gulati-2012, location: "p. 6", excerpt: "strong intra-firm bias", read: excerpt }
   - { claim: "Puranam and colleagues list task division, task allocation, information provision and reward provision as basic problems of organizing.", source: puranam-2014, location: "p. 173", excerpt: "task division, task allocation, information provision, and reward provision", read: excerpt }
   - { claim: "Billinger and Workiewicz note that the early kibbutz movement borrowed ideas from the early anarchist movement.", source: billinger-2019, location: "p. 2", excerpt: "early Kibbutz movement in Palestine further borrowed some of the ideas from the early anarchist movement.", read: excerpt }
-  - { claim: "They warn against unnecessary Columbism in academic research.", source: billinger-2019, location: "p. 3", excerpt: "encouraging unnecessary Columb-ism in academic research.", read: excerpt }
   - { claim: "Auernhammer and Leifer report that Weick criticized current thinking about organizational design for creating obstacles and limitations.", source: auernhammer-2019, location: "p. 1206", excerpt: "criticizes the current thinking about organizational design as it creates obstacles and limitations", read: excerpt }
-  - { claim: "Snow's review opens from Herbert Simon's view of design as changing existing situations into preferred ones.", source: snow-2018, location: "p. 1", excerpt: "Design is changing existing situations into preferred ones.", read: excerpt }
+  - { claim: "Snow's review draws on Herbert Simon's view of design as changing existing situations into preferred ones.", source: snow-2018, location: "Aims and research domain section", excerpt: "Design is changing existing situations into preferred ones.", read: excerpt }
 working_definition: "Organization design is the deliberate choosing and fitting together of the structures, processes and other parts through which an organization divides and coordinates its work."
 definition_tests: { not_circular: pass, not_defined_by_effects_or_causes: pass, says_what_it_is_not_only_what_it_is_not: pass, not_too_broad: pass, not_too_narrow: pass }
 ---
@@ -66,7 +65,7 @@ Working definition: the genus is a deliberate activity of choosing and fitting; 
 
 ## Word history
 
-Not found: searched for who first used the phrase organization design and when; no opened source says. Snow's review opens from Simon's general account of design as changing situations into preferred ones, which is not a history of the phrase.
+Not found: searched for who first used the phrase organization design and when; no opened source says. Snow's review draws on Simon's general account of design as changing situations into preferred ones, which is not a history of the phrase.
 
 ## Intellectual lineage
 

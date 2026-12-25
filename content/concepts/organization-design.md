@@ -2,7 +2,7 @@
 id: concept:organization-design
 title: Organization Design
 slug: organization-design
-summary: Organization design is the deliberate choosing and fitting together of an organization's structures, processes, and other parts. The word also names the arrangement that results. Scholars have drawn on Chandler's 1962 study of large American firms, contingency theory, and Galbraith's ideas about information processing.
+summary: Organization design is the deliberate choosing and fitting together of an organization's structures, processes, and other parts. The word also names the arrangement that results. Scholars have drawn on Chandler's 1962 study of large American firms, on contingency theory (the idea that the right design depends on the environment), and on Galbraith's ideas about information processing.
 aliases: [organizational design, organisation design, org design]
 domains: [od]
 tags: [structure, design]
@@ -49,6 +49,7 @@ sources:
     volume: "33"
     issue: "6"
     pages: 571-586
+    doi: 10.1002/smj.1975
     url: https://dash.harvard.edu/bitstream/handle/1/9932096/gulati-puranam-tushman-Meta-Organization%20Design.pdf
     accessed: 2026-12-25
     verified: true
@@ -99,7 +100,7 @@ sources:
     year: 2019
     title: "Is Organizational Design a Human-Centered Design Practice?"
     container: Proceedings of the 22nd International Conference on Engineering Design (ICED19)
-    pages: "1206"
+    pages: 1205-1214
     doi: 10.1017/dsi.2019.126
     url: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/FF316F19920A2906C401EF455803AC2B/S2220434219001264a.pdf/is-organizational-design-a-human-centered-design-practice.pdf
     accessed: 2026-12-25

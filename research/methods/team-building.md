@@ -42,7 +42,7 @@ claims:
   - { claim: "Carlock reports that Beckhard (1972) described team effectiveness through goals, roles, processes and interpersonal relationships.", source: carlock-2012, location: "p. 6", excerpt: "managing four activities: goals, roles, processes and interpersonal relationships (GRPI)", read: full-text }
   - { claim: "The National Research Council chapter describes a problem-solving approach: self-diagnosis, then interventions on the diagnosed problems.", source: nrc-1994, location: "pp. 126-127", excerpt: "a self-diagnosis followed by interventions designed to focus on the diagnosed problems", read: excerpt }
   - { claim: "Reviews did not find strong effects.", source: nrc-1994, location: "p. 125", excerpt: "do not find strong effects.", read: excerpt }
-  - { claim: "Attitudes and perceptions improved more consistently than behavior.", source: nrc-1994, location: "p. 126", excerpt: "Improvements in team members' perceptions or attitudes were shown more consistently than behavioral changes.", read: excerpt }
+  - { claim: "The chapter cites a 1992 review (Tannenbaum and others) in which attitudes and perceptions improved more consistently than behavior.", source: nrc-1994, location: "p. 126", excerpt: "Improvements in team members' perceptions or attitudes were shown more consistently than behavioral changes.", read: excerpt }
   - { claim: "More rigorous designs gave weaker outcomes.", source: nrc-1994, location: "p. 126", excerpt: "the more rigorous the design, the weaker the outcomes.", read: excerpt }
   - { claim: "Most studies lacked a thorough diagnosis before the treatment.", source: nrc-1994, location: "p. 127", excerpt: "Most studies do not include a thorough diagnosis prior to the treatment.", read: excerpt }
   - { claim: "Long-term effects are rarely studied and most interventions are one-time events.", source: nrc-1994, location: "p. 128", excerpt: "Long-term effects are rarely studied; most interventions are essentially one-time events.", read: excerpt }
@@ -61,8 +61,9 @@ claims:
   - { claim: "The overall effect cited is rho = 0.31.", source: shuffler-2018, location: "Team Building section", excerpt: "\u03c1 = 0.31", read: excerpt }
   - { claim: "They say team building is often evaluated only on affective or subjective reactions.", source: shuffler-2018, location: "Team Building section", excerpt: "TB exercises are often evaluated only on the basis of affective or other subjective reactions.", read: excerpt }
   - { claim: "Klein and colleagues are cited as saying team building must focus on what the team needs.", source: shuffler-2018, location: "TB Theme 2", excerpt: "a TB intervention must focus on what the team needs for effective performance", read: excerpt }
+  - { claim: "A 1980 thesis by William Rutley assessed a team development program at a United States Air Force laboratory.", source: rutley-1980, location: "title page", excerpt: "An Assessment of Team Development at the Air Force Flight Dynamics Laboratory", read: excerpt }
   - { claim: "The Air Force laboratory program studied by Rutley was completely voluntary.", source: rutley-1980, location: "Ch. I, p. 23", excerpt: "The AFFDL program is conducted as a completely voluntary program.", read: excerpt }
-  - { claim: "Survey completion in that program was voluntary with anonymity guaranteed.", source: rutley-1980, location: "Ch. II, p. 33", excerpt: "Completion of the instrument was voluntary with complete anonymity guaranteed.", read: excerpt }
+  - { claim: "Completion of the survey used to assess the program was voluntary, with anonymity guaranteed.", source: rutley-1980, location: "Ch. II, p. 33", excerpt: "Completion of the instrument was voluntary with complete anonymity guaranteed.", read: excerpt }
 working_definition: "Team building is an Organization Development method in which the members of a work group take part together in planned activities that examine and change how they set goals, define roles, solve problems, and relate to one another."
 definition_tests: { not_circular: pass, not_defined_by_effects_or_causes: pass, says_what_it_is_not_only_what_it_is_not: pass, not_too_broad: pass, not_too_narrow: pass }
 ---
@@ -145,4 +146,4 @@ No single standard procedure was found. Shuffler and colleagues say effective te
 
 ## Conditions and ethics
 
-Shuffler and colleagues report the advice that the intervention focus on what the team needs. The one program studied by Rutley was voluntary and guaranteed anonymity for its survey. NRC says it should be part of a larger strategy. No general ethics code for team building was found in opened sources.
+Shuffler and colleagues report the advice that the intervention focus on what the team needs. The one program studied by Rutley was voluntary. The survey used to assess it was also voluntary, with anonymity guaranteed. NRC says it should be part of a larger strategy. No general ethics code for team building was found in opened sources.

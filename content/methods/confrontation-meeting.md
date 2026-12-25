@@ -48,7 +48,8 @@ sources:
     authors: [Charles K. Bolton, Mark E. Lindberg]
     year: 1971
     title: "Conflict: The Conditions and Processes in Community, Organizations, and Interpersonal Relationships"
-    publisher: "Exchange Bibliography No. 187"
+    container: "Exchange Bibliography No. 187"
+    publisher: Council of Planning Librarians
     url: https://files.eric.ed.gov/fulltext/ED101434.pdf
     accessed: 2026-12-25
     verified: true
@@ -57,7 +58,7 @@ sources:
     type: web
     authors: [MIT News]
     year: 2000
-    title: "Richard Beckhard"
+    title: "Sloan Adjunct Professor Richard Beckhard dies at age 81"
     url: https://news.mit.edu/2000/beckhard-0126
     accessed: 2026-12-25
     verified: true
@@ -79,7 +80,7 @@ The confrontation meeting is an [[concept:organization-development|Organization 
 
 Beckhard started out in the theater, as an actor and then a Broadway stage manager [@mit-2000]. In 1950 that stagecraft brought Beckhard to the attention of the founders of the [[organization:ntl-institute|National Training Laboratories]] [@mit-2000]. Beckhard taught at the MIT Sloan School as an adjunct professor from 1963 to 1984 [@mit-2000].
 
-Beckhard's article "The Confrontation Meeting" appeared in the *Harvard Business Review* in 1967 [@bolton-lindberg-1971]. Dale Zand, however, dates Beckhard's description of the method to 1964 [@zand-2009]. Zand describes it as bringing several levels of an organization together for one or two days to identify problems and propose solutions to top management [@zand-2009].
+Beckhard's article "The Confrontation Meeting" appeared in the *Harvard Business Review* in 1967 [@bolton-lindberg-1971]. Croft and Barker also date the design to 1967 [@croft-barker-1971]. Dale Zand, however, dates Beckhard's description of the method to 1964 [@zand-2009]. Zand describes it as bringing several levels of an organization together for one or two days to identify problems and propose solutions to top management [@zand-2009].
 
 ## How it works
 
@@ -96,11 +97,11 @@ A commercial guide from Mindtools sets out a fuller sequence [@mindtools-2025]:
 
 ## Conditions and ethics
 
-The method suits an organization whose whole management group needs to examine how it works [@croft-barker-1971]. Other conditions are a real commitment to resolving issues, a top team cohesive enough to follow up, and a current or recent major change [@croft-barker-1971]. The Mindtools guide suggests it when change is needed but it is unclear where to start [@mindtools-2025].
+The method suits an organization whose whole management group needs to examine how it works but has very little time to do it [@croft-barker-1971]. Other conditions are a real commitment to resolving issues, a top team cohesive enough to follow up, and a current or recent major change [@croft-barker-1971]. The Mindtools guide suggests it when change is needed but it is unclear where to start [@mindtools-2025].
 
 ## Cases and outcomes
 
-In August 1970, the York County school system ran an expanded version at Geneva Park and called it the Organizational Inventory Meeting [@croft-barker-1971]. It gathered 97 administrators and one trustee over several days [@croft-barker-1971]. Of those rating the confrontation meeting session, 25 percent found it valuable and 59 percent found it of some value [@croft-barker-1971].
+In August 1970, the York County school system in Ontario ran an expanded version at Geneva Park and called it the Organizational Inventory Meeting [@croft-barker-1971]. It gathered 97 administrators and one trustee over several days [@croft-barker-1971]. In the organizers' evaluation, 25 percent marked the confrontation meeting session valuable and 59 percent marked it of some value. These shares count people who gave no response [@croft-barker-1971].
 
 ## Influence
 
@@ -111,7 +112,7 @@ Zand writes that the confrontation meeting, together with Zand's own "parallel m
 The York County organizers reported several problems [@croft-barker-1971]:
 
 - Team building was mixed with problem solving, and they later judged the two should have been kept apart.
-- The information-collecting groups were not carefully monitored.
+- The makeup of the information-collecting groups was not carefully monitored, so people clustered with their own work groups.
 - Participants felt little freedom to be honest.
 - The first follow-up meeting was intense and tiring.
-- They doubted that the shift in group norms lasted [@croft-barker-1971].
+- The follow-up meetings showed how hard it was to sustain the new norms, though data from other interventions suggested a shift toward better teamwork [@croft-barker-1971].

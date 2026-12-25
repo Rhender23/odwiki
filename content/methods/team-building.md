@@ -149,13 +149,13 @@ Team building is an [[concept:organization-development|Organization Development]
 
 The method began as work on group process, aimed at better relations and social interaction [@shuffler-2018]. Dale Zand, writing from experience in the field, describes programs that mixed some [[method:t-groups|sensitivity training]] with process analysis, team goal setting, and problem solving [@zand-2009]. Zand calls this the beginning of team building without sensitivity training [@zand-2009].
 
-A history by Marilyn Wesner places the emergence of team building between 1950 and 1969, with more attention to the social interactions of managers, supervisors, and workers [@wesner-1995]. In the 1970s it became a stand-alone educational process aimed at problems of productivity and quality [@wesner-1995]. Wesner concludes that the management theory and practice of each period did the most to shape it [@wesner-1995]. Its focus has since widened to results, goals, and tasks [@shuffler-2018].
+A history by Marilyn Wesner places the emergence of team building between 1950 and 1969, with more attention to the social interactions of managers, supervisors, and workers [@wesner-1995]. In the 1970s it became a stand-alone educational process aimed at problems of productivity and quality [@wesner-1995]. Wesner concludes that the management theory and practice of each period did the most to shape it [@wesner-1995]. Compared with the original group process work, its focus has widened to results, goals, and tasks [@shuffler-2018].
 
 [[person:richard-beckhard|Richard Beckhard]] wrote on the subject in 1972. A later INSEAD working paper reports that Beckhard described team effectiveness as a matter of managing goals, roles, processes, and relationships [@carlock-2012].
 
 ## How it works
 
-There is no single script. One described approach starts with the team diagnosing itself and then works on the problems it found [@nrc-1994]. Reviewers report advice that the work should center on what the particular team needs to perform well [@shuffler-2018].
+One described approach starts with the team diagnosing itself and then works on the problems it found [@nrc-1994]. Reviewers report advice that the work should center on what the particular team needs to perform well [@shuffler-2018].
 
 Team building is not the same as team training. Team training is a broad category of instruction meant to build the knowledge, skills, and attitudes members need to work as a team [@shuffler-2018].
 
@@ -163,12 +163,12 @@ Team building is not the same as team training. Team training is a broad categor
 
 In a 1967 study, Frank Friedlander compared four work groups that attended training laboratory sessions with eight similar groups that did not [@friedlander-1967]. The trained groups changed significantly in group effectiveness, mutual influence, and personal involvement. They did not change significantly in leader approachability, trust within the group, or ratings of group meetings [@friedlander-1967].
 
-A United States Air Force laboratory ran a team development program that was voluntary, and its survey guaranteed anonymity [@rutley-1980].
+A 1980 thesis by William Rutley assessed a team development program at a United States Air Force laboratory. The program was completely voluntary. The survey used in the assessment was also voluntary, with anonymity guaranteed [@rutley-1980].
 
 ## Evidence
 
 - A 1981 review by Kenneth De Meuse and S. Jay Liebowitz saw great potential for improving employee attitudes. It found the research methods too weak for firm conclusions [@de-meuse-liebowitz-1981].
-- A National Research Council chapter in 1994 reported that reviews did not find strong effects [@nrc-1994]. Attitudes and perceptions improved more consistently than behavior [@nrc-1994].
+- A National Research Council chapter in 1994 reported that reviews did not find strong effects [@nrc-1994]. It cited a 1992 review in which attitudes and perceptions improved more consistently than behavior [@nrc-1994].
 - A 1999 meta-analysis by Eduardo Salas and colleagues found no significant overall effect on performance [@salas-1999]. Subjective measures showed a small gain. Objective measures showed a slight, nonsignificant decline [@salas-1999]. Work on role clarification was more likely to raise performance, and effects shrank as teams grew [@salas-1999].
 - A 2009 meta-analysis by C. Klein and colleagues reported a positive, moderate effect across team outcomes, based on 60 correlations [@klein-2009]. The effects were strongest on members' feelings and on team process [@klein-2009].
 

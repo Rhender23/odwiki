@@ -18,21 +18,21 @@ sources_read:
   - { id: blake-mouton-1961, tier: primary, read: abstract, note: "Blake and Mouton's article in Management Science, abstract on EconPapers." }
   - { id: golembiewski-blumberg-1967, tier: primary, read: abstract, note: "Before-and-after study of an image-exchange design; no full text." }
   - { id: sherif-1958, tier: primary, read: full-text, note: "Sherif's article on superordinate goals, Mead Project copy; boys' camp research, not organizations." }
-  - { id: fisher-2000, tier: secondary, read: excerpt, critical: true, note: "Handbook chapter by a scholar of third party consultation; sets limits from power and real interests. Year taken from the Beyond Intractability summary page." }
+  - { id: fisher-2006, tier: secondary, read: excerpt, critical: true, note: "Handbook chapter by a scholar of third party consultation; sets limits from power and real interests. Second edition (2006), pp. 176-196, shown by the printed pages and file stamp of the copy read; Fisher's CV lists the same." }
   - { id: fisher-1983, tier: secondary, read: abstract, critical: true, note: "Peer-reviewed review of third party consultation studies; finds research weak." }
   - { id: lewicki-alderfer-1973, tier: primary, read: abstract, note: "Case study of an intergroup intervention, JABS." }
 claims:
-  - { claim: "Sherif's studies used boys' camp groups (the Robbers Cave study).", source: fisher-2000, location: "p. 177", excerpt: "with boys camp groups [Sherif, 1966]", read: excerpt }
+  - { claim: "Sherif's studies used boys' camp groups (the Robbers Cave study).", source: fisher-2006, location: "p. 177", excerpt: "with boys camp groups [Sherif, 1966]", read: excerpt }
   - { claim: "Blake, Shepard and Mouton's Managing Intergroup Conflict in Industry was published in 1964.", source: bolton-lindberg-1971, location: "p. 18", excerpt: "Managing Intergroup Conflict in Industry.\" Houston, Texas: Gulf Publishing Company, 1964", read: excerpt }
-  - { claim: "Resolution transforms the relationship and situation, unlike management or mitigation.", source: fisher-2000, location: "p. 189", excerpt: "involves a transformation of the relationship and situation", read: excerpt }
-  - { claim: "Blake and Mouton's work led to a social technology of intergroup problem solving.", source: fisher-2000, location: "p. 188", excerpt: "a social technology of intergroup problem solving", read: excerpt }
-  - { claim: "Fisher cites Blake, Shepard and Mouton's book Managing Intergroup Conflict in Industry among methods for managing conflict.", source: fisher-2000, location: "pp. 177, 195", excerpt: "Managing Intergroup Conflict in Industry", read: excerpt }
-  - { claim: "Poorly managed differences between departments can dampen morale and productivity.", source: fisher-2000, location: "p. 176", excerpt: "between departments", read: excerpt }
-  - { claim: "Third parties who are seen as impartial, competent and trustworthy are usually needed.", source: fisher-2000, location: "p. 186", excerpt: "outside the conflict, who are perceived as impartial, competent, and trustworthy", read: excerpt }
-  - { claim: "Fisher arranges principles in three phases: analysis, confrontation, resolution.", source: fisher-2000, location: "p. 187", excerpt: "three major phases of addressing intergroup conflict: analysis, confrontation, and resolution", read: excerpt }
-  - { claim: "Conflict can rest on real differences in social power and access to resources.", source: fisher-2000, location: "p. 178", excerpt: "based in real differences between groups in terms of social power, access to resources", read: excerpt }
-  - { claim: "Power conflict is not resolvable in the first instance and often ends in victory and defeat.", source: fisher-2000, location: "p. 179", excerpt: "not resolvable in the first instance, often resulting in a victory and a defeat", read: excerpt }
-  - { claim: "When objective interests dominate, parties may move to negotiation or mediation.", source: fisher-2000, location: "p. 187", excerpt: "negotiation or mediation", read: excerpt }
+  - { claim: "Resolution transforms the relationship and situation, unlike management or mitigation.", source: fisher-2006, location: "p. 189", excerpt: "involves a transformation of the relationship and situation", read: excerpt }
+  - { claim: "Blake and Mouton's work led to a social technology of intergroup problem solving.", source: fisher-2006, location: "p. 188", excerpt: "a social technology of intergroup problem solving", read: excerpt }
+  - { claim: "Fisher cites Blake, Shepard and Mouton's book Managing Intergroup Conflict in Industry among methods for managing conflict.", source: fisher-2006, location: "pp. 177, 195", excerpt: "Managing Intergroup Conflict in Industry", read: excerpt }
+  - { claim: "Poorly managed differences between departments can dampen morale and productivity.", source: fisher-2006, location: "p. 176", excerpt: "between departments", read: excerpt }
+  - { claim: "Third parties who are seen as impartial, competent and trustworthy are usually needed.", source: fisher-2006, location: "p. 186", excerpt: "outside the conflict, who are perceived as impartial, competent, and trustworthy", read: excerpt }
+  - { claim: "Fisher arranges principles in three phases: analysis, confrontation, resolution.", source: fisher-2006, location: "p. 187", excerpt: "three major phases of addressing intergroup conflict: analysis, confrontation, and resolution", read: excerpt }
+  - { claim: "Conflict can rest on real differences in social power and access to resources.", source: fisher-2006, location: "p. 178", excerpt: "based in real differences between groups in terms of social power, access to resources", read: excerpt }
+  - { claim: "Power conflict is not resolvable in the first instance and often ends in victory and defeat or a tense stalemate.", source: fisher-2006, location: "p. 179", excerpt: "often resulting in a victory and a defeat or a tense stalemate", read: excerpt }
+  - { claim: "When objective interests dominate and the parties are willing to settle, they may move to negotiation, more likely with a mediator's help.", source: fisher-2006, location: "pp. 187-188", excerpt: "objective interests predominate", read: excerpt }
   - { claim: "In 1961 Blake described shifting union-management warfare to mutual respect and problem solving.", source: blake-1961, location: "p. 50", excerpt: "shifting union-management warfare based on mutual suspicion to conditions of mutual respect and problem-solving", read: full-text }
   - { claim: "The approaches had been used in four union-management conflicts.", source: blake-1961, location: "p. 55", excerpt: "have been employed successfully in four union and management warfare situations", read: full-text }
   - { claim: "Blake held that recognizing intergroup dynamics is required for a shift to cooperation.", source: blake-1961, location: "p. 55", excerpt: "is requisite to shifting to cooperative behavior.", read: full-text }
@@ -41,6 +41,7 @@ claims:
   - { claim: "Areas of agreement are often larger than they first appear.", source: blake-1961, location: "p. 57", excerpt: "areas of agreement between groups are much greater than appear on first glance", read: full-text }
   - { claim: "Wider involvement of members in problem solving raises commitment.", source: blake-1961, location: "p. 58", excerpt: "The wider the involvement in the actual problem-solving sequence itself, the greater the commitment", read: full-text }
   - { claim: "Representatives are responsible for accurately communicating each group's picture.", source: blake-1961, location: "p. 58", excerpt: "representatives are responsible for accurate communication of the picture that each group has constructed", read: full-text }
+  - { claim: "Each group builds a picture of itself and of the other, and representatives exchange these pictures accurately.", source: blake-1961, location: "p. 58", excerpt: "accurate communication of the picture that each group has constructed of the other and of itself", read: full-text }
   - { claim: "Blake said the approaches contradict the legal definition of union-management relations.", source: blake-1961, location: "p. 55", excerpt: "essentially contradictory to the legal definition of the appropriate relations between union and management.", read: full-text }
   - { claim: "Blake said cooperation replaces competition only with shared internal motivation.", source: blake-1961, location: "p. 55", excerpt: "cooperation is an alternative to competition only when there is a shared internal motivation", read: full-text }
   - { claim: "Blake and Mouton (1961) studied reactions to intergroup competition under win-lose conditions.", source: blake-mouton-1961, location: "title and abstract", excerpt: "from a problem-solving orientation based on openness and reinforced by mutual respect and trust.", read: abstract }
@@ -76,7 +77,7 @@ definition_tests: { not_circular: pass, not_defined_by_effects_or_causes: pass, 
 
 ## Definitions compared
 
-Fisher (2000) defines resolution as a transformation of the relationship and situation, as distinct from managing or easing conflict; it applies to groups and needs, usually, a neutral third party. Blake (1961) frames the aim as shifting union-management warfare to mutual respect and problem solving. Blake and Mouton's work, per Fisher, is a social technology of intergroup problem solving. Golembiewski and Blumberg (1967) describe a design that exchanges images between individuals or units. Fisher (1983) calls third party consultation a small group problem-solving method. These apply to group relations, not single persons; none treats it as a stable trait.
+Fisher (2006) defines resolution as a transformation of the relationship and situation, as distinct from managing or easing conflict; it applies to groups and needs, usually, a neutral third party. Blake (1961) frames the aim as shifting union-management warfare to mutual respect and problem solving. Blake and Mouton's work, per Fisher, is a social technology of intergroup problem solving. Golembiewski and Blumberg (1967) describe a design that exchanges images between individuals or units. Fisher (1983) calls third party consultation a small group problem-solving method. These apply to group relations, not single persons; none treats it as a stable trait.
 
 Working definition: Intergroup conflict resolution is an OD method in which members of two or more organizational groups, often with a third party, compare how they see one another and work on the differences between the groups. It names kind, level, and features, avoids defining by outcomes, excludes within-group team building, and covers laboratories, image exchange, and consultation.
 
@@ -94,7 +95,7 @@ Blake (1961) addressed union-management conflict built on mutual suspicion, and 
 
 ## Development over time
 
-1958: Sherif's superordinate goals article. 1961: Blake and Mouton's competition study and Blake's lecture. 1964: Blake, Shepard and Mouton's book (cited by Fisher). 1967: Golembiewski and Blumberg's image exchange design. 1973: Lewicki and Alderfer's case. 1983 and 2000: Fisher's reviews.
+1958: Sherif's superordinate goals article. 1961: Blake and Mouton's competition study and Blake's lecture. 1964: Blake, Shepard and Mouton's book (cited by Fisher). 1967: Golembiewski and Blumberg's image exchange design. 1973: Lewicki and Alderfer's case. 1983 and 2006: Fisher's reviews.
 
 ## Scope and boundaries
 
@@ -110,7 +111,7 @@ Blake's account rests on intergroup dynamics and the self-fulfilling prophecy. F
 
 ## Mechanism, measurement, and practice
 
-Blake: training to recognize intergroup dynamics, shared facts, a range of alternatives from each group, noting common ground, wide member involvement, and accurate representatives. Golembiewski and Blumberg: image exchange, built by participants or synthesized by a consultant, with before-and-after attitude measures. Fisher: analysis, confrontation, resolution.
+Blake: training to recognize intergroup dynamics, shared facts, a range of alternatives from each group, noting common ground, wide member involvement, and each group's picture of itself and the other, exchanged accurately by representatives. Golembiewski and Blumberg: image exchange, built by participants or synthesized by a consultant, with before-and-after attitude measures. Fisher: analysis, confrontation, resolution.
 
 ## Evidence
 
@@ -122,7 +123,7 @@ Fisher credits Blake and Mouton's work with leading to a social technology of in
 
 ## Debates and critiques
 
-Fisher (2000) holds that real differences in power and resources limit resolution. Blake holds cooperation needs shared internal motivation. Fisher (1983) faults the research base. Lewicki and Alderfer note tensions between intervening and researching, with pressure to ignore some data.
+Fisher (2006) holds that real differences in power and resources limit resolution. Blake holds cooperation needs shared internal motivation. Fisher (1983) faults the research base. Lewicki and Alderfer note tensions between intervening and researching, with pressure to ignore some data.
 
 ## Open questions
 

@@ -25,7 +25,8 @@ sources:
     authors: [Charles K. Bolton, Mark E. Lindberg]
     year: 1971
     title: "Conflict: The Conditions and Processes in Community, Organizations, and Interpersonal Relationships"
-    publisher: "Exchange Bibliography No. 187"
+    container: "Exchange Bibliography No. 187"
+    publisher: Council of Planning Librarians
     url: https://files.eric.ed.gov/fulltext/ED101434.pdf
     accessed: 2026-12-25
     verified: true
@@ -36,7 +37,7 @@ sources:
     year: 1961
     title: "From Industrial Warfare to Collaboration: A Behavioral Science Approach"
     pages: 49-60
-    publisher: "Alfred Korzybski Memorial Lecture"
+    container: "Alfred Korzybski Memorial Lecture"
     url: https://time-binding.org/resources/documents/gsb-28-29-blake.pdf
     accessed: 2026-12-25
     verified: true
@@ -50,6 +51,7 @@ sources:
     volume: "7"
     issue: "4"
     pages: 420-435
+    doi: 10.1287/mnsc.7.4.420
     url: https://econpapers.repec.org/RePEc:inm:ormnsc:v:7:y:1961:i:4:p:420-435
     accessed: 2026-12-25
     verified: true
@@ -80,12 +82,14 @@ sources:
     accessed: 2026-12-25
     verified: true
     consulted: full-text
-  - id: fisher-2000
+  - id: fisher-2006
     type: chapter
     authors: [Ronald J. Fisher]
-    year: 2000
+    year: 2006
     title: "Intergroup Conflict"
-    container: "The Handbook of Conflict Resolution: Theory and Practice"
+    container: "The Handbook of Conflict Resolution: Theory and Practice (2nd ed.)"
+    pages: 176-196
+    publisher: Jossey-Bass
     url: https://ombuds.columbia.edu/sites/default/files/content/pics/30%20Anniv/_Intergroup%20Conflict.pdf-%20Fisher.pdf
     accessed: 2026-12-25
     verified: true
@@ -120,19 +124,19 @@ sources:
     consulted: abstract
 ---
 
-Intergroup conflict resolution is an [[concept:organization-development|Organization Development]] method in which members of two or more organizational groups compare how they see one another and work on the differences between the groups [@golembiewski-blumberg-1967] [@blake-1961]. A third party often helps [@fisher-2000]. Ronald Fisher separates resolution from merely managing or easing a conflict: resolution transforms the relationship and the situation [@fisher-2000].
+Intergroup conflict resolution is an [[concept:organization-development|Organization Development]] method in which members of two or more organizational groups compare how they see one another and work on the differences between the groups [@golembiewski-blumberg-1967] [@blake-1961]. A third party often helps [@fisher-2006]. Ronald Fisher separates resolution from merely managing or easing a conflict: resolution transforms the relationship and the situation [@fisher-2006].
 
 ## Origins
 
-Muzafer Sherif's research with boys' camp groups, known as the Robbers Cave study, found that a series of superordinate goals reduced conflict between groups [@sherif-1958] [@fisher-2000]. Sherif defined these as compelling goals that appeal to members of two or more groups in conflict [@sherif-1958]. Sherif also held that contact without such goals was unlikely to reduce hostility for long [@sherif-1958].
+Muzafer Sherif's research with boys' camp groups, known as the Robbers Cave study, found that a series of superordinate goals reduced conflict between groups [@sherif-1958] [@fisher-2006]. Sherif defined these as compelling goals that appeal to members of two or more groups in conflict [@sherif-1958]. Sherif also held that contact without such goals was unlikely to reduce hostility for long [@sherif-1958].
 
 [[person:robert-blake|Robert Blake]] and [[person:jane-mouton|Jane Mouton]] studied competition between groups under win-lose conditions [@blake-mouton-1961]. They argued for approaching differences through problem solving, openness, and mutual trust, and applied this to conflict between management and unions [@blake-mouton-1961]. In a 1961 lecture, Blake described methods for shifting union-management warfare to respect and problem solving. Blake reported that these had been used successfully in four such conflicts [@blake-1961].
 
-With [[person:herbert-shepard|Herbert Shepard]], Blake and Mouton published *Managing Intergroup Conflict in Industry* in 1964 [@bolton-lindberg-1971] [@fisher-2000]. Fisher describes the work of Blake and Mouton as leading to a social technology of intergroup problem solving [@fisher-2000].
+With [[person:herbert-shepard|Herbert Shepard]], Blake and Mouton published *Managing Intergroup Conflict in Industry* in 1964 [@bolton-lindberg-1971] [@fisher-2006]. Fisher describes the work of Blake and Mouton as leading to a social technology of intergroup problem solving [@fisher-2006].
 
 ## How it works
 
-No single procedure covers the field. Fisher groups the work into three phases: analysis, confrontation, and resolution [@fisher-2000].
+Fisher groups the work into three phases: analysis, confrontation, and resolution [@fisher-2006].
 
 Blake's 1961 account includes these elements [@blake-1961]:
 
@@ -141,13 +145,13 @@ Blake's 1961 account includes these elements [@blake-1961]:
 - Each group offers a range of alternatives.
 - The groups track what they have in common, which is often more than it first appears.
 - Many members take part in the problem solving, which raises commitment.
-- Representatives report each group's picture accurately [@blake-1961].
+- Each group builds a picture of itself and of the other, and representatives exchange these pictures accurately [@blake-1961].
 
 Another design, studied by Robert Golembiewski and Arthur Blumberg, had people or organizational units exchange "images" of one another [@golembiewski-blumberg-1967].
 
 ## Conditions and ethics
 
-Fisher holds that a third party from outside the conflict is usually needed, one the groups see as impartial, competent, and trustworthy [@fisher-2000]. Blake argued that cooperation replaces competition only when both sides share an internal motive for it [@blake-1961].
+Fisher holds that a third party from outside the conflict is usually needed, one the groups see as impartial, competent, and trustworthy [@fisher-2006]. Blake argued that cooperation replaces competition only when both sides share an internal motive for it [@blake-1961].
 
 Roy Lewicki and [[person:clayton-alderfer|Clayton Alderfer]] reported a case of work on a relationship between groups. They noted that someone who both intervenes and researches can be pressed by the system to ignore certain data [@lewicki-alderfer-1973].
 
@@ -157,6 +161,6 @@ Golembiewski and Blumberg studied the image exchange design in the marketing are
 
 ## Limitations and critiques
 
-Fisher notes that conflict can rest on real differences in social power and access to resources [@fisher-2000]. Power conflicts are not resolvable at first and often end in victory for one side and defeat for the other [@fisher-2000]. When objective interests dominate, parties may move to negotiation or mediation [@fisher-2000]. Blake noted that the methods ran against the legal definition of relations between unions and management [@blake-1961].
+Fisher notes that conflict can rest on real differences in social power and access to resources [@fisher-2006]. Power conflicts are not resolvable at first and often end in victory for one side and defeat for the other, or in a tense stalemate [@fisher-2006]. When objective interests dominate and the parties are willing to settle, they may move to negotiation, more likely with a mediator's help [@fisher-2006]. Blake noted that the methods ran against the legal definition of relations between unions and management [@blake-1961].
 
 The evidence is limited. A 1983 review by Fisher of the related method of third party consultation judged its theory rudimentary and its research lacking in rigor [@fisher-1983]. Fisher cautioned against assuming that its success had been shown [@fisher-1983].
