@@ -6,7 +6,7 @@ summary: The organizational transitions model describes a change as a move from 
 aliases: [Beckhard-Harris transition model, Three-state model, "Present, transition, and future state model"]
 domains: [od]
 tags: [change]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }
@@ -117,7 +117,7 @@ Writing about school restructuring, Robert Evans drew on Beckhard and Harris. St
 
 Both editions of the book also carried a [[model:beckhard-harris-change-formula|change formula]] about the conditions for change [@wikipedia-formula-for-change]. David Gleicher created it, and the 1977 edition credited Gleicher [@wikipedia-formula-for-change]. The 1987 edition did not mention Gleicher and presented the equation as a way to overcome resistance [@wikipedia-formula-for-change].
 
-A 2008 paper compared the three states with other phase schemes, including [[model:lewins-change-model|Lewin's]] unfreezing, moving, and refreezing [@rahschulte-2008]. Stephen Cummings and coauthors argue that Lewin never developed that three-step model and that it took form after Lewin's death [@cummings-bridgman-brown-2016].
+A 2008 paper compared the three states with other phase schemes, including [[model:lewins-change-model|Lewin's]] unfreezing, moving, and refreezing [@rahschulte-2008]. Stephen Cummings and coauthors argue that [[person:kurt-lewin|Lewin]] never developed that three-step model and that it took form after Lewin's death [@cummings-bridgman-brown-2016].
 
 ## Critiques and limits
 

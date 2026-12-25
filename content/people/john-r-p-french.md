@@ -124,7 +124,7 @@ French was a native of Boston. He studied at Antioch College and Black Mountain 
 
 ## Career
 
-Lewin recruited first Alex Bavelas and later French to help with his work at Harwood [@burnes-2019]. French served as plant psychologist until he left after Lewin's death in 1947 [@burnes-2019]. He kept working with Harwood and [[person:alfred-marrow|Alfred Marrow]] as a consultant and an informal member of the management team. In 1958 he led a major participative reorganization of Harwood's plants in Marion, Virginia [@burnes-2019].
+Lewin recruited first [[person:alex-bavelas|Alex Bavelas]] and later French to help with his work at Harwood [@burnes-2019]. French served as plant psychologist until he left after Lewin's death in 1947 [@burnes-2019]. He kept working with Harwood and [[person:alfred-marrow|Alfred Marrow]] as a consultant and an informal member of the management team. In 1958 he led a major participative reorganization of Harwood's plants in Marion, Virginia [@burnes-2019].
 
 French was one of the original program directors of the [[organization:research-center-for-group-dynamics|Research Center for Group Dynamics]], which moved to the [[organization:institute-for-social-research|Institute for Social Research]] in 1947. He later became professor of psychology at the University of Michigan [@umrecord-1995]. He also served as president of the Society for the Psychological Study of Social Issues. He died on October 14, 1995, at age 82 [@umrecord-1995].
 

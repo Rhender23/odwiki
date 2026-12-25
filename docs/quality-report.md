@@ -2,12 +2,12 @@
 
 Generated 2026-12-25 by `npm run audit`. Do not edit by hand.
 
-Entries: 243. With no flags: 46.
+Entries: 230. With no flags: 46.
 
 | Flag | Count |
 | --- | --- |
 | Citation needed | 12 |
-| Gaps | 443 |
+| Gaps | 418 |
 | Uncited passages | 19 |
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |
@@ -502,12 +502,6 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Year the model was developed
 - Gaps: Independent tests of the five-step sequence
 
-### `model:bridges-transition-model`
-
-- Gaps: Year Transitions first appeared
-- Gaps: Where the term neutral zone came from
-- Gaps: Tested results of using the model
-
 ### `model:burke-litwin-model`
 
 - Sources not confirmed by reading: [@burke-litwin-1992] supports text, but what was read is not recorded (set consulted)
@@ -652,15 +646,6 @@ How to clear a flag: find a published source you can open and read, cite it, and
 ### `organization:a-k-rice-institute`
 
 - Gaps: Date of the board's reparation statement
-
-### `organization:academy-of-management-odc-division`
-
-- Gaps: Year the name came to include change
-
-### `organization:center-for-creative-leadership`
-
-- Gaps: First president or director
-- Gaps: Date of the first Lessons of Experience study
 
 ### `organization:esalen-institute`
 

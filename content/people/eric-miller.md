@@ -132,7 +132,7 @@ Miller's collaboration with Rice included [[concept:sociotechnical-systems|socio
 
 ## Group relations and consultancy
 
-The work of Miller and Rice shaped the early Tavistock Group Relations Programme and the Leicester conferences [@lawlor-sher-2026]. After Rice's death, Miller sustained and expanded this tradition in Europe, Israel, Africa, Australia, India, and the United States [@lawlor-sher-2026]. Miller also supported the formation of the A. K. Rice Institute [@lawlor-sher-2026].
+The work of Miller and Rice shaped the early Tavistock Group Relations Programme and the Leicester conferences [@lawlor-sher-2026]. After Rice's death, Miller sustained and expanded this tradition in Europe, Israel, Africa, Australia, India, and the United States [@lawlor-sher-2026]. Miller also supported the formation of the [[organization:a-k-rice-institute|A. K. Rice Institute]] [@lawlor-sher-2026].
 
 Miller's consulting ranged from airlines and care systems to dioceses, prisons, and rural development in Mexico [@lawlor-sher-2026]. About 1980, Miller took over from [[person:isabel-menzies-lyth|Isabel Menzies Lyth]] as consultant to the Cotswold Community [@whitwell-2002].
 

@@ -166,4 +166,4 @@ Rice won a scholarship to Gonville and Caius College, Cambridge, and began in ma
 
 ## Legacy
 
-Margaret Rioch, Eric Miller, and other colleagues set up the A. K. Rice Institute in the United States in Rice's memory [@iima-rice]. Jean Neumann and Antonio Sama, writing for the Tavistock Institute, call Rice an essential co-creator of its fields of study and practice [@neumann-sama-2020]. They also describe Rice as "a forgotten giant" [@neumann-sama-2020].
+Margaret Rioch, Eric Miller, and other colleagues set up the [[organization:a-k-rice-institute|A. K. Rice Institute]] in the United States in Rice's memory [@iima-rice]. Jean Neumann and Antonio Sama, writing for the Tavistock Institute, call Rice an essential co-creator of its fields of study and practice [@neumann-sama-2020]. They also describe Rice as "a forgotten giant" [@neumann-sama-2020].

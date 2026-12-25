@@ -6,7 +6,7 @@ summary: The A. K. Rice Institute is a United States organization that runs grou
 aliases: [AKRI, A. K. Rice Institute for the Study of Social Systems]
 domains: [od]
 tags: [institution, group relations]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }

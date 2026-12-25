@@ -6,7 +6,7 @@ summary: "ADKAR is a model of what one person needs in order to change: awarenes
 aliases: [Prosci ADKAR Model, ADKAR change model]
 domains: [od]
 tags: [change]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }

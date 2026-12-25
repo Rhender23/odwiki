@@ -6,7 +6,7 @@ summary: Alex Bavelas (1913 to 1993) was an American social psychologist who stu
 aliases: [Alexander Bavelas]
 domains: [od]
 tags: [scholar, group dynamics]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }
