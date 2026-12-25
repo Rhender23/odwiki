@@ -23,7 +23,8 @@ sources_read:
   - { id: banerjee-2026, tier: secondary, read: abstract, critical: true, note: "Peer-reviewed critical historiography of the Ahmedabad work." }
 claims:
   - { claim: "The Ahmedabad work is part of the history of sociotechnical systems theory.", source: banerjee-2026, location: "abstract", excerpt: "TIHR's consultancy work in the weaving sheds of Calico Mills in India (1953–1963) through which STS theory was universalised.", read: abstract }
-  - { claim: "Rice's full name was Albert Kenneth Rice, and he was also called Ken Rice.", source: neumann-sama-2020, location: "page text", excerpt: "Albert Kenneth Rice, also called \"Ken Rice\"", read: excerpt }
+  - { claim: "Rice's full name was Albert Kenneth Rice.", source: neumann-sama-2020, location: "page text", excerpt: "acknowledges and demonstrates Albert Kenneth Rice as both a shaper of the organisation", read: excerpt }
+  - { claim: "Neumann and Sama also call Rice Ken Rice.", source: neumann-sama-2020, location: "page text", excerpt: "trace Ken Rice's legacy embedded and captured in articles", read: excerpt }
   - { claim: "Rice won an exhibition scholarship to Gonville and Caius College, Cambridge.", source: iima-rice, location: "biography", excerpt: "won an Exhibition Scholarship to Gonville and Caius College, Cambridge", read: excerpt }
   - { claim: "Rice studied mathematics at Cambridge and left it halfway to study anthropology.", source: iima-rice, location: "biography", excerpt: "He studied mathematics at Cambridge University ... abandoned it halfway to study anthropology.", read: excerpt }
   - { claim: "Rice served in Kenya for several years.", source: iima-rice, location: "biography", excerpt: "served in Kenya for several years", read: excerpt }

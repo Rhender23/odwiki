@@ -5,7 +5,7 @@ slug: a-k-rice
 summary: A. K. (Ken) Rice worked at the Tavistock Institute from 1948 to 1969. Rice reorganized work into groups in textile mill experiments at Ahmedabad, India, and shaped group relations conferences, where members learn about leadership and authority.
 aliases: [Albert Kenneth Rice, Ken Rice]
 domains: [od]
-tags: [scholar, consultant, sociotechnical, group relations]
+tags: [scholar, sociotechnical, group relations]
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
