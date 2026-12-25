@@ -6,7 +6,7 @@ summary: The McKinsey 7-S Framework describes an organization as seven linked el
 aliases: [7-S Framework, 7S model, McKinsey 7S Framework, Seven S model]
 domains: [od]
 tags: [structure, culture]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }

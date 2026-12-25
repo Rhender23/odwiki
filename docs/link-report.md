@@ -2,7 +2,7 @@
 
 Generated 2026-12-25 by `npm run links`. Do not edit by hand.
 
-Published entries: 238. Planned entries: 174. Links between entries: 2659.
+Published entries: 243. Planned entries: 169. Links between entries: 2690.
 
 ## Most-wanted pages
 
@@ -10,19 +10,20 @@ Planned entries that published entries already link to, most-linked first. Conte
 
 1. `model:model-i-and-model-ii` (Model I And Model Ii): linked from 3
 2. `person:melanie-klein` (Melanie Klein): linked from 3
-3. `model:gibb-trust-model` (Gibb Trust Model): linked from 1
-4. `model:tannenbaum-schmidt-continuum` (Tannenbaum Schmidt Continuum): linked from 1
-5. `model:requisite-organization` (Requisite Organization): linked from 1
-6. `method:360-degree-feedback` (360 Degree Feedback): linked from 1
-7. `study:glacier-metal-project` (Glacier Metal Project): linked from 1
-8. `study:trw-systems-od` (Trw Systems OD): linked from 1
-9. `work:functional-roles-of-group-members` (Functional Roles Of Group Members): linked from 1
-10. `person:wendell-french` (Wendell French): linked from 1
-11. `person:william-torbert` (William Torbert): linked from 1
-12. `person:jay-galbraith` (Jay Galbraith): linked from 1
-13. `person:reg-revans` (Reg Revans): linked from 1
-14. `person:william-bridges` (William Bridges): linked from 1
-15. `person:glenda-eoyang` (Glenda Eoyang): linked from 1
+3. `person:jay-galbraith` (Jay Galbraith): linked from 2
+4. `model:gibb-trust-model` (Gibb Trust Model): linked from 1
+5. `model:tannenbaum-schmidt-continuum` (Tannenbaum Schmidt Continuum): linked from 1
+6. `model:requisite-organization` (Requisite Organization): linked from 1
+7. `method:360-degree-feedback` (360 Degree Feedback): linked from 1
+8. `study:glacier-metal-project` (Glacier Metal Project): linked from 1
+9. `study:trw-systems-od` (Trw Systems OD): linked from 1
+10. `work:functional-roles-of-group-members` (Functional Roles Of Group Members): linked from 1
+11. `person:wendell-french` (Wendell French): linked from 1
+12. `person:william-torbert` (William Torbert): linked from 1
+13. `person:larry-greiner` (Larry Greiner): linked from 1
+14. `person:reg-revans` (Reg Revans): linked from 1
+15. `person:william-bridges` (William Bridges): linked from 1
+16. `person:glenda-eoyang` (Glenda Eoyang): linked from 1
 
 ## Unlinked mentions
 
@@ -41,6 +42,7 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `content/concepts/od-ethics.md` mentions "OD Network": link to `organization:od-network`
 - `content/concepts/organizational-effectiveness.md` mentions "Lewin": link to `person:kurt-lewin`
 - `content/concepts/organizational-effectiveness.md` mentions "search": link to `method:search-conference`
+- `content/models/change-curve.md` mentions "Lewin": link to `person:kurt-lewin`
 - `content/methods/appreciative-inquiry-summit.md` mentions "Dialogue": link to `method:dialogue`
 - `content/methods/appreciative-inquiry-summit.md` mentions "Future Search": link to `work:future-search`
 - `content/methods/dialogue.md` mentions "search": link to `method:search-conference`
@@ -58,7 +60,7 @@ Entries that name another entry without linking to it. Linking runs add these li
 ## Weakly connected entries (fewer than 2 links in or out)
 
 - `person:john-kotter`: 1 in, 3 out
-- `person:mary-parker-follett`: 0 in, 1 out
+- `person:mary-parker-follett`: 1 in, 1 out
 - `person:michael-beer`: 1 in, 3 out
 - `person:morton-deutsch`: 0 in, 3 out
 - `person:peter-vaill`: 1 in, 5 out
@@ -68,13 +70,18 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `concept:action-science`: 0 in, 7 out
 - `concept:functional-roles-in-groups`: 0 in, 5 out
 - `concept:high-performance-work-systems`: 0 in, 4 out
+- `concept:integration-of-individual-and-organization`: 0 in, 6 out
 - `concept:internal-and-external-consulting`: 0 in, 6 out
 - `concept:intervention`: 1 in, 14 out
 - `concept:od-competencies`: 0 in, 8 out
 - `concept:process-vs-content`: 1 in, 5 out
 - `model:adkar`: 1 in, 4 out
+- `model:change-curve`: 0 in, 3 out
+- `model:galbraith-star-model`: 1 in, 4 out
+- `model:greiner-growth-model`: 0 in, 2 out
 - `model:johari-window`: 1 in, 3 out
 - `model:lippitt-watson-westley-phases`: 0 in, 7 out
+- `model:mckinsey-7s`: 1 in, 2 out
 - `model:organizational-transitions-model`: 1 in, 7 out
 - `method:action-learning`: 0 in, 2 out
 - `method:confrontation-meeting`: 1 in, 6 out
@@ -302,6 +309,8 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `concept:industrial-democracy`: Date German co-determination was introduced (Herzog describes co-determination and the steel and mining model but gives no dates in the parts read.)
 - `concept:industrial-democracy`: Guild socialism and G. D. H. Cole's version of the idea (In the scope plan; no source opened.)
 - `concept:industrial-democracy`: Meta-analytic evidence on workplace democracy (None opened. Herzog reports Levine and Tyson (1990); Jäger et al. (2021) is a single natural experiment.)
+- `concept:integration-of-individual-and-organization`: McGregor's own statement of the principle (The Human Side of Enterprise was not readable on archive.org; ERIC and web searches gave only paraphrases.)
+- `concept:integration-of-individual-and-organization`: Who first used the phrase (Not established in any source read.)
 - `concept:internal-and-external-consulting`: Who first used the terms internal and external consultant (Searched OpenAlex, the web and the Internet Archive; the opened sources use the terms without giving a first use.)
 - `concept:internal-and-external-consulting`: Whether internal or external consultants get better results (Pinto and Noah's abstract reports differences in roles, not outcomes; Jones (1969), known only through Nordvall, was not opened.)
 - `concept:intervention`: Who first used the term in Organization Development (Searched etymology and OD history. Beckhard (1969) and Argyris (1970) are early uses found, not shown to be first.)
@@ -390,10 +399,16 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `model:bridges-transition-model`: Year Transitions first appeared (ATD obituary says 1979; firm biography says 1980.)
 - `model:bridges-transition-model`: Where the term neutral zone came from (No opened source ties it to anthropology (van Gennep, Turner).)
 - `model:bridges-transition-model`: Tested results of using the model (Searched OpenAlex and PMC; only accounts and theoretical papers.)
+- `model:change-curve`: First use of the name change curve (Holdsworth and Bridgman read; OpenAlex and web searched; no coiner named.)
+- `model:change-curve`: Tests of the stage order among employees (No study testing stage order across organizations was opened.)
 - `model:five-disciplines`: Thinkers and traditions Senge drew on for the model (Senge's 1992 abstract names system dynamics and past work on organizational learning. No opened source names Jay Forrester, Chris Argyris, or David Bohm as direct sources.)
 - `model:five-disciplines`: A validated measure of the five disciplines (OpenAlex searches returned theses and small regional studies only. No meta-analysis was found.)
 - `model:five-disciplines`: Changes made in the 2006 second edition (Only the edition year was confirmed.)
 - `model:five-disciplines`: Content of Robert Flood's critique of the model (Flood (1998) was read in abstract only; the abstract says the paper ends with a critique but does not state it.)
+- `model:galbraith-star-model`: Year the star diagram first appeared (Kates and Galbraith sample says used for thirty years as of 2007; a tribute cites the 1973 book. Neither dates the figure.)
+- `model:galbraith-star-model`: Tests of whether alignment improves performance (No controlled test or meta-analysis found.)
+- `model:greiner-growth-model`: Tests of the model in public and nonprofit organizations (Only a family business test (Frezatti et al.) was opened.)
+- `model:greiner-growth-model`: Tests of the proposed sixth phase (Only Greiner's 1998 commentary was opened.)
 - `model:likert-four-systems`: Year the four systems were first published (The numbered systems appear in reviews of The Human Organization (1967), and New Patterns of Management (1961) is credited with the case for participative management. Neither book could be opened, so the first year the four systems were set out is unconfirmed.)
 - `model:likert-four-systems`: Structure and items of the Profile of Organizational Characteristics (Reviews give over 40 items, and one study used 49. The instrument's published form and dimensions were not opened.)
 - `model:likert-four-systems`: Findings of Butterfield and Farris (1974) on System 4 in Brazil (Journal of Applied Psychology, doi 10.1037/h0035835. No abstract or full text could be opened.)
@@ -406,6 +421,8 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `model:managerial-grid`: Instrument used to place managers on the Grid, and its reliability and validity (No opened source describes the measure. Look for Grid seminar materials and psychometric studies.)
 - `model:managerial-grid`: Independent empirical tests of the Grid (Bernardin and Alvares (1976), ASQ 21(1), DOI 10.2307/2391879, appears to test Grid hypotheses. In the fix round its scilit record showed no abstract, and no other copy or abstract could be opened, so its findings are not used.)
 - `model:managerial-grid`: Findings of Blake, Mouton, Barnes, and Greiner (1964) in Harvard Business Review (No open copy or abstract was found. Cai, Fink, and Walker summarize it only through Malloy (1998).)
+- `model:mckinsey-7s`: Date of the San Francisco meeting (Peters gives no date; SAGE says late 1970s; Wikipedia says 1980.)
+- `model:mckinsey-7s`: Tests of whether alignment of the elements improves performance (Only one cross-sectional hospital survey found.)
 - `model:open-systems-model`: Year the open-system concept was first applied to organizations (Trist (1981) dates Tavistock use to the early 1950s and quotes Emery (1959); Katz and Kahn published in 1966. No source settles a first date.)
 - `model:organizational-transitions-model`: Date the three-state scheme was first set out (1977 book is the earliest seen; earlier Beckhard writing (for example 1975) not opened.)
 - `model:organizational-transitions-model`: Tested results of using the model (Searched PMC, ERIC, OpenAlex; no evaluation found.)

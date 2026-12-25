@@ -6,7 +6,7 @@ summary: This is the problem of fitting people's own needs and goals with what t
 aliases: [Integrating the individual and the organization, Individual-organization integration]
 domains: [od]
 tags: [organizational behavior, values]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }

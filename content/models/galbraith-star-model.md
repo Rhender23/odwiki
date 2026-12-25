@@ -6,7 +6,7 @@ summary: The Star Model is a framework for designing organizations around five c
 aliases: [Star Model, STAR model, Galbraith star]
 domains: [od]
 tags: [structure]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }

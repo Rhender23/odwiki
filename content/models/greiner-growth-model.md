@@ -6,7 +6,7 @@ summary: The Greiner growth model describes how organizations grow through phase
 aliases: [Greiner's growth model, Greiner curve, Evolution and revolution model]
 domains: [od]
 tags: [change, structure]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }

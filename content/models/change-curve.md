@@ -6,7 +6,7 @@ summary: The change curve is a model of the emotional stages people go through w
 aliases: [Kübler-Ross change curve]
 domains: [od]
 tags: [change]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }
@@ -106,7 +106,7 @@ No single set of stages is agreed. The grief version has five, while other versi
 
 ## Cases and outcomes
 
-Olivia Rivas and Irma Jones applied the grief stages, together with Lewin's model, to a college unit seeking national accreditation [@rivas-jones-2014]. They describe some faculty claiming to be exempt during a period of denial and faculty moving back and forth between anger and bargaining [@rivas-jones-2014]. Later, newly hired faculty wanted to fit in and asked to join committee work [@rivas-jones-2014]. This is one descriptive account, not a test of the model.
+Olivia Rivas and Irma Jones applied the grief stages, together with [[person:kurt-lewin|Lewin]]'s model, to a college unit seeking national accreditation [@rivas-jones-2014]. They describe some faculty claiming to be exempt during a period of denial and faculty moving back and forth between anger and bargaining [@rivas-jones-2014]. Later, newly hired faculty wanted to fit in and asked to join committee work [@rivas-jones-2014]. This is one descriptive account, not a test of the model.
 
 Elrod and Tippett also report checking the models against a change that introduced teams [@elrod-tippett-2002].
 
