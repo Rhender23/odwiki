@@ -1,37 +1,35 @@
 ---
 id: organization:academy-of-management-odc-division
-round: 1
-verdict: fail
+round: 2
+verdict: pass
 reviewed: 2026-12-25
-reviewer_model: claude-opus-5-6
-entry_hash: 401691c2e1dfedca
-research_hash: 3142fd11732d257a
-checks: { definition: pass, claims: fail, summary: pass, sources: fail, coverage: pass, filler: pass }
+reviewer_model: "claude-opus-5-6"
+entry_hash: 0f218b6e6e56c2bf
+research_hash: 4687e36840080cf7
+checks: { definition: pass, claims: pass, summary: pass, sources: pass, coverage: pass, filler: pass }
 claims_checked: 18
-claims_failed: 1
+claims_failed: 0
 ---
 
 ## Findings
 
-All 18 ledger rows were checked. The failure is one missing author, which affects a source record, a ledger row, and a sentence in the entry.
+Method: OpenAlex, Crossref, archive.org, and ERIC texts were read directly. Other pages were read through a page-summarizing tool that quotes short passages or confirms an exact phrase, and some of its answers came from stored copies.
 
-- **Sources: fail.** pavez-2021 lists two authors. Crossref and OpenAlex both list three: Ignacio Pavez, Lindsey Godwin, and Gretchen Spreitzer.
-  - Set `authors: [Ignacio Pavez, Lindsey N. Godwin, Gretchen Spreitzer]`. Also add `volume: "57"`, `issue: "4"`, `pages: 459-470`, as OpenAlex gives them.
-- **Claims: fail (1 row).** pavez-2021, "Pavez and Godwin argue for building on the field's legacy to develop theory aimed at a better future." The argument is in the abstract, but the third author is left out.
-  - Ledger claim: "Pavez, Godwin and Spreitzer argue for building on the field's legacy to develop theory aimed at a better future."
-  - Entry sentence: "Ignacio Pavez and Lindsey Godwin wrote in connection with the fiftieth anniversary [@pavez-2021]." Replace with: "Ignacio Pavez, Lindsey Godwin, and Gretchen Spreitzer wrote in connection with the fiftieth anniversary [@pavez-2021]."
-  - The Influence section of the research file has the same omission.
-- **Definition: pass.** Says what it is (a division of the Academy), who it is made up of, and its domain.
-- **Summary: pass.** 49 words. The January 1971 date and the name Organizational Development are in the Academy newsletter.
+The round 1 failures are fixed.
+
+- **Claims: pass.** 18 rows. 12 unchanged rows carry forward. The three changed rows and the three other rows from the 2027 call were checked again:
+  - Pavez: Crossref lists Ignacio Pavez, Lindsey Godwin, and Gretchen Spreitzer. The entry and ledger now name all three. The argument itself was confirmed in the abstract in round 1.
+  - Academy newsletter: "All of these Divisions still exist today, however, several of them have changed their names over the years." The source line is dated 1986 and names the Academy's 50th anniversary. The entry now dates the statement correctly.
+  - 2027 call: "87th Annual Meeting of the Academy of Management (AOM 2027)", the city of Vienna, "a focus on how organizations can become flourishing human systems", and "call for new approaches, studies and themes" were all found at the new address.
+- **Sources: pass.** The missing author is added, and volume 57, issue 4, pages 459-470 match the OpenAlex details recorded in round 1. The call's address now opens the 2027 text. `founded` now cites only the newsletter, which gives the date.
+- **Definition: pass.** Unchanged. It names a division of the Academy and its members.
+- **Summary: pass.** 49 words; unchanged and supported.
 - **Coverage: pass.** Every sentence traces to a ledger row.
-- **Filler: pass.** None found.
+- **Filler: pass.** None found in the changed sentences.
 
-Notes (not failures; fix in the same round):
-- `fact_sources.founded` cites zand-2009, but Zand's paper states no founding year. It only mentions the 30th anniversary. Use `founded: [aom-2021]`.
-- "The Academy states that all of those divisions still exist, though several have changed their names [@aom-2021]." The newsletter credits the passage to the Academy's 1986 anniversary publication, so "today" may mean 1986. Safer: "A passage the Academy reprinted in 2021 from a 1986 anniversary publication says that all of those divisions still existed, though several had changed their names [@aom-2021]."
-- aom-call-2027: the cited URL returned a stored copy of the earlier 2026 call (Philadelphia). The 2027 text was confirmed at https://www.aom.org/?p=15252. Use that as the `url`.
-- In the 2027 call, flourishing human systems is the division's stated starting point. Closer wording: "Its call for the 2027 meeting in Vienna starts from how organizations can become flourishing human systems [@aom-call-2027]."
-- greenwood-2015: footnote 5 confirms the 1971 list. It does not give the January date, which rests on aom-2021 alone.
+Note (not a failure): greenwood-2015 supports the 1971 list, not the month of January.
 
-Opened (WebFetch): https://pages.stern.nyu.edu/~dzand/ODC%20-a%20Reflection%20v2.pdf ; https://aom.org/about-aom/newsletters/academy-news/academy-news/2021/05/21/academy-news-20-may-2021 ; https://core.ac.uk/download/51083283.pdf ; https://odc.aom.org/about-us ; https://www.aom.org/events/annual-meeting/submitting/call-for-submissions/call-for-submissions-odc-scholarly/ ; https://www.aom.org/?p=15252
-Opened (direct): OpenAlex records for 10.1177/00218863211049836 and 10.1108/978-1-68123-187-720251010 ; Crossref record for 10.1177/00218863211049836
+Opened this round:
+- https://api.crossref.org/works/10.1177/00218863211049836
+- https://aom.org/about-aom/newsletters/academy-news/academy-news/2021/05/21/academy-news-20-may-2021
+- https://www.aom.org/?p=15252

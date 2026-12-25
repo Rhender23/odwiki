@@ -13,13 +13,13 @@ searches:
   - { where: "web search", query: "William Bridges neutral zone van Gennep rites of passage transition model interview obituary" }
   - { where: "archive.org", query: "creator:(William Bridges) title:transition" }
 sources_read:
-  - { id: bridges-interview, tier: primary, read: excerpt, note: "Interview with Bridges on Tom Peters's site; Bridges's own words; undated. Read through short quotations." }
+  - { id: bridges-interview, tier: primary, read: excerpt, note: "Interview with Bridges on Tom Peters's site; Bridges's own words; the interviewer is not named. Undated: the year 2000 is inferred from Bridges's remark that a book will publish in February 2001. Read through short quotations." }
   - { id: bridges-bio, tier: tertiary, read: excerpt, note: "Biography on the site of Bridges's firm; promotional." }
   - { id: atd-obituary-2013, tier: secondary, read: excerpt, note: "Obituary from the training profession's association." }
   - { id: wikipedia-bridges, tier: tertiary, read: full-text, note: "Short encyclopedia page with few inline citations." }
   - { id: wikipedia-change-management, tier: tertiary, read: full-text, note: "Encyclopedia article; used for one publication fact." }
   - { id: lamm-2018, tier: secondary, read: full-text, note: "Peer-reviewed study of change in land-grant universities, with a review of change theories." }
-  - { id: aagaard-2022, tier: secondary, read: full-text, note: "First-person account of a curriculum change by a participant; not an independent evaluation." }
+  - { id: aagaard-2022, tier: secondary, read: full-text, note: "First-person account of a curriculum change by a participant; not an independent evaluation. Its abstract names James Kotter, a slip for John Kotter." }
   - { id: copson-eaton-2024, tier: secondary, read: full-text, note: "Peer-reviewed theoretical discussion applying the model; no outcome data." }
   - { id: phillips-klein-2022, tier: secondary, read: full-text, critical: true, note: "Peer-reviewed comparison of 16 change models; cautions are about change models generally." }
 claims:
@@ -32,14 +32,14 @@ claims:
   - { claim: "Bridges described it as a time when you do not have an identity.", source: bridges-interview, location: "interview", excerpt: "when you don't have an identity.", read: excerpt }
   - { claim: "The obituary says Bridges held that change was situational while transition was psychological.", source: atd-obituary-2013, location: "body", excerpt: "while change was situational, transition was psychological.", read: excerpt }
   - { claim: "Bridges published Transitions in 1979, by the obituary's account.", source: atd-obituary-2013, location: "body", excerpt: "in 1979, published Transitions: Making Sense of Life’s Changes.", read: excerpt }
-  - { claim: "The firm's biography dates Transitions to 1980.", source: bridges-bio, location: "books", excerpt: "Transitions: Making Sense of Life's Changes, 1980", read: excerpt }
+  - { claim: "The firm's biography dates Transitions to 1980.", source: bridges-bio, location: "books", excerpt: "In 1980, Bill published Transitions: Making Sense of Life's Changes", read: excerpt }
   - { claim: "Managing Transitions was first published in 1991.", source: wikipedia-change-management, location: "history", excerpt: "The first edition of Managing Transitions: Making the Most of Change by William Bridges was published in 1991.", read: full-text }
   - { claim: "Bridges taught literature at Mills College and resigned in the mid-1970s to write.", source: atd-obituary-2013, location: "body", excerpt: "In the mid-70s he resigned from his position at Mills College to continue writing", read: excerpt }
   - { claim: "Bridges taught a course called Being in Transition.", source: atd-obituary-2013, location: "body", excerpt: "decided to teach a course called “Being in Transition.”", read: excerpt }
   - { claim: "The obituary says the human potential movement around Esalen and Berkeley influenced Bridges.", source: atd-obituary-2013, location: "body", excerpt: "He was influenced by the human potential movement, then developing around The Esalen Institute and at Berkeley", read: excerpt }
   - { claim: "The firm's biography says Bridges's own experience with transitions started the investigation.", source: bridges-bio, location: "biography", excerpt: "trying to negotiate significant transitions in his own life was the catalyst", read: excerpt }
   - { claim: "Bridges held that Western culture offers few rites of passage for these stages.", source: bridges-bio, location: "biography", excerpt: "few rituals or rites of passage to mark the passage through these stages", read: excerpt }
-  - { claim: "Bridges called the neutral zone a threshold state between the old life and the new.", source: bridges-bio, location: "biography", excerpt: "a threshold state that exists between the old life and the new.", read: excerpt }
+  - { claim: "The firm's biography calls the neutral zone a threshold state between the old life and the new.", source: bridges-bio, location: "biography", excerpt: "a threshold state that exists between the old life and the new.", read: excerpt }
   - { claim: "Lamm and coauthors describe the model as cyclical, with the end of one cycle the start of the next.", source: lamm-2018, location: "p. 207", excerpt: "change can be conceived as cyclical, with the end of one cycle serving as the start for the next.", read: full-text }
   - { claim: "Lamm and coauthors write that organizations are most vulnerable in the neutral zone.", source: lamm-2018, location: "p. 207", excerpt: "This neutral zone is when organizations are most vulnerable", read: full-text }
   - { claim: "Lamm and coauthors report that, per Bridges, the new beginning should rest on purpose, a clear vision, a plan, and roles for everyone.", source: lamm-2018, location: "p. 207", excerpt: "the new beginning should be grounded in the purpose behind the experienced change, a clear vision", read: full-text }
@@ -49,7 +49,7 @@ claims:
   - { claim: "The school identified those with the most to lose and tried to engage and support them.", source: aagaard-2022, location: "process", excerpt: "We proactively identified those individuals with the most to lose and attempted to engage them", read: full-text }
   - { claim: "The school reported that the neutral zone lasted from 2018 to 2020 and was filled with anxiety and disorientation.", source: aagaard-2022, location: "process", excerpt: "lasted from 2018–2020, and was filled with anxiety and disorientation.", read: full-text }
   - { claim: "The school launched the new curriculum in September 2020 despite the pandemic.", source: aagaard-2022, location: "abstract", excerpt: "we were able to launch the new curriculum in September 2020.", read: full-text }
-  - { claim: "Copson and Eaton applied the model to newly qualified paramedics entering primary care.", source: copson-eaton-2024, location: "body", excerpt: "Bridges’ Transition Model is applied to NQP transition to primary care", read: full-text }
+  - { claim: "Copson and coauthors applied the model to newly qualified paramedics entering primary care.", source: copson-eaton-2024, location: "body", excerpt: "Bridges’ Transition Model is applied to NQP transition to primary care", read: full-text }
   - { claim: "Phillips and Klein included Bridges among 16 change models and frameworks.", source: phillips-klein-2022, location: "Method and Table 1", excerpt: "shows the 16 models and frameworks that we analyzed", read: full-text }
   - { claim: "Phillips and Klein reported little empirical evidence for preferring any change management model.", source: phillips-klein-2022, location: "Introduction", excerpt: "There is little empirical evidence that supports a preferred change management model", read: full-text }
   - { claim: "Phillips and Klein noted that stakeholders may complete steps at different times.", source: phillips-klein-2022, location: "Introduction", excerpt: "Different stakeholders within an organization may complete steps at different times", read: full-text }

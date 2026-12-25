@@ -1,35 +1,38 @@
 ---
 id: organization:center-for-creative-leadership
-round: 1
-verdict: fail
+round: 2
+verdict: pass
 reviewed: 2026-12-25
-reviewer_model: claude-opus-5-6
-entry_hash: 0fd047a7bcd44370
-research_hash: f1ddef3a81e205b5
-checks: { definition: pass, claims: fail, summary: pass, sources: fail, coverage: pass, filler: pass }
+reviewer_model: "claude-opus-5-6"
+entry_hash: 792344781c60beae
+research_hash: 47eee66927721956
+checks: { definition: pass, claims: pass, summary: pass, sources: pass, coverage: pass, filler: pass }
 claims_checked: 22
-claims_failed: 1
+claims_failed: 0
 ---
 
 ## Findings
 
-All 22 ledger rows were checked. One row leaves out a co-founder of the foundation, and one source has the wrong title.
+Method: OpenAlex, Crossref, archive.org, and ERIC texts were read directly. Other pages were read through a page-summarizing tool that quotes short passages or confirms an exact phrase, and some of its answers came from stored copies.
 
-- **Claims: fail (1 row).** moore-2006, "The Smith Richardson Foundation was started in 1935 by the North Carolina businessman H. Smith Richardson." The excerpt stops mid-sentence. The source says "started in 1935 by North Carolinia businessman H. Smith Richardson and his wife, Grace Jones Richardson."
-  - Entry sentence: "H. Smith Richardson, a North Carolina businessman, started the Smith Richardson Foundation in 1935 [@moore-2006]." Replace with: "H. Smith Richardson, a North Carolina businessman, and Grace Jones Richardson, his wife, started the Smith Richardson Foundation in 1935 [@moore-2006]."
-  - Ledger: name both founders in the claim and extend the excerpt to the end of the sentence. The History and People sections of the research file have the same omission.
-- **Sources: fail.** sohp-ccl has `title: "Davis Benefaction"`. That is only a link in the page's project list, to a different project. The page's own heading is "Center for Creative Leadership", under the page title "SOHP Projects".
-  - Set `title: "Center for Creative Leadership"`.
-  - The page itself has no date. 1999 is the year the oral history was completed, not a publication year.
-- **Definition: pass.** Says what it is (a nonprofit organization) and what it does. Not circular.
-- **Summary: pass.** 47 words. The founding, the place, and the 70-20-10 parts are all supported.
-- **Coverage: pass.** Every sentence traces to a ledger row. The claims to have pioneered 360 feedback and produced the 70-20-10 rule are given as the Center's own.
-- **Filler: pass.** None found.
+Both round 1 failures are fixed.
+
+- **Claims: pass.** 22 rows. 18 unchanged rows carry forward, along with the gurvis-2016 row, whose page was corrected to p. 4, where round 1 read it. Three rows were re-read:
+  - NCpedia: "started in 1935 by North Carolinia businessman H. Smith Richardson and his wife, Grace Jones Richardson". The entry now names both.
+  - NCpedia: "established the Center for Creative Leadership to study and teach creativity and leadership".
+  - Oral history page: "In early 1999, the SOHP completed a detailed oral history examination of the" Center.
+- **Sources: pass.** The oral history page is headed "Center for Creative Leadership", and the entry now uses that title. Crossref confirms the added details: johnson-2018 is 29(4), 383-402, and clardy-2018 is 17(2), 153-178.
+- **Definition: pass.** Unchanged. It names a nonprofit organization and what it does.
+- **Summary: pass.** 47 words; unchanged and supported.
+- **Coverage: pass.** Every sentence traces to a ledger row.
+- **Filler: pass.** None found in the changed sentence.
 
 Notes (not failures):
-- gurvis-2016: the "four decades" passage was read on p. 4, not p. 3. Check the page.
-- ccl-702010: the page also says the Center extended its U.S.-based findings to a global audience, with research in India, China, and Singapore. Fairer wording: "The Center notes that the original findings were rooted in corporations based in the United States and says it later extended them to other countries [@ccl-702010]." This would need a ledger row.
-- johnson-2018 is volume 29, issue 4, pp. 383-402. clardy-2018 is volume 17, issue 2, pp. 153-178 (OpenAlex). Add them.
+- The oral history page has no date. It says the Center is "now celebrating its thirtieth anniversary", so the text is from about 2000. The year 2026 in the source record is the year it was read.
+- The 70-20-10 page also says the Center extended its findings to other countries. Adding that would be fairer.
 
-Opened (WebFetch): https://ccl.org/about-us ; https://www.ibiblio.org/sohp/projects/other/ccl.html ; https://ncpedia.org/node/3431 ; https://www.ccl.org/articles/leading-effectively-articles/70-20-10-rule/ ; the gurvis-2016 PDF at www.ccl.org
-Opened (direct): OpenAlex records for 10.1002/hrdq.21330 and 10.1177/1534484318759399
+Opened this round:
+- https://ncpedia.org/node/3431
+- https://www.ibiblio.org/sohp/projects/other/ccl.html
+- https://api.crossref.org/works/10.1002/hrdq.21330
+- https://api.crossref.org/works/10.1177/1534484318759399

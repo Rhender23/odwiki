@@ -23,7 +23,7 @@ gaps:
 sources:
   - id: bridges-interview
     type: web
-    authors: [Tom Peters, William Bridges]
+    authors: [William Bridges]
     year: 2000
     title: "Bridges, William"
     container: tompeters.com
@@ -98,7 +98,7 @@ sources:
     consulted: full-text
   - id: copson-eaton-2024
     type: article
-    authors: [Joe Copson, Georgette Eaton]
+    authors: [Joe Copson, Georgette Eaton, Kamal R. Mahtani]
     year: 2024
     title: "Transition processes for newly qualified paramedics entering primary care: a critical discussion and theoretical perspective"
     container: British Journal of General Practice
@@ -136,13 +136,13 @@ Bridges put the difference plainly in an interview: change meant "doing the new 
 
 **Ending.** The first phase is letting go of the past [@wikipedia-bridges].
 
-**Neutral zone.** The old is gone but the new is not yet fully present [@wikipedia-bridges]. Bridges called it an in-between phase, a time "when you don't have an identity" [@bridges-interview], and a threshold state between the old life and the new [@bridges-bio]. One summary for organizations says this is when they are most vulnerable [@lamm-2018].
+**Neutral zone.** The old is gone but the new is not yet fully present [@wikipedia-bridges]. Bridges called it an in-between phase, a time "when you don't have an identity" [@bridges-interview]. A biography from Bridges's firm calls it a threshold state between the old life and the new [@bridges-bio]. One summary for organizations says this is when they are most vulnerable [@lamm-2018].
 
 **New beginning.** People make a new beginning [@wikipedia-bridges]. Kevan Lamm and coauthors report that, for Bridges, it should rest on the purpose of the change, a clear vision, a plan, and a part for everyone [@lamm-2018]. They describe the model as a cycle, in which one new beginning later becomes the state that ends [@lamm-2018].
 
 ## Origins
 
-Bridges taught literature at Mills College and left in the mid-1970s to write [@atd-obituary-2013]. Bridges taught a course called "Being in Transition" [@atd-obituary-2013]. An obituary names the human potential movement around the [[organization:esalen-institute|Esalen Institute]] and Berkeley as an influence [@atd-obituary-2013]. A biography from Bridges's firm says the inquiry began with Bridges's own life transitions [@bridges-bio]. The same account says Bridges saw that Western culture offers few rites of passage to mark these stages [@bridges-bio].
+Bridges taught literature at Mills College and taught a course called "Being in Transition" [@atd-obituary-2013]. Bridges left Mills in the mid-1970s to write [@atd-obituary-2013]. An obituary names the human potential movement around the [[organization:esalen-institute|Esalen Institute]] and Berkeley as an influence [@atd-obituary-2013]. The biography from Bridges's firm also says the inquiry began with Bridges's own life transitions [@bridges-bio]. The same account says Bridges saw that Western culture offers few rites of passage to mark these stages [@bridges-bio].
 
 Bridges presented the idea in *Transitions*, dated 1979 by one account [@atd-obituary-2013] and 1980 by another [@bridges-bio]. *Managing Transitions*, first published in 1991, carried it to organizations [@wikipedia-change-management].
 
@@ -150,7 +150,7 @@ Bridges presented the idea in *Transitions*, dated 1979 by one account [@atd-obi
 
 **A medical school curriculum.** Washington University School of Medicine began redesigning its curriculum in 2018, informed by [[model:kotter-eight-steps|John Kotter's]] steps and Bridges [@aagaard-2022]. Kotter's steps shaped the plan and Bridges guided the human side [@aagaard-2022]. Leaders identified those with the most to lose and tried to engage and support them [@aagaard-2022]. The account by Eva Aagaard says the neutral zone lasted from 2018 to 2020 and was filled with anxiety and disorientation [@aagaard-2022]. The new curriculum opened in September 2020, despite the pandemic [@aagaard-2022].
 
-**Career moves.** Joe Copson and Georgette Eaton applied the three phases to newly qualified paramedics moving into primary care, to guide how they might be supported [@copson-eaton-2024].
+**Career moves.** Joe Copson and coauthors applied the three phases to newly qualified paramedics moving into primary care, to guide how they might be supported [@copson-eaton-2024].
 
 ## Critiques and limits
 

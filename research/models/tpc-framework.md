@@ -2,14 +2,47 @@
 id: model:tpc-framework
 kind: model
 living: false
-status: in-progress
-researcher_model: ""
+status: complete
+researcher_model: claude-sonnet-5-6
 researched: 2026-12-25
-searches: []
-sources_read: []
-claims: []
-working_definition: ""
-definition_tests: { not_circular: fail, not_defined_by_effects_or_causes: fail, says_what_it_is_not_only_what_it_is_not: fail, not_too_broad: fail, not_too_narrow: fail }
+searches:
+  - { where: "OpenAlex", query: "Tichy technical political cultural strategic change; TPC framework change management; Tichy strategic rope; Tichy managing strategic change review" }
+  - { where: "OpenAlex", query: "works by Noel Tichy with abstracts" }
+  - { where: "Crossref", query: "DOI records for Tichy 1983 article, book reviews, and chapters" }
+  - { where: "web search", query: "Tichy TPC framework technical political cultural strategic rope change management" }
+  - { where: "Wikipedia, PMC, archive.org", query: "Noel Tichy; Tichy technical political cultural" }
+sources_read:
+  - { id: tichy-1983, tier: primary, read: abstract, note: "Tichy's own article in the Journal of Business Strategy; abstract only." }
+  - { id: walter-1985, tier: secondary, read: abstract, note: "Review record of Tichy's book in Administrative Science Quarterly; the opened text is a partial table of contents." }
+  - { id: keating-1999, tier: secondary, read: abstract, note: "Chapter abstract reporting Tichy's rope metaphor." }
+  - { id: hsmc-tichy, tier: tertiary, read: excerpt, note: "University health management centre guide to change tools; teaching summary, no named author." }
+  - { id: clement-1997, tier: secondary, read: abstract, critical: true, note: "Doctoral study of one hospital; two of its three hypotheses were not confirmed." }
+  - { id: rossman-1985, tier: secondary, read: full-text, note: "Federally funded study of three high schools that drew on Tichy's book." }
+  - { id: wikipedia-tichy, tier: tertiary, read: full-text, note: "Short biography; career dates." }
+claims:
+  - { claim: "Tichy argued in 1983 that organizations face major, discontinuous change that makes strategic management more difficult and complex.", source: tichy-1983, location: "abstract", excerpt: "Organizations today face major, discontinuous change that makes strategic management more difficult and more complex than ever.", read: abstract }
+  - { claim: "Tichy argued companies need to look at the technical, political, and cultural systems operating within their organizations.", source: tichy-1983, location: "abstract", excerpt: "companies need to look at the technical, political, and cultural systems operative within their organizations", read: abstract }
+  - { claim: "Tichy's book Managing Strategic Change includes a framework for strategic change and separate technical, political, and cultural change strategies.", source: walter-1985, location: "table of contents", excerpt: "Technical Change Strategies. Political Change Strategies. Cultural Change Strategies.", read: abstract }
+  - { claim: "The book also covers diagnosis, transition management, and monitoring.", source: walter-1985, location: "table of contents", excerpt: "Change Technologies. Transition Management. MONITORING CHANGE AND THE FUTURE OF STRATEGIC MANAGEMENT.", read: abstract }
+  - { claim: "Keating reports that Tichy proposes a strategic rope made of technical, political, and cultural strands.", source: keating-1999, location: "abstract", excerpt: "Tichy proposes the metaphor of a strategic rope; constructed from technical, political and cultural strands.", read: abstract }
+  - { claim: "From a distance the strands are indistinguishable, but if unravelled they weaken the organisation.", source: keating-1999, location: "abstract", excerpt: "From a distance the strands are indistinguishable, but if unravelled, weaken the organisation.", read: abstract }
+  - { claim: "Keating reports that Tichy argued the way change is understood depends on the model adopted for organisations.", source: keating-1999, location: "abstract", excerpt: "Tichy argues that the way change is understood is predicated upon the model adopted for organisations.", read: abstract }
+  - { claim: "The HSMC guide says Tichy offers an open system model of organisational change management.", source: hsmc-tichy, location: "p. 117", excerpt: "Tichy offers an open system model of organisational change management.", read: excerpt }
+  - { claim: "The guide says the three systems must be aligned for change to be effective.", source: hsmc-tichy, location: "p. 118", excerpt: "each of these three systems (TPC) must be aligned with each other in order for change to be effective", read: excerpt }
+  - { claim: "The guide says the rope metaphor is used, in which each strand needs to be interwoven.", source: hsmc-tichy, location: "p. 118", excerpt: "This is often explained through the metaphor of a 'rope' in which each strand needs to be interwoven.", read: excerpt }
+  - { claim: "The guide says Tichy overlays the three dynamics on each variable to form diagnostic questions, such as alignment for solving technical problems.", source: hsmc-tichy, location: "p. 118", excerpt: "How well are the parts of the organization aligned with each other for solving the organization's technical problems?", read: excerpt }
+  - { claim: "The guide says the data are displayed in a matrix and analysed for alignment to inform action planning.", source: hsmc-tichy, location: "p. 118", excerpt: "Summary data is be displayed in a matrix and analysed for alignment to inform action planning.", read: excerpt }
+  - { claim: "The guide says the approach has been praised for combining soft organisational components with harder ones.", source: hsmc-tichy, location: "p. 118", excerpt: "The approach has been praised for its combination of 'soft' organisational components", read: excerpt }
+  - { claim: "Clement studied a Connecticut acute care hospital undergoing large-scale change and whether leaders addressed Tichy's technical, political, and cultural issues.", source: clement-1997, location: "abstract", excerpt: "examined the degree to which hospital leadership was perceived as addressing the technical, political, and cultural issues", read: abstract }
+  - { claim: "Clement's first two hypotheses, linking senior managers' attitudes, behaviors and perceived effectiveness, were not confirmed by survey data.", source: clement-1997, location: "abstract", excerpt: "Ha1 and Ha2 were not confirmed, by the survey data, while Ha3 was confirmed.", read: abstract }
+  - { claim: "Clement's third hypothesis, confirmed: department heads who saw senior managers emphasizing the three dimensions were more likely to view them as effective change managers.", source: clement-1997, location: "abstract", excerpt: "the more likely they will be to view their senior managers as effective in managing change", read: abstract }
+  - { claim: "Clement suggested further research on the political dimension in Tichy's theory.", source: clement-1997, location: "abstract", excerpt: "the role of the political dimension in Tichy's (1983) TPC theory", read: abstract }
+  - { claim: "Rossman and coauthors cite Tichy among those who identify strategies through which leaders shape organizational cultures.", source: rossman-1985, location: "PDF p. 20", excerpt: "Schein (1985), Tichy (1983), Peters (1978), and Pfeffer (1981) identify strategies through which leaders define, influence, shape", read: full-text }
+  - { claim: "Tichy is an American management consultant, author, and educator.", source: wikipedia-tichy, location: "lead", excerpt: "Noel M. Tichy is an American management consultant, author and educator.", read: full-text }
+  - { claim: "Tichy was a professor at Columbia from 1972 to 1980 and at Michigan from 1981.", source: wikipedia-tichy, location: "Life", excerpt: "was a professor at Columbia University from 1972 to 1980 before becoming a professor at the University of Michigan in 1981", read: full-text }
+  - { claim: "Tichy's book on the framework was published in 1983 by Wiley.", source: rossman-1985, location: "references", excerpt: "Tichy, N. M. (1983). Managing strategic change: Technical, political, and cultural dynamics. New York: Wiley.", read: full-text }
+working_definition: "A framework, set out by Noel Tichy, that analyzes an organization facing strategic change as three interwoven systems: technical, political, and cultural."
+definition_tests: { not_circular: pass, not_defined_by_effects_or_causes: pass, says_what_it_is_not_only_what_it_is_not: pass, not_too_broad: pass, not_too_narrow: pass }
 ---
 
 ## Scope plan
@@ -37,60 +70,61 @@ definition_tests: { not_circular: fail, not_defined_by_effects_or_causes: fail, 
 
 ## Definitions compared
 
-TODO: Every major definition, side by side and attributed. For each: what kind of thing it calls the concept, what it applies to (person, group, organization), essential features, dimensions, stability. End with the working definition and why it passes the tests.
+Tichy's 1983 abstract speaks of technical, political, and cultural systems operating within organizations. Keating describes a strategic rope of three strands. The HSMC guide calls it an open system model of change management in which the three systems must be aligned. All apply it to an organization, with three dimensions treated as interdependent. The working definition names a framework, its object (an organization facing strategic change), and the three systems; it excludes general models that list organizational parts without these three systems.
 
 ## Word history
 
-TODO: Who coined the term, first known use, the field and meaning it was borrowed from (if any), and how the meaning shifted. Aliases and older names.
+The abbreviation TPC appears in Clement's 1997 abstract (TPC theory) and the HSMC guide. The image of a strategic rope is attributed to Tichy by Keating. Not found: a first use of the letters TPC or of the rope image in Tichy's own words; Tichy's book was not read.
 
 ## Intellectual lineage
 
-TODO: The earlier ideas, disciplines, and thinkers it grew from.
+The HSMC guide places the model among open system approaches. Tichy had earlier studied social change agents (1974) and how types of change agents diagnose organizations (1975). Not found: an opened source that says which earlier theory the three systems come from.
 
 ## Historical context
 
-TODO: When and where it emerged, at which institutions, and what problem it was answering.
+Tichy was a professor at Columbia from 1972 to 1980 and at Michigan from 1981. The 1983 article says organizations then faced major, discontinuous change that made strategic management more difficult and more complex. Wikipedia dates the move to Michigan to 1981, shortly before the article and the book appeared.
 
 ## Development over time
 
-TODO: Key works in order, revisions, and splits.
+A 1982 Organizational Dynamics article carries the title Managing change strategically: the technical, political, and cultural keys (record only). In 1983 Tichy published an article and a Wiley book on the framework. Later writers applied it: Rossman and coauthors in 1985, Clement in 1997.
 
 ## Scope and boundaries
 
-TODO: Where the concept applies and where it does not.
+The framework concerns strategic change in an organization. It has been applied to a hospital and drawn on in a study of high schools. It does not say by itself how to run a particular intervention. The sources opened do not set limits on the kind or size of organization, beyond the framing of strategic change.
 
 ## Neighboring concepts
 
-TODO: How it differs from the concepts it is most often confused with.
+The HSMC guide lists inputs, mission and strategy, tasks, people, processes and networks, and performance, a shape like other open system models such as the congruence model; no opened source compares them. Not found: a direct comparison with McKinsey 7S or Burke-Litwin.
 
 ## Theoretical fit
 
-TODO: The theory it belongs to and the assumptions that come with it.
+The guide calls it an open system model: performance depends on inputs and throughputs that are interdependent. It assumes technical, political, and cultural matters are present in any organization and should be kept in step. No opened source connects the framework to a named theory beyond the open system description.
 
 ## Mechanism, measurement, and practice
 
-TODO: How it works, how it has been measured, how it is used.
+The HSMC guide describes an outside consultant gathering data on each variable for four questions, showing it in a matrix, checking alignment, and planning action. Not found: a validated instrument. The guide gives the technical alignment question as an example and presents the matrix as the basis for planning.
 
 ## Evidence
 
-TODO: What empirical support exists and how strong it is (a meta-analysis outweighs a case study).
+One doctoral study of a single hospital found that two of three hypotheses were not confirmed, while department heads who saw senior managers emphasizing the three dimensions rated them as more effective. That is self-report and perception data from one site. Not found: any larger test.
 
 ## Downstream consequences
 
-TODO: Later concepts, methods, and practices it led to, and its spread into everyday language.
+It was drawn on in research on school culture (Rossman and coauthors), tested in a hospital (Clement), described in a University of Birmingham health management guide, among other places. Its spread beyond those was not traced.
 
 ## Debates and critiques
 
-TODO: Competing views, each cited. Where sources disagree, say so.
+Clement's results did not confirm that managers' attitudes and self-reported behavior predicted how others rated them, and suggested more research on the political dimension. Not found: a published theoretical critique; the AMR and ASQ review records gave no assessment. The hospital study is the only test found.
 
 ## Open questions
 
-TODO: What no source you opened can settle. These become gaps on the page.
+Tichy's book and 1982 article were not read beyond records. The first use of TPC and the rope image in Tichy's own words is unconfirmed. No large test was found.
 
 ## Proposed links and relations
 
-TODO: Entries to link and relation fields to fill, each with the supporting source.
+originators: person:noel-tichy (planned). related: model:congruence-model, model:burke-litwin-model, model:mckinsey-7s, model:open-systems-model. The congruence, open systems, and McKinsey entries are related reading.
 
 ## Components and dimensions
 
-TODO
+Three systems: technical, political, cultural. Tichy's book separates change strategies for each. The HSMC guide says the three are crossed with organizational variables to form diagnostic questions. Each system is treated as a strand that must be kept in line with the other two for change to work.
+

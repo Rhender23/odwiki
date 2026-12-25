@@ -2,17 +2,17 @@
 
 Generated 2026-12-25 by `npm run audit`. Do not edit by hand.
 
-Entries: 230. With no flags: 46.
+Entries: 246. With no flags: 46.
 
 | Flag | Count |
 | --- | --- |
 | Citation needed | 12 |
-| Gaps | 418 |
+| Gaps | 450 |
 | Uncited passages | 19 |
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |
 | Long sentences | 9 |
-| Stock phrases | 2 |
+| Stock phrases | 0 |
 
 How to clear a flag: find a published source you can open and read, cite it, and record what you read in `consulted`. If no source can be found, mark the statement `[citation needed]` or remove it, and record missing facts under `gaps`. Never fill a flag from memory.
 
@@ -502,6 +502,12 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Year the model was developed
 - Gaps: Independent tests of the five-step sequence
 
+### `model:bridges-transition-model`
+
+- Gaps: Year Transitions first appeared
+- Gaps: Where the term neutral zone came from
+- Gaps: Tested results of using the model
+
 ### `model:burke-litwin-model`
 
 - Sources not confirmed by reading: [@burke-litwin-1992] supports text, but what was read is not recorded (set consulted)
@@ -529,6 +535,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@nadler-tushman-1997] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: nadler-tushman-1997 is not marked verified
 
+### `model:denison-culture-model`
+
+- Gaps: Year the culture survey was first issued
+- Gaps: Evidence that changing culture improves performance
+
 ### `model:five-disciplines`
 
 - Gaps: Thinkers and traditions Senge drew on for the model
@@ -545,7 +556,6 @@ How to clear a flag: find a published source you can open and read, cite it, and
 
 - Gaps: Tests of the model in public and nonprofit organizations
 - Gaps: Tests of the proposed sixth phase
-- Stock phrases: uses "revolutionary"
 
 ### `model:johari-window`
 
@@ -563,6 +573,12 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@appelbaum-2012] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: kotter-1995 is not marked verified
 - Unverified sources: kotter-1996 is not marked verified
+
+### `model:leavitt-diamond`
+
+- Gaps: Year the model was first published
+- Gaps: Origin of the diamond name
+- Gaps: Tested results of using the model
 
 ### `model:lewins-change-model`
 
@@ -594,7 +610,6 @@ How to clear a flag: find a published source you can open and read, cite it, and
 
 - Gaps: Date of the San Francisco meeting
 - Gaps: Tests of whether alignment of the elements improves performance
-- Stock phrases: uses "genius"
 
 ### `model:open-systems-model`
 
@@ -638,6 +653,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Unverified sources: mcgregor-1957 is not marked verified
 - Unverified sources: heil-bennis-stephens-2000 is not marked verified
 
+### `model:tpc-framework`
+
+- Gaps: How Tichy first defined each of the three systems
+- Gaps: Tests of the framework beyond one hospital
+
 ### `model:tuckman-stages`
 
 - Sources not confirmed by reading: [@tuckman-1965] supports text, but what was read is not recorded (set consulted)
@@ -646,6 +666,15 @@ How to clear a flag: find a published source you can open and read, cite it, and
 ### `organization:a-k-rice-institute`
 
 - Gaps: Date of the board's reparation statement
+
+### `organization:academy-of-management-odc-division`
+
+- Gaps: Year the name came to include change
+
+### `organization:center-for-creative-leadership`
+
+- Gaps: First president or director
+- Gaps: Date of the first Lessons of Experience study
 
 ### `organization:esalen-institute`
 

@@ -1,37 +1,40 @@
 ---
 id: organization:grubb-institute
-round: 1
-verdict: fail
+round: 2
+verdict: pass
 reviewed: 2026-12-25
-reviewer_model: claude-opus-5-6
-entry_hash: f0cec2fe04446710
-research_hash: 245ad81342c2db15
-checks: { definition: pass, claims: fail, summary: fail, sources: fail, coverage: fail, filler: pass }
-claims_checked: 22
-claims_failed: 1
+reviewer_model: "claude-opus-5-6"
+entry_hash: 358d6750c661eff4
+research_hash: a896fd79387d642e
+checks: { definition: pass, claims: pass, summary: pass, sources: pass, coverage: pass, filler: pass }
+claims_checked: 23
+claims_failed: 0
 ---
 
 ## Findings
 
-All 22 ledger rows were checked. The history is well supported. The opening sentence and the summary say something no ledger row covers, one author is wrong, and one excerpt does not show its claim.
+Method: OpenAlex, Crossref, archive.org, and ERIC texts were read directly. Other pages were read through a page-summarizing tool that quotes short passages or confirms an exact phrase, and some of its answers came from stored copies.
 
-- **Coverage: fail.** Sentence: "The Grubb Institute of Behavioural Studies was a British institute that grew from a Christian foundation and worked on group behaviour and roles in working life [@tna-grubb]." The National Archives page says the trust "worked at issues of faith, life and education in people's working lives". It does not mention group behaviour or roles, and no ledger row does so for the institute as a whole.
-  - Replace with: "The Grubb Institute of Behavioural Studies was a British institute that grew from a Christian foundation [@tna-grubb]. It sponsored conferences on group relations [@kish-irvine-2010] and worked one-to-one with people on their roles in organizations [@reframing-2018]."
-  - Add a ledger row for the last part. The chapter says: "Organisational Role Analysis, which is now the Institute's way of working experientially in a one-to-one setting". It goes on to say this is with people who lead working systems. Copy the rest of that sentence from the chapter and keep the entry wording within it.
-- **Summary: fail.** Sentence: "The Grubb Institute was a British institute that applied the study of group behaviour to people's roles at work." Same problem.
-  - Replace with: "The Grubb Institute was a British institute that sponsored conferences on group relations, the study of how groups behave, and did consultancy work." Kish-irvine-2010 and harle-2015 support this. The rest of the summary can stay.
-- **Sources: fail.** kish-irvine-2010 gives the author as B. J. Kish Irvine. Crossref and OpenAlex both give Bruce Irvine.
-  - Set `authors: [Bruce Irvine]`. Correct the name in the research file too.
-- **Claims: fail (1 row).** charity-313460, "The Charity Commission lists the charity as removed and in liquidation." The excerpt, "Removed charity", does not show liquidation. The page does say it, as a separate label: "IN LIQUIDATION".
-  - Use the excerpt "IN LIQUIDATION" for this row. The entry's sentence can stay.
-- **Definition: pass.** Says what kind of thing it is. The wording problem is counted under coverage.
-- **Filler: pass.** None found.
+All round 1 failures are fixed.
+
+- **Claims: pass.** 23 rows. 17 unchanged rows carry forward. Six were re-read:
+  - Charity Commission page (three rows): "Removed charity", "IN LIQUIDATION", number 313460, and "31 October 2013".
+  - Role analysis (new row): "Organisational Role Analysis, which is now the Institute's way of working experientially in a one-to-one setting" is word for word, followed by "with those who head up working systems."
+  - The chapter says Reed founded the institute in 1969.
+  - Irvine's abstract: "group relations conferences sponsored by The Grubb Institute of Behavioural Studies", with Menzies Lyth's influence on new kinds of events.
+- **Coverage: pass.** The opening now rests on the archive description, Irvine's abstract, and the role analysis row.
+- **Summary: pass.** 49 words. Conferences and consultancy are both supported.
+- **Sources: pass.** Crossref gives Bruce Irvine as the author. The added pages (107-134 and 57-70) and the book title Systems Psychodynamics match Crossref.
+- **Definition: pass.** It names a British institute, its origin, and its two main kinds of work.
+- **Filler: pass.** None found in the changed sentences.
 
 Notes (not failures):
-- "Bruce Reed is credited with founding the institute in 1969 [@reframing-2018]." Reed co-wrote that chapter, and the National Archives describes 1969 as a change of name. Clearer: "A chapter that Bruce Reed co-wrote says Reed founded the institute in 1969 [@reframing-2018]."
-- The first ledger row (a British registered charity) also rests on "Removed charity". The charity name and number (313460) on the same page would show it better.
-- lawlor-2023 is missing its book: `container: Systems Psychodynamics`, `publisher: Routledge`, `pages: 57-70` (Crossref). reframing-2018 is pp. 107-134.
-- The academia.edu copy was read up to character 100,000 of 107,970. All eight excerpts were found in that part.
+- The one-to-one work was with people who lead working systems. Closer wording: "worked one-to-one with people who lead organizations on their roles".
+- The first ledger row would be better supported by the charity's name and number than by "Removed charity".
 
-Opened (WebFetch): the reframing-2018 page at www.academia.edu ; https://beta.nationalarchives.gov.uk/catalogue/id/e41bb29c-f85c-4b63-bea4-3cd45c065480 ; https://susannawesleyfoundation.org/?p=515 ; https://www.ijtarp.org/article/download/20799/13771 ; https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/313460/charity-overview
-Opened (direct): OpenAlex records for 10.4324/9781003434276-8, 10.1111/j.1752-0118.2010.01170.x, and 10.53841/bpsecp.2000.17.1.51 ; Crossref records for 10.4324/9781003434276-8, 10.4324/9780429484254-4, 10.29044/v4i1p122, and 10.1111/j.1752-0118.2010.01170.x
+Opened this round:
+- https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/313460/charity-overview
+- the reframing-2018 page at www.academia.edu (asked twice; characters 0 to 100,000 of 107,970)
+- https://api.openalex.org/works/doi:10.1111/j.1752-0118.2010.01170.x and the Crossref record
+- https://api.crossref.org/works/10.4324/9781003434276-8
+- https://api.crossref.org/works/10.4324/9780429484254-4
