@@ -6,7 +6,7 @@ summary: This model describes planned change as a series of phases in which an o
 aliases: [Lippitt's change theory, Phases of Change Theory, Seven-phase model of planned change]
 domains: [od]
 tags: [change]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }

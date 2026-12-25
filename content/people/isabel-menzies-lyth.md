@@ -6,7 +6,7 @@ summary: Isabel Menzies Lyth (1917 to 2008) was a psychoanalyst born in Scotland
 aliases: [Isabel Menzies, Isabel E. P. Menzies, Isabel Lyth]
 domains: [od]
 tags: [scholar, consultant, psychoanalysis]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }

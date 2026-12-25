@@ -6,7 +6,7 @@ summary: Action learning is a way of learning in which a small group meets to qu
 aliases: [Action learning sets]
 domains: [od]
 tags: [learning, group]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }

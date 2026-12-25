@@ -6,10 +6,10 @@ summary: The Rushton mining experiment was a quality of work life project at a P
 aliases: [Rushton quality of work experiment, Rushton Coal Mine experiment, Rushton project]
 domains: [od]
 tags: [history, research, design]
-status: draft
+status: published
 created: 2026-12-11
-updated: 2026-12-11
-review: { status: automated, last_reviewed: 2026-12-11, reviewer: automated }
+updated: 2026-12-25
+review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }
 moderation: { locked: false }
 researchers: []
 researcher_names: []

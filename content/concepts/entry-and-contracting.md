@@ -6,7 +6,7 @@ summary: Entry and contracting is the work by which a consultant and a client be
 aliases: [Entering and contracting, Contracting, Scouting and entry]
 domains: [od]
 tags: [consulting, change]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }

@@ -6,7 +6,7 @@ summary: OD values are beliefs about how people should be treated and organizati
 aliases: [values of organization development, humanistic values, OD value system]
 domains: [od]
 tags: [values, practice]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }
@@ -104,7 +104,7 @@ Douglas Gutknecht, writing in 1984, saw a surviving commitment to the belief tha
 
 In a 1970 University of Michigan report, Bowers wrote that measures such as satisfaction and morale may reflect how well society works, if society is judged by humanistic values [@bowers-1970]. Yet Bowers treated criteria about people as "penultimate, not ultimate" [@bowers-1970]. Bowers described OD as raising an organization's ability to do what it exists to do more effectively [@bowers-1970]. Bowers cautioned that some change agents confuse being democratic and participative with being permissive and non-directive [@bowers-1970].
 
-Allan Church, Robert Hurley, and W. Warner Burke interviewed 12 experienced practitioners for a 1992 article [@church-1992]. One theme was that humanistic values remained at the core of OD work [@church-1992]. Another was a greater focus on [[concept:organizational-effectiveness|business effectiveness]] [@church-1992].
+Allan Church, Robert Hurley, and [[person:w-warner-burke|W. Warner Burke]] interviewed 12 experienced practitioners for a 1992 article [@church-1992]. One theme was that humanistic values remained at the core of OD work [@church-1992]. Another was a greater focus on [[concept:organizational-effectiveness|business effectiveness]] [@church-1992].
 
 Church, Burke, and Donald Van Eynde then mailed a survey to 1,500 people drawn from three professional organizations [@church-1994]. Of these, 416 replied [@church-1994]. Respondents saw the field as focused more on business effectiveness and productivity than on humanistic concerns, a change from the past [@church-1994]. The survey records what practitioners perceived, not what their work achieved [@church-1994].
 

@@ -2,12 +2,12 @@
 
 Generated 2026-12-25 by `npm run audit`. Do not edit by hand.
 
-Entries: 199. With no flags: 42.
+Entries: 213. With no flags: 45.
 
 | Flag | Count |
 | --- | --- |
 | Citation needed | 12 |
-| Gaps | 366 |
+| Gaps | 388 |
 | Uncited passages | 19 |
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |
@@ -96,10 +96,6 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Year Weisbord's contract article first appeared
 - Gaps: Tested effects of contracting on results
 
-### `concept:espoused-theory-and-theory-in-use`
-
-- Gaps: Reliability of inferring a theory-in-use
-
 ### `concept:feedback`
 
 - Citation needed: 3 statement(s) marked [citation needed]
@@ -157,11 +153,6 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Date German co-determination was introduced
 - Gaps: Guild socialism and G. D. H. Cole's version of the idea
 - Gaps: Meta-analytic evidence on workplace democracy
-
-### `concept:internal-and-external-consulting`
-
-- Gaps: Who first used the terms internal and external consultant
-- Gaps: Whether internal or external consultants get better results
 
 ### `concept:intervention`
 
@@ -865,6 +856,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Years at Esso, Case Western, and Yale
 - Gaps: Neutral account of his role in the Esso Bayway work
 
+### `person:isabel-menzies-lyth`
+
+- Gaps: Replication of the hospital findings in other settings
+- Gaps: Years of the Tavistock Institute posts
+
 ### `person:jack-gibb`
 
 - Gaps: Birthplace
@@ -1162,10 +1158,9 @@ How to clear a flag: find a published source you can open and read, cite it, and
 ### `study:rushton-mining-experiment`
 
 - Gaps: Names and institution of the external research team
-- Gaps: Whether Trist, Susman, and Brown (1977) and Trist (1981) describe this mine
-- Gaps: Year and manner in which the project ended
+- Gaps: When and how the project ended
 - Gaps: Federal agency that funded the research team
-- Gaps: Findings of Goodman's 1979 book-length evaluation
+- Gaps: Results of the full independent evaluation
 
 ### `study:volvo-uddevalla`
 

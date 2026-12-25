@@ -6,7 +6,7 @@ summary: Process and content is a distinction between what a group or client is 
 aliases: [content and process, process versus content, process-content distinction, task and process]
 domains: [od]
 tags: [groups, consulting]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }

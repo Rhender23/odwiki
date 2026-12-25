@@ -6,7 +6,7 @@ summary: In Organization Development, an intervention is an action or planned se
 aliases: [OD intervention, Change intervention]
 domains: [od]
 tags: [consulting, change]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }
@@ -139,7 +139,7 @@ sources:
     consulted: excerpt
 ---
 
-In Organization Development (OD), an intervention is an action, or planned set of actions, by which a consultant or other [[concept:change-agent|change agent]] enters the working life of a [[concept:client-system|client system]] [@herrmann-intervenability] [@schein-1995]. Some writers apply the term to everything a consultant does [@schein-1995]; others reserve it for a planned sequence of activities [@ifhe-od-block3].
+In [[concept:organization-development|Organization Development]] (OD), an intervention is an action, or planned set of actions, by which a consultant or other [[concept:change-agent|change agent]] enters the working life of a [[concept:client-system|client system]] [@herrmann-intervenability] [@schein-1995]. Some writers apply the term to everything a consultant does [@schein-1995]; others reserve it for a planned sequence of activities [@ifhe-od-block3].
 
 ## Definitions
 
@@ -153,7 +153,7 @@ Cummings and Worley, as quoted in a university course text, stress planning and 
 
 The verb comes from Latin *intervenire*, to come between [@etymonline-intervene]. The noun appears in English in the early 15th century, meaning intercession on someone's behalf [@etymonline-intervene]. It later came to mean interference of any kind and was often used in international relations [@etymonline-intervene].
 
-The word was part of OD by 1969. Richard Beckhard's definition of OD that year, as quoted in a SAGE encyclopedia, speaks of "planned interventions in the organization's processes" [@sage-od-2008]. In 1970 David Kolb and Alan Frohman also used it for the action stage of [[concept:planned-change|planned change]] [@kolb-frohman-1970].
+The word was part of OD by 1969. [[person:richard-beckhard|Richard Beckhard]]'s definition of OD that year, as quoted in a SAGE encyclopedia, speaks of "planned interventions in the organization's processes" [@sage-od-2008]. In 1970 [[person:david-kolb|David Kolb]] and Alan Frohman also used it for the action stage of [[concept:planned-change|planned change]] [@kolb-frohman-1970].
 
 ## How interventions are classified
 
@@ -167,7 +167,7 @@ The word was part of OD by 1969. Richard Beckhard's definition of OD that year, 
 
 Kolb and Frohman's model places diagnosis before planning and action [@kolb-frohman-1970]. For Schein, however, gathering data is already an intervention [@schein-1995]. Schein also holds that each intervention should be jointly owned by the consultant and the client involved [@schein-1995].
 
-Gervase Bushe and Robert Marshak draw a related contrast. In [[concept:diagnostic-od|diagnostic OD]], consultants prescribe interventions or treatments from an "objective" diagnosis [@bushe-marshak-2009]. In [[concept:dialogic-od|dialogic OD]], interventions are choreographed events that create a "container" for interaction [@bushe-marshak-2009]. Newer OD interventions, they write, are more likely to favor such containers than "waterfall interventions" that follow the hierarchy [@bushe-marshak-2009].
+[[person:gervase-bushe|Gervase Bushe]] and [[person:robert-marshak|Robert Marshak]] draw a related contrast. In [[concept:diagnostic-od|diagnostic OD]], consultants prescribe interventions or treatments from an "objective" diagnosis [@bushe-marshak-2009]. In [[concept:dialogic-od|dialogic OD]], interventions are choreographed events that create a "container" for interaction [@bushe-marshak-2009]. Newer OD interventions, they write, are more likely to favor such containers than "waterfall interventions" that follow the hierarchy [@bushe-marshak-2009].
 
 ## Evidence
 

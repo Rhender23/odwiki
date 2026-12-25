@@ -107,7 +107,7 @@ John Dewey (October 20, 1859 to June 1, 1952) was an American philosopher and ed
 
 **Schön and Argyris.** [[person:donald-schon|Donald Schön]] wrote his 1955 doctoral dissertation on Dewey's theory of inquiry [@smith-2001]. Mark K. Smith writes that this gave Schön the pragmatist framework that runs through his later work [@smith-2001]. Schön and [[person:chris-argyris|Chris Argyris]], who wrote on [[concept:organizational-learning|organizational learning]], themselves claimed pragmatist roots [@elkjaer-simpson-2011].
 
-**Experiential learning.** Reijo Miettinen notes that David Kolb's [[model:kolb-learning-cycle|learning model]] served as a foundation for Dixon's 1994 theory of organizational learning [@miettinen-2000]. Miettinen concludes that Kolb gives an inadequate interpretation of Dewey [@miettinen-2000].
+**Experiential learning.** Reijo Miettinen notes that [[person:david-kolb|David Kolb]]'s [[model:kolb-learning-cycle|learning model]] served as a foundation for Dixon's 1994 theory of organizational learning [@miettinen-2000]. Miettinen concludes that Kolb gives an inadequate interpretation of Dewey [@miettinen-2000].
 
 ## Life and career
 

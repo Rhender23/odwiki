@@ -6,7 +6,7 @@ summary: Robert Tannenbaum (1915 to 2003) was a UCLA professor and is considered
 aliases: [Bob Tannenbaum]
 domains: [od]
 tags: [leadership, sensitivity-training]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }

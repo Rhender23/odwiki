@@ -6,7 +6,7 @@ summary: Elliott Jaques (1917 to 2003) was a Canadian-born psychoanalyst who stu
 aliases: []
 domains: [od]
 tags: [scholar, psychoanalysis, organization design]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }

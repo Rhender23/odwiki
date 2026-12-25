@@ -6,7 +6,7 @@ summary: David Kolb is an American scholar of organizational behavior, born in 1
 aliases: [David A. Kolb]
 domains: [od]
 tags: [scholar, learning, consulting]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }
@@ -26,7 +26,6 @@ fact_sources:
   influenced_by: [kolb-kolb-2005]
 gaps:
   - item: Doctoral adviser
-    field: influenced_by
     note: Not stated in the CV, the Weatherhead biography, or Wikipedia.
   - item: Independent tests of the Learning Style Inventory
     note: Coffield et al. (2004) was located, but the Kolb section was not reached. Start there.

@@ -6,7 +6,7 @@ summary: Mary Parker Follett (1868 to 1933) was an American social worker, polit
 aliases: [Mary P. Follett]
 domains: [od]
 tags: [management, conflict, pragmatism]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }

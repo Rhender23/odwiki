@@ -6,7 +6,7 @@ summary: Wilfred Bion (1897 to 1979) was a psychoanalyst, born in India, whose w
 aliases: [W. R. Bion, Wilfred Ruprecht Bion]
 domains: [od]
 tags: [scholar, group]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }
@@ -228,7 +228,7 @@ Bion entered analysis with John Rickman in 1938 [@talamo-dictionary]. A later an
 
 **Groups.** Parthenope Bion Talamo dates the best-known group theories to about ten years of publishing, from 1943 to 1952 [@talamo-1992]. *Experiences in Groups* (1961) is listed among Bion's most important publications [@talamo-dictionary]. In 1948 Bion argued that an adult in a group may slip back into early ways of mental functioning [@bion-1948].
 
-Isabel Menzies Lyth explains that Bion saw individual and group psychology as two ways of looking at the same thing [@menzies-lyth-1981]. Bion described three [[concept:basic-assumption-groups|basic assumptions]] about how a group will reach its aims: dependency, fight-flight, and pairing [@menzies-lyth-1981]. Bion borrowed the word "valency" from chemistry [@hafsi-2007]. It named the bond linking an individual to the group's shared mental activity [@hafsi-2007].
+[[person:isabel-menzies-lyth|Isabel Menzies Lyth]] explains that Bion saw individual and group psychology as two ways of looking at the same thing [@menzies-lyth-1981]. Bion described three [[concept:basic-assumption-groups|basic assumptions]] about how a group will reach its aims: dependency, fight-flight, and pairing [@menzies-lyth-1981]. Bion borrowed the word "valency" from chemistry [@hafsi-2007]. It named the bond linking an individual to the group's shared mental activity [@hafsi-2007].
 
 ## Career
 

@@ -6,7 +6,7 @@ summary: Sheldon A. Davis worked in industrial relations at TRW Systems in Redon
 aliases: [Sheldon A. Davis]
 domains: [od]
 tags: [industry, team-building]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }
