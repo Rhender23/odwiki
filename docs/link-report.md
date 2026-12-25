@@ -2,7 +2,7 @@
 
 Generated 2026-12-25 by `npm run links`. Do not edit by hand.
 
-Published entries: 237. Planned entries: 175. Links between entries: 2650.
+Published entries: 238. Planned entries: 174. Links between entries: 2659.
 
 ## Most-wanted pages
 
@@ -10,18 +10,18 @@ Planned entries that published entries already link to, most-linked first. Conte
 
 1. `model:model-i-and-model-ii` (Model I And Model Ii): linked from 3
 2. `person:melanie-klein` (Melanie Klein): linked from 3
-3. `model:bridges-transition-model` (Bridges Transition Model): linked from 2
-4. `model:gibb-trust-model` (Gibb Trust Model): linked from 1
-5. `model:tannenbaum-schmidt-continuum` (Tannenbaum Schmidt Continuum): linked from 1
-6. `model:requisite-organization` (Requisite Organization): linked from 1
-7. `method:360-degree-feedback` (360 Degree Feedback): linked from 1
-8. `study:glacier-metal-project` (Glacier Metal Project): linked from 1
-9. `study:trw-systems-od` (Trw Systems OD): linked from 1
-10. `work:functional-roles-of-group-members` (Functional Roles Of Group Members): linked from 1
-11. `person:wendell-french` (Wendell French): linked from 1
-12. `person:william-torbert` (William Torbert): linked from 1
-13. `person:jay-galbraith` (Jay Galbraith): linked from 1
-14. `person:reg-revans` (Reg Revans): linked from 1
+3. `model:gibb-trust-model` (Gibb Trust Model): linked from 1
+4. `model:tannenbaum-schmidt-continuum` (Tannenbaum Schmidt Continuum): linked from 1
+5. `model:requisite-organization` (Requisite Organization): linked from 1
+6. `method:360-degree-feedback` (360 Degree Feedback): linked from 1
+7. `study:glacier-metal-project` (Glacier Metal Project): linked from 1
+8. `study:trw-systems-od` (Trw Systems OD): linked from 1
+9. `work:functional-roles-of-group-members` (Functional Roles Of Group Members): linked from 1
+10. `person:wendell-french` (Wendell French): linked from 1
+11. `person:william-torbert` (William Torbert): linked from 1
+12. `person:jay-galbraith` (Jay Galbraith): linked from 1
+13. `person:reg-revans` (Reg Revans): linked from 1
+14. `person:william-bridges` (William Bridges): linked from 1
 15. `person:glenda-eoyang` (Glenda Eoyang): linked from 1
 
 ## Unlinked mentions
@@ -72,16 +72,15 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `concept:intervention`: 1 in, 14 out
 - `concept:od-competencies`: 0 in, 8 out
 - `concept:process-vs-content`: 1 in, 5 out
-- `model:adkar`: 0 in, 3 out
+- `model:adkar`: 1 in, 4 out
 - `model:johari-window`: 1 in, 3 out
 - `model:lippitt-watson-westley-phases`: 0 in, 7 out
-- `model:organizational-transitions-model`: 0 in, 6 out
+- `model:organizational-transitions-model`: 1 in, 7 out
 - `method:action-learning`: 0 in, 2 out
 - `method:confrontation-meeting`: 1 in, 6 out
 - `method:intergroup-conflict-resolution`: 1 in, 7 out
 - `organization:academy-of-management-odc-division`: 1 in, 2 out
 - `organization:center-for-creative-leadership`: 1 in, 0 out
-- `organization:esalen-institute`: 1 in, 6 out
 - `organization:grubb-institute`: 0 in, 4 out
 - `organization:human-systems-dynamics-institute`: 0 in, 2 out
 - `organization:roffey-park`: 0 in, 4 out
@@ -388,6 +387,9 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `concept:use-of-self`: How use of self differs from emotional intelligence, reflective practice, and countertransference (No opened source makes these comparisons.)
 - `model:adkar`: Year the model was developed (Prosci page says 1994; Wikipedia says 1996 with a 1999 white paper.)
 - `model:adkar`: Independent tests of the five-step sequence (Searched OpenAlex; only surveys, applications, and reviews.)
+- `model:bridges-transition-model`: Year Transitions first appeared (ATD obituary says 1979; firm biography says 1980.)
+- `model:bridges-transition-model`: Where the term neutral zone came from (No opened source ties it to anthropology (van Gennep, Turner).)
+- `model:bridges-transition-model`: Tested results of using the model (Searched OpenAlex and PMC; only accounts and theoretical papers.)
 - `model:five-disciplines`: Thinkers and traditions Senge drew on for the model (Senge's 1992 abstract names system dynamics and past work on organizational learning. No opened source names Jay Forrester, Chris Argyris, or David Bohm as direct sources.)
 - `model:five-disciplines`: A validated measure of the five disciplines (OpenAlex searches returned theses and small regional studies only. No meta-analysis was found.)
 - `model:five-disciplines`: Changes made in the 2006 second edition (Only the edition year was confirmed.)
