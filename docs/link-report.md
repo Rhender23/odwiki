@@ -2,22 +2,23 @@
 
 Generated 2026-12-25 by `npm run links`. Do not edit by hand.
 
-Published entries: 226. Planned entries: 186. Links between entries: 2576.
+Published entries: 230. Planned entries: 182. Links between entries: 2611.
 
 ## Most-wanted pages
 
 Planned entries that published entries already link to, most-linked first. Content runs build these first.
 
 1. `person:melanie-klein` (Melanie Klein): linked from 3
-2. `model:model-i-and-model-ii` (Model I And Model Ii): linked from 2
-3. `model:gibb-trust-model` (Gibb Trust Model): linked from 1
-4. `model:tannenbaum-schmidt-continuum` (Tannenbaum Schmidt Continuum): linked from 1
-5. `model:requisite-organization` (Requisite Organization): linked from 1
-6. `study:glacier-metal-project` (Glacier Metal Project): linked from 1
-7. `study:trw-systems-od` (Trw Systems OD): linked from 1
-8. `work:functional-roles-of-group-members` (Functional Roles Of Group Members): linked from 1
-9. `person:jay-galbraith` (Jay Galbraith): linked from 1
-10. `person:reg-revans` (Reg Revans): linked from 1
+2. `model:bridges-transition-model` (Bridges Transition Model): linked from 2
+3. `model:model-i-and-model-ii` (Model I And Model Ii): linked from 2
+4. `model:gibb-trust-model` (Gibb Trust Model): linked from 1
+5. `model:tannenbaum-schmidt-continuum` (Tannenbaum Schmidt Continuum): linked from 1
+6. `model:requisite-organization` (Requisite Organization): linked from 1
+7. `study:glacier-metal-project` (Glacier Metal Project): linked from 1
+8. `study:trw-systems-od` (Trw Systems OD): linked from 1
+9. `work:functional-roles-of-group-members` (Functional Roles Of Group Members): linked from 1
+10. `person:jay-galbraith` (Jay Galbraith): linked from 1
+11. `person:reg-revans` (Reg Revans): linked from 1
 
 ## Unlinked mentions
 
@@ -65,9 +66,10 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `concept:intervention`: 1 in, 14 out
 - `concept:od-competencies`: 0 in, 8 out
 - `concept:process-vs-content`: 1 in, 5 out
+- `model:adkar`: 0 in, 3 out
 - `model:johari-window`: 1 in, 3 out
-- `model:kotter-eight-steps`: 1 in, 3 out
 - `model:lippitt-watson-westley-phases`: 0 in, 7 out
+- `model:organizational-transitions-model`: 0 in, 6 out
 - `method:action-learning`: 0 in, 2 out
 - `method:confrontation-meeting`: 1 in, 6 out
 - `method:intergroup-conflict-resolution`: 1 in, 7 out
@@ -371,6 +373,8 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `concept:use-of-self`: Release year of the Global Use of Self research report (The PDF prints no year. The research began in 2017 and the survey ran in 2018. The source record uses 2020, from the file's upload date.)
 - `concept:use-of-self`: Evidence linking use of self to client outcomes (The only study found is a self-report survey of practitioners. No outcome study was found.)
 - `concept:use-of-self`: How use of self differs from emotional intelligence, reflective practice, and countertransference (No opened source makes these comparisons.)
+- `model:adkar`: Year the model was developed (Prosci page says 1994; Wikipedia says 1996 with a 1999 white paper.)
+- `model:adkar`: Independent tests of the five-step sequence (Searched OpenAlex; only surveys, applications, and reviews.)
 - `model:five-disciplines`: Thinkers and traditions Senge drew on for the model (Senge's 1992 abstract names system dynamics and past work on organizational learning. No opened source names Jay Forrester, Chris Argyris, or David Bohm as direct sources.)
 - `model:five-disciplines`: A validated measure of the five disciplines (OpenAlex searches returned theses and small regional studies only. No meta-analysis was found.)
 - `model:five-disciplines`: Changes made in the 2006 second edition (Only the edition year was confirmed.)
@@ -388,6 +392,8 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `model:managerial-grid`: Independent empirical tests of the Grid (Bernardin and Alvares (1976), ASQ 21(1), DOI 10.2307/2391879, appears to test Grid hypotheses. In the fix round its scilit record showed no abstract, and no other copy or abstract could be opened, so its findings are not used.)
 - `model:managerial-grid`: Findings of Blake, Mouton, Barnes, and Greiner (1964) in Harvard Business Review (No open copy or abstract was found. Cai, Fink, and Walker summarize it only through Malloy (1998).)
 - `model:open-systems-model`: Year the open-system concept was first applied to organizations (Trist (1981) dates Tavistock use to the early 1950s and quotes Emery (1959); Katz and Kahn published in 1966. No source settles a first date.)
+- `model:organizational-transitions-model`: Date the three-state scheme was first set out (1977 book is the earliest seen; earlier Beckhard writing (for example 1975) not opened.)
+- `model:organizational-transitions-model`: Tested results of using the model (Searched PMC, ERIC, OpenAlex; no evaluation found.)
 - `model:punctuated-equilibrium`: Year the model was first applied to organizations (Romanelli and Tushman (1994) cite both Miller and Friesen (1980) and Tushman and Romanelli (1985) as organizational versions; neither was opened, so no first date is settled.)
 - `model:punctuated-equilibrium`: Main features of Tushman and Romanelli's 1985 metamorphosis model (Known only through Romanelli and Tushman (1994). The 1985 chapter in Research in Organizational Behavior was not opened.)
 - `model:situational-leadership`: A meta-analysis of the model's predictions (Individual tests were read in abstract. Graeff (1997) and Thompson and Vecchio (2009) were found, but their abstracts were not available.)
@@ -417,6 +423,7 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `method:team-building`: First use of the term team building (Searched histories and reviews; Wesner abstract gives periods only.)
 - `method:team-building`: Long-term effects on teams (NRC 1994 says they are rarely studied; no later long-term evidence opened.)
 - `method:whole-scale-change`: Year the name Whole-Scale Change was adopted (Dannemiller Tyson Associates (2010, p. 5) give the sequence of names (Ford early 1980s, Boeing early 1990s, then United Airlines) but no year for "Whole-Scale." Bartunek et al. (2011) give none either.)
+- `organization:a-k-rice-institute`: Date of the board's reparation statement (The statement carries no date on the page; only the file name shows 2023.)
 - `organization:esalen-institute`: Direct influence on Organization Development practice (Batista (2018) links encounter groups to the NTL T-group, and Schutz later wrote on organizations, but no opened source assesses Esalen's effect on OD practitioners. Kripal (2007) and Anderson (1983) were not reachable.)
 - `organization:esalen-institute`: Current chief executive (Esalen's Our Story page and Wikipedia were opened; neither names the current leader.)
 - `organization:gestalt-institute-of-cleveland`: Full list of founders (The institute names only the teachers whose students founded it. Wikipedia names Nevis and Zinker as founders. No incorporation record was opened.)

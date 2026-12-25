@@ -2,12 +2,12 @@
 
 Generated 2026-12-25 by `npm run audit`. Do not edit by hand.
 
-Entries: 226. With no flags: 45.
+Entries: 230. With no flags: 46.
 
 | Flag | Count |
 | --- | --- |
 | Citation needed | 12 |
-| Gaps | 413 |
+| Gaps | 418 |
 | Uncited passages | 19 |
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |
@@ -483,6 +483,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Unverified sources: brown-isaacs-2005 is not marked verified
 - Unverified sources: holman-devane-cady-2007 is not marked verified
 
+### `model:adkar`
+
+- Gaps: Year the model was developed
+- Gaps: Independent tests of the five-step sequence
+
 ### `model:burke-litwin-model`
 
 - Sources not confirmed by reading: [@burke-litwin-1992] supports text, but what was read is not recorded (set consulted)
@@ -559,6 +564,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 
 - Gaps: Year the open-system concept was first applied to organizations
 
+### `model:organizational-transitions-model`
+
+- Gaps: Date the three-state scheme was first set out
+- Gaps: Tested results of using the model
+
 ### `model:punctuated-equilibrium`
 
 - Gaps: Year the model was first applied to organizations
@@ -596,6 +606,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 
 - Sources not confirmed by reading: [@tuckman-1965] supports text, but what was read is not recorded (set consulted)
 - Sources not confirmed by reading: [@tuckman-jensen-1977] supports text, but what was read is not recorded (set consulted)
+
+### `organization:a-k-rice-institute`
+
+- Gaps: Date of the board's reparation statement
 
 ### `organization:esalen-institute`
 
