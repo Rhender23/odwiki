@@ -2,7 +2,7 @@
 
 Generated 2026-12-25 by `npm run links`. Do not edit by hand.
 
-Published entries: 243. Planned entries: 169. Links between entries: 2690.
+Published entries: 246. Planned entries: 166. Links between entries: 2707.
 
 ## Most-wanted pages
 
@@ -22,8 +22,9 @@ Planned entries that published entries already link to, most-linked first. Conte
 12. `person:william-torbert` (William Torbert): linked from 1
 13. `person:larry-greiner` (Larry Greiner): linked from 1
 14. `person:reg-revans` (Reg Revans): linked from 1
-15. `person:william-bridges` (William Bridges): linked from 1
-16. `person:glenda-eoyang` (Glenda Eoyang): linked from 1
+15. `person:noel-tichy` (Noel Tichy): linked from 1
+16. `person:william-bridges` (William Bridges): linked from 1
+17. `person:glenda-eoyang` (Glenda Eoyang): linked from 1
 
 ## Unlinked mentions
 
@@ -42,7 +43,8 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `content/concepts/od-ethics.md` mentions "OD Network": link to `organization:od-network`
 - `content/concepts/organizational-effectiveness.md` mentions "Lewin": link to `person:kurt-lewin`
 - `content/concepts/organizational-effectiveness.md` mentions "search": link to `method:search-conference`
-- `content/models/change-curve.md` mentions "Lewin": link to `person:kurt-lewin`
+- `content/models/denison-culture-model.md` mentions "Kim Cameron": link to `person:kim-cameron`
+- `content/models/denison-culture-model.md` mentions "Robert Quinn": link to `person:robert-quinn`
 - `content/methods/appreciative-inquiry-summit.md` mentions "Dialogue": link to `method:dialogue`
 - `content/methods/appreciative-inquiry-summit.md` mentions "Future Search": link to `work:future-search`
 - `content/methods/dialogue.md` mentions "search": link to `method:search-conference`
@@ -76,13 +78,14 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `concept:od-competencies`: 0 in, 8 out
 - `concept:process-vs-content`: 1 in, 5 out
 - `model:adkar`: 1 in, 4 out
-- `model:change-curve`: 0 in, 3 out
-- `model:galbraith-star-model`: 1 in, 4 out
+- `model:change-curve`: 0 in, 4 out
+- `model:denison-culture-model`: 0 in, 4 out
 - `model:greiner-growth-model`: 0 in, 2 out
 - `model:johari-window`: 1 in, 3 out
+- `model:leavitt-diamond`: 0 in, 4 out
 - `model:lippitt-watson-westley-phases`: 0 in, 7 out
-- `model:mckinsey-7s`: 1 in, 2 out
 - `model:organizational-transitions-model`: 1 in, 7 out
+- `model:tpc-framework`: 0 in, 5 out
 - `method:action-learning`: 0 in, 2 out
 - `method:confrontation-meeting`: 1 in, 6 out
 - `method:intergroup-conflict-resolution`: 1 in, 7 out
@@ -401,6 +404,9 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `model:bridges-transition-model`: Tested results of using the model (Searched OpenAlex and PMC; only accounts and theoretical papers.)
 - `model:change-curve`: First use of the name change curve (Holdsworth and Bridgman read; OpenAlex and web searched; no coiner named.)
 - `model:change-curve`: Tests of the stage order among employees (No study testing stage order across organizations was opened.)
+- `model:denison-culture-model`: Year the model was first published (1995 paper develops it; the 1990 book and a 1984 model cited by Abane and coauthors were not read.)
+- `model:denison-culture-model`: Year the culture survey was first issued (Searched OpenAlex and Wikipedia.)
+- `model:denison-culture-model`: Evidence that changing culture improves performance (Opened studies are cross-sectional.)
 - `model:five-disciplines`: Thinkers and traditions Senge drew on for the model (Senge's 1992 abstract names system dynamics and past work on organizational learning. No opened source names Jay Forrester, Chris Argyris, or David Bohm as direct sources.)
 - `model:five-disciplines`: A validated measure of the five disciplines (OpenAlex searches returned theses and small regional studies only. No meta-analysis was found.)
 - `model:five-disciplines`: Changes made in the 2006 second edition (Only the edition year was confirmed.)
@@ -409,6 +415,9 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `model:galbraith-star-model`: Tests of whether alignment improves performance (No controlled test or meta-analysis found.)
 - `model:greiner-growth-model`: Tests of the model in public and nonprofit organizations (Only a family business test (Frezatti et al.) was opened.)
 - `model:greiner-growth-model`: Tests of the proposed sixth phase (Only Greiner's 1998 commentary was opened.)
+- `model:leavitt-diamond`: Year the model was first published (Lyytinen and Newman cite 1964, a course page 1965; neither original read beyond an abstract.)
+- `model:leavitt-diamond`: Origin of the diamond name (Searched OpenAlex, archive.org, Wikipedia.)
+- `model:leavitt-diamond`: Tested results of using the model (Only a case study and conceptual reviews found.)
 - `model:likert-four-systems`: Year the four systems were first published (The numbered systems appear in reviews of The Human Organization (1967), and New Patterns of Management (1961) is credited with the case for participative management. Neither book could be opened, so the first year the four systems were set out is unconfirmed.)
 - `model:likert-four-systems`: Structure and items of the Profile of Organizational Characteristics (Reviews give over 40 items, and one study used 49. The instrument's published form and dimensions were not opened.)
 - `model:likert-four-systems`: Findings of Butterfield and Farris (1974) on System 4 in Brazil (Journal of Applied Psychology, doi 10.1037/h0035835. No abstract or full text could be opened.)
@@ -429,6 +438,8 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `model:punctuated-equilibrium`: Year the model was first applied to organizations (Romanelli and Tushman (1994) cite both Miller and Friesen (1980) and Tushman and Romanelli (1985) as organizational versions; neither was opened, so no first date is settled.)
 - `model:punctuated-equilibrium`: Main features of Tushman and Romanelli's 1985 metamorphosis model (Known only through Romanelli and Tushman (1994). The 1985 chapter in Research in Organizational Behavior was not opened.)
 - `model:situational-leadership`: A meta-analysis of the model's predictions (Individual tests were read in abstract. Graeff (1997) and Thompson and Vecchio (2009) were found, but their abstracts were not available.)
+- `model:tpc-framework`: How Tichy first defined each of the three systems (Book and 1982 article not read.)
+- `model:tpc-framework`: Tests of the framework beyond one hospital (Searched OpenAlex.)
 - `method:action-learning`: Year the name "action learning" was first used (Revans (1982) dates the first reference to the idea to October 1945; no opened source dates the name itself.)
 - `method:confrontation-meeting`: Why Beckhard chose the name confrontation meeting (No opened source explains it; the 1967 article was not opened.)
 - `method:confrontation-meeting`: Controlled studies of results (Only a self-evaluated school system case was opened.)
