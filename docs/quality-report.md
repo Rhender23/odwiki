@@ -2,12 +2,12 @@
 
 Generated 2026-12-25 by `npm run audit`. Do not edit by hand.
 
-Entries: 230. With no flags: 46.
+Entries: 237. With no flags: 46.
 
 | Flag | Count |
 | --- | --- |
 | Citation needed | 12 |
-| Gaps | 418 |
+| Gaps | 430 |
 | Uncited passages | 19 |
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |
@@ -25,6 +25,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@burnes-2004] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: french-bell-1999 is not marked verified
 - Long sentences: 38 words: "Instead of studying a problem from the outside and then handing over r…"
+
+### `concept:action-science`
+
+- Gaps: When the term was first used
+- Gaps: Independent evidence of its effects
 
 ### `concept:autonomous-work-groups`
 
@@ -143,6 +148,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 
 - Gaps: Who first used "here and now" as a term for group work, and when
 - Gaps: Whether the T-group use of the term came from Lewin's principle of contemporaneity
+
+### `concept:high-performance-work-systems`
+
+- Gaps: Who first used the phrase high-performance work system
 
 ### `concept:human-relations-movement`
 
@@ -611,6 +620,15 @@ How to clear a flag: find a published source you can open and read, cite it, and
 
 - Gaps: Date of the board's reparation statement
 
+### `organization:academy-of-management-odc-division`
+
+- Gaps: Year the name came to include change
+
+### `organization:center-for-creative-leadership`
+
+- Gaps: First president or director
+- Gaps: Date of the first Lessons of Experience study
+
 ### `organization:esalen-institute`
 
 - Gaps: Direct influence on Organization Development practice
@@ -623,6 +641,17 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Start year of the Organization and Systems Development program
 - Gaps: Role of Sonia March Nevis at the institute
 - Gaps: Independent assessment of the institute's OD work
+
+### `organization:grubb-institute`
+
+- Gaps: When the charity was removed from the register
+- Gaps: Origin of the Grubb name
+
+### `organization:human-systems-dynamics-institute`
+
+- Gaps: Location of the institute
+- Gaps: Current leadership
+- Gaps: Independent evaluation of the institute's methods
 
 ### `organization:institute-for-social-research`
 
@@ -661,6 +690,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@cartwright-1951] supports text, but what was read is not recorded (set consulted)
 - Sources not confirmed by reading: [@loveridge-willman-deery-2007] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: marrow-1969 is not marked verified
+
+### `organization:roffey-park`
+
+- Gaps: Year the name returned to Roffey Park Institute
 
 ### `organization:society-for-organizational-learning`
 

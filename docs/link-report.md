@@ -2,23 +2,27 @@
 
 Generated 2026-12-25 by `npm run links`. Do not edit by hand.
 
-Published entries: 230. Planned entries: 182. Links between entries: 2611.
+Published entries: 237. Planned entries: 175. Links between entries: 2650.
 
 ## Most-wanted pages
 
 Planned entries that published entries already link to, most-linked first. Content runs build these first.
 
-1. `person:melanie-klein` (Melanie Klein): linked from 3
-2. `model:bridges-transition-model` (Bridges Transition Model): linked from 2
-3. `model:model-i-and-model-ii` (Model I And Model Ii): linked from 2
+1. `model:model-i-and-model-ii` (Model I And Model Ii): linked from 3
+2. `person:melanie-klein` (Melanie Klein): linked from 3
+3. `model:bridges-transition-model` (Bridges Transition Model): linked from 2
 4. `model:gibb-trust-model` (Gibb Trust Model): linked from 1
 5. `model:tannenbaum-schmidt-continuum` (Tannenbaum Schmidt Continuum): linked from 1
 6. `model:requisite-organization` (Requisite Organization): linked from 1
-7. `study:glacier-metal-project` (Glacier Metal Project): linked from 1
-8. `study:trw-systems-od` (Trw Systems OD): linked from 1
-9. `work:functional-roles-of-group-members` (Functional Roles Of Group Members): linked from 1
-10. `person:jay-galbraith` (Jay Galbraith): linked from 1
-11. `person:reg-revans` (Reg Revans): linked from 1
+7. `method:360-degree-feedback` (360 Degree Feedback): linked from 1
+8. `study:glacier-metal-project` (Glacier Metal Project): linked from 1
+9. `study:trw-systems-od` (Trw Systems OD): linked from 1
+10. `work:functional-roles-of-group-members` (Functional Roles Of Group Members): linked from 1
+11. `person:wendell-french` (Wendell French): linked from 1
+12. `person:william-torbert` (William Torbert): linked from 1
+13. `person:jay-galbraith` (Jay Galbraith): linked from 1
+14. `person:reg-revans` (Reg Revans): linked from 1
+15. `person:glenda-eoyang` (Glenda Eoyang): linked from 1
 
 ## Unlinked mentions
 
@@ -57,11 +61,13 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `person:mary-parker-follett`: 0 in, 1 out
 - `person:michael-beer`: 1 in, 3 out
 - `person:morton-deutsch`: 0 in, 3 out
-- `person:peter-vaill`: 1 in, 4 out
+- `person:peter-vaill`: 1 in, 5 out
 - `person:robert-tannenbaum`: 0 in, 4 out
 - `person:sheldon-davis`: 0 in, 4 out
 - `person:thomas-cummings`: 1 in, 6 out
+- `concept:action-science`: 0 in, 7 out
 - `concept:functional-roles-in-groups`: 0 in, 5 out
+- `concept:high-performance-work-systems`: 0 in, 4 out
 - `concept:internal-and-external-consulting`: 0 in, 6 out
 - `concept:intervention`: 1 in, 14 out
 - `concept:od-competencies`: 0 in, 8 out
@@ -73,12 +79,16 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `method:action-learning`: 0 in, 2 out
 - `method:confrontation-meeting`: 1 in, 6 out
 - `method:intergroup-conflict-resolution`: 1 in, 7 out
+- `organization:academy-of-management-odc-division`: 1 in, 2 out
+- `organization:center-for-creative-leadership`: 1 in, 0 out
 - `organization:esalen-institute`: 1 in, 6 out
+- `organization:grubb-institute`: 0 in, 4 out
+- `organization:human-systems-dynamics-institute`: 0 in, 2 out
+- `organization:roffey-park`: 0 in, 4 out
 - `study:general-motors-tarrytown`: 0 in, 4 out
 - `study:volvo-uddevalla`: 1 in, 6 out
 - `work:open-space-technology-a-users-guide`: 1 in, 3 out
 - `work:the-reflective-practitioner`: 1 in, 2 out
-- `listing:aom-odc-division`: 2 in, 1 out
 - `listing:cbodn`: 0 in, 1 out
 - `listing:isodc`: 1 in, 2 out
 
@@ -244,6 +254,8 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `person:warren-bennis`: Who influenced his work (Thinkers50 says he studied under Douglas McGregor but does not describe McGregor's influence.)
 - `person:warren-bennis`: Whether he studied or trained with Herbert Shepard and Edgar Schein (Sources read confirm only that he co-wrote works with them.)
 - `person:wilfred-bion`: When and why the first Northfield experiment ended (The Society history page gives 1942-3 only; Harrison's work on Northfield may answer.)
+- `concept:action-science`: When the term was first used (SAGE encyclopedia preview credits William Torbert with first use but the date and work are not in the readable text.)
+- `concept:action-science`: Independent evidence of its effects (OpenAlex and web searches found no independent systematic review or controlled study.)
 - `concept:autonomous-work-groups`: Who coined the term "autonomous work group" (Trist (1981) describes "relatively autonomous groups" observed in 1949, and Hackman (1976) credits the concept to sociotechnical theorists, but neither names a coiner. Trist and Bamforth (1951) could not be opened.)
 - `concept:autonomous-work-groups`: Year the term was introduced (No source opened gives the first use in print.)
 - `concept:autonomous-work-groups`: Evaluations of the Volvo Kalmar and Uddevalla plants (Planned in the scope but not found in the sources opened.)
@@ -283,6 +295,7 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `concept:group-relations`: Evidence that conference learning changes workplace behavior (Opened studies rely on self-report; searched OpenAlex for outcome studies.)
 - `concept:here-and-now`: Who first used "here and now" as a term for group work, and when (T-group writers used it by 1964 and Yalom traces it in therapy to Fritz Perls. No source read names a first user or date.)
 - `concept:here-and-now`: Whether the T-group use of the term came from Lewin's principle of contemporaneity (No opened source links the two or contrasts them directly. The entry presents them side by side only.)
+- `concept:high-performance-work-systems`: Who first used the phrase high-performance work system (Handel and Gittleman trace the naming to the 1990 NCEE report; earlier uses were not checked.)
 - `concept:human-relations-movement`: Year the movement began (Sources read give only the period between World War I and the New Deal. Needs a history that dates the movement's start.)
 - `concept:industrial-democracy`: Whether the term was used before 1897 (Herzog (Stanford Encyclopedia of Philosophy, 2026) says the Webbs introduced the term in 1897. No source read confirms or rules out earlier uses, so the Webbs are not entered as originators.)
 - `concept:industrial-democracy`: Emery and Thorsrud's definition of industrial democracy (Form and Content in Industrial Democracy (1969). Only the publisher description and table of contents were read.)
@@ -424,6 +437,9 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `method:team-building`: Long-term effects on teams (NRC 1994 says they are rarely studied; no later long-term evidence opened.)
 - `method:whole-scale-change`: Year the name Whole-Scale Change was adopted (Dannemiller Tyson Associates (2010, p. 5) give the sequence of names (Ford early 1980s, Boeing early 1990s, then United Airlines) but no year for "Whole-Scale." Bartunek et al. (2011) give none either.)
 - `organization:a-k-rice-institute`: Date of the board's reparation statement (The statement carries no date on the page; only the file name shows 2023.)
+- `organization:academy-of-management-odc-division`: Year the name came to include change (The Academy says some early divisions changed names; searched the division history page, Zand's account and the web.)
+- `organization:center-for-creative-leadership`: First president or director (Searched the SOHP project page, one oral history excerpt, NCpedia and the Center's pages.)
+- `organization:center-for-creative-leadership`: Date of the first Lessons of Experience study (The 2016 white paper refers to the first study without dating it.)
 - `organization:esalen-institute`: Direct influence on Organization Development practice (Batista (2018) links encounter groups to the NTL T-group, and Schutz later wrote on organizations, but no opened source assesses Esalen's effect on OD practitioners. Kripal (2007) and Anderson (1983) were not reachable.)
 - `organization:esalen-institute`: Current chief executive (Esalen's Our Story page and Wikipedia were opened; neither names the current leader.)
 - `organization:gestalt-institute-of-cleveland`: Full list of founders (The institute names only the teachers whose students founded it. Wikipedia names Nevis and Zinker as founders. No incorporation record was opened.)
@@ -431,6 +447,11 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `organization:gestalt-institute-of-cleveland`: Start year of the Organization and Systems Development program (The institute gives 1966 for organizational training in general; Nakamura (2012) gives 1977 for intensive Gestalt OD training. Neither names the OSD program's first year.)
 - `organization:gestalt-institute-of-cleveland`: Role of Sonia March Nevis at the institute (Named in the scope plan; no opened source describes her role at GIC.)
 - `organization:gestalt-institute-of-cleveland`: Independent assessment of the institute's OD work (Gestalt Review and other journals were not reachable; Nakamura (2012) is descriptive.)
+- `organization:grubb-institute`: When the charity was removed from the register (The register page shows removed and in liquidation without a date.)
+- `organization:grubb-institute`: Origin of the Grubb name (Searched the archive description, the insider chapter and the web.)
+- `organization:human-systems-dynamics-institute`: Location of the institute (Wikipedia says only that it is in the US. Not on the pages read.)
+- `organization:human-systems-dynamics-institute`: Current leadership (The 2013 publisher page names the founding director and network director; nothing later read.)
+- `organization:human-systems-dynamics-institute`: Independent evaluation of the institute's methods (Web and OpenAlex searches found applications but no evaluation.)
 - `organization:institute-for-social-research`: Founders of the institute (ISR formed by merger. ISR's pages call Likert a co-founder of the Survey Research Center and Angus Campbell an SRC and ISR co-founder, but no opened source names the founders of ISR as such.)
 - `organization:institute-for-social-research`: Current staff size and budget from the institute (Wikipedia gives more than 300 scientists; ISR's own About page gives no figures.)
 - `organization:institute-for-social-research`: Independent history of ISR's role in organizational behavior and T-groups (The claim rests on ISR's own history page. Frantilla, Social Science in the Public Interest (1998), may help but could not be opened.)
@@ -441,6 +462,7 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `organization:isodc`: Independent assessment of the society (Searches for an independent history, a Union of International Associations entry, and scholarly mentions found none.)
 - `organization:ntl-institute`: Whether the institute is active today, and its current location (Needs a current, published source.)
 - `organization:od-network`: Names of the founders (NTL says founders in the field without naming them. Searched the web and the OD Network home page.)
+- `organization:roffey-park`: Year the name returned to Roffey Park Institute (Searched the institute's history page and the 2025 history article.)
 - `organization:society-for-organizational-learning`: Present leadership and activities of the wider network (Opened SoL pages show a 2024 workshop and no leadership. The global network pages were not found.)
 - `organization:society-for-organizational-learning`: Independent assessment of the society's results (The accounts read are by participants, plus one MIT news item.)
 - `organization:survey-research-center`: Names of the six associates who came with Likert (Kish and Wikipedia say six associates came from Washington; ISR names Katona, Cannell, Kish, and Katz as arriving by 1947 but does not say which were the six.)
