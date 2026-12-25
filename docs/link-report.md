@@ -2,23 +2,22 @@
 
 Generated 2026-12-25 by `npm run links`. Do not edit by hand.
 
-Published entries: 225. Planned entries: 187. Links between entries: 2564.
+Published entries: 226. Planned entries: 186. Links between entries: 2576.
 
 ## Most-wanted pages
 
 Planned entries that published entries already link to, most-linked first. Content runs build these first.
 
 1. `person:melanie-klein` (Melanie Klein): linked from 3
-2. `concept:defensive-routines` (Defensive Routines): linked from 1
+2. `model:model-i-and-model-ii` (Model I And Model Ii): linked from 2
 3. `model:gibb-trust-model` (Gibb Trust Model): linked from 1
-4. `model:model-i-and-model-ii` (Model I And Model Ii): linked from 1
-5. `model:tannenbaum-schmidt-continuum` (Tannenbaum Schmidt Continuum): linked from 1
-6. `model:requisite-organization` (Requisite Organization): linked from 1
-7. `study:glacier-metal-project` (Glacier Metal Project): linked from 1
-8. `study:trw-systems-od` (Trw Systems OD): linked from 1
-9. `work:functional-roles-of-group-members` (Functional Roles Of Group Members): linked from 1
-10. `person:jay-galbraith` (Jay Galbraith): linked from 1
-11. `person:reg-revans` (Reg Revans): linked from 1
+4. `model:tannenbaum-schmidt-continuum` (Tannenbaum Schmidt Continuum): linked from 1
+5. `model:requisite-organization` (Requisite Organization): linked from 1
+6. `study:glacier-metal-project` (Glacier Metal Project): linked from 1
+7. `study:trw-systems-od` (Trw Systems OD): linked from 1
+8. `work:functional-roles-of-group-members` (Functional Roles Of Group Members): linked from 1
+9. `person:jay-galbraith` (Jay Galbraith): linked from 1
+10. `person:reg-revans` (Reg Revans): linked from 1
 
 ## Unlinked mentions
 
@@ -61,7 +60,6 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `person:robert-tannenbaum`: 0 in, 4 out
 - `person:sheldon-davis`: 0 in, 4 out
 - `person:thomas-cummings`: 1 in, 6 out
-- `concept:espoused-theory-and-theory-in-use`: 1 in, 6 out
 - `concept:functional-roles-in-groups`: 0 in, 5 out
 - `concept:internal-and-external-consulting`: 0 in, 6 out
 - `concept:intervention`: 1 in, 14 out
@@ -258,6 +256,8 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `concept:cybernetics`: Direct influence of cybernetics on early Organization Development practice (The American Society for Cybernetics lists Lewin as a Macy core member; no opened source traces a line from cybernetics to OD methods.)
 - `concept:cybernetics`: Independent empirical tests of the Viable System Model (Only Beer's own account of applications was read.)
 - `concept:cybernetics`: Year of the National Physical Laboratory symposium where Beer presented his paper (Scott (2004) cites it as Uttley (1959); the year was not confirmed in the text read.)
+- `concept:defensive-routines`: First use of the term (Sources read cite Argyris's works from 1985 on; none says who first used the phrase.)
+- `concept:defensive-routines`: Relation to psychoanalytic ideas of defense (No opened source compares defensive routines with social defenses or defense mechanisms.)
 - `concept:diagnostic-vs-dialogic-od`: Marshak's own account of how the labels were chosen (Only Bushe's 2011 blog account was found.)
 - `concept:diagnostic-vs-dialogic-od`: Design and setting of the Hastings and Schwarz (2022) case study (The article could not be opened (bot checks on mirror sites). Its figures here come from Oswick and Oswick (2022).)
 - `concept:diagnostic-vs-dialogic-od`: The eight premises of the dialogic mindset set out in 2014 (Only the abstract of Bushe and Marshak's 2014 chapter in Research in Organizational Change and Development was read.)
