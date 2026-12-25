@@ -112,7 +112,7 @@ Bushe received a PhD in Organizational Behavior from Case Western Reserve Univer
 
 For the first 20 years of his career, Bushe focused on the design of collaborative organizations [@bushe-probio]. In 2009 he was an associate professor at the Segal Graduate School of Business, Simon Fraser University [@bushe-marshak-2009]. He now holds the title Professor of Leadership and Organization Development at the Beedie School of Business [@bushe-probio][@sfu-dialogue-bushe].
 
-He is a member of the [[organization:ntl-institute|NTL Institute]] [@bushe-probio]. He is also an Associate of the Taos Institute, which his bio describes as an institute for [[concept:social-constructionism|social construction]] theory and practice [@bushe-probio].
+He is a member of the [[organization:ntl-institute|NTL Institute]] [@bushe-probio]. He is also an Associate of the [[organization:taos-institute|Taos Institute]], which his bio describes as an institute for [[concept:social-constructionism|social construction]] theory and practice [@bushe-probio].
 
 ## Contributions
 

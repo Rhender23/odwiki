@@ -237,6 +237,8 @@ Runs do not choose by hand. `npm run workflow -- pick` applies the order below a
 - concept:entry-and-contracting
 - concept:od-values
 - concept:process-vs-content
+- organization:taos-institute
+- concept:single-loop-learning
 
 ## Phase 10: Directory
 
@@ -266,8 +268,8 @@ The most fundamental, most connected pages, in priority order. Build these first
 
 ## Phase 1: Founders and foundations
 
-, person:a-k-rice, person:alex-bavelas, person:morton-deutsch, organization:a-k-rice-institute, organization:taos-institute, organization:academy-of-management-odc-division, organization:center-for-creative-leadership, organization:grubb-institute, organization:roffey-park, organization:human-systems-dynamics-institute
-, concept:single-loop-learning, concept:espoused-theory-and-theory-in-use, concept:defensive-routines, concept:action-science, concept:high-performance-work-systems, concept:social-defenses, concept:group-relations, concept:basic-assumption-groups, concept:internal-and-external-consulting, concept:od-competencies, concept:integration-of-individual-and-organization, concept:functional-roles-in-groups
+, person:a-k-rice, person:alex-bavelas, person:morton-deutsch, organization:a-k-rice-institute, organization:academy-of-management-odc-division, organization:center-for-creative-leadership, organization:grubb-institute, organization:roffey-park, organization:human-systems-dynamics-institute
+, concept:espoused-theory-and-theory-in-use, concept:defensive-routines, concept:action-science, concept:high-performance-work-systems, concept:social-defenses, concept:group-relations, concept:basic-assumption-groups, concept:internal-and-external-consulting, concept:od-competencies, concept:integration-of-individual-and-organization, concept:functional-roles-in-groups
 
 ## Phase 2: Models
 

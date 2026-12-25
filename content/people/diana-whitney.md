@@ -91,7 +91,7 @@ sources:
     consulted: abstract
 ---
 
-Diana Whitney is a consultant and writer known for work on [[method:appreciative-inquiry|appreciative inquiry]], an approach to organizational change. Whitney is founder and president emeritus of the Corporation for Positive Change, a global consulting cooperative [@cpc-leadership]. Whitney is also a founder of the Taos Institute [@cpc-leadership].
+Diana Whitney is a consultant and writer known for work on [[method:appreciative-inquiry|appreciative inquiry]], an approach to organizational change. Whitney is founder and president emeritus of the Corporation for Positive Change, a global consulting cooperative [@cpc-leadership]. Whitney is also a founder of the [[organization:taos-institute|Taos Institute]] [@cpc-leadership].
 
 ## Contributions
 

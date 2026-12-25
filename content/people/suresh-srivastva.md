@@ -134,7 +134,7 @@ Suresh Srivastva (died 2010) was a professor of organizational behavior at Case 
 
 ### Appreciative Inquiry
 
-Cooperrider writes that the 1987 article was written in collaboration with Srivastva, whom he calls his mentor [@cooperrider-2017]. Srivastva also chaired Cooperrider's dissertation committee [@grieten-2018]. Styn Grieten and colleagues write that Cooperrider and Ronald Fry created the approach together with Srivastva [@grieten-2018]. The Taos Institute calls him an instrumental figure in its creation and development [@taos-memorial].
+Cooperrider writes that the 1987 article was written in collaboration with Srivastva, whom he calls his mentor [@cooperrider-2017]. Srivastva also chaired Cooperrider's dissertation committee [@grieten-2018]. Styn Grieten and colleagues write that Cooperrider and Ronald Fry created the approach together with Srivastva [@grieten-2018]. The [[organization:taos-institute|Taos Institute]] calls him an instrumental figure in its creation and development [@taos-memorial].
 
 Fry recalls a tense meeting in Srivastva's office after a day of interviews at the Cleveland Clinic [@grieten-2018]. Srivastva wondered aloud whether what was happening was a consequence of the questions they were asking [@grieten-2018]. Fry says the link between intervention and inquiry then became very concrete for him [@grieten-2018].
 
