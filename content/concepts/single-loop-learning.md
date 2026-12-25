@@ -6,7 +6,7 @@ summary: Single-loop learning is fixing a problem by changing what you do while 
 aliases: [Single loop learning]
 domains: [od]
 tags: [learning]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }

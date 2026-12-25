@@ -6,7 +6,7 @@ summary: The Taos Institute is a nonprofit that develops social constructionism,
 aliases: [The Taos Institute, Taos Institute Publications]
 domains: [od]
 tags: [institution, network]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }

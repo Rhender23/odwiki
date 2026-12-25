@@ -103,7 +103,7 @@ The authors' 1974 book *Theory in Practice* had already set out [[concept:double
 
 **Two kinds of theory.** A theory-in-use governs actual behavior and tends to be tacit [@infed-argyris]. An espoused theory is what people say to convey what they do, or what they would like others to think they do [@infed-argyris].
 
-**Two loops.** Single-loop learning is like a thermostat that learns when it is too hot or too cold and turns the heat on or off [@infed-argyris]. Double-loop learning goes further and modifies an organization's underlying norms, policies, and objectives [@infed-argyris].
+**Two loops.** [[concept:single-loop-learning|Single-loop learning]] is like a thermostat that learns when it is too hot or too cold and turns the heat on or off [@infed-argyris]. Double-loop learning goes further and modifies an organization's underlying norms, policies, and objectives [@infed-argyris].
 
 **Models.** The pattern the authors call Model I can be said to inhibit double-loop learning [@infed-argyris].
 

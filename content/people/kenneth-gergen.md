@@ -162,7 +162,7 @@ Gergen's books include *Toward Transformation in Social Knowledge* (1982) [@hanc
 
 A chapter on [[method:appreciative-inquiry|appreciative inquiry]] by Jacqueline Stavros, Lindsey Godwin, and [[person:david-cooperrider|David Cooperrider]] traces the approach to social constructionist roots, the idea that words create worlds, and cites Gergen [@stavros-2015]. Gergen has said the growth and use of appreciative inquiry over two decades "has been nothing short of phenomenal" [@stavros-2015].
 
-Gergen also helped create the Taos Institute in 1993 [@wikipedia-gergen], and serves as its president and board chair [@taos-gergen].
+Gergen also helped create the [[organization:taos-institute|Taos Institute]] in 1993 [@wikipedia-gergen], and serves as its president and board chair [@taos-gergen].
 
 ## Career
 

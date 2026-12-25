@@ -2,7 +2,7 @@
 
 Generated 2026-12-25 by `npm run links`. Do not edit by hand.
 
-Published entries: 213. Planned entries: 199. Links between entries: 2430.
+Published entries: 215. Planned entries: 197. Links between entries: 2459.
 
 ## Most-wanted pages
 
@@ -10,16 +10,17 @@ Planned entries that published entries already link to, most-linked first. Conte
 
 1. `person:a-k-rice` (A K Rice): linked from 2
 2. `concept:social-defenses` (Social Defenses): linked from 2
-3. `concept:group-relations` (Group Relations): linked from 1
-4. `concept:basic-assumption-groups` (Basic Assumption Groups): linked from 1
-5. `model:gibb-trust-model` (Gibb Trust Model): linked from 1
-6. `model:tannenbaum-schmidt-continuum` (Tannenbaum Schmidt Continuum): linked from 1
-7. `model:requisite-organization` (Requisite Organization): linked from 1
-8. `study:glacier-metal-project` (Glacier Metal Project): linked from 1
-9. `study:trw-systems-od` (Trw Systems OD): linked from 1
-10. `person:jay-galbraith` (Jay Galbraith): linked from 1
-11. `person:reg-revans` (Reg Revans): linked from 1
-12. `person:melanie-klein` (Melanie Klein): linked from 1
+3. `concept:espoused-theory-and-theory-in-use` (Espoused Theory And Theory In Use): linked from 1
+4. `concept:group-relations` (Group Relations): linked from 1
+5. `concept:basic-assumption-groups` (Basic Assumption Groups): linked from 1
+6. `model:gibb-trust-model` (Gibb Trust Model): linked from 1
+7. `model:tannenbaum-schmidt-continuum` (Tannenbaum Schmidt Continuum): linked from 1
+8. `model:requisite-organization` (Requisite Organization): linked from 1
+9. `study:glacier-metal-project` (Glacier Metal Project): linked from 1
+10. `study:trw-systems-od` (Trw Systems OD): linked from 1
+11. `person:jay-galbraith` (Jay Galbraith): linked from 1
+12. `person:reg-revans` (Reg Revans): linked from 1
+13. `person:melanie-klein` (Melanie Klein): linked from 1
 
 ## Unlinked mentions
 
@@ -34,6 +35,7 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `content/people/marvin-weisbord.md` mentions "Future Search": link to `work:future-search`
 - `content/people/michael-tushman.md` mentions "Paul R. Lawrence": link to `person:paul-lawrence`
 - `content/people/robert-tannenbaum.md` mentions "Sensitivity training": link to `concept:laboratory-training`
+- `content/concepts/double-loop-learning.md` mentions "Single-loop learning": link to `concept:single-loop-learning`
 - `content/concepts/od-ethics.md` mentions "OD Network": link to `organization:od-network`
 - `content/concepts/organizational-effectiveness.md` mentions "Lewin": link to `person:kurt-lewin`
 - `content/concepts/organizational-effectiveness.md` mentions "search": link to `method:search-conference`
@@ -64,6 +66,7 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `person:wilfred-bion`: 0 in, 2 out
 - `concept:intervention`: 1 in, 14 out
 - `concept:process-vs-content`: 1 in, 5 out
+- `concept:single-loop-learning`: 1 in, 4 out
 - `model:johari-window`: 1 in, 3 out
 - `model:kotter-eight-steps`: 1 in, 3 out
 - `model:lippitt-watson-westley-phases`: 0 in, 7 out
@@ -334,6 +337,7 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `concept:quality-of-work-life`: Contents of Davis and Cherns, The Quality of Working Life (1975) (Only catalog records found; a review on Erudit was blocked by a bot check.)
 - `concept:quality-of-work-life`: Outcome evidence across QWL programs (No meta-analysis or review of program outcomes was opened.)
 - `concept:resistance-to-change`: Year the term was introduced (The Dent and Goldberg (1999) abstract credits Kurt Lewin with introducing the term but gives no year. Piderit (2000) and Desmond and Wilson (2018) do not date it. The full text of Coch and French (1948) was not opened.)
+- `concept:single-loop-learning`: First use of the term (Argyris's 1976 title uses it; no opened source says who first used it or whether it came from cybernetics. Try Argyris and Schon 1974 and histories of cybernetics in management.)
 - `concept:social-constructionism`: Originator of the concept (Hacking (1999) names Berger and Luckmann's 1966 book as the first with "social construction" in its title, and Gergen (1985) named the movement in psychology. No source opened calls either the originator.)
 - `concept:social-constructionism`: Year the concept was introduced (No source opened dates the first use of the term "social constructionism.")
 - `concept:social-constructionism`: Berger and Luckmann's statement of the thesis (The Social Construction of Reality (1966) could not be opened. Its content here comes from Hacking (1999) and Andrews (2012).)
@@ -422,6 +426,9 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `organization:survey-research-center`: Year the Michigan election study began (ISR's history lists the Michigan Election Studies under 1948; the SRC page read gives 1952 for the time series. The first year was not confirmed from an excerpt.)
 - `organization:survey-research-center`: Current staff size and budget (SRC's home and history pages give no figures.)
 - `organization:survey-research-center`: Independent history of the center (Converse, Survey Research in the United States (1987), could not be opened.)
+- `organization:taos-institute`: Founding year (One biography gives 1991; two others give 1993. The Institute's history page text says early 1990s.)
+- `organization:taos-institute`: Location of the institute's headquarters (Not stated in the passages read. Check the contact page.)
+- `organization:taos-institute`: Independent history of the institute (Web, OpenAlex, and Wikipedia searches found only insider and biographical accounts.)
 - `study:ahmedabad-textile-experiments`: Measured changes in output and cloth damage (Rice's 1953 article and 1958 book could not be opened; no figures were read.)
 - `study:esso-od-programs`: Years of the Baton Rouge, Bayway, Baytown, and Lago programs (Blake and Mouton (1979) place Baton Rouge in "the Fifties" and give Bayway a three-year contract but no dates. Wikipedia says "late fifties" for Shepard's work.)
 - `study:esso-od-programs`: Who in the company sponsored the programs (Not stated in any source opened.)
