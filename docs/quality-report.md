@@ -2,12 +2,12 @@
 
 Generated 2026-12-25 by `npm run audit`. Do not edit by hand.
 
-Entries: 204. With no flags: 42.
+Entries: 215. With no flags: 44.
 
 | Flag | Count |
 | --- | --- |
 | Citation needed | 12 |
-| Gaps | 382 |
+| Gaps | 398 |
 | Uncited passages | 19 |
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |
@@ -320,6 +320,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Whether the society plans a conference for 2026 or 2027
 - Gaps: Location of the society's headquarters
 
+### `method:action-learning`
+
+- Gaps: Year the name "action learning" was first used
+
 ### `method:appreciative-inquiry`
 
 - Sources not confirmed by reading: [@cooperrider-srivastva-1987] supports text, but what was read is not recorded (set consulted)
@@ -500,6 +504,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Contingency-theory critiques of System 4
 - Gaps: Origin and meaning of "System 4T"
 
+### `model:lippitt-watson-westley-phases`
+
+- Gaps: The authors' own names for the phases
+
 ### `model:managerial-grid`
 
 - Gaps: Year the model was first called the Leadership Grid
@@ -624,6 +632,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@trist-bamforth-1951] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: trist-murray-1990 is not marked verified
 
+### `person:a-k-rice`
+
+- Gaps: Birth year and birthplace
+- Gaps: Academic degrees and their years
+
 ### `person:alfred-marrow`
 
 - Sources not confirmed by reading: [@marrow-bowers-seashore-1967] supports text, but only its catalog record was read
@@ -723,9 +736,19 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Years and fields of his degrees
 - Gaps: Published critiques of his consulting model
 
+### `person:elliott-jaques`
+
+- Gaps: Year of qualification as a psychoanalyst
+- Gaps: Independent tests of the time-span theory
+
 ### `person:elton-mayo`
 
 - Citation needed: 1 statement(s) marked [citation needed]
+
+### `person:eric-miller`
+
+- Gaps: Birthplace and full birth date
+- Gaps: Academic degrees and their years
 
 ### `person:eric-trist`
 
@@ -794,6 +817,16 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Year of his MIT doctorate
 - Gaps: Years at Esso, Case Western, and Yale
 - Gaps: Neutral account of his role in the Esso Bayway work
+
+### `person:isabel-menzies-lyth`
+
+- Gaps: Replication of the hospital findings in other settings
+- Gaps: Years of the Tavistock Institute posts
+
+### `person:jack-gibb`
+
+- Gaps: Birthplace
+- Gaps: Exact birth date
 
 ### `person:jane-mouton`
 
@@ -977,6 +1010,12 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Publication details of Lead More, Control Less
 - Gaps: Published evaluations of Future Search
 
+### `person:sheldon-davis`
+
+- Gaps: Job title at TRW Systems
+- Gaps: Years at TRW Systems
+- Gaps: Education
+
 ### `person:stanley-seashore`
 
 - Gaps: Undergraduate major
@@ -1003,6 +1042,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@bennis-1969] supports text, but only its catalog record was read
 - Sources not confirmed by reading: [@bennis-shepard-1956] supports text, but only its catalog record was read
 - Sources not confirmed by reading: [@schein-bennis-1965] supports text, but only its catalog record was read
+
+### `person:wilfred-bion`
+
+- Gaps: When and why the first Northfield experiment ended
 
 ### `study:ahmedabad-textile-experiments`
 
