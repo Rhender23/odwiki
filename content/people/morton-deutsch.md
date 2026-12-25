@@ -23,11 +23,13 @@ fact_sources:
   died: [johnson-2018, wikipedia-deutsch]
   roles: [wikipedia-deutsch, johnson-2018]
   affiliations: [wikipedia-deutsch, pippert-2007]
-gaps: []
+gaps:
+  - item: Exact birth date
+    note: Sources disagree, February 4 or March 4, 1920.
 sources:
   - id: deutsch-1992
     type: report
-    authors: [Morton Deutsch]
+    authors: [Morton Deutsch, Nidhi Khattri, Vernay Mitchell, Lela Tepavac, Quanwu Zhang, Eben A. Weitzman, Robin Lynch]
     year: 1992
     title: "The Effects of Training in Cooperative Learning and Conflict Resolution in an Alternative High School"
     publisher: International Center for Cooperation and Conflict Resolution, Teachers College, Columbia University
@@ -162,10 +164,10 @@ In World War II, Deutsch joined the Air Force and flew more than thirty bombing 
 
 Deutsch began work at New York University in 1949 [@wikipedia-deutsch]. In 1951, Deutsch, Marie Jahoda, and Stuart W. Cook published *Research Methods in Social Relations* [@wikipedia-deutsch]. Deutsch completed psychoanalytic training in 1957 and kept a small practice into the late 1980s [@wikipedia-deutsch]. In 1956, Deutsch joined Bell Telephone Laboratories to study bargaining and [[concept:group-dynamics|small groups]] [@wikipedia-deutsch].
 
-In 1963, Deutsch moved to Teachers College, Columbia University, to start a doctoral program in social psychology [@wikipedia-deutsch]. Deutsch became the Edward Lee Thorndike Professor in 1981 [@wikipedia-deutsch]. In 1986, Deutsch founded the International Center for Cooperation and Conflict Resolution [@johnson-2018]. It aimed to join conflict resolution theory with practice [@wikipedia-deutsch]. Deutsch retired from teaching in 1990 [@wikipedia-deutsch] and mentored more than 70 doctoral students over a career [@coleman-2018].
+In 1963, Deutsch moved to Teachers College, Columbia University, to start a doctoral program in social psychology [@wikipedia-deutsch]. Deutsch became the Edward Lee Thorndike Professor in 1981 [@wikipedia-deutsch]. In 1986, Deutsch founded the International Center for Cooperation and Conflict Resolution [@johnson-2018]. It aimed to join conflict resolution theory with practice [@wikipedia-deutsch]. Deutsch retired from teaching in 1990 [@wikipedia-deutsch] and mentored about 70 doctoral students over a career [@coleman-2018] [@wikipedia-deutsch].
 
 ## Assessment
 
 David Johnson and colleagues describe the theories as firmly in the Lewinian tradition [@johnson-2018]. They also note that much later research used North American university students, which limits how far the results generalize [@johnson-2018].
 
-The Hungarian psychologist Márta Fülöp argues that Deutsch's work set a lasting frame for competition research [@fulop-2008]. In that frame, competition and cooperation are opposites, and competition has only one dimension [@fulop-2008]. Fülöp describes a change from the 1990s toward separating constructive from destructive competition [@fulop-2008].
+The Hungarian psychologist Márta Fülöp argues that Deutsch's work shaped the leading view in competition research [@fulop-2008]. In that view, competition and cooperation are opposites, and competition has only one dimension [@fulop-2008]. Fülöp describes a change from the 1990s toward separating constructive from destructive competition [@fulop-2008].

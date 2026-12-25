@@ -2,7 +2,7 @@
 id: concept:functional-roles-in-groups
 title: Functional Roles in Groups
 slug: functional-roles-in-groups
-summary: Functional roles in groups sort what members do into three kinds, helping with the task, keeping the group working together, or serving a member's own ends. Kenneth Benne and Paul Sheats created the scheme, which came out of a 1947 training laboratory and was published in 1948. Robert Bales separately described task and social-emotional roles.
+summary: Functional roles in groups sort what members do into three kinds, helping with the task, keeping the group working together, or serving a member's own ends. Kenneth Benne and Paul Sheats created the scheme, which came out of a 1947 training laboratory and was published in 1948. R. F. Bales separately described task and social-emotional roles.
 aliases: [Benne and Sheats roles, Task and maintenance roles, Group member roles]
 domains: [od]
 tags: [groups, group-dynamics]
@@ -99,7 +99,7 @@ Benne and Sheats tied the functions to members, not only to a leader. A passage 
 
 ## Related schemes
 
-Robert Bales's interaction process analysis offers another way to view group roles [@book-galvin-1975]. Bales described groups as moving through orientation, evaluation, and control, while balancing acts in task and social-emotional areas [@book-galvin-1975]. Later summaries describe Bales's two foci as the task specialist and the social-emotional specialist [@heinimaki-2020]. Meredith Belbin's team roles followed, with the argument that high-performing teams need a balanced mix of roles [@heinimaki-2020].
+R. F. Bales's interaction process analysis offers another way to view group roles [@book-galvin-1975]. Bales described groups as moving through orientation, evaluation, and control, while balancing acts in task and social-emotional areas [@book-galvin-1975]. A later summary describes Bales's two foci as the task specialist and the social-emotional specialist [@heinimaki-2020]. M. Belbin's team roles followed, with the argument that high-performing teams need a balanced mix of roles [@heinimaki-2020].
 
 ## Research
 

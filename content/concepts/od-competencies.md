@@ -2,7 +2,7 @@
 id: concept:od-competencies
 title: OD Competencies
 slug: od-competencies
-summary: OD competencies are the knowledge, skills, abilities and personal traits said to be needed to practice Organization Development (OD). People in the field have drawn up such lists since at least the 1970s, often by surveying practitioners. The lists are used to plan training. A 2025 study said OD had long lacked a validated model.
+summary: OD competencies are the knowledge, skills, abilities and personal traits said to be needed to practice Organization Development (OD). People in the field have drawn up such lists since at least the 1970s, often by surveying practitioners. Some were meant to help people plan training. A 2025 study said OD had long lacked a validated model.
 aliases: [OD practitioner competencies, OD consultant competencies, Organization Development competencies]
 domains: [od]
 tags: [consulting, practice]
@@ -96,7 +96,7 @@ sources:
     editors: [William J. Rothwell, Jacqueline M. Stavros, Roland L. Sullivan, Arielle Sullivan]
     authors: []
     year: 2009
-    title: "Practicing Organization Development: A Guide for Leading Change"
+    title: "Practicing Organization Development: A Guide for Leading Change (3rd ed.)"
     url: https://www.oreilly.com/library/view/practicing-organization-development/9780470523926/h2_sull_9780470523926_oeb_c05_r1.html
     accessed: 2026-12-25
     verified: true
@@ -116,7 +116,7 @@ sources:
     consulted: excerpt
 ---
 
-OD competencies are the knowledge, skills, abilities and personal characteristics that a person is held to need in order to practice [[concept:organization-development|Organization Development]] (OD) [@varney-1980] [@warrick-donovan-1979]. Outside OD, Young-sik Ahn and Gary McLean define competency as a mixture of knowledge, skill, ability, and characteristics associated with high performance at work [@ahn-mclean-2008]. They report that a competency approach spread in business through the influence of David McClelland, Richard Boyatzis, and others [@ahn-mclean-2008].
+OD competencies are the knowledge, skills, abilities and personal characteristics that a person is held to need in order to practice [[concept:organization-development|Organization Development]] (OD) [@varney-1980] [@warrick-donovan-1979]. Outside OD, Young-sik Ahn and Gary McLean define competency as a mixture of knowledge, skill, ability, and characteristics associated with high performance at work [@ahn-mclean-2008]. They report that a competency approach was taken up in business through the influence of D. C. McClelland, R. Boyatzis, and others [@ahn-mclean-2008].
 
 ## Early lists
 
@@ -129,7 +129,7 @@ In 1979, D. D. Warrick and Tom Donovan surveyed OD leaders [@warrick-donovan-197
 - conceptual skills, and
 - human skills [@warrick-donovan-1979].
 
-Almost all respondents listed organizational diagnosis as important [@warrick-donovan-1979]. The authors suggested that the results could lead one to see human skills as the most important of all [@warrick-donovan-1979].
+Almost all respondents listed organizational diagnosis as important [@warrick-donovan-1979]. The authors suggested that the results could lead one to see human skills as the most important of all [@warrick-donovan-1979]. They hoped the survey would help people deciding what OD training programs should cover [@warrick-donovan-1979].
 
 ## Traits or activities
 
@@ -149,6 +149,6 @@ James Eubanks and colleagues used interviews about specific events with 23 pract
 
 ## Validation and limits
 
-Much of this work records what people believe matters. Warrick and Donovan themselves warned that a list of skills does not tell the whole story [@warrick-donovan-1979]. It leaves out the need for experience, the differences between individuals, and the option of involving others to cover weak areas [@warrick-donovan-1979]. Varney noted in 1980 that no detailed, evidence-based analysis of the needed skills existed [@varney-1980].
+Much of this work records what people believe matters [@carey-varney-1983]. Warrick and Donovan themselves warned that a list of skills does not tell the whole story [@warrick-donovan-1979]. It leaves out the need for experience, the differences between individuals, and the option of involving others to cover weak areas [@warrick-donovan-1979]. Varney noted in 1980 that no detailed, evidence-based analysis of the needed skills existed [@varney-1980].
 
 In 2025, Yu-Ling Chang and William Brendel wrote that OD had long lacked a unified and tested competency model [@chang-brendel-2025]. In their view, the lack had hurt the field's visibility, credibility, and standards [@chang-brendel-2025]. They offered a framework called Mastering Organizational & Societal Transformation (MOST), grounded in [[concept:sociotechnical-systems|sociotechnical systems]] theory, with an assessment [@chang-brendel-2025]. Their tests included expert review, reliability checks, and factor analyses, with 1,104 participants in the final round [@chang-brendel-2025].

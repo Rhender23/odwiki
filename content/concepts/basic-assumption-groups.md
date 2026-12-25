@@ -2,7 +2,7 @@
 id: concept:basic-assumption-groups
 title: Basic-assumption groups
 slug: basic-assumption-groups
-summary: A basic-assumption group is one acting on a shared, unspoken belief instead of its task, such as that a leader will take care of everyone. The psychoanalyst Wilfred Bion developed the idea from his study of groups, first published in 1948. The opposite state is the work group.
+summary: A basic-assumption group is one acting on a shared, unspoken belief instead of its task, such as that a leader will take care of everyone. The psychoanalyst Wilfred Bion developed the idea. Bion's series of papers on groups began in 1948. The opposite state is the work group.
 aliases: [Basic assumptions, Basic assumption mentality, Basic assumption group]
 domains: [od]
 tags: [psychoanalysis, groups]
@@ -127,7 +127,7 @@ A basic-assumption group is a group whose members act together, without knowing 
 
 ## Origins
 
-Bion's first paper in the series "Experiences in Groups" appeared in *Human Relations* in 1948 [@bion-1948]. It followed Freud's attempt to explain what Le Bon, McDougall, and others had observed about groups [@bion-1948]. Bion set out to apply newer psychoanalysis, especially that of [[person:melanie-klein|Melanie Klein]] [@bion-1948]. In group life, Bion argued, adults may fall back heavily on mental mechanisms Klein described in infancy [@bion-1948]. The papers were later gathered as a book, *Experiences in Groups* (1961) [@defontaine].
+Bion's first paper in the series "Experiences in Groups" appeared in *Human Relations* in 1948 [@bion-1948]. It followed Freud's attempt to explain what Le Bon, McDougall, and others had observed about groups [@bion-1948]. Bion set out to apply newer psychoanalysis, especially that of [[person:melanie-klein|Melanie Klein]] [@bion-1948]. In group life, Bion argued, adults may fall back heavily on mental mechanisms Klein described in infancy [@bion-1948]. Bion's book *Experiences in Groups* was published in 1961 [@defontaine].
 
 ## The work group and three assumptions
 
@@ -147,11 +147,11 @@ Bion borrowed the word "valency" from chemistry [@hafsi-2007]. It names the indi
 
 ## Later additions
 
-Pierre Turquet added a fourth assumption, "oneness" [@lawrence-2020]. W. Gordon Lawrence, Alastair Bain, and Laurence Gould proposed a fifth, "me-ness" [@lawrence-2020]. They drew on long experience directing and consulting at [[concept:group-relations|group relations]] conferences [@lawrence-2020]. A 2018 review compared these and other proposals, including one by Hopper. It found five main assumptions and five related subsets [@de-felice-2018].
+Pierre Turquet added a fourth assumption, "oneness" [@lawrence-2020]. W. Gordon Lawrence, Alastair Bain, and Laurence Gould proposed a fifth, "me-ness" [@lawrence-2020], in 1996 [@de-felice-2018]. They drew on long experience directing and consulting at [[concept:group-relations|group relations]] conferences [@lawrence-2020]. A 2018 review compared these and other proposals, including one by Hopper. It found five main assumptions and five related subsets [@de-felice-2018].
 
 ## Measurement
 
-In the early 1950s, Herbert Thelen and coworkers developed a system for rating group behavior based on Bion's theory [@karterud-1989]. Sigmund Karterud and Torberg Foss found its methods incomplete and revised it [@karterud-1989]. Their study of 4,343 spoken statements reported an overall agreement of 77 [@karterud-1989]. That result concerns how consistently statements can be rated, not whether the theory is true.
+In the early 1950s, Herbert Thelen and coworkers developed a system for rating group behavior based on Bion's theory [@karterud-1989]. Sigmund Karterud and Torberg Foss found its methods incomplete and revised it [@karterud-1989]. Their study of 4,343 spoken statements measured the overall agreement among ratings [@karterud-1989]. That result concerns how consistently statements can be rated, not whether the theory is true.
 
 ## Limitations and critiques
 

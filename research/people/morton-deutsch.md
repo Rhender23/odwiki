@@ -21,7 +21,8 @@ sources_read:
   - { id: pruitt-1978, tier: secondary, read: abstract, critical: true, note: "Experiment that qualifies the trucking game finding." }
   - { id: fulop-2008, tier: secondary, read: abstract, critical: true, note: "Hungarian review of competition research; critical of the dichotomy. Read the abstract in Hungarian." }
 claims:
-  - { claim: "Morton Deutsch was born in 1920 in the Bronx to Jewish immigrants from what is now Poland.", source: wikipedia-deutsch, location: "Early life and education", excerpt: "born in 1920 in the Bronx , New York City , the fourth child of Charles and Ida Deutsch, Jewish immigrants from what is now Poland.", read: excerpt }
+  - { claim: "Deutsch's parents were Jewish immigrants from what is now Poland.", source: wikipedia-deutsch, location: "Early life and education", excerpt: "Charles and Ida Deutsch, Jewish immigrants from what is now Poland", read: excerpt }
+  - { claim: "Morton Deutsch was born in 1920 in the Bronx to Jewish immigrants from what is now Poland.", source: wikipedia-deutsch, location: "Early life and education", excerpt: "born in 1920 in the Bronx , New York City", read: excerpt }
   - { claim: "Deutsch was an American social psychologist, psychoanalyst, and conflict resolution researcher who lived from 1920 to 2017.", source: wikipedia-deutsch, location: "lead", excerpt: "Morton Deutsch (February 4, 1920 \u2013 March 13, 2017) was an American social psychologist , psychoanalyst , and researcher in conflict resolution", read: excerpt }
   - { claim: "Deutsch died on March 13, 2017, at age 97.", source: johnson-2018, location: "p. 100", excerpt: "Morton Deutsch died on March 13, 2017, at the age of 97.", read: excerpt }
   - { claim: "Deutsch received a B.S. from City College of New York in 1939 and an M.A. in 1940 from the University of Pennsylvania.", source: wikipedia-deutsch, location: "Early life and education", excerpt: "received a B.S. from the City College of New York in 1939 and his M.A. in 1940, from the University of Pennsylvania", read: excerpt }
@@ -71,8 +72,9 @@ claims:
   - { claim: "Johnson and colleagues describe Deutsch's theories as remaining firmly in the Lewinian tradition.", source: johnson-2018, location: "p. 91", excerpt: "Mort's theories are somewhat unique in that they have remained firmly in the Lewinian tradition", read: excerpt }
   - { claim: "Johnson and colleagues note that many later studies used North American university students, which limits generalizability.", source: johnson-2018, location: "p. 95", excerpt: "Many of the subsequent studies were conducted using North American university students as participants.", read: excerpt }
   - { claim: "Johnson and colleagues say this limits the generalizability of the results.", source: johnson-2018, location: "p. 95", excerpt: "That limits the generalizability of the results.", read: excerpt }
-  - { claim: "F\u00fcl\u00f6p (2008) argues that Deutsch's work shaped a dominant paradigm that treats competition and cooperation as poles and competition as one-dimensional.", source: fulop-2008, location: "abstract", excerpt: "a verseng\u00e9s \u00e9s egy\u00fcttm\u0171k\u00f6d\u00e9s polariz\u00e1lt felfog\u00e1s\u00e1t, szimbiotikus kezel\u00e9s\u00e9t \u00e9s a verseng\u00e9s egydimenzi\u00f3s felfog\u00e1s\u00e1t.", read: abstract }
+  - { claim: "F\u00fcl\u00f6p (2008) argues that Deutsch's work shaped the leading and majority paradigm that treats competition and cooperation as poles and competition as one-dimensional.", source: fulop-2008, location: "abstract", excerpt: "a verseng\u00e9s \u00e9s egy\u00fcttm\u0171k\u00f6d\u00e9s polariz\u00e1lt felfog\u00e1s\u00e1t, szimbiotikus kezel\u00e9s\u00e9t \u00e9s a verseng\u00e9s egydimenzi\u00f3s felfog\u00e1s\u00e1t.", read: abstract }
   - { claim: "F\u00fcl\u00f6p describes a change from the 1990s toward studying competition as multidimensional, with constructive and destructive forms.", source: fulop-2008, location: "abstract", excerpt: "t\u00f6bbdimenzi\u00f3s felfog\u00e1sa \u00e9s a konstrukt\u00edv \u00e9s destrukt\u00edv verseng\u00e9si folyamatok elk\u00fcl\u00f6n\u00edt\u00e9se.", read: abstract }
+  - { claim: "Deutsch mentored nearly 70 PhD students.", source: wikipedia-deutsch, location: "Late career", excerpt: "Over his career he mentored nearly 70 PhD students", read: excerpt }
 ---
 
 ## Scope plan
@@ -85,7 +87,7 @@ Born 1920 in the Bronx to Jewish immigrants from what is now Poland (wikipedia-d
 
 ## Education and training
 
-B.S., City College of New York, 1939; M.A., University of Pennsylvania, 1940; Ph.D., MIT, 1948, under Lewin's center (wikipedia-deutsch). Psychoanalytic training completed in 1957 (wikipedia-deutsch). Wikipedia names Ronald Lippitt as doctoral advisor in its infobox only; not used.
+B.S., City College of New York, 1939; M.A., University of Pennsylvania, 1940; Ph.D., MIT, 1948, under Lewin's center (wikipedia-deutsch). Psychoanalytic training completed in 1957 (wikipedia-deutsch). Wikipedia names Ronald Lippitt as doctoral advisor in its infobox only, and that statement is not used here.
 
 ## Career and affiliations
 
@@ -93,7 +95,7 @@ Air Force navigator and psychologist in World War II (coleman-2018); Research Ce
 
 ## Teachers, collaborators, and students
 
-Teacher: Kurt Lewin. Collaborators: Mary Evans Collins (housing), Marie Jahoda and Stuart W. Cook (methods text), Robert Krauss (trucking game). More than 70 doctoral students (coleman-2018).
+Teacher: Kurt Lewin, under whom Deutsch studied for the Ph.D. at MIT. Named collaborators: Mary Evans Collins (housing), Marie Jahoda and Stuart W. Cook (methods text), Robert Krauss (trucking game). About 70 doctoral students (coleman-2018 says over 70, wikipedia-deutsch nearly 70).
 
 ## Contributions
 
@@ -101,11 +103,11 @@ Theory of cooperation and competition (two kinds of goal interdependence, effect
 
 ## Reception and critique
 
-Johnson and colleagues praise the theory and note that much of the research used North American university students (johnson-2018). Pruitt and Gleason found that threat capacity could increase cooperation in a variant of the trucking game (pruitt-1978). Fülöp argues that the work fixed a polarized view of competition and cooperation (fulop-2008).
+Johnson and colleagues praise the theory and note that much of the research used North American university students (johnson-2018). Pruitt and Gleason found that threat capacity could increase cooperation in a variant of the trucking game (pruitt-1978). Fülöp argues that the work shaped the leading view in competition research, which treats competition and cooperation as opposites (fulop-2008).
 
 ## Open questions
 
-Exact birth date (sources differ). Doctoral advisor of record.
+Exact birth date, because the sources differ (February 4 or March 4). Doctoral advisor of record.
 
 ## Proposed links and relations
 

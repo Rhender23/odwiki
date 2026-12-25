@@ -50,6 +50,8 @@ claims:
   - { claim: "Cohesiveness was lowest among individual role players.", source: mudrack-farrell-1995, location: "abstract", excerpt: "but were lowest among individual role players", read: abstract }
   - { claim: "Task roles were seen as valuable to the group effort, while maintenance and individual roles were viewed neutrally.", source: mudrack-farrell-1995, location: "abstract", excerpt: "both maintenance and individual roles were viewed neutrally in this regard", read: abstract }
   - { claim: "Task roles were seen as valuable and contributing to the group effort.", source: mudrack-farrell-1995, location: "abstract", excerpt: "Task roles were seen as valuable and as contributing to the group effort", read: abstract }
+  - { claim: "The author of Interaction Process Analysis is R. F. Bales.", source: book-galvin-1975, location: "note 44", excerpt: "R. F. Bales, Interaction Process Analysis", read: excerpt }
+  - { claim: "The author of Team Roles at Work is M. Belbin.", source: heinimaki-2020, location: "reference list", excerpt: "Belbin, M. (1993). Team roles at work.", read: excerpt }
 working_definition: "Functional roles in groups are a classification of the behaviors members perform in a group into three kinds: those that serve the group's task, those that serve the group's working as a group, and those that serve a member's own ends."
 definition_tests: { not_circular: pass, not_defined_by_effects_or_causes: pass, says_what_it_is_not_only_what_it_is_not: pass, not_too_broad: pass, not_too_narrow: pass }
 ---

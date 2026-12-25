@@ -47,8 +47,8 @@ claims:
   - { claim: "In the team model, the external consultant first builds communication and credibility while the internal one learns and observes.", source: bianco-1985, location: "p. 1", excerpt: "the external consultant establishes communication and credibility. The internal consultant acts as a learner", read: full-text }
   - { claim: "In the second stage the external consultant teaches the internal one the skills for the intervention.", source: bianco-1985, location: "p. 1", excerpt: "teaches and involves the internal consultant in the skills and techniques", read: full-text }
   - { claim: "In the final stage the external consultant becomes an advisor and the internal one continues independently.", source: bianco-1985, location: "p. 1", excerpt: "The external consultant becomes an advisor.", read: full-text }
-  - { claim: "Bianco argued that through role shaping an internal consultant can gain many advantages associated with the external one, such as an image of objectivity.", source: bianco-1985, location: "p. 1", excerpt: "acquire many of the advantages usually associated with the external consultant", read: full-text }
-  - { claim: "Bianco lists keeping an image of objectivity and not being connected with only one part of the organization among role-shaping steps.", source: bianco-1985, location: "p. 1", excerpt: "Keep an image of objectivity, and avoid becoming connected with only one part of the organization", read: full-text }
+  - { claim: "Bianco, citing Steele (1982), reports that through role shaping an internal consultant can gain many advantages associated with the external one, such as an image of objectivity.", source: bianco-1985, location: "p. 1", excerpt: "acquire many of the advantages usually associated with the external consultant", read: full-text }
+  - { claim: "Bianco, citing Steele (1982), lists keeping an image of objectivity and not becoming connected with only one part of the organization among role-shaping suggestions.", source: bianco-1985, location: "p. 1", excerpt: "Keep an image of objectivity, and avoid becoming connected with only one part of the organization", read: full-text }
   - { claim: "Pinto and Noah sampled training and development work of 142 internal and 145 external consultants with a questionnaire.", source: pinto-noah-1980, location: "abstract", excerpt: "N-142 internal consultants and N=145 external consultants were sampled on a detailed questionnaire", read: abstract }
   - { claim: "They found significant differences in dimensions of professional role behavior, background, position, organization and clients served.", source: pinto-noah-1980, location: "abstract", excerpt: "significant differences in dimensions of professional role behavior, as well as background, position, organization and clients served", read: abstract }
   - { claim: "Wright interviewed human resource and OD managers operating as internal consultants and argued they seek an identity both distinct from and included in the organization.", source: wright-2009, location: "abstract", excerpt: "seek to develop a preferred identity which balances both organizationally distinctive and inclusive elements", read: abstract }
@@ -58,7 +58,8 @@ claims:
   - { claim: "Barnes and Scott state that people in internal consulting roles cannot mandate change, so influence skills are essential.", source: barnes-scott-2012, location: "abstract", excerpt: "by definition people in that role cannot mandate change", read: abstract }
   - { claim: "Barnes and Scott note that many support professionals and subject experts are now expected to take a consulting role.", source: barnes-scott-2012, location: "abstract", excerpt: "professionals who were once in supportive roles or considered subject matter experts are now expected to take a consulting role", read: abstract }
   - { claim: "Barnes and Scott say their article is not a research paper.", source: barnes-scott-2012, location: "abstract", excerpt: "This is not a research paper", read: abstract }
-working_definition: "Internal and external consulting are the two positions from which a person gives professional help with change to an organization: as one of its members, or as someone brought in from outside."
+  - { claim: "The inside-outside team reference is by N. B. Gluckstern and R. W. Packard (1977).", source: bianco-1985, location: "reference 3", excerpt: "Gluckstern, N. B., & Packard. R. W.", read: full-text }
+working_definition: "Internal and external consulting are the two positions from which a person helps an organization change: as one of its members, or as someone brought in from outside."
 definition_tests: { not_circular: pass, not_defined_by_effects_or_causes: pass, says_what_it_is_not_only_what_it_is_not: pass, not_too_broad: pass, not_too_narrow: pass }
 ---
 
@@ -74,7 +75,7 @@ The distinction between consultants employed by the client organization and thos
 
 Lippitt, Watson and Westley (1958) define the change agent as an outside agent. Kind: a helping role; applies to persons helping a system. Nordvall (1982) reports that the word first meant someone brought in who then left, and later also covered insiders. Bianco (1985) speaks of internal and external consulting roles in human resource and OD work. Wright (2009) treats internal consultants as managers in ambiguous roles, so membership is not clear-cut. The working definition names the genus (position of a helper), the level (relation to the organization) and both forms, without naming any result.
 
-Working definition: "Internal and external consulting are the two positions from which a person gives professional help with change to an organization: as one of its members, or as someone brought in from outside." It avoids the word consulting in the predicate, states no effects, excludes help given inside an organization that is not professional help with change, and covers both forms.
+Working definition: "Internal and external consulting are the two positions from which a person helps an organization change: as one of its members, or as someone brought in from outside." It avoids the word consulting in the predicate, states no effects, is limited to help with organizational change, does not require the helper to be a professional (Nordvall notes insiders are less likely to be), and covers both forms.
 
 ## Word history
 
@@ -90,7 +91,7 @@ The 1958 account studied professional helpers working with persons, groups, orga
 
 ## Development over time
 
-1958: change agent as outsider. Later: insiders counted as change agents. 1977: Gluckstern and Packard's inside-outside team, as reported by Bianco. 1980: Pinto and Noah's comparison. 1985: Bianco on role shaping. 2009: Wright on internal consultant identity. 2012: Barnes and Scott on influence for internal consultants. No turning-point work was identified beyond these.
+1958: change agent as outsider. Later: insiders counted as change agents. 1977: Gluckstern and Packard's inside-outside team, as reported by Bianco. 1980: Pinto and Noah's comparison. 1985: Bianco, citing Steele, on role shaping. 2009: Wright on internal consultant identity. 2012: Barnes and Scott on influence for internal consultants. No turning-point work was identified beyond these.
 
 ## Scope and boundaries
 
@@ -118,7 +119,7 @@ The distinction shapes advice on team design, such as inside-outside teams, and 
 
 ## Debates and critiques
 
-Bianco reports a consensus that the internal role is harder, yet argues it can match the external one. Nordvall sets advantages of each against the other. Wright argues the ambivalent insider position can be a strength. These are positions about advantage, not tested findings on results.
+Bianco reports a consensus that the internal role is harder, yet, citing Steele, reports that role shaping can give an insider many of the external role's advantages. Nordvall sets advantages of each against the other. Wright argues the ambivalent insider position can be a strength. These are positions about advantage, not tested findings on results.
 
 ## Open questions
 

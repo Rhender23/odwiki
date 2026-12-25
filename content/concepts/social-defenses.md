@@ -80,12 +80,11 @@ sources:
     consulted: abstract
   - id: armstrong-2015
     type: book
-    authors: ["David Armstrong"]
-    year: 2015
+    editors: ["David Armstrong", "Michael Rustin"]
+    year: 2014
     title: "Social Defences Against Anxiety: Explorations in a Paradigm"
     publisher: "Routledge"
-    doi: "10.4324/9780429480300"
-    url: "https://api.openalex.org/works/doi:10.4324/9780429480300"
+    url: "https://api.openalex.org/works/W1597579329"
     accessed: 2026-12-25
     verified: true
     consulted: abstract
@@ -170,7 +169,7 @@ sources:
     consulted: abstract
 ---
 
-Social defenses are features of an organization's structure, culture, and ways of working that its members use, largely unconsciously, to protect themselves against anxiety. Menzies wrote that such "socially structured defence mechanisms" appear in an organization's "structure, culture and mode of functioning" [@stokes-2015]. The idea began as a working hypothesis by [[person:elliott-jaques|Elliott Jaques]] in 1955 [@long-2006]. It grew into a theory about the distressing emotions that organizational tasks and dynamics arouse [@long-2006].
+Social defenses are features of an organization's structure, culture, and ways of working that its members use, often unconsciously, in the struggle against anxiety [@stokes-2015] [@armstrong-2015]. As Jon Stokes reports it, Menzies wrote in 1960 that such "socially structured defence mechanisms" appear in an organization's "structure, culture and mode of functioning" [@stokes-2015]. The idea began as a working hypothesis by [[person:elliott-jaques|Elliott Jaques]] in 1955 [@long-2006]. It grew into a theory about the distressing emotions that organizational tasks and dynamics arouse [@long-2006].
 
 ## Jaques and the first statement
 
@@ -180,7 +179,7 @@ Jaques added a limit. The paper did not suggest that social relationships serve 
 
 ## Menzies and the hospital nurses
 
-[[person:isabel-menzies-lyth|Isabel Menzies]] studied the nursing service of a general hospital and published the account in *Human Relations* in 1960 [@lawlor-2009]. The study drew on both psychoanalysis and [[concept:sociotechnical-systems|socio-technical systems]] thinking [@armstrong-2015]. Menzies linked the defenses to members' need to use the organization in their struggle against anxiety [@stokes-2015].
+[[person:isabel-menzies-lyth|Isabel Menzies]] studied the nursing service of a general hospital and published the account in *Human Relations* in 1960 [@lawlor-2009]. The study drew on both psychoanalysis and [[concept:sociotechnical-systems|socio-technical systems]] thinking [@armstrong-2015]. Menzies linked the defenses to members' need to use the organization in their struggle against anxiety, in Stokes's account [@stokes-2015].
 
 The anxieties came from working with ill people and facing issues of life and death [@payne-review]. A review of the study describes several defenses [@payne-review]:
 
@@ -192,7 +191,7 @@ The defense system made very primitive psychic defenses into institutions [@payn
 
 ## Jaques's reversal
 
-Jaques later rejected the early ideas, dismissing psychodynamic causes in favor of structural explanations [@long-2006]. In 1995, Jaques argued that "it is badly organised social systems that arouse psychotic anxieties" [@papadopoulos-2015]. Susan Long holds that psychodynamic and structural ideas of system and role have since become more integrated [@long-2006].
+Jaques later rejected the early ideas, dismissing psychodynamic causes in favor of structural explanations [@long-2006]. In 1995, as quoted by Nikolaos Papadopoulos, Jaques argued that "it is badly organised social systems that arouse psychotic anxieties" [@papadopoulos-2015]. Susan Long holds that psychodynamic and structural ideas of system and role have since become more integrated [@long-2006].
 
 ## Later uses
 

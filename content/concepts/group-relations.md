@@ -22,6 +22,7 @@ sources:
   - id: rioch-1975
     type: chapter
     authors: ["Margaret J. Rioch"]
+    editors: ["A. Colman", "W. Bexton"]
     year: 1975
     title: "Group Relations: Rationale and Technique"
     container: "Group Relations Reader I"
@@ -60,6 +61,7 @@ sources:
     container: "Organisational and Social Dynamics"
     volume: "14"
     issue: "1"
+    pages: "13"
     url: "https://api.openalex.org/works/W744250704"
     accessed: 2026-12-25
     verified: true
@@ -92,25 +94,25 @@ sources:
     consulted: abstract
 ---
 
-Group relations is an approach to experiential learning in which members of a temporary conference study how groups and organizations handle authority and leadership [@miller-2004] [@rioch-1975]. They learn from their own here-and-now experience [@wallach-2014]. The best-known event is the Leicester conference, an intensive two-week residential program about group and organizational behavior [@miller-2004].
+Group relations is an approach to experiential learning in which members of a temporary conference study how groups and organizations handle authority and leadership [@miller-2004] [@rioch-1975]. They learn from their own here-and-now experience [@wallach-2014]. The Leicester conference is an intensive two-week residential event devoted to experiential learning about group and organizational behavior [@miller-2004].
 
 ## Origins
 
 The first conference, held in 1957, was a joint venture of the [[organization:tavistock-institute|Tavistock Institute]] and Leicester University [@miller-2004]. Margaret Rioch dates the two-week residential event to September 1957 [@rioch-1975]. Professors of adult education and sociology gave it strong support [@miller-2004].
 
-Amy Fraher calls [[person:wilfred-bion|Wilfred Bion]] the father of the group relations movement [@fraher-2002]. The tradition also drew heavily on [[concept:open-systems|open systems]] theory, then new [@fraher-2002]. [[person:eric-miller|Eric Miller]] noted the influence of other research too, including that of [[person:kurt-lewin|Kurt Lewin]] [@fraher-2002].
+Amy Fraher writes that [[person:wilfred-bion|Wilfred Bion]] is widely regarded as the father of the group relations movement [@fraher-2002]. The work of the Tavistock Institute was heavily influenced by [[concept:open-systems|open systems]] theory, then new [@fraher-2002]. [[person:eric-miller|Eric Miller]] noted the influence of other research too, including that of [[person:kurt-lewin|Kurt Lewin]] [@fraher-2002].
 
 ## How a conference works
 
 The conference is treated as a whole, made up of its groups and how they play on one another [@rioch-1975]. Members can learn about the nature of authority [@rioch-1975]. One stated aim is to improve people's ability to form serious work groups committed to clearly defined tasks [@rioch-1975].
 
-A central idea is the primary task: the task an organization must perform in order to survive [@rioch-1975]. Conferences in the Tavistock tradition combine psychoanalytic and systemic views of boundaries, roles, task, and authority [@sapochnik-2021]. Bion's [[concept:basic-assumption-groups|basic assumptions]] are part of this background [@fraher-2002].
+A central idea, one of Rice's, is the primary task: the task an organization must perform in order to survive [@rioch-1975]. Conferences in the Tavistock tradition combine psychoanalytic and systemic views of boundaries, roles, task, and authority [@sapochnik-2021]. Fraher's history also describes Bion's three [[concept:basic-assumption-groups|basic assumptions]]: dependency, pairing, and fight-flight [@fraher-2002].
 
 No two conferences are alike. Design, members, staff, host organization, and the political and cultural moment all shape them [@sapochnik-2021].
 
 ## Spread
 
-Fraher traces the model's move to the United States to 1965 [@fraher-2002]. Rioch describes the American conferences as a transplanting of methods developed at the Tavistock Institute [@rioch-1975]. The Tavistock Institute also helped establish OFEK, an Israeli association that runs its own conferences [@miller-2004]. In South Africa, a new institute for leadership and authority was first supported by subsidized places at Leicester [@miller-2004].
+Fraher traces the model's move to the United States to 1965 [@fraher-2002]. Rioch describes the American conferences as a transplanting of methods developed at the Tavistock Institute [@rioch-1975]. The Tavistock Institute also helped establish OFEK, an Israeli association. The two have jointly sponsored an annual international conference since 1988 [@miller-2004]. In South Africa, a new institute for leadership and authority was first supported by subsidized places at Leicester [@miller-2004].
 
 ## Cases and outcomes
 

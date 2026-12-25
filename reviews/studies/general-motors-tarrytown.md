@@ -1,38 +1,42 @@
 ---
 id: study:general-motors-tarrytown
-round: 3
+round: 4
 verdict: fail
 reviewed: 2026-12-25
 reviewer_model: claude-opus-5-6
-entry_hash: 0e808fc4912fe5ef
-research_hash: 41c547d385695200
-checks: { definition: pass, claims: fail, summary: pass, sources: pass, coverage: pass, filler: pass }
+entry_hash: 98d192ebebe2871e
+research_hash: cd0b8fe4ae6f0c49
+checks: { definition: pass, claims: fail, summary: pass, sources: pass, coverage: fail, filler: pass }
 claims_checked: 35
 claims_failed: 1
 ---
 
 ## Findings
 
-Round 3. The round 2 summary failure is fixed, but one claim fails.
+Round 4. The round 3 failure is fixed. Two gaps in the ledger remain, which rounds 2 and 3 missed. **The entry's text is accurate and needs no change; only two ledger rows do.**
 
-**Failure (the only one)**
+### Failures
 
-1. Claims, changed meaning: "In one case, the relocation of trim departments, two production supervisors asked why the workers had not been involved in the planning [@nrc-1982]." The source has them proposing, not asking about a past omission: "Why not ask the workers themselves to get involved in the move? They are experts in their own right." Round 2 called this a fair paraphrase; it is not. Replace with: "In one case, the relocation of trim departments, two production supervisors proposed asking the workers themselves to get involved in the move [@nrc-1982]."
-   - Ledger row: change the claim to "At Tarrytown, two production supervisors proposed asking the workers themselves to get involved in a trim-department relocation." Change the excerpt to "Why not ask the workers themselves to get involved in the move?" The present excerpt only introduces the example and does not support the claim.
-   - Correct the same statement in the research file's "Design and setting" section ("asked why workers had not been involved in the planning").
+1. **Claims (ledger row on local control).** The row "Bluestone wrote that the national committee left local projects to local management and the local union" gives the excerpt "joint experiments and projects in this field with a view to enhancing worker participation". That excerpt says nothing about who runs a local project. The claim is true. Bluestone (p. 8) says so in another sentence. Change the row to:
+   - location: "p. 8", excerpt: "the Committee leaves the actual initiation and implementation of the project to the local management and the local union"
+2. **Coverage.** "A study of 18 plants in one GM division from 1970 to 1979 found strong links between industrial relations and economic performance [@katz-kochan-gobeille-1983]." No ledger row carries this finding; the row for this source covers only the limited support for QWL. The abstract does support it. Add this row:
+   - claim: "The study found strong associations between industrial relations and economic performance measures.", source: katz-kochan-gobeille-1983, location: "abstract", excerpt: "The empirical results show strong associations between industrial relations and economic performance measures", read: abstract
 
-**Checks**
+### Checks
 
-- Claims: 35 of 35 rows, 1 failed. The other rows are unchanged since round 2 and carry forward. The rows behind the new summary were opened again: Pauley (formal program by 1973, a third party to train supervisors and hourly employees) and Kochan, Katz, and Mower ("most frequently discussed experiments", early 1970s).
-- Summary: pass, 54 words. The unsupported purpose of the training is gone.
-- Definition: pass. It says what the program was, where and when.
-- Sources: pass. Rhoda Pauley's name matches the byline. The NRC report does cite Guest (1979), p. 78.
-- Coverage: pass. Every factual sentence has a ledger row.
-- Current rules: pass. The entry has no back-office talk, and the gap items are short and plain.
-- Filler: none found.
+- **Claims: fail.** 35 of 35 rows, 1 failed (item 1). The changed row was checked in the NRC report, p. 117: two production supervisors asked, "Why not ask the workers themselves to get involved in the move?" The reworded sentence matches it. "They made hundreds of suggestions and we adopted many of them" was seen there too, citing Guest (1979), p. 78. Katz, Kochan, and Gobeille's abstract was read again. All other rows are unchanged and carry forward from rounds 2 and 3; their sources were not reopened.
+- **Coverage: fail.** See item 2. Every other factual sentence has a ledger row.
+- **Definition: pass.** Says what the program was, where, and when.
+- **Summary: pass.** Unchanged since round 3, under 60 words, supported.
+- **Sources: pass.** Unchanged; all nine exist and match their descriptions.
+- **Filler: pass.** None found.
 
-**Opened this round**
+### Notes (not failures)
 
-- https://www.nap.edu/read/291/chapter/9 (WebFetch, asked twice)
-- https://onlinepubs.trb.org/Onlinepubs/trnews/trnews95-007.pdf (WebFetch)
-- https://core.ac.uk/download/217643178.pdf (WebFetch)
+Some excerpts are cut before the last part of their claim. Earlier rounds confirmed the claims in the sources. Longer excerpts would help: Pauley on the third party who helped with training; Kochan, Katz, and Mower on grievance rates and worker attitudes; GM Authority on the 2,100 workers. The excerpt removed in item 1 would suit the row on setting up the National Committee.
+
+### Opened this round
+
+- https://www.nap.edu/read/291/chapter/9 (WebFetch)
+- https://webapps.ilo.org/public/libdoc/ilo/P/09602/09602(1977-115-1)1-10.pdf (WebFetch)
+- OpenAlex abstract for 10.1177/001979398303700101

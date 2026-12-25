@@ -93,7 +93,7 @@ sources:
     consulted: abstract
 ---
 
-Internal and external consulting are the two positions from which a person gives professional help with change to an organization: as one of its members, or as someone brought in from outside [@nordvall-1982]. The helper in either position may be called a [[concept:change-agent|change agent]] [@nordvall-1982].
+Internal and external consulting are the two positions from which a person helps an organization change: as one of its members, or as someone brought in from outside [@nordvall-1982]. The helper in either position may be called a [[concept:change-agent|change agent]] [@nordvall-1982].
 
 ## Origins
 
@@ -109,7 +109,7 @@ The limits mirror these strengths. An insider may lack objectivity, respect from
 
 Virginia Bianco, writing in 1985, reported agreement among human resource and Organization Development (OD) professionals that the internal role is harder [@bianco-1985]. Citing Peter Block, Bianco noted that line managers often see the insider as subject to the same forces as themselves [@bianco-1985]. A cautious insider risks being treated as an extra pair of hands, while one who challenges the status quo can seem disloyal [@bianco-1985]. Yet the insider usually has better access to resources, powerful people, history, and data [@bianco-1985].
 
-B. Kim Barnes and Beverly Scott add that internal consultants cannot mandate change, so skill at influencing others is essential [@barnes-scott-2012]. They also note that many support staff and subject experts are now expected to act as consultants [@barnes-scott-2012].
+B. Kim Barnes and Beverly Scott add that internal consultants cannot mandate change, so skill at influencing others is essential [@barnes-scott-2012]. They also note that in many organizations, support staff and subject experts are now expected to act as consultants [@barnes-scott-2012].
 
 ## The external position
 
@@ -119,13 +119,13 @@ The outsider is also a stranger, who knows less about the organization and can s
 
 ## Inside-outside teams
 
-Bianco reports that Norma Gluckstern and Ralph Packard proposed teams pairing the two, so that each offsets the other's weaknesses [@bianco-1985]. The partnership moves through three stages [@bianco-1985]:
+Bianco reports that N. B. Gluckstern and R. W. Packard proposed teams pairing the two, so that each offsets the other's weaknesses [@bianco-1985]. The partnership moves through three stages [@bianco-1985]:
 
 1. The external consultant builds communication and credibility, while the internal one observes and learns [@bianco-1985].
 2. The external consultant carries out the work and teaches the internal one the needed skills [@bianco-1985].
 3. The external consultant becomes an advisor, and the internal one carries on independently [@bianco-1985].
 
-Bianco also argued that an internal consultant can gain many advantages of the external role through careful shaping of the job [@bianco-1985]. One example is keeping an image of objectivity and not becoming tied to one part of the organization [@bianco-1985].
+Citing Steele, Bianco also reported that an internal consultant can gain many advantages of the external role through careful shaping of the job [@bianco-1985]. One suggestion is to keep an image of objectivity and not become tied to one part of the organization [@bianco-1985].
 
 ## Research
 
@@ -133,4 +133,4 @@ Patrick Pinto and Sara Noah surveyed 142 internal and 145 external consultants a
 
 ## A contested boundary
 
-The line between inside and outside is not always sharp. Christopher Wright interviewed human resource and OD managers who worked as internal consultants [@wright-2009]. They sought an identity that both set them apart from the organization and kept them part of it [@wright-2009]. Wright argues that this ambivalent position can be a source of strength [@wright-2009]. It lets them claim independence and expertise together with close knowledge of the organization's politics and people [@wright-2009]. The study also examines what stops them from achieving that identity [@wright-2009].
+The line between inside and outside is not always sharp. Christopher Wright interviewed human resource and OD managers who worked as internal consultants [@wright-2009]. They sought an identity that both set them apart from the organization and kept them part of it [@wright-2009]. Wright argues that this ambivalent position can be a source of strength [@wright-2009]. It lets them claim independence and expertise together with close knowledge of the organization's politics and people [@wright-2009]. The study also examines what limits them in achieving that identity [@wright-2009].

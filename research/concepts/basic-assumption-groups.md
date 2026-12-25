@@ -44,11 +44,14 @@ claims:
   - { claim: "They describe basic assumptions as unconscious modes of group functioning that inhibit task performance.", source: lawrence-2020, location: "abstract", excerpt: "unconscious mental modes of group functioning which inhibit groups task performing", read: abstract }
   - { claim: "In the early 1950s Herbert Thelen and coworkers developed a behavioral rating system based on Bion's theory.", source: karterud-1989, location: "abstract", excerpt: "Herbert Thelen and his coworkers developed a behavior al rating system based on the group dynamic theory of Bion", read: abstract }
   - { claim: "Karterud and Foss say the method's development had been incomplete.", source: karterud-1989, location: "abstract", excerpt: "The methodological work with this system was incomplete.", read: abstract }
-  - { claim: "Their reliability study of 4,343 verbal statements found overall agreement of 77.", source: karterud-1989, location: "abstract", excerpt: "4,343 verbal statements revealed an overall agreement of 77", read: abstract }
+  - { claim: "Their reliability study of 4,343 verbal statements reported the overall agreement among ratings.", source: karterud-1989, location: "abstract", excerpt: "4,343 verbal statements revealed an overall agreement of 77", read: abstract }
   - { claim: "Armstrong and Obholzer argue both work group and basic group are manifestations of group psychology.", source: armstrong-obholzer-2005, location: "abstract", excerpt: "Both the work group and the basic group are manifestations of group psychology", read: abstract }
   - { claim: "They suggest group relations practice has focused on basic assumptions and taken the work group for granted.", source: armstrong-obholzer-2005, location: "abstract", excerpt: "the work group has rather been taken for granted", read: abstract }
   - { claim: "Amado argues the anxieties described by Bion and Pichon-Riviere cannot be generalized, because they were observed mainly in training and therapy groups.", source: amado-2014, location: "abstract", excerpt: "can't be generalized as they have been mainly within training and therapy groups", read: abstract }
   - { claim: "Amado proposes further unconscious phenomena where the task is operational and the group is part of an organization.", source: amado-2014, location: "abstract", excerpt: "when the task is an operational one and when the work group is part of an organization", read: abstract }
+  - { claim: "Bion's book Experiences in Groups was published in 1961.", source: defontaine, location: "bibliography", excerpt: "Bion, Wilfred R. (1961). Experiences in groups. London: Tavistock Publications.", read: full-text }
+  - { claim: "Bion's first paper in the series Experiences in Groups appeared in Human Relations in 1948.", source: bion-1948, location: "bibliographic record", excerpt: "Human Relations, volume 1, issue 3, pages 314-320, 1948", read: abstract }
+  - { claim: "Lawrence, Bain and Gould's proposal dates to 1996.", source: de-felice-2018, location: "abstract", excerpt: "Lawrence, Bain and Gould, 1996", read: abstract }
 working_definition: "A basic-assumption group is a group whose members, without knowing it, act together on a shared emotional supposition about their leader and each other that competes with the group's task."
 definition_tests: { not_circular: pass, not_defined_by_effects_or_causes: pass, says_what_it_is_not_only_what_it_is_not: pass, not_too_broad: pass, not_too_narrow: pass }
 ---
@@ -71,7 +74,7 @@ Bion's paper places itself after Freud's work on Le Bon and McDougall and draws 
 
 ## Historical context
 
-Bion's Experiences in Groups papers began in Human Relations in 1948 and were gathered in 1961 as a book, according to Defontaine's bibliography. Group relations conferences later took up the ideas. Not found: an opened account of Bion's groups in this research pass.
+Bion's Experiences in Groups papers began in Human Relations in 1948. Defontaine's bibliography lists Bion's book Experiences in Groups (1961). Group relations conferences later took up the ideas. Not found: an opened account of Bion's groups in this research pass.
 
 ## Development over time
 

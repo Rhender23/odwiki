@@ -55,7 +55,8 @@ claims:
   - { claim: "Padavic, Ely and Reid studied a professional service firm.", source: padavic-2019, location: "abstract", excerpt: "Drawing on a case study of a professional service firm", read: abstract }
   - { claim: "They argue the work-family narrative and policies act as an unconscious social defense against anxieties of a 24/7 culture.", source: padavic-2019, location: "abstract", excerpt: "as an unconscious “social defense” to help employees fend off anxieties raised by a 24/7 work culture", read: abstract }
   - { claim: "They argue the defense protects powerful groups and sustains inequality.", source: padavic-2019, location: "abstract", excerpt: "to protect organizationally powerful groups", read: abstract }
-working_definition: "Social defenses are features of an organization's structure, culture, and ways of working that its members use, largely unconsciously, to protect themselves against anxiety."
+  - { claim: "Menzies' study showed the influence of unconscious anxieties on social behavior and their effects in inducing dysfunctional defensive systems in organizations.", source: armstrong-2015, location: "book description", excerpt: "the influence of unconscious anxieties on social behaviour, and of their effects in inducing dysfunctional defensive systems in organisations", read: abstract }
+working_definition: "Social defenses are features of an organization's structure, culture, and ways of working that its members use, often unconsciously, in the struggle against anxiety."
 definition_tests: { not_circular: pass, not_defined_by_effects_or_causes: pass, says_what_it_is_not_only_what_it_is_not: pass, not_too_broad: pass, not_too_narrow: pass }
 ---
 
@@ -65,7 +66,7 @@ Shared features of organizations that members use, largely unconsciously, to pro
 
 ## Definitions compared
 
-Jaques (1955): a use individuals make of institutions, to reinforce their own defenses against paranoid and depressive anxiety. Level: individual acting through the institution. Menzies (1960, quoted by Stokes): socially structured defense mechanisms that appear in structure, culture and mode of functioning. Level: organization. Payne (review): institutionalization of primitive psychic defenses. Long (2006): a theory of defenses against unbearable emotions aroused by tasks and dynamics, which widens the source of anxiety. Working definition: features of structure, culture and ways of working that members use, largely unconsciously, to protect themselves against anxiety. It avoids the word defense, names a kind (organizational features) and a use, excludes individual-only defenses, and covers task and other sources of anxiety.
+Jaques (1955): a use individuals make of institutions, to reinforce their own defenses against paranoid and depressive anxiety. Level: individual acting through the institution. Menzies (1960, quoted by Stokes): socially structured defense mechanisms that appear in structure, culture and mode of functioning. Level: organization. Payne (review): institutionalization of primitive psychic defenses. Long (2006): a theory of defenses against unbearable emotions aroused by tasks and dynamics, which widens the source of anxiety. Working definition: features of structure, culture and ways of working that members use, often unconsciously, in the struggle against anxiety. It avoids the word defense, names a kind (organizational features) and a use, excludes individual-only defenses, and covers task and other sources of anxiety.
 
 ## Word history
 
@@ -77,11 +78,11 @@ Jaques drew on Klein's account of early anxieties, on projective and introjectiv
 
 ## Historical context
 
-Jaques published in 1955 and Menzies in 1960. Menzies studied the nursing service of a general hospital. The work belongs to what the Armstrong book description calls the Tavistock school of human relations study. The problem addressed by Menzies concerned nursing staff and their work.
+Jaques published in 1955 and Menzies in 1960. Menzies studied the nursing service of a general hospital. Payne's review dates the study to 1959, while Lawlor gives 1960 for the published report. The work belongs to what the Armstrong book description calls the Tavistock school of human relations study. The problem addressed by Menzies concerned nursing staff and their work.
 
 ## Development over time
 
-1955 Jaques. 1960 Menzies. 1995 Jaques rejects the approach (Papadopoulos). 1999 alliances (Gould). 2000 Stein on envy. 2006 Long's history. 2015 Armstrong and Rustin collection. 2019 gender inequality (Padavic). The main split is between the psychoanalytic account and Jaques's later structural account, which Long says have since drawn closer.
+1955 Jaques. 1960 Menzies. 1995 Jaques rejects the approach (Papadopoulos). 1999 alliances (Gould). 2000 Stein on envy. 2006 Long's history. 2014 Armstrong and Rustin collection. 2019 gender inequality (Padavic). The main split is between the psychoanalytic account and Jaques's later structural account, which Long says have since drawn closer.
 
 ## Scope and boundaries
 

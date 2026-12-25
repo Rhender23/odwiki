@@ -26,11 +26,11 @@ claims:
   - { claim: "The whole conference is treated as an interplay of its groups.", source: rioch-1975, location: "p. 3", excerpt: "The total conference is conceived as an interplay of the various groups of which it is constituted.", read: excerpt }
   - { claim: "A stated aim is to build ability to form serious work groups committed to clearly defined tasks.", source: rioch-1975, location: "p. 4", excerpt: "to contribute to people's ability to form serious work groups committed to the performance of clearly defined tasks", read: excerpt }
   - { claim: "The primary task is the task an organization must perform to survive.", source: rioch-1975, location: "p. 3", excerpt: "that task which an organization or institution must perform in order to survive", read: excerpt }
-  - { claim: "Rice's directorship shaped a shift toward leadership and authority.", source: rioch-1975, location: "p. 2", excerpt: "to provide members with opportunities to learn about the nature of authority", read: excerpt }
+  - { claim: "Rioch says the first of two major changes under Rice's directorship had to do with leadership and authority.", source: rioch-1975, location: "p. 2", excerpt: "The first has to do with leadership and authority.", read: excerpt }
   - { claim: "The conferences in the US transplanted educational methods developed at the Tavistock Institute.", source: rioch-1975, location: "p. 1", excerpt: "the transplantation of educational methods that had developed within the Tavistock Institute of Human Relations", read: excerpt }
-  - { claim: "Fraher calls Bion the father of the group relations movement.", source: fraher-2002, location: "p. 20", excerpt: "father of the group relations movement", read: excerpt }
+  - { claim: "Fraher writes that Bion is widely regarded as the father of the group relations movement.", source: fraher-2002, location: "p. 20", excerpt: "is widely regarded as the 'father of the group relations movement.'", read: excerpt }
   - { claim: "The Tavistock Institute developed group relations conferences in the late 1950s to study authority issues.", source: fraher-2002, location: "p. 32", excerpt: "developed group relations conferences in the late 1950s", read: excerpt }
-  - { claim: "The tradition was heavily influenced by open systems theory.", source: fraher-2002, location: "p. 28", excerpt: "heavily influenced by what was then a new tradition called open systems theory", read: excerpt }
+  - { claim: "The Tavistock Institute's work was heavily influenced by open systems theory.", source: fraher-2002, location: "p. 28", excerpt: "heavily influenced by what was then a new tradition called open systems theory", read: excerpt }
   - { claim: "Miller noted the influence of Kurt Lewin's research.", source: fraher-2002, location: "p. 28", excerpt: "the influence of other research, such as that of American Kurt Lewin", read: excerpt }
   - { claim: "The Tavistock model moved to the United States in 1965.", source: fraher-2002, location: "p. 10", excerpt: "the transportation of the Tavistock model to the United States in 1965", read: excerpt }
   - { claim: "Conferences in the Tavistock tradition use psychoanalytic and systemic perspectives on boundaries, roles, task and authority.", source: sapochnik-2021, location: "abstract", excerpt: "psychoanalytic and systemic perspectives to bring into focus group dynamics around boundaries, roles, task, and authority", read: abstract }
@@ -44,11 +44,12 @@ claims:
   - { claim: "Rice resisted research at conferences because it might interfere with the here-and-now experience.", source: wallach-2014, location: "research review", excerpt: "resisted doing research at conferences due to its potential interference with the here and now experience", read: abstract }
   - { claim: "Wallach reported in 2014 that conferences had become harder to fill and many US organizations struggled.", source: wallach-2014, location: "abstract", excerpt: "conferences have become increasingly difficult to fill", read: abstract }
   - { claim: "Fraher records that some writers challenged Bion's view that groups are either in work mode or basic assumption mode.", source: fraher-2002, location: "p. 26", excerpt: "challenged Bion's view that groups are either in work mode or basic assumption mode", read: excerpt }
-  - { claim: "Fraher describes Bion's basic assumption modes as central to this background.", source: fraher-2002, location: "pp. 20-25", excerpt: "basic assumption", read: excerpt }
+  - { claim: "Fraher's history describes Bion's three basic assumption modes: dependency, pairing and fight-flight.", source: fraher-2002, location: "p. 25", excerpt: "basic assumption of dependence (baD), basic assumption of pairing (baP), and basic assumption of fight-flight", read: excerpt }
   - { claim: "OFEK has an annual international conference jointly sponsored with the Institute from 1988.", source: miller-2004, location: "abstract", excerpt: "an annual international conference jointly sponsored by the Institute from 1988 onwards", read: abstract }
   - { claim: "Bryson and Asher had trainee psychiatrists attend a one-day conference.", source: bryson-2008, location: "abstract", excerpt: "attended a 1-day experiential group relations conference", read: abstract }
   - { claim: "At nine months, median self-ratings suggested moderate to high impact on learning.", source: bryson-2008, location: "abstract", excerpt: "At 9-month follow-up, median scores were 4, indicating that the conference had a moderate to high impact", read: abstract }
   - { claim: "The learning areas included communication, leadership role, task anxiety and containing projections.", source: bryson-2008, location: "abstract", excerpt: "effective communication, taking up a leadership role, dealing with task-and role-related anxiety, and containing others' psychological projections", read: abstract }
+  - { claim: "The primary task is one of Rice's central concepts.", source: rioch-1975, location: "p. 3", excerpt: "one of Rice's central concepts", read: excerpt }
 working_definition: "Group relations is an approach to experiential learning in which members of a temporary conference study, from their own experience as it happens, how groups and organizations handle authority and leadership."
 definition_tests: { not_circular: pass, not_defined_by_effects_or_causes: pass, says_what_it_is_not_only_what_it_is_not: pass, not_too_broad: pass, not_too_narrow: pass }
 ---
@@ -67,7 +68,7 @@ Miller: a "Leicester conference" is an intensive residential event of experienti
 
 ## Intellectual lineage
 
-Fraher calls Bion the father of the movement and also names Freud, Klein and Rice as shaping the field. Open systems theory had a heavy influence, and Miller noted the influence of Kurt Lewin's research. Sapochnik and Izod describe psychoanalytic and systemic perspectives.
+Fraher writes that Bion is widely regarded as the father of the movement and also names Freud, Klein and Rice as shaping the field. Open systems theory had a heavy influence on the Tavistock Institute's work, and Miller noted the influence of Kurt Lewin's research. Sapochnik and Izod describe psychoanalytic and systemic perspectives.
 
 ## Historical context
 

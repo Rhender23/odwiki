@@ -1,42 +1,27 @@
 ---
 id: person:a-k-rice
-round: 2
-verdict: fail
+round: 3
+verdict: pass
 reviewed: 2026-12-25
 reviewer_model: claude-opus-5-6
 entry_hash: d5c58047e733bc85
-research_hash: 2e69584d05c0bf47
-checks: { definition: pass, claims: fail, summary: pass, sources: pass, coverage: pass, filler: pass }
-claims_checked: 37
-claims_failed: 1
+research_hash: baf8b3353d0fc2e5
+checks: { definition: pass, claims: pass, summary: pass, sources: pass, coverage: pass, filler: pass }
+claims_checked: 38
+claims_failed: 0
 ---
 
 ## Findings
 
-All 37 ledger rows count as checked; 1 failed. The changed rows, the 5 miller-1975 rows, and the 3 neumann-sama-2020 rows left unopened in round 1 were read this round. The rest are unchanged and were confirmed in round 1. All four round 1 failures are fixed. **One ledger excerpt remains to be fixed; no change to the entry is needed.**
+Round 3. The one round 2 failure is fixed. The body of the entry is unchanged since round 2; only the tag "consultant" was dropped.
 
-### Failure
-
-1. **Claims (ledger row on the full name).** The row "Rice's full name was Albert Kenneth Rice, and he was also called Ken Rice" gives this excerpt: 'Albert Kenneth Rice, also called "Ken Rice"'. Those words are not on the Tavistock Institute page. Three readings found no "also called"; a listing of every "Rice" on the page shows the two names in separate sentences. The claim is true, but the excerpt is not a quotation. Replace the one row with these two:
-   - claim: "Rice's full name was Albert Kenneth Rice.", excerpt: "acknowledges and demonstrates Albert Kenneth Rice as both a shaper of the organisation"
-   - claim: "Neumann and Sama also call Rice Ken Rice.", excerpt: "trace Ken Rice's legacy embedded and captured in articles"
-
-### Checks
-
-- **Definition: pass.** Names the person, the institution, and the years, all supported. "Researcher and consultant" is gone.
-- **Claims: fail.** See item 1. The other rows match:
-  - iima-rice: the institute was "set up by Margaret Rioch, Eric Miller and other colleagues", in Rice's memory. Rice joined the Tavistock in 1948 "and worked there until he passed away in 1969".
-  - rioch-1975: "The first has to do with leadership and authority", "More recently the conferences have been described as being about authority", and "a shift in emphasis away from the small group to the institution as a whole", all placed in the years of Rice's directorship.
-  - miller-1975: the "at least one area" and "Considerable regression" wording matches the abstract.
-  - neumann-sama-2020: "an essential co-creator of the fields of study and practice that underpin TIHR's influence" and "a forgotten giant" are on the page.
-- **Summary: pass.** 37 words, all supported.
-- **Sources: pass.** All nine exist. The Tavistock page is by Jean Neumann and Antonio Sama and dated November 11, 2020.
-- **Coverage: pass.** Every sentence and frontmatter fact traces to a claim that the sources support.
+- **Claims: pass.** 38 of 38 rows, 0 failed. The two new rows were checked on the Tavistock Institute page: "This Lunchtime Talk acknowledges and demonstrates Albert Kenneth Rice as both a shaper of the organisation" and "Jean Neumann and Antonio Sama trace Ken Rice's legacy embedded and captured in articles, books and other source documents." Both excerpts are there and support the claims. "An essential co-creator" and "a forgotten giant" were seen again. The other 36 rows are unchanged and carry forward from rounds 1 and 2; their sources were not reopened.
+- **Definition: pass.** Names the person, the institution, and the years, all supported.
+- **Summary: pass.** 37 words, all supported by ledger rows.
+- **Sources: pass.** The Tavistock page matches its citation: title, Jean E. Neumann and Antonio Sama, November 11, 2020. The other eight carry forward.
+- **Coverage: pass.** Every sentence and frontmatter fact traces to a ledger row. The full name and "Ken Rice" now have a row each.
 - **Filler: pass.** The praise in Legacy is attributed.
 
-Notes (not failures):
+Note (not a failure): the Tavistock page announces a lunchtime talk, so "in a talk for the Tavistock Institute" would be more exact than "writing for the Tavistock Institute".
 
-- `tags` still includes "consultant", which no ledger row supports. Consider dropping it.
-- The Tavistock page announces a lunchtime talk. "Writing for the Tavistock Institute" would be more exact as "in a talk for the Tavistock Institute".
-
-Opened this round: https://tavinstitute.org/whats-on/experiences-of-deepening-creative-practice-2-3 (three readings); https://csudh.edu/Assets/csudh-sites/group-relations/documents/preconference-reading/Selections%20from%20Rioch,%201975.pdf ; https://archives.iima.ac.in/faculty/A-K-Rice--Organizational-Behaviour-.html ; OpenAlex abstract for 10.1177/001872677502800403. The three web pages were read through WebFetch, which returns short quotations.
+Opened this round: https://tavinstitute.org/whats-on/experiences-of-deepening-creative-practice-2-3 (WebFetch)

@@ -21,7 +21,7 @@ sources_read:
   - { id: ahn-mclean-2008, tier: secondary, read: excerpt, note: "Journal article outside OD, used for the general meaning of competency." }
 claims:
   - { claim: "Ahn and McLean defined competency as the mixture of knowledge, skill, ability and characteristics associated with high performance in the workplace.", source: ahn-mclean-2008, location: "p. 544", excerpt: "competency as the mixture of knowledge, skill, ability, and characteristics associated with high performance in the workplace", read: excerpt }
-  - { claim: "Ahn and McLean report that a competency approach spread in business and industry through the influence of McClelland (1973), Boyatzis (1982), Spencer and Spencer (1993) and others.", source: ahn-mclean-2008, location: "p. 543", excerpt: "A competency approach has been used in business and industry through the influence of McClelland (1973), Boyatzis (1982)", read: excerpt }
+  - { claim: "Ahn and McLean report that a competency approach has been used in business and industry through the influence of McClelland (1973), Boyatzis (1982), Spencer and Spencer (1993) and others.", source: ahn-mclean-2008, location: "p. 543", excerpt: "A competency approach has been used in business and industry through the influence of McClelland (1973), Boyatzis (1982)", read: excerpt }
   - { claim: "Varney wrote that OD grew out of psychology and sociology.", source: varney-1980, location: "p. 30", excerpt: "Organization development grew out of the academic disciplines of psychology and sociology.", read: full-text }
   - { claim: "Varney wrote that entry to OD was relatively easy because no credentials were required.", source: varney-1980, location: "p. 30", excerpt: "Entry into the profession was relatively easy because no credentials were required.", read: full-text }
   - { claim: "Varney reports that Huse noted little empirical research had been done on OD practitioners and listed eight personal characteristics.", source: varney-1980, location: "p. 31", excerpt: "little empirical research has been done on OD practitioners", read: full-text }
@@ -59,6 +59,10 @@ claims:
   - { claim: "Their validation used reliability testing and factor analyses and interviews with eight subject matter experts.", source: chang-brendel-2025, location: "abstract", excerpt: "reliability testing, exploratory factor analysis, and first-order and second-order confirmatory factor analyses", read: abstract }
   - { claim: "MOST stands for Mastering Organizational and Societal Transformation and is grounded in sociotechnical systems theory.", source: chang-brendel-2025, location: "abstract", excerpt: "Grounded in sociotechnical systems theory", read: abstract }
   - { claim: "MOST is the Mastering Organizational and Societal Transformation framework.", source: chang-brendel-2025, location: "abstract", excerpt: "Mastering Organizational & Societal Transformation (MOST) competency framework", read: abstract }
+  - { claim: "Warrick and Donovan hoped their survey would help answer what OD practitioners need to know, a question facing people who develop OD curricula.", source: warrick-donovan-1979, location: "p. 24", excerpt: "this study will provide useful information in answering the question", read: full-text }
+  - { claim: "The McClelland cited by Ahn and McLean is D. C. McClelland.", source: ahn-mclean-2008, location: "references", excerpt: "McClelland, D. C. (1973). Testing for competence rather than for intelligence.", read: excerpt }
+  - { claim: "The Boyatzis cited by Ahn and McLean is R. Boyatzis.", source: ahn-mclean-2008, location: "references", excerpt: "Boyatzis, R. (1982). The competent manager", read: excerpt }
+  - { claim: "Carey and Varney asked members to state their perception of the classification and relative importance of OD skills.", source: carey-varney-1983, location: "p. 38", excerpt: "asked to state their perception of the classification and relative importance", read: full-text }
 working_definition: "OD competencies are the knowledge, skills, abilities and personal characteristics that a person is held to need in order to practice Organization Development."
 definition_tests: { not_circular: pass, not_defined_by_effects_or_causes: pass, says_what_it_is_not_only_what_it_is_not: pass, not_too_broad: pass, not_too_narrow: pass }
 ---
@@ -113,7 +117,7 @@ Mostly perceptions of what matters. O'Driscoll and Eubanks related behaviors to 
 
 ## Downstream consequences
 
-Lists informed training and self-assessment, such as Warrick and Donovan's scoring form, and program design. A handbook chapter on practitioner competencies reviews the line of studies. Recent work turns lists into an assessment. No named model or method outside practitioner development was traced to the lists.
+Warrick and Donovan printed a scoring form for self-assessment and hoped the survey would help those planning OD training. A handbook chapter on practitioner competencies reviews the line of studies. Recent work turns lists into an assessment. No named model or method outside practitioner development was traced to the lists.
 
 ## Debates and critiques
 

@@ -93,7 +93,7 @@ Espoused theory and theory-in-use are two theories of action: the one a person s
 
 In the 1970s, Argyris began working with Schön and others on a "theory of action" view of behavior [@clark-2021]. The work built on [[person:john-dewey|John Dewey]] and [[person:kurt-lewin|Kurt Lewin]] [@clark-2021]. Argyris and Schön set out theories of practice in 1974 [@houchens-keedy-2009]. These are theories of action tied to the situations of a professional's work [@houchens-keedy-2009].
 
-They gave a theory of action this form: in situation S, to achieve consequence C under certain assumptions, do A [@houchens-keedy-2009].
+They gave a theory of action this form: in situation S, to achieve consequence C under certain assumptions, do A, as quoted by Houchens and Keedy [@houchens-keedy-2009].
 
 ## The two theories
 
@@ -101,13 +101,13 @@ They gave a theory of action this form: in situation S, to achieve consequence C
 
 **Theory-in-use** is what actually governs action [@clark-2021]. It tends to be tacit, and it holds assumptions about oneself, other people and the setting [@smith-2013]. Because it is tacit, it can only be inferred from patterns in observable behavior [@clark-2021].
 
-The two are often at odds [@houchens-keedy-2009]. Argyris wrote that people act inconsistently and do not notice the contradiction between their espoused theory and their theory-in-use [@argyris-1991]. In Smith's account, effectiveness comes from bringing the two into line [@smith-2013].
+The two are often at odds [@houchens-keedy-2009]. Argyris wrote that people act inconsistently and do not notice the contradiction between their espoused theory and their theory-in-use [@argyris-1991]. In Smith's account of Argyris's work, effectiveness comes from bringing the two into line [@smith-2013].
 
 ## A common pattern
 
 One theory-in-use, called [[model:model-i-and-model-ii|Model I]], was found to be nearly universal [@clark-2021]. Argyris described four values that commonly govern theories-in-use: stay in unilateral control, win rather than lose, keep negative feelings down, and act as "rationally" as possible [@argyris-1991].
 
-The distinction also connects to how errors are corrected. [[concept:single-loop-learning|Single-loop learning]] changes actions to better satisfy existing values [@clark-2021].
+[[concept:single-loop-learning|Single-loop learning]] changes actions to better satisfy existing values [@clark-2021].
 
 ## Cases and outcomes
 
@@ -115,4 +115,4 @@ Gary Houchens studied four successful Kentucky school principals to map their th
 
 ## Limitations and critiques
 
-Houchens and Keedy wrote in 2009 that relatively few empirical studies had tested whether the concept holds up [@houchens-keedy-2009]. Mark K. Smith notes that most research on the related models was done by Argyris or associates [@smith-2013]. Viviane Robinson, by contrast, finds that Argyris and Schön's prescriptions rest on detailed empirical study of organizations [@robinson-2001].
+Houchens and Keedy wrote in 2009 that relatively few empirical studies had explored the legitimacy of the related concept of theories of practice [@houchens-keedy-2009]. Mark K. Smith notes that most research on the related models was done by Argyris or associates [@smith-2013]. Viviane Robinson, by contrast, finds that Argyris and Schön's prescriptions rest on detailed empirical study of organizations [@robinson-2001].

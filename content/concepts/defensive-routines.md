@@ -59,7 +59,7 @@ sources:
     issue: "7"
     pages: 973-989
     doi: 10.1108/IJPSM-02-2024-0050
-    url: https://www.emerald.com/ijpsm/article-pdf/39/7/973/11899288/ijpsm-02-2024-0050en.pdf
+    url: https://findresearcher.sdu.dk/ws/files/320915047/ijpsm-02-2024-0050en.pdf
     accessed: 2026-12-25
     verified: true
     consulted: excerpt
@@ -93,11 +93,11 @@ Defensive routines are actions and policies that people and units in an organiza
 
 ## Meaning
 
-Argyris defined them as "any action and policy that individuals and segments of organizations use to avoid embarrassment and threats" [@yang-2025]. The routines prevent people from finding the causes of the threat [@yang-2025]. Kevin Clark describes them as norms, policies, and practices designed to eliminate embarrassment or threat [@clark-2021]. They can hold back learning among individuals, groups, and whole organizations [@clark-2021].
+As quoted by Yumei Yang and colleagues, Argyris defined them in 1993 as "any action and policy that individuals and segments of organizations use to avoid embarrassment and threats" [@yang-2025]. The routines prevent people from finding the causes of the threat [@yang-2025]. Kevin Clark describes them as norms, policies, and practices designed to eliminate embarrassment or threat [@clark-2021]. They can hold back learning among individuals, groups, and whole organizations [@clark-2021].
 
 ## How they work
 
-The routines are tied to a common [[concept:espoused-theory-and-theory-in-use|theory-in-use]] called [[model:model-i-and-model-ii|Model I]] [@clark-2021]. People learn it in childhood, and society reinforces it [@clark-2021].
+The routines are tied to a common [[concept:espoused-theory-and-theory-in-use|theory-in-use]] called [[model:model-i-and-model-ii|Model I]] [@clark-2021]. It appears to be learned in childhood, and society reinforces it [@clark-2021].
 
 People avoid saying what they really think, and threatening subjects become "undiscussable" [@clark-2021]. Errors are stepped around to avoid embarrassment, and the stepping around is itself covered up [@clark-2021]. This can raise defensiveness and strengthen the same habits [@clark-2021].
 
@@ -120,7 +120,7 @@ Clark's account is that learning requires interrupting the routines and making u
 
 Yumei Yang, Davide Secchi, and Fabian Homberg built a scale of the routines as individuals see them [@yang-2025]. It measures rigidity and embarrassment avoidance in individuals, and cover-up and pretense in organizations [@yang-2025]. In their tests, organizational routines went with lower [[concept:psychological-safety|psychological safety]], and individual routines with lower job satisfaction [@yang-2025].
 
-The routines also differ from employee silence [@yang-2025]. Yang and colleagues describe silence as driven mainly by fear. Defensive routines are driven mainly by avoidance, and they also occur among peers [@yang-2025].
+In validity tests, the individual-level routines also differed from employee silence [@yang-2025]. Yang and colleagues describe silence as driven mainly by fear. Defensive routines are driven mainly by avoidance, and they also occur among peers [@yang-2025].
 
 A survey of 358 people in the United Kingdom studied formal rules and [[concept:organizational-learning|organizational learning]] [@yang-2022]. Formal rules went with weaker learning, and defensive routines moderated that effect [@yang-2022].
 
