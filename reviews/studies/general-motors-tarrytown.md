@@ -1,25 +1,30 @@
 ---
 id: study:general-motors-tarrytown
-round: 2
-verdict: fail
-reviewed: 2026-12-11
-reviewer_model: claude-sonnet-5-5
-entry_hash: 4db8af70b9f6b8c5
-research_hash: 41c547d385695200
-checks: { definition: pass, claims: pass, summary: fail, sources: pass, coverage: pass, filler: pass }
-claims_checked: 35
+round: 5
+verdict: pass
+reviewed: 2026-12-25
+reviewer_model: claude-opus-5-6
+entry_hash: 98d192ebebe2871e
+research_hash: 39147b3d51803d01
+checks: { definition: pass, claims: pass, summary: pass, sources: pass, coverage: pass, filler: pass }
+claims_checked: 36
 claims_failed: 0
 ---
 
 ## Findings
 
-Round 2, rechecked from scratch against the sources opened this session.
+Round 5. The entry is unchanged since round 4. Two ledger rows changed, and both were checked against their sources. Every other row carries forward from rounds 2 to 4; those sources were not reopened.
 
-FAIL, summary: "training supervisors and workers to involve employees in decisions." Pauley (1981, p. 12) says only that the union local and management agreed in 1973 to a formal QWL program and brought in a third party to train supervisors and hourly employees. It does not say what the training was for, and it says nothing about involving employees in decisions as the aim of training. Shareef (p. 52) says the whole plant was in participative decision-making by 1977, but not that the training caused or aimed at that. No ledger row supports this purpose. Also, "the local auto workers' union" is not in the ledger for this claim: Pauley says only "the union local". Wikipedia (opened) says most workers were UAW members, so this part is likely true but has no ledger row. Fix: say "the local union and management launched a formal program by 1973, with outside trainers for supervisors and workers", or add a supporting ledger row. Word count (59) is fine.
+### Checks
 
-Passes:
-- Claims: all 35 ledger rows checked, 0 failed. Pauley (TR News 95): early 1970s trouble, hostility, feared closure, truck line move, hourly comments, 1973 program and third-party training, 1974 layoffs, 8 years without a strike, pilot plant, 66 plants. Shareef: "most troubled in 1970", "insensitive dictators" (Guest p. 77), 1977 whole plant in participative decision-making with no Guest citation (so the removal of "drawing on Guest" is correct), 7-1/4% to 2-3% absenteeism, "in December 1978 ... only 32 grievances", upwards of 2,000 seven years earlier, $1.6 million, "did not promise bottom line", "Guest Model". NRC: trim relocation, supervisors asked "Why not ask the workers themselves to get involved in the move?" (the entry's "asked why the workers had not been involved" is a fair paraphrase), "hundreds of suggestions", "considerable progress" (Guest 1979 p. 78 footnote). Kochan, Katz, Mower: most frequently discussed experiments (p. 6-7), faded away (p. 7), "heralded" (p. 85), "apparently" continuing successes (p. 86), 1973 letter of understanding (pp. 84-85). Walton, Bluestone, Katz-Kochan-Gobeille abstract (18 plants, 1970-79, limited support), Wikipedia, GM Authority all confirmed.
-- Coverage: every body sentence traces to a ledger row. fact_sources for setting is present.
-- Definition: opening sentence says what the program was (a QWL effort), where, and when; not circular.
-- Sources: all exist and are described accurately; consulted values match what was readable (Shareef, NRC, Kochan excerpt; Katz abstract).
-- Filler: none found.
+- **Claims: pass.** The new Bluestone excerpt is on p. 8, where the sentence reads "the Committee leaves the actual initiation and implementation of the project to the local management and the local union". It supports the claim. The new Katz, Kochan, and Gobeille row matches the abstract: "strong associations between industrial relations and economic performance measures".
+- **Coverage: pass.** The sentence on 18 plants and strong links, which had no row in round 4, now has one. The abstract gives the 18 plants, the one GM division, and the years 1970 to 1979.
+- **Definition: pass.** Carried forward: it says what the program was, where, and when.
+- **Summary: pass.** Carried forward: unchanged, under 60 words, supported.
+- **Sources: pass.** Carried forward: all nine exist and match their descriptions.
+- **Filler: pass.** Carried forward: none found.
+
+### Opened this round
+
+- https://webapps.ilo.org/public/libdoc/ilo/P/09602/09602(1977-115-1)1-10.pdf (WebFetch, p. 8)
+- https://api.openalex.org/works/doi:10.1177/001979398303700101 (read directly)

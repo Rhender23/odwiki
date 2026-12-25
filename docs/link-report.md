@@ -2,7 +2,7 @@
 
 Generated 2026-12-25 by `npm run links`. Do not edit by hand.
 
-Published entries: 224. Planned entries: 188. Links between entries: 2557.
+Published entries: 225. Planned entries: 187. Links between entries: 2564.
 
 ## Most-wanted pages
 
@@ -58,7 +58,6 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `person:michael-beer`: 1 in, 3 out
 - `person:morton-deutsch`: 0 in, 3 out
 - `person:peter-vaill`: 1 in, 4 out
-- `person:richard-walton`: 1 in, 3 out
 - `person:robert-tannenbaum`: 0 in, 4 out
 - `person:sheldon-davis`: 0 in, 4 out
 - `person:thomas-cummings`: 1 in, 6 out
@@ -75,7 +74,7 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `method:confrontation-meeting`: 1 in, 6 out
 - `method:intergroup-conflict-resolution`: 1 in, 7 out
 - `organization:esalen-institute`: 1 in, 6 out
-- `study:rushton-mining-experiment`: 1 in, 4 out
+- `study:general-motors-tarrytown`: 0 in, 4 out
 - `study:volvo-uddevalla`: 1 in, 6 out
 - `work:open-space-technology-a-users-guide`: 1 in, 3 out
 - `work:the-reflective-practitioner`: 1 in, 2 out
@@ -452,6 +451,11 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `study:esso-od-programs`: Independent evaluation of the programs (Searched web, Crossref, and OpenAlex. Histories by Bennis, French and Bell, and Kleiner were not opened.)
 - `study:esso-od-programs`: Whether the Managerial Grid was developed in these programs (Cai, Fink, and Walker place the Grid's development in Blake and Mouton's Standard Oil consulting but do not name Baton Rouge, Bayway, Baytown, or Lago. Blake and Mouton (1979) say only that Baytown centered on Grid theory. Zand does not name the company.)
 - `study:esso-od-programs`: Whether the Humble Oil field research was part of these programs (Burke's abstract mentions field research at Humble Oil near Houston without naming the sites.)
+- `study:general-motors-tarrytown`: Guest's full name and role (Opened sources call the chronicler only "Professor Guest" and "Dr. Guest." The NRC report (1982) and Shareef (1989) cite Guest (1979), pp. 77-85, but no reference list was opened.)
+- `study:general-motors-tarrytown`: Year the program ended (The formal program began by 1973. No opened source says when it ended or whether it lasted until the plant closed in June 1996.)
+- `study:general-motors-tarrytown`: Who trained the supervisors and workers (Pauley (1981) mentions a third party without naming it.)
+- `study:general-motors-tarrytown`: Number of employees taking part (Shareef (1989, p. 51) gives a figure, but the OCR text is damaged.)
+- `study:general-motors-tarrytown`: Union criticisms of the program (A 1982 Sage article that may discuss Tarrytown could not be opened. No opened critique names the plant.)
 - `study:national-training-laboratory-bethel-1947`: Exact dates and length of the 1947 session (No opened source gives the dates or the number of weeks. A 1947 or 1948 session report was searched for and not found.)
 - `study:national-training-laboratory-bethel-1947`: Number and backgrounds of the 1947 participants (Blake (1995) describes members of the early laboratories in general, not of 1947.)
 - `study:national-training-laboratory-bethel-1947`: Full staff and research observers of the 1947 session (Opened sources name only the three founders as organizers.)

@@ -2,14 +2,14 @@
 id: study:general-motors-tarrytown
 title: General Motors Tarrytown
 slug: general-motors-tarrytown
-summary: The General Motors Tarrytown program was a quality of work life effort at a troubled assembly plant in New York. Managers and the local auto workers' union launched it formally by 1973, training supervisors and workers to involve employees in decisions. It became a widely discussed early worker participation case, though its reported gains come mainly from one account.
+summary: The General Motors Tarrytown program was a quality of work life effort at a troubled assembly plant in New York. The local union and management launched a formal program by 1973, with outside help to train supervisors and hourly employees. It became one of the most frequently discussed early quality of work life experiments.
 aliases: [GM Tarrytown, Tarrytown plant, Tarrytown QWL, North Tarrytown Assembly]
 domains: [od]
 tags: [history, participation, labor-management]
-status: draft
+status: published
 created: 2026-12-11
-updated: 2026-12-11
-review: { status: automated, last_reviewed: 2026-12-11, reviewer: automated }
+updated: 2026-12-25
+review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }
 moderation: { locked: false }
 researchers: []
 researcher_names: []
@@ -19,19 +19,17 @@ same_as: []
 fact_sources:
   setting: [wikipedia-north-tarrytown, pauley-1981]
 gaps:
-  - item: Full citation of Guest's 1979 account of the program
-    note: The NRC report (1982) and Shareef (1989) cite Guest (1979) with page numbers 77-85, but no reference list giving its title, journal, and volume was opened. The article itself was not found online.
-  - item: Full name and role of Guest, the program's chronicler
+  - item: Guest's full name and role
     field: researcher_names
-    note: Opened sources call him only "Professor Guest" and "Dr. Guest."
-  - item: Years the program ran and how it ended
+    note: Opened sources call the chronicler only "Professor Guest" and "Dr. Guest." The NRC report (1982) and Shareef (1989) cite Guest (1979), pp. 77-85, but no reference list was opened.
+  - item: Year the program ended
     field: years
     note: The formal program began by 1973. No opened source says when it ended or whether it lasted until the plant closed in June 1996.
-  - item: Identity of the outside party that trained supervisors and workers
+  - item: Who trained the supervisors and workers
     note: Pauley (1981) mentions a third party without naming it.
   - item: Number of employees taking part
     note: Shareef (1989, p. 51) gives a figure, but the OCR text is damaged.
-  - item: Union-side critiques of the program
+  - item: Union criticisms of the program
     note: A 1982 Sage article that may discuss Tarrytown could not be opened. No opened critique names the plant.
 sources:
   - id: pauley-1981
@@ -140,15 +138,15 @@ The General Motors Tarrytown program was a [[concept:quality-of-work-life|qualit
 
 ## Design and setting
 
-Pauley described deep hostility between management and the union, frequent strikes, and very high absenteeism. Many feared GM would shut the plant down [@pauley-1981]. Shareef called it one of the company's most troubled plants in 1970 [@shareef-1989]. He quoted Guest's 1979 account that employees saw their foremen as insensitive dictators [@shareef-1989].
+Rhoda Pauley described deep hostility between management and the union, frequent strikes, and very high absenteeism. Many feared GM would shut the plant down [@pauley-1981]. Shareef called it one of the company's most troubled plants in 1970 [@shareef-1989]. Shareef quoted Guest's 1979 account that employees saw their foremen as insensitive dictators [@shareef-1989].
 
-According to Pauley, change began when the truck assembly line was moved to another plant. For the first time, hourly employees were asked to comment on posted changes [@pauley-1981]. In one case, the relocation of trim departments, two production supervisors asked why the workers had not been involved in the planning [@nrc-1982]. By 1973 the union local and management had agreed on a formal QWL program. They brought in a third party to help train supervisors and hourly employees [@pauley-1981]. Shareef reports that by 1977 the entire plant was involved in [[concept:participation|participative]] decision-making [@shareef-1989].
+According to Pauley, change began when the truck assembly line was moved to another plant. For the first time, hourly employees were asked to comment on posted changes [@pauley-1981]. In one case, the relocation of trim departments, two production supervisors proposed asking the workers themselves to get involved in the move [@nrc-1982]. By 1973 the union local and management had agreed on a formal QWL program. They brought in a third party to help train supervisors and hourly employees [@pauley-1981]. Shareef reports that by 1977 the entire plant was involved in [[concept:participation|participative]] decision-making [@shareef-1989].
 
 The plant program sat inside a national agreement. In the 1973 national negotiations, the United Auto Workers (UAW) proposed a joint effort on the quality of worklife, and GM agreed by letter [@bluestone-1977]. A UAW-GM National Committee to Improve the Quality of Worklife was set up to develop joint experiments and projects [@bluestone-1977]. The committee left the running of a plant project to local management and the local union [@bluestone-1977].
 
 ## Findings
 
-The reported results come mainly from Guest's 1979 account, as cited by later writers. Shareef reports from it that absenteeism fell from 7.25 percent to between 2 and 3 percent [@shareef-1989]. In December 1978, there were 32 grievances on the docket. Seven years earlier, more than 2,000 had been filed [@shareef-1989]. Shareef gives the program's cost as $1.6 million [@shareef-1989].
+Later writers report results from an account by Guest, published in 1979 [@shareef-1989] [@nrc-1982]. Shareef reports from it that absenteeism fell from 7.25 percent to between 2 and 3 percent [@shareef-1989]. In December 1978, there were 32 grievances on the docket. Seven years earlier, more than 2,000 had been filed [@shareef-1989]. Shareef gives the program's cost as $1.6 million [@shareef-1989].
 
 On the trim relocation, a National Research Council report quotes a passage from Guest's account. It says the workers made hundreds of suggestions and many were adopted [@nrc-1982]. Pauley reported in 1981 that the program and the plant survived temporary layoffs in 1974. The plant had not had a strike or work stoppage in eight years. It was also selected as a pilot plant to build a new model [@pauley-1981].
 
@@ -162,8 +160,8 @@ GM closed the plant in June 1996 and dismissed its 2,100 workers [@gm-authority-
 
 Kochan, Katz, and Mower wrote that the Tarrytown program was "heralded" as reducing absentee and grievance rates and improving worker attitudes [@kochan-katz-mower-1984]. They wrote that there "apparently" were continuing successes at Tarrytown [@kochan-katz-mower-1984]. They also noted that many highly visible early programs faded away by the late 1970s [@kochan-katz-mower-1984].
 
-A study of 18 plants in one GM division from 1970 to 1979 found strong links between industrial relations and economic performance. It found only limited support for the idea that QWL efforts improve both [@katz-kochan-gobeille-1983]. Its abstract does not name individual plants. Shareef noted that Guest's study did not promise bottom-line results from the QWL effort [@shareef-1989].
+A study of 18 plants in one GM division from 1970 to 1979 found strong links between industrial relations and economic performance. It found only limited support for the idea that QWL efforts improve both [@katz-kochan-gobeille-1983]. Shareef noted that Guest's study did not promise bottom-line results from the QWL effort [@shareef-1989].
 
 ## Significance
 
-Richard Walton wrote that the dramatic turnaround at Tarrytown in the mid-1970s helped stimulate local managers and union officials to sponsor QWL or employee involvement activities [@walton-1985]. He added that after GM saw the potential of its joint QWL program with the UAW, it signed a neutrality clause in 1976 [@walton-1985]. The National Research Council report cited the Tarrytown experience as showing that considerable progress had been made [@nrc-1982]. Shareef called the approach a "Guest Model" that became a prototype for introducing QWL [@shareef-1989].
+[[person:richard-walton|Richard Walton]] wrote that the dramatic turnaround at Tarrytown in the mid-1970s helped stimulate local managers and union officials to sponsor QWL or employee involvement activities [@walton-1985]. Walton added that after GM saw the potential of its joint QWL program with the UAW, it signed a neutrality clause in 1976 [@walton-1985]. The National Research Council report cited the Tarrytown experience as showing that considerable progress had been made [@nrc-1982]. Shareef called the approach a "Guest Model" that became a prototype for introducing QWL [@shareef-1989].

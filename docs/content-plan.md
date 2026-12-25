@@ -248,6 +248,7 @@ Runs do not choose by hand. `npm run workflow -- pick` applies the order below a
 - concept:internal-and-external-consulting
 - concept:od-competencies
 - person:morton-deutsch
+- study:general-motors-tarrytown
 
 ## Phase 10: Directory
 
@@ -318,7 +319,7 @@ Expand case studies in two ways.
 1. **Landmark cases as entries.** Documented OD interventions, field experiments, and projects, built as `study` entries after Phase 4, which already lists 14. A case entry states the setting, the intervention, what was measured, what happened, and what critics say, all from sources read. Candidates below are topic names only; each must be confirmed to exist and be sourced before it is built.
 2. **Cases and outcomes on method and model pages.** Each method and model entry gets a short "Cases and outcomes" section that lists documented uses, each citing a study entry or a source read. Add the section when an entry is built or reworked, never as a separate sweep over published pages.
 
-Candidates: study:general-motors-tarrytown, study:lordstown-assembly-plant, study:scanlon-plan-cases, study:quality-of-working-life-programs, study:menninger-foundation-od-projects, study:sears-change-program, study:procter-and-gamble-work-systems
+Candidates: study:lordstown-assembly-plant, study:scanlon-plan-cases, study:quality-of-working-life-programs, study:menninger-foundation-od-projects, study:sears-change-program, study:procter-and-gamble-work-systems
 
 ## Expansion steps (when fewer than 60 items remain)
 

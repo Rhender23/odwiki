@@ -2,12 +2,12 @@
 
 Generated 2026-12-25 by `npm run audit`. Do not edit by hand.
 
-Entries: 224. With no flags: 45.
+Entries: 225. With no flags: 45.
 
 | Flag | Count |
 | --- | --- |
 | Citation needed | 12 |
-| Gaps | 406 |
+| Gaps | 411 |
 | Uncited passages | 19 |
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |
@@ -1102,6 +1102,14 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Independent evaluation of the programs
 - Gaps: Whether the Managerial Grid was developed in these programs
 - Gaps: Whether the Humble Oil field research was part of these programs
+
+### `study:general-motors-tarrytown`
+
+- Gaps: Guest's full name and role
+- Gaps: Year the program ended
+- Gaps: Who trained the supervisors and workers
+- Gaps: Number of employees taking part
+- Gaps: Union criticisms of the program
 
 ### `study:harwood-studies`
 
