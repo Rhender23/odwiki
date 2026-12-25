@@ -6,7 +6,7 @@ summary: 'The Bridges transition model describes what people go through inside w
 aliases: [Bridges model, Managing Transitions model, Three phases of transition]
 domains: [od]
 tags: [change]
-status: draft
+status: published
 created: 2026-12-25
 updated: 2026-12-25
 review: { status: automated, last_reviewed: 2026-12-25, reviewer: automated }
