@@ -39,7 +39,7 @@ claims:
   - { claim: "Phase 5 emphasizes strong interpersonal collaboration to overcome the red-tape crisis.", source: greiner-1998, location: "Phase 5", excerpt: "emphasizes strong interpersonal collaboration in an attempt to overcome the red-tape crisis.", read: full-text }
   - { claim: "Evolutionary periods tend to be short in fast-growing industries.", source: greiner-1998, location: "body", excerpt: "evolutionary periods tend to be relatively short in fast-growing industries", read: full-text }
   - { claim: "Managers are tempted to skip phases out of impatience.", source: greiner-1998, location: "body", excerpt: "it is tempting to skip phases out of impatience", read: full-text }
-  - { claim: "The author called it no cookie cutter solution or panacea.", source: greiner-1998, location: "commentary", excerpt: "It is not a cookie cutter solution or panacea.", read: full-text }
+  - { claim: "The author called it no cookie-cutter solution or panacea.", source: greiner-1998, location: "commentary", excerpt: "It is not a cookie-cutter solution or panacea.", read: full-text }
   - { claim: "The phases are five in number and only approximations.", source: greiner-1998, location: "body", excerpt: "The phases outlined here are merely five in number and are still only approximations.", read: full-text }
   - { claim: "Greiner advised knowing where you are in the developmental sequence.", source: greiner-1998, location: "body", excerpt: "Know where you are in the developmental sequence.", read: full-text }
   - { claim: "A sixth phase may be evolving in which growth depends on extra-organizational solutions.", source: greiner-1998, location: "commentary", excerpt: "A sixth phase may be evolving in which growth depends on the design of extra-organizational solutions.", read: full-text }
@@ -55,6 +55,7 @@ claims:
   - { claim: "Greiner received an MBA from Harvard Business School and a DBA in 1966.", source: wikipedia-greiner, location: "Academic background", excerpt: "received an MBA followed by a DBA in 1966.", read: full-text }
   - { claim: "In Phase 3, freedom breeds a parochial attitude.", source: greiner-1998, location: "Phase 3", excerpt: "Freedom breeds a parochial attitude.", read: full-text }
   - { claim: "Greiner's commentary says the Phase 5 crisis is realizing there is no internal solution.", source: greiner-1998, location: "commentary", excerpt: "one of realizing that there is no internal solution", read: full-text }
+  - { claim: "The five phases are named creativity, direction, delegation, coordination and collaboration.", source: greiner-1998, location: "exhibit The Five Phases of Growth and phase headings", excerpt: "Phase 1: Creativity. Phase 2: Direction. Phase 3: Delegation. Phase 4: Coordination. Phase 5: Collaboration.", read: full-text }
 working_definition: "A stage model that describes organizational growth as a series of phases, each a calm period of evolution followed by a revolutionary crisis over how the organization is managed."
 definition_tests: { not_circular: pass, not_defined_by_effects_or_causes: pass, says_what_it_is_not_only_what_it_is_not: pass, not_too_broad: pass, not_too_narrow: pass }
 ---
@@ -65,7 +66,7 @@ A model of organizational growth as alternating evolution and revolution across 
 
 ## Definitions compared
 
-Greiner describes a sequence of developmental phases that companies tend to pass through, distinguished by dominant themes (creativity, direction, delegation, coordination, collaboration); each begins with evolution and ends in revolution [greiner-1998]. It applies to organizations, mainly companies; its features are phases, evolution and revolution; it changes over the organization's life. Phelps and colleagues treat it as one of the life cycle models that picture growth in organismic terms [phelps-2007]. Frezatti and colleagues test it as a set of developmental stages with crises [frezatti-2026]. The working definition names the genus (stage model), subject (organizational growth) and differentia (alternating evolution and revolution), without effects.
+Greiner describes a sequence of developmental phases that companies tend to pass through, distinguished by dominant themes (creativity, direction, delegation, coordination, collaboration); each begins with evolution and ends in revolution [greiner-1998]. It applies to organizations, mainly companies; its features are phases, evolution and revolution; it changes over the organization's life. Phelps and colleagues describe life cycle models that picture growth in organismic terms, without naming Greiner in the abstract [phelps-2007]. Frezatti and colleagues test it as a set of developmental stages with crises [frezatti-2026]. The working definition names the genus (stage model), subject (organizational growth) and differentia (alternating evolution and revolution), without effects.
 
 ## Word history
 
@@ -85,11 +86,11 @@ Published in Harvard Business Review in 1972, written mainly with industrial and
 
 ## Scope and boundaries
 
-Meant for growing organizations, chiefly companies. The author says it is not a cookie cutter solution and that the five phases are approximations. Growth rate of the industry affects speed. No opened passage addresses nonprofit or public bodies. It is a general pattern to be read against a particular case.
+Meant for growing organizations, chiefly companies. The author says it is not a cookie-cutter solution and that the five phases are approximations. Growth rate of the industry affects speed. No opened passage addresses nonprofit or public bodies. It is a general pattern to be read against a particular case.
 
 ## Neighboring concepts
 
-It is one organizational life cycle model among several reviewed by Phelps and colleagues. Punctuated equilibrium also alternates long stable periods with upheaval but is a separate theory; no opened source compares them directly, so the entry does not. Organization design concerns choosing the arrangements; this model concerns when they stop fitting.
+Phelps and colleagues review organizational life cycle models, which also picture growth as stages; the abstract does not name Greiner. Punctuated equilibrium also alternates long stable periods with upheaval but is a separate theory; no opened source compares them directly, so the entry does not. Organization design concerns choosing the arrangements; this model concerns when they stop fitting.
 
 ## Theoretical fit
 

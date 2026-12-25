@@ -71,7 +71,7 @@ sources:
     consulted: full-text
 ---
 
-The Greiner growth model is a stage model of [[concept:organization-design|organizational]] growth. It describes a series of phases, each a period of steady evolution followed by a period of turmoil, a revolution, over how the organization is managed [@greiner-1998]. Larry E. Greiner published it in "Evolution and Revolution as Organizations Grow" in *Harvard Business Review* in 1972 [@greiner-1998]. The journal reprinted the article in 1998 with a commentary by Greiner [@greiner-1998].
+The Greiner growth model is a stage model of organizational growth. It describes a series of phases, each a period of steady evolution followed by a period of turmoil, a revolution, over how the organization is managed [@greiner-1998]. Larry E. Greiner published it in "Evolution and Revolution as Organizations Grow" in *Harvard Business Review* in 1972 [@greiner-1998]. The journal reprinted the article in 1998 with a commentary by Greiner [@greiner-1998].
 
 ## The idea
 
@@ -95,7 +95,7 @@ In the first phase, the activities that built the company become the problem as 
 
 ## Using the model
 
-Greiner advised managers to know where their organization stands in the sequence [@greiner-1998]. Greiner also warned that impatience tempts managers to skip phases [@greiner-1998]. The author called the model no "cookie cutter solution or panacea" and said the five phases were only approximations [@greiner-1998].
+Greiner advised managers to know where their organization stands in the sequence [@greiner-1998]. Greiner also warned that impatience tempts managers to skip phases [@greiner-1998]. The author called the model no "cookie-cutter solution or panacea" and said the five phases were only approximations [@greiner-1998].
 
 ## Later revisions
 
@@ -103,7 +103,7 @@ In 1998, Greiner wrote that an earlier speculation, that "psychological saturati
 
 ## Evidence and criticism
 
-The model belongs to a family of life cycle models that picture organizations moving through stages from birth to maturity [@phelps-2007]. Robert Phelps, Richard Adams, and John Bessant reviewed that literature [@phelps-2007]. They report arguments that life cycle assumptions, that growth is linear, sequential, deterministic, and invariant, do not apply to organizations [@phelps-2007].
+Life cycle models of organizations also picture growth as a series of stages, from birth to maturity [@phelps-2007]. Robert Phelps, Richard Adams, and John Bessant reviewed that literature [@phelps-2007]. They report arguments that life cycle assumptions, that growth is linear, sequential, deterministic, and invariant, do not apply to organizations [@phelps-2007].
 
 A 2026 study tested the model on 131 Brazilian family businesses, chosen without random sampling [@frezatti-2026]. It found crises that accumulated and overlapped across stages, which challenges the idea of a strict sequence [@frezatti-2026]. Fit with the stages varied, especially in the creativity and direction phases [@frezatti-2026]. The authors still judged the model useful, with adjustments for non-linear crises [@frezatti-2026].
 

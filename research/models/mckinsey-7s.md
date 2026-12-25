@@ -17,6 +17,7 @@ sources_read:
   - { id: dahlgaard-park-2013, tier: tertiary, read: excerpt, note: "Signed SAGE encyclopedia entry; only the opening was visible." }
   - { id: collins-2024, tier: secondary, read: abstract, critical: true, note: "Peer-reviewed critical history of In Search of Excellence, the book that popularized the framework; does not test the 7-S itself." }
   - { id: wikipedia-7s, tier: tertiary, read: full-text, note: "Crowd-edited article flagged by Wikipedia for cleanup." }
+  - { id: wikipedia-in-search-of-excellence, tier: tertiary, read: full-text, critical: true, note: "Crowd-edited article on the book; used only for the reported Rosenzweig objection." }
 claims:
   - { claim: "In 1977 McKinsey's work on strategy was based in New York.", source: peters-2011, location: "body", excerpt: "A major project on business strategy (the hottest of topics in 1977) had its home port in New York.", read: excerpt }
   - { claim: "Peters was assigned to study organization effectiveness and implementation issues.", source: peters-2011, location: "body", excerpt: "organization effectiveness' and 'implementation issues", read: excerpt }
@@ -55,7 +56,7 @@ claims:
   - { claim: "The study's bivariate tests did not control for other variables.", source: chmielewska-2022, location: "Limitations", excerpt: "The use of bivariate tests of significance rather than multivariate models can be counted as a study limitation", read: full-text }
   - { claim: "Collins argues the excellence project had a profound and enduring impact on management education.", source: collins-2024, location: "abstract", excerpt: "the excellence project has had a profound and enduring impact on management education", read: abstract }
   - { claim: "Collins argues it persists because critics and educators failed to engage with the practices of the firms called excellent.", source: collins-2024, location: "abstract", excerpt: "critics and educators have failed to engage meaningfully with the managerial practices of those organizations vaunted as 'excellent'.", read: abstract }
-  - { claim: "Wikipedia reports Phil Rosenzweig's criticism that studying already successful companies cannot identify what makes them perform.", source: wikipedia-7s, location: "In Search of Excellence", excerpt: "not possible to identify the traits that make a company perform simply by studying already-performing companies", read: full-text }
+  - { claim: "Wikipedia reports Phil Rosenzweig's criticism that studying already successful companies cannot identify what makes them perform.", source: wikipedia-in-search-of-excellence, location: "The halo effect", excerpt: "not possible to identify the traits that make a company perform simply by studying already-performing companies", read: full-text }
   - { claim: "The model is most often used to assess and monitor changes in an organization's internal situation.", source: wikipedia-7s, location: "lead", excerpt: "most often used as an organizational analysis tool to assess and monitor changes in the internal situation", read: full-text }
 working_definition: "A framework that describes an organization as seven interdependent elements, strategy, structure, systems, shared values, skills, staff, and style, to be considered together."
 definition_tests: { not_circular: pass, not_defined_by_effects_or_causes: pass, says_what_it_is_not_only_what_it_is_not: pass, not_too_broad: pass, not_too_narrow: pass }
@@ -111,7 +112,7 @@ The framework organized In Search of Excellence and appeared in The Art of Japan
 
 ## Debates and critiques
 
-Collins questions the excellence project's claims about firms; Wikipedia reports Rosenzweig's objection that studying winners cannot identify causes. Both concern the book more than the framework. Sources disagree on timing and on the definition of style. No direct test of the framework itself was found.
+Collins questions the excellence project's claims about firms; Wikipedia's article on the book reports Rosenzweig's objection that studying winners cannot identify causes [wikipedia-in-search-of-excellence]. Both concern the book more than the framework. Sources disagree on timing and on the definition of style. No direct test of the framework itself was found.
 
 ## Open questions
 

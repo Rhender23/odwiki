@@ -50,6 +50,8 @@ claims:
   - { claim: "People concerns the skills needed.", source: kates-galbraith-2007, location: "Figure 1.1, p. 3", excerpt: "What skillls are needed?", read: excerpt }
   - { claim: "Galbraith was at Wharton from 1974 to 1978.", source: wikipedia-galbraith, location: "Biography", excerpt: "From 1974 to 1978 he was professor at the Wharton School of the University of Pennsylvania", read: full-text }
   - { claim: "Galbraith was at USC Marshall from 1986 to 1995.", source: wikipedia-galbraith, location: "Biography", excerpt: "from 1986 to 1995 professor of clinical management at the USC Marshall School of Business", read: full-text }
+  - { claim: "Jay Galbraith created the Star Model.", source: kates-galbraith-2007, location: "author biography, p. xvi", excerpt: "creator of the widely used Star Model", read: excerpt }
+  - { claim: "Alignment among the parts is fundamental to the Star Model.", source: kates-galbraith-2007, location: "p. 3", excerpt: "The idea of alignment is fundamental to the Star Model.", read: excerpt }
 working_definition: "A framework for organization design that treats strategy, structure, processes, rewards, and people as five connected policy areas to be fitted to one another."
 definition_tests: { not_circular: pass, not_defined_by_effects_or_causes: pass, says_what_it_is_not_only_what_it_is_not: pass, not_too_broad: pass, not_too_narrow: pass }
 ---

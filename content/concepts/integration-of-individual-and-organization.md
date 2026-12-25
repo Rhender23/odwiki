@@ -114,7 +114,7 @@ In 1924, [[person:mary-parker-follett|Mary Parker Follett]] wrote about integrat
 
 In *Personality and Organization* (1957), Argyris concluded that the needs of a healthy personality and the requirements of formal organization are at odds [@argyris-1957]. Argyris called this a fundamental incongruence between the organization's demands and healthy people's needs [@argyris-1957]. The larger the gap, the larger the disturbance it creates [@argyris-1957].
 
-People adapt in ways that can deepen the problem [@argyris-1957]. Some form informal groups to reduce their dependence on management [@argyris-1957]. Others respond with apathy and disinterest, which leads management to act in ways that reinforce dependence [@argyris-1957]. These responses do not relieve the underlying problem [@openstax-ob].
+People adapt in ways that can deepen the problem [@argyris-1957]. Some form informal groups to reduce their dependence on management [@argyris-1957]. Others respond with apathy and disinterest, which leads management to act in ways that reinforce dependence [@argyris-1957]. A textbook account adds that group actions such as strikes and quota restrictions do not relieve the underlying problem [@openstax-ob].
 
 Argyris used the idea of **fusion**: the best joint expression of the individual and the organization [@argyris-1957]. Reaching it, Argyris argued, calls for "reality-centered" leadership that diagnoses the situation before acting [@argyris-1957]. Argyris suggested job enlargement and leadership centered on employees [@sappington-1972]. A study quoted in the 1957 book describes job enlargement as combining two or more separate jobs into one [@argyris-1957].
 

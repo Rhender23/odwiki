@@ -2,7 +2,7 @@
 id: model:mckinsey-7s
 title: McKinsey 7-S Framework
 slug: mckinsey-7s
-summary: The McKinsey 7-S Framework describes an organization as seven linked elements, all starting with S, such as strategy, structure, and shared values. Tom Peters, Robert Waterman, and others developed it, and it first appeared in print in 1980. It is used to look beyond the organization chart.
+summary: The McKinsey 7-S Framework describes an organization as seven linked elements, all starting with S, such as strategy, structure, and shared values. Tom Peters, Robert Waterman, and others developed it, and it first appeared in print in 1980. It is most often used to assess and monitor changes inside an organization.
 aliases: [7-S Framework, 7S model, McKinsey 7S Framework, Seven S model]
 domains: [od]
 tags: [structure, culture]
@@ -79,6 +79,16 @@ sources:
     accessed: 2026-12-25
     verified: true
     consulted: full-text
+  - id: wikipedia-in-search-of-excellence
+    type: web
+    authors: [Wikipedia contributors]
+    year: 2026
+    title: "In Search of Excellence"
+    container: Wikipedia
+    url: https://en.wikipedia.org/wiki/In_Search_of_Excellence
+    accessed: 2026-12-25
+    verified: true
+    consulted: full-text
 ---
 
 The McKinsey 7-S Framework describes an organization as seven interdependent elements: strategy, structure, systems, shared values, skills, staff, and style [@peters-2011; @chmielewska-2022]. Its point is that all of them matter, with no order of precedence among them [@peters-2011]. It first appeared in print in June 1980, in "Structure Is Not Organization" by Robert Waterman, Tom Peters, and Julien Phillips in *Business Horizons* [@peters-2011].
@@ -115,7 +125,7 @@ Malgorzata Chmielewska and colleagues used the framework to study public hospita
 
 ## Criticism
 
-*In Search of Excellence*, which included the framework, has drawn criticism [@peters-2011; @wikipedia-7s]. David Collins argues that the excellence project has had a lasting effect on management education [@collins-2024]. Collins says it persists partly because critics and teachers did not examine the actual practices of the firms held up as "excellent" [@collins-2024]. Phil Rosenzweig has objected that studying companies already known to perform well cannot show what makes them perform, as reported by Wikipedia [@wikipedia-7s].
+*In Search of Excellence*, which included the framework [@peters-2011], has drawn criticism [@collins-2024]. David Collins argues that the excellence project has had a lasting effect on management education [@collins-2024]. Collins says it persists because critics and teachers did not examine the actual practices of the firms held up as "excellent" [@collins-2024]. Phil Rosenzweig has objected that studying companies already known to perform well cannot show what makes them perform, as reported by Wikipedia [@wikipedia-in-search-of-excellence].
 
 ## See also
 

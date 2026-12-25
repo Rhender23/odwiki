@@ -114,7 +114,7 @@ Colleagues paid tribute to Galbraith in the *Journal of Organization Design* in 
 
 ## Cases and outcomes
 
-One practitioner in the tributes, Brent Oberholtzer, reported using the model to make sure a fix did not cause other organizational problems [@obel-snow-2014]. Researchers also use it as a lens. A 2019 review used it to analyze 19 papers on sustainable business models [@lemus-aguilar-2019].
+One practitioner in the tributes, Brent Oberholtzer, reported using the model to make sure a fix did not cause other organizational problems [@obel-snow-2014]. One 2019 review used it as a lens to analyze 19 papers on sustainable business models [@lemus-aguilar-2019].
 
 ## Limits
 
