@@ -16,7 +16,9 @@ family: culture
 related: [concept:organizational-culture, model:schein-culture-model, person:edgar-schein]
 fact_sources:
   introduced: [johnson-1989]
-gaps: []
+gaps:
+  - item: First publication of the cultural web
+    note: "The 1989 Cranfield paper credits a 1987 work by Johnson with illustrating the idea; the 1987 book was not opened."
 sources:
   - id: johnson-1992
     type: article

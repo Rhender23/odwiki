@@ -13,7 +13,9 @@ review: { status: automated, last_reviewed: 2026-12-26, reviewer: automated }
 moderation: { locked: false }
 family: dialogic
 related: [concept:dialogic-od, method:appreciative-inquiry, person:kenneth-gergen, person:david-cooperrider, person:donald-schon, person:gervase-bushe]
-gaps: []
+gaps:
+  - item: First use of the term in Organization Development
+    note: "No opened source dates the first use of generativity in OD."
 sources:
   - id: gergen-1978
     type: article
@@ -134,7 +136,7 @@ Generativity, in [[concept:organization-development|Organization Development]], 
 
 ## Origins
 
-In 1978, the social psychologist [[person:kenneth-gergen|Kenneth Gergen]] argued that much social theory lacked generative potency: the capacity to challenge prevailing assumptions and offer alternative ways of acting [@gergen-1978]. Gergen traced the lack to positivist habits, such as giving most weight to facts, demanding verification, and recommending a detached manner [@gergen-1978]. Generative theory, freed from those demands, could sustain value commitments and reshape social life [@gergen-1978].
+In 1978, [[person:kenneth-gergen|Kenneth Gergen]] argued that much social theory lacked generative potency: the capacity to challenge prevailing assumptions and offer alternative ways of acting [@gergen-1978]. Gergen traced the lack to positivist habits, such as giving most weight to facts, demanding verification, and recommending a detached manner [@gergen-1978]. Generative theory, freed from those demands, could sustain value commitments and reshape social life [@gergen-1978].
 
 [[person:donald-schon|Donald Schon]] wrote about *generative metaphor*, a process that carries a frame from one area of experience to another and brings new perspectives into being [@schon-1979]. For Schon, metaphor shapes how people make sense of reality and set the problems they later try to solve [@schon-1979]. Richard Coyne and Adrian Snodgrass give an example from Schon's account: seeing social services as fragmented makes coordination look like the remedy [@coyne-snodgrass-1995]. They report that Schon advised spelling out such a metaphor and examining whether its assumptions fit [@coyne-snodgrass-1995].
 
@@ -144,7 +146,7 @@ In 1978, the social psychologist [[person:kenneth-gergen|Kenneth Gergen]] argued
 
 Bushe argues that positive emotion is not enough for transformational change, and that generativity is a key lever in such change [@bushe-2013]. Appreciative inquiry, in this account, can be a generative process, build generative capacity, and produce generative outcomes [@bushe-2013]. Bushe suggests raising generativity through the choice of topics and questions, and through conversations and action [@bushe-2013].
 
-Danielle Zandee describes inquiry with generative capacity as able to interrupt habitual practice and inspire new action [@zandee-2013]. Zandee presents generativity as an interplay of open-endedness and connectedness [@zandee-2013].
+Danielle Zandee writes that appreciative inquiry aims to create knowledge with the generative capacity to interrupt habitual practice and inspire new action [@zandee-2013]. Zandee presents generativity as an interplay of open-endedness and connectedness [@zandee-2013].
 
 ## In management theory
 
@@ -152,7 +154,7 @@ Jean Bartunek and Chelsea Lei apply the idea to theorizing in management. Genera
 
 ## Cases and outcomes
 
-Marine Miglianico and colleagues reviewed quasi-experimental studies of appreciative inquiry in workplaces [@miglianico-2026]. They found that it can improve team-oriented behaviors and performance, but may have no specific effect on generativity [@miglianico-2026].
+Marine Miglianico and colleagues reviewed experimental and quasi-experimental studies of appreciative inquiry in workplaces [@miglianico-2026]. They found that it can improve team-oriented behaviors and performance, but may have no specific effect on generativity [@miglianico-2026].
 
 ## Limits and critiques
 

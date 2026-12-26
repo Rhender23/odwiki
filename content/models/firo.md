@@ -2,8 +2,8 @@
 id: model:firo
 title: FIRO theory
 slug: firo
-summary: FIRO theory explains how people act toward each other through three needs, to be included, to share control, and to feel close. The psychologist Will Schutz introduced it in 1958. It concerns groups and teams. The validity of its questionnaire, FIRO-B, is disputed.
-aliases: [FIRO, Fundamental Interpersonal Relations Orientation, FIRO-B]
+summary: "FIRO theory explains how people act toward each other through three needs: inclusion, control, and affection. The psychologist Will Schutz introduced it in 1958. It began as a theory about pairs of people and has also been used with groups. The validity of its questionnaire, FIRO-B, is disputed."
+aliases: [FIRO, Fundamental Interpersonal Relations Orientation]
 domains: [od]
 tags: [groups, interpersonal-behavior]
 status: draft
@@ -165,7 +165,7 @@ Crossing the three needs with the expressed and wanted sides gives six variables
 Schutz described three kinds of compatibility between people [@keyton-1989]:
 
 - **Reciprocal:** how far each person's behavior satisfies what the other wants [@keyton-1989].
-- **Originator:** how preferences for starting or receiving a behavior fit between partners [@keyton-1989].
+- **Originator:** how preferences for starting or receiving a behavior fit between partners [@keyton-1989]. It requires that one person wants to start a behavior as much as the other wants to receive it [@spitzberg-lane-1983].
 - **Interchange:** agreement on how much involvement, authority structure, and closeness there should be [@keyton-1989].
 
 Schutz proposed that the more compatible a group's members are, the more cohesive the group will be [@keyton-1989].

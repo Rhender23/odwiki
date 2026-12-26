@@ -244,6 +244,51 @@ claims:
   location: abstract, Findings
   excerpt: advances made to the original French and Raven power taxonomy have not been incorporated into the management
   read: abstract
+- claim: "In the 1950s, social power became a central theme of Tuesday evening seminars at the center (the decade)"
+  source: raven-1992
+  location: p. 7
+  excerpt: "the emphasis on group influence continued at the Research Center for Group Dynamics"
+  read: full-text
+- claim: "Dorwin Cartwright gave the group's efforts a unifying direction"
+  source: raven-1992
+  location: p. 9
+  excerpt: "Dorwin Cartwright recognized our collective efforts and offered a unifying direction in his SPSSI Presidential Address"
+  read: full-text
+- claim: "Festinger noted that people may comply without privately accepting a change"
+  source: raven-1992
+  location: p. 10
+  excerpt: "social influence in behavior will occur even though the influenced person would not privately accept that change"
+  read: full-text
+- claim: "Raven points to research on group decision as part of the background"
+  source: raven-1992
+  location: p. 5
+  excerpt: "encouraging the members to discuss the need for change, and then to arrive at a group decision to change"
+  read: full-text
+- claim: "Raven wrote that the pair had discussed informational influence from the start"
+  source: raven-1992
+  location: p. 10
+  excerpt: "We called that informational influence."
+  read: full-text
+- claim: "Legitimate, expert, and referent power leave change dependent without the need for surveillance"
+  source: raven-1992
+  location: p. 11
+  excerpt: "in which surveillance was unimportant, but where resulting changes were still socially dependent"
+  read: full-text
+- claim: "Coercion and reward produce dependent change where surveillance matters; information produces independent change"
+  source: raven-1992
+  location: p. 11
+  excerpt: "coercive and reward, in which the change was socially dependent and where surveillance was important, and one, information, which was socially independent"
+  read: full-text
+- claim: "Information could be presented directly or indirectly"
+  source: raven-1992
+  location: p. 16
+  excerpt: "information can sometimes be more effective if it is presented indirectly"
+  read: full-text
+- claim: "French and Raven developed the five-fold typology in 1959"
+  source: podsakoff-schriesheim-1985
+  location: abstract
+  excerpt: "the five-fold typology developed by French and Raven in 1959"
+  read: abstract
 working_definition: The bases of social power are a typology that sorts one agent's potential to influence a person by what that potential rests on in the relationship, such as rewards, punishments, rightful claims, identification, knowledge, or information.
 definition_tests:
   not_circular: pass

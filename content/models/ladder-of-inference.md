@@ -2,7 +2,7 @@
 id: model:ladder-of-inference
 title: Ladder of inference
 slug: ladder-of-inference
-summary: The ladder of inference is a model of how a person moves, step by step, from what they can observe to what they conclude and do. Chris Argyris developed it as a tool of action science. People use it to show the data behind a judgment so that others can check it.
+summary: The ladder of inference is a model of how a person moves, step by step, from what they can observe to what they conclude and do. Chris Argyris developed it, and it is a tool of action science. People use it to show the data behind a judgment so that others can check it.
 aliases: [Argyris's ladder of inference]
 domains: [od]
 tags: [learning, communication]
@@ -127,7 +127,7 @@ Beliefs also feed back into what people notice. D'Eon writes that beliefs determ
 
 ## Why people climb it
 
-[[model:model-i-and-model-ii|Model I]] is Argyris's name for a common theory of action. Under it, high-level inferences are often formed automatically and accepted as obvious [@clark-2021]. Argyris wrote that [[concept:defensive-routines|defensive reasoning]] leads people to keep private the premises, inferences, and conclusions that shape their behavior [@argyris-1991]. Argyris also wrote that people can be taught to recognize the reasoning they use when they design and carry out actions [@argyris-1991].
+[[model:model-i-and-model-ii|Model I]] is the name Argyris and colleagues gave to a theory-in-use, a theory that actually governs what people do, which they found nearly universal when people faced challenging interpersonal issues [@clark-2021]. Under it, high-level inferences are often formed automatically and accepted as obvious [@clark-2021]. Argyris wrote that defensive reasoning leads people to keep private the premises, inferences, and conclusions that shape their behavior [@argyris-1991]. Argyris also wrote that people can be taught to recognize the reasoning they use when they design and carry out actions [@argyris-1991].
 
 ## Using the ladder
 

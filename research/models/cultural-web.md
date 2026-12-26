@@ -60,27 +60,27 @@ claims:
   read: excerpt
 - claim: Rituals and routines provide a program for how members respond
   source: johnson-1992
-  location: p. 30
+  location: p. 29
   excerpt: the rituals of organizational life which provide a programme for the way members respond to given situations
   read: excerpt
 - claim: Control systems and rewards mark out important areas of activity
   source: johnson-1992
-  location: p. 30
+  location: p. 29
   excerpt: The more formalized control systems and rewards which delineate the important areas of activity focus.
   read: excerpt
 - claim: Stories embed the present in organizational history
   source: johnson-1992
-  location: p. 30
+  location: p. 29
   excerpt: The stories told which embed the present in organizational history.
   read: excerpt
 - claim: Symbols such as logos, offices, cars and titles serve as shorthand
   source: johnson-1992
-  location: p. 30
+  location: p. 29
   excerpt: organizational symbols such as logos, offices, cars and titles which become a short-hand representation
   read: excerpt
 - claim: The most powerful managerial group is closely associated with the paradigm
   source: johnson-1992
-  location: p. 30
+  location: p. 29
   excerpt: the most powerful managerial grouping in the organization are those most closely associated
   read: excerpt
 - claim: The web can be used as a device for a culture audit
@@ -90,7 +90,7 @@ claims:
   read: excerpt
 - claim: Change calls first for surfacing what is taken for granted
   source: johnson-1992
-  location: p. 34
+  location: p. 35
   excerpt: the first implication is the importance of surfacing that which is taken for granted
   read: excerpt
 - claim: Strategy can move out of line with the environment, called strategic drift
@@ -103,20 +103,20 @@ claims:
   location: p. 31, Table 1
   excerpt: Attempts to shift the strategy towards a fashion offering were painfully slow.
   read: excerpt
-- claim: The paper gives cases of a consultancy partnership and a regional newspaper as well as a retailer
+- claim: "One of Johnson's cases is a consultancy partnership"
   source: johnson-1992
-  location: pp. 31-33, Table 1
-  excerpt: managers' belief that "we are a newspaper" dominating the change debate
+  location: "p. 31"
+  excerpt: "Company B is a consultancy partnership linked to an accountancy firm."
   read: excerpt
-- claim: Johnson draws the paradigm definition on Schein's work on culture
+- claim: "Another of Johnson's cases is a regional newspaper business"
   source: johnson-1992
-  location: p. 29, footnote 3
-  excerpt: paradigm definition draws on E. H. Schein, Organizational Culture and Leadership
+  location: "p. 31"
+  excerpt: "Company C is a regional newspaper business operating in a market"
   read: excerpt
-- claim: Johnson attributes logical incrementalism to J. B. Quinn
+- claim: "Johnson draws the paradigm definition on Schein's work on culture"
   source: johnson-1992
-  location: p. 28
-  excerpt: Logical incrementalism is attributed to J. B. Quinn
+  location: "p. 29; reference 3: E. H. Schein, Organizational Culture and Leadership, p. 6, Jossey Bass (1986)"
+  excerpt: "deeper level of basic assumptions and beliefs that are shared by members of an organization"
   read: excerpt
 - claim: A 1989 paper says Johnson had illustrated in 1987 how artefacts and systems support the paradigm
   source: johnson-1989
@@ -143,10 +143,10 @@ claims:
   location: abstract
   excerpt: on the one hand, a simple, clear presentation of cultural elements and on the other, a complex integration of several approaches
   read: abstract
-- claim: Culture research distinguishes integration, differentiation, and fragmentation views
+- claim: Culture research includes a fragmentation view, centred on ambiguity and inconsistency, beside integration and differentiation views
   source: mcdonald-foster-2013
   location: abstract
-  excerpt: an integration view ... a differentiation view ... a fragmentation view
+  excerpt: "a fragmentation view which centres on ambiguity and inconsistencies in organisational practices"
   read: abstract
 - claim: McDonald and Foster examined which views the web has been aligned with and how it could serve others
   source: mcdonald-foster-2013

@@ -47,7 +47,7 @@ claims:
   - { claim: "Bartunek and Lei say theorizing with generative capacity challenges guiding assumptions, addresses fundamental questions, fosters reconsideration and stimulates new approaches.", source: bartunek-lei-2023, location: "abstract", excerpt: "challenges guiding assumptions, addresses fundamental questions, fosters reconsideration of existing knowledge, and stimulates new approaches", read: abstract }
   - { claim: "They say its generativity is shown in its use by others.", source: bartunek-lei-2023, location: "abstract", excerpt: "Its generativity is shown in its use by others.", read: abstract }
   - { claim: "They say truly generative theorizing is very difficult to accomplish.", source: bartunek-lei-2023, location: "abstract", excerpt: "While truly generative theorizing is very difficult to accomplish, it is a worthwhile aspiration.", read: abstract }
-  - { claim: "Miglianico and colleagues reviewed quasi-experimental studies of appreciative inquiry at work, listing generativity among four purported outcomes.", source: miglianico-2026, location: "abstract", excerpt: "four main purported AI outcomes in organizations (generativity, engagement and performance", read: abstract }
+  - { claim: "Miglianico and colleagues reviewed experimental and quasi-experimental studies of appreciative inquiry at work, listing generativity among four purported outcomes.", source: miglianico-2026, location: "abstract", excerpt: "four main purported AI outcomes in organizations (generativity, engagement and performance", read: abstract }
   - { claim: "Their review suggests appreciative inquiry can influence team-oriented behaviors and performance but may have no specific effect on generativity.", source: miglianico-2026, location: "abstract", excerpt: "can positively influence team‐oriented behaviours and performance, but may have no specific effect on generativity", read: abstract }
   - { claim: "Erikson coined generativity in 1950 to mean a concern for establishing and guiding the next generation.", source: wikipedia-generativity, location: "lead", excerpt: "coined by the psychoanalyst Erik Erikson in 1950 to denote \"a concern for establishing and guiding the next generation.\"", read: full-text }
 working_definition: "In Organization Development, the quality of an idea, image, theory, or process of opening up new ways of seeing a situation and new options for action that people want to take up."
@@ -117,7 +117,7 @@ A new image or metaphor reframes a situation, making options visible that people
 
 ## Evidence
 
-Bushe cites research and experiences that positivity is not sufficient and generativity matters. A review of quasi-experimental studies found appreciative inquiry may have no specific effect on generativity. The evidence for generativity as a cause of change is limited and no meta-analysis was found.
+Bushe cites research and experiences that positivity is not sufficient and generativity matters. A review of experimental and quasi-experimental studies found appreciative inquiry may have no specific effect on generativity. The evidence for generativity as a cause of change is limited and no meta-analysis was found.
 
 ## Downstream consequences
 

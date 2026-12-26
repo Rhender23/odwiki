@@ -49,6 +49,9 @@ claims:
   - { claim: "Participants rated the workshop favorably and as effective for understanding the model; the results are self-reports.", source: schlegel-2020, location: "abstract", excerpt: "Both cohorts felt the workshop was effective in helping them understand the concept of the Ladder of Inference", read: abstract }
   - { claim: "Sakata and colleagues used the ladder to understand intensive care staff views of a patient positioning technology.", source: sakata-2024, location: "abstract", excerpt: "We used Argyris’ Ladder of Inference", read: abstract }
   - { claim: "They identified two main ladders, one seeing support for quality improvement and one seeing tampering and workarounds.", source: sakata-2024, location: "abstract", excerpt: "another which inferred it leads to tampering and individual workarounds", read: abstract }
+  - { claim: "Argyris and colleagues identified a general theory-in-use that they called Model I.", source: clark-2021, location: "p. 37", excerpt: "identified a general theory-in-use that they called Model I", read: excerpt }
+  - { claim: "Model I was found nearly universal when people faced challenging interpersonal issues.", source: clark-2021, location: "p. 37", excerpt: "Model I was found to be nearly universal", read: excerpt }
+  - { claim: "Theories-in-use are the theories that actually govern what people do.", source: clark-2021, location: "p. 36", excerpt: "theories-in-use are the theories that actually govern our actions", read: excerpt }
 working_definition: "The ladder of inference is a model that represents a person's reasoning as successive steps of inference, from directly observable data through the meanings added to it, to conclusions and action."
 definition_tests: { not_circular: pass, not_defined_by_effects_or_causes: pass, says_what_it_is_not_only_what_it_is_not: pass, not_too_broad: pass, not_too_narrow: pass }
 ---

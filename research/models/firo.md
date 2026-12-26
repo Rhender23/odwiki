@@ -69,6 +69,7 @@ claims:
   - { claim: "Youngs found a third component, social withdrawal, in some of the openness items.", source: youngs-2013, location: "abstract", excerpt: "capture a third substantive component of the interpersonal domain, Social Withdrawal", read: abstract }
   - { claim: "Schutz noted Horney's moving away from, against and toward people correspond to inclusion, control and affection.", source: spitzberg-lane-1983, location: "Interpersonal Needs", excerpt: "'moving against people' corresponds to the control area", read: excerpt }
   - { claim: "FIRO-B is a self-report measure of how an individual characteristically relates to other people.", source: keyton-1989, location: "need areas", excerpt: "is a self-report measure of how", read: excerpt }
+  - { claim: "Originator compatibility requires that one person wants to initiate a behavior as much as the other wants to receive it.", source: spitzberg-lane-1983, location: "Interpersonal Needs", excerpt: "one person will desire to initiate behavior as much as another person wants to receive it", read: excerpt }
 working_definition: "A theory that accounts for how people act toward one another in terms of three interpersonal needs (inclusion, control, and affection, later openness), each both expressed toward others and wanted from them."
 definition_tests: { not_circular: pass, not_defined_by_effects_or_causes: pass, says_what_it_is_not_only_what_it_is_not: pass, not_too_broad: pass, not_too_narrow: pass }
 ---

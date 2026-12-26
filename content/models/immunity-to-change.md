@@ -147,13 +147,13 @@ The process is an application of Kegan's constructive-developmental theory, an a
 
 Deborah Helsing, Annie Howell, Kegan, and Lahey described a development program for school leaders and followed one participant's growth [@helsing-2008].
 
-Jonathan Reams, who used the method in teaching and consulting, saw mixed effects in coursework and judged work with a client a success [@reams-2009]. Reams reports that the original four-column design gave good results for only 60 to 70 percent of people, and that 30 to 40 percent did not reach a useful big assumption [@reams-2009].
+Jonathan Reams, who used the method in teaching and consulting, saw mixed effects in coursework and judged work with a client a success [@reams-2009]. Reams relays figures from Kegan and Lahey's 2009 book. The original four-column design gave really good results for only 60 to 70 percent of people [@reams-2009]. Also, 30 to 40 percent did not reach a really useful big assumption [@reams-2009].
 
 In interviews with eight coaches, Reams and Juliane Reams found signs that clients moved toward a more detached, self-authoring way of thinking [@reams-2015]. The study did not hear from clients directly or measure longer-term effects on behavior [@reams-2015].
 
 ## Critiques
 
-Sofia Kjellström examined the process in university and organizational settings and found that some participants were unwilling or unable to take part adequately [@kjellstrom-2009]. Kjellström argued that it probably assumes that growth toward greater mental complexity is always good, and that its demands can put people "in over their heads" [@kjellstrom-2009]. Kjellström recommended voluntary, well-informed participation, a developmental view built into the process, and openness to the chance that the organization also needs to change [@kjellstrom-2009].
+Sofia Kjellström examined the process in university and organizational settings and found that some participants were unwilling or unable to take part adequately [@kjellstrom-2009]. Kjellström argued that it probably assumes that growth toward greater mental complexity is always good, and that its demands can put people "in over their heads" [@kjellstrom-2009]. In 2009, Kjellström reported finding no studies that tested its effectiveness [@kjellstrom-2009]. Kjellström recommended voluntary, well-informed participation, a developmental view built into the process, and openness to the chance that the organization also needs to change [@kjellstrom-2009].
 
 ## Related ideas
 

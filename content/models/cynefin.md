@@ -133,7 +133,7 @@ Clear and complicated situations are called ordered, because cause and effect ar
 - **Clear (then called simple):** Cause and effect are clear to everyone. Leaders sense the facts, categorize, and respond [@snowden-boone-2007].
 - **Complicated:** Cause and effect are linked, but not everyone can see how, and there may be several right answers. Leaders sense, analyze, and respond [@snowden-boone-2007].
 - **Complex:** Right answers cannot be dug out in advance. Patterns emerge from experiments that can safely fail. Leaders probe, sense, and respond [@snowden-boone-2007].
-- **Chaotic:** Cause and effect shift constantly and cannot be determined. Leaders act first to restore order, sense where stability is, and work to move the situation toward complexity [@snowden-boone-2007].
+- **Chaotic:** Cause and effect shift constantly and cannot be determined. Leaders act first to establish order, sense where stability is, and work to move the situation toward complexity [@snowden-boone-2007].
 - **Confusion (then called disorder):** It is unclear which of the other four applies. The way out is to break the situation into parts and place each in one of them [@snowden-boone-2007].
 
 ## Movement between domains
@@ -148,6 +148,6 @@ Kempermann applied it to biomedical research, arguing that complex problems ther
 
 ## Limits and critiques
 
-Simon French, an operational research scholar, describes the contexts as not entirely distinct, with soft boundaries [@french-2015]. French judges that the framework says little that is new, while giving an intuitive backdrop for discussing methods of analysis [@french-2015].
+Simon French, writing in an operational research journal, describes the contexts as not entirely distinct, with soft boundaries [@french-2015]. French judges that the framework says little that is new, while giving an intuitive backdrop for discussing methods of analysis [@french-2015].
 
 Other reported criticisms are that it is difficult and confusing, needs a firmer foundation, and covers too few kinds of context [@wikipedia-cynefin]. Terms such as *known*, *sense*, and *categorize* have also been called ambiguous [@wikipedia-cynefin]. Joseph Firestone and Mark McElroy argue that it is a model of sensemaking rather than a full model of knowledge management [@wikipedia-cynefin].
