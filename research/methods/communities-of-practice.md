@@ -2,14 +2,72 @@
 id: method:communities-of-practice
 kind: method
 living: false
-status: in-progress
-researcher_model: ""
-researched: 2026-12-25
-searches: []
-sources_read: []
-claims: []
-working_definition: ""
-definition_tests: { not_circular: fail, not_defined_by_effects_or_causes: fail, says_what_it_is_not_only_what_it_is_not: fail, not_too_broad: fail, not_too_narrow: fail }
+status: complete
+researcher_model: claude-sonnet-5-6
+researched: 2026-12-26
+searches:
+  - { where: OpenAlex, query: "Evolution of Wenger's concept of community of practice" }
+  - { where: OpenAlex, query: "Organizational learning and communities-of-practice toward a unified view" }
+  - { where: OpenAlex, query: "communities of practice critique power Lave Wenger constructive critique" }
+  - { where: OpenAlex, query: "Use of communities of practice in business and health care sectors systematic review" }
+  - { where: web search, query: "Wenger-Trayner introduction to communities of practice" }
+  - { where: web search, query: "Cultivating Communities of Practice seven principles HBS Working Knowledge" }
+  - { where: Crossref, query: "Cultivating communities of practice Wenger McDermott Snyder" }
+sources_read:
+  - { id: wenger-brief, tier: primary, read: full-text, note: "Wenger's own short introduction; advocate account." }
+  - { id: brown-duguid-1991, tier: primary, read: abstract, note: "Early organizational application; abstract only." }
+  - { id: wenger-snyder-2006, tier: primary, read: abstract, note: "Wenger and Snyder chapter abstract; advocate." }
+  - { id: li-2009a, tier: secondary, read: full-text, critical: true, note: "Peer-reviewed critical review of the concept's evolution; health-sector interest." }
+  - { id: li-2009b, tier: secondary, read: full-text, critical: true, note: "Peer-reviewed systematic review." }
+  - { id: omidvar-2013, tier: secondary, read: abstract, note: "Interview abstract." }
+  - { id: paasivaara-2014, tier: secondary, read: abstract, note: "Single-company case study." }
+  - { id: hbswk-cultivating, tier: secondary, read: full-text, note: "Harvard Business School Working Knowledge article on cultivation; names no authors." }
+  - { id: hodkinson-2004, tier: secondary, read: abstract, critical: true, note: "Critical paper; abstract only." }
+  - { id: hannington-2023, tier: secondary, read: full-text, critical: true, note: "Viewpoint from a decolonial standpoint; authors state their own position." }
+claims:
+  - { claim: "Lave and Wenger coined the term while studying apprenticeship as a learning model.", source: wenger-brief, location: "introduction", excerpt: "Anthropologist Jean Lave and I coined the term while studying apprenticeship as a learning model.", read: full-text }
+  - { claim: "Wenger defines communities of practice as groups sharing a concern or passion for something they do.", source: wenger-brief, location: "definition", excerpt: "Communities of practice are groups of people who share a concern or a passion for something they do", read: full-text }
+  - { claim: "Wenger names three characteristics: domain, community, practice.", source: wenger-brief, location: "characteristics", excerpt: "The domain, The community, The practice", read: full-text }
+  - { claim: "Members develop a shared repertoire of resources.", source: wenger-brief, location: "practice", excerpt: "They develop a shared repertoire of resources", read: full-text }
+  - { claim: "Developing it takes time and sustained interaction.", source: wenger-brief, location: "practice", excerpt: "This takes time and sustained interaction.", read: full-text }
+  - { claim: "Learning may be the reason for the community or incidental.", source: wenger-brief, location: "definition", excerpt: "learning can be the reason the community comes together or an incidental outcome of member's interactions", read: full-text }
+  - { claim: "Not everything called a community is a community of practice.", source: wenger-brief, location: "characteristics", excerpt: "Not everything called a community is a community of practice.", read: full-text }
+  - { claim: "A website alone is not one.", source: wenger-brief, location: "community", excerpt: "A website in itself is not a community of practice", read: full-text }
+  - { claim: "The origin and primary use of the concept has been in learning theory.", source: wenger-brief, location: "origins", excerpt: "the origin and primary use of the concept has been in learning theory", read: full-text }
+  - { claim: "Businesses adopted the concept most readily.", source: wenger-brief, location: "applications", excerpt: "The concept has been adopted most readily by people in business", read: full-text }
+  - { claim: "The concept was introduced by Lave and Wenger in Situated Learning in 1991.", source: omidvar-2013, location: "abstract", excerpt: "Since its introduction by Jean Lave and Etienne Wenger in Situated Learning: Legitimate Peripheral Participation in 1991", read: abstract }
+  - { claim: "Wenger-Trayner identifies three phases of the theory.", source: omidvar-2013, location: "abstract", excerpt: "identifies three phases through which this theory has evolved", read: abstract }
+  - { claim: "The 1991 work centered on novices and experts and newcomers forming a professional identity.", source: li-2009a, location: "abstract", excerpt: "the interactions between novices and experts, and the process by which newcomers create a professional identity", read: full-text }
+  - { claim: "Lave and Wenger used midwives, meat cutters and tailors learning on site.", source: li-2009a, location: "1991 section", excerpt: "how midwives, meat cutters, and tailors learned their skills onsite", read: full-text }
+  - { claim: "In 1998 Wenger bounded it by mutual engagement, joint enterprise and shared repertoire.", source: li-2009a, location: "1998 section", excerpt: "bounded by three interrelated dimensions: mutual engagement, joint enterprise, and a shared repertoire", read: full-text }
+  - { claim: "In 1998 the focus shifted to personal growth and individuals trajectories of participation.", source: li-2009a, location: "abstract", excerpt: "the focus had shifted to personal growth and the trajectory of individuals' participation within a group", read: full-text }
+  - { claim: "In 2002 it was applied as a management tool for competitiveness.", source: li-2009a, location: "conclusions", excerpt: "it became a management tool for improving an organization's competitiveness", read: full-text }
+  - { claim: "The 2002 definition names a concern, problems or passion about a topic.", source: li-2009a, location: "2002 section", excerpt: "groups of people who share a concern, a set of problems, or a passion about a topic", read: full-text }
+  - { claim: "Li and colleagues report tension between individual growth and the organization bottom line.", source: li-2009a, location: "conclusions", excerpt: "The tension between satisfying individuals' needs for personal growth versus the organization's bottom line", read: full-text }
+  - { claim: "Li and colleagues say the 1998 indicators had no validated measure.", source: li-2009a, location: "1998 section", excerpt: "because no validated measure has been used, the results are difficult to interpret", read: full-text }
+  - { claim: "The term appeared in business literature in the mid-1990s.", source: li-2009b, location: "results", excerpt: "The term CoP emerged in business literature in the mid-1990s.", read: full-text }
+  - { claim: "In health care it was often a label for groups and teams.", source: li-2009b, location: "results", excerpt: "was often used as a label for groups and teams, rather than a social learning concept", read: full-text }
+  - { claim: "No health sector paper met criteria for quantitative analysis of effectiveness.", source: li-2009b, location: "effectiveness", excerpt: "We did not find any paper in the health sector that met the eligibility criteria for the quantitative analysis", read: full-text }
+  - { claim: "No dominant trend in how the concept is operationalized.", source: li-2009b, location: "conclusion", excerpt: "There is no dominant trend in how the CoP concept is operationalized in the business and health sectors", read: full-text }
+  - { claim: "Brown and Duguid argued job descriptions mask learning generated in informal communities of practice.", source: brown-duguid-1991, location: "abstract", excerpt: "conventional descriptions of jobs mask not only the ways people work, but also significant learning and innovation generated in the informal communities-of-practice", read: abstract }
+  - { claim: "Wenger and Snyder describe groups informally bound by shared expertise and passion.", source: wenger-snyder-2006, location: "abstract", excerpt: "groups of people informally bound together by shared expertise and passion for a joint enterprise", read: abstract }
+  - { claim: "They present it as a form that complements existing structures.", source: wenger-snyder-2006, location: "abstract", excerpt: "a new organizational form is emerging that promises to complement existing structures", read: abstract }
+  - { claim: "The HBS Working Knowledge article sets out seven principles.", source: hbswk-cultivating, location: "principles", excerpt: "From our experience we have derived seven principles:", read: full-text }
+  - { claim: "The first principle is design for evolution.", source: hbswk-cultivating, location: "principles", excerpt: "Design for evolution. Open a dialogue between inside and outside perspectives. Invite different levels of participation.", read: full-text }
+  - { claim: "The remaining principles concern spaces, value, familiarity and rhythm.", source: hbswk-cultivating, location: "principles", excerpt: "Develop both public and private community spaces. Focus on value. Combine familiarity and excitement. Create a rhythm for the community.", read: full-text }
+  - { claim: "Ericsson organization of 400 people in 40 Scrum teams at three sites adopted communities of practice.", source: paasivaara-2014, location: "abstract", excerpt: "a large organization within Ericsson with 400 persons in 40 Scrum teams at three sites adopted the use of Communities of Practice", read: abstract }
+  - { claim: "It had over 20 communities.", source: paasivaara-2014, location: "abstract", excerpt: "The organization had over 20 CoPs", read: abstract }
+  - { claim: "Data came from 52 interviews and observation.", source: paasivaara-2014, location: "abstract", excerpt: "52 semi-structured interviews on two sites, and longitudinal non-participant observation", read: abstract }
+  - { claim: "The authors found communities central to the success of the agile change there.", source: paasivaara-2014, location: "abstract", excerpt: "CoPs became a central mechanism behind the success of the large-scale agile implementation in the case organization", read: abstract }
+  - { claim: "Success factors include a good topic, a passionate leader, agenda and decision authority.", source: paasivaara-2014, location: "abstract", excerpt: "a good topic, passionate leader, proper agenda, decision making authority, open community", read: abstract }
+  - { claim: "Hodkinson argues the analysis needs wider social and economic inequality.", source: hodkinson-2004, location: "abstract", excerpt: "incorporate wider issues of social and economic inequalities beyond the actual site of learning", read: abstract }
+  - { claim: "Hodkinson argues power differentials in access to learning should be included.", source: hodkinson-2004, location: "abstract", excerpt: "the impact of power differentials in relation to access to learning", read: abstract }
+  - { claim: "Workplace learning can promote poor or unethical practice.", source: hodkinson-2004, location: "abstract", excerpt: "workplace learning processes can be very effective in promoting poor or unethical practice", read: abstract }
+  - { claim: "Hannington and Govender ask what happens when experts hold colonial views.", source: hannington-2023, location: "article", excerpt: "What happens if the experts modelling knowledge hold colonial views", read: full-text }
+  - { claim: "Legitimate peripheral participation is a move to full membership through gradual acquisition of knowledge and skills.", source: hannington-2023, location: "article", excerpt: "a move from legitimate peripheral participation to full membership through the gradual acquisition of knowledge and skills", read: full-text }
+  - { claim: "Communities of practice may also empower marginalized communities.", source: hannington-2023, location: "article", excerpt: "CoPs may also offer an avenue to empower marginalised communities by incorporating previously silenced views", read: full-text }
+working_definition: "A community of practice is a group of people who share a domain of interest and a practice, and who interact over time so that members learn how to do it from one another."
+definition_tests: { not_circular: pass, not_defined_by_effects_or_causes: pass, says_what_it_is_not_only_what_it_is_not: pass, not_too_broad: pass, not_too_narrow: pass }
 ---
 
 ## Scope plan
@@ -36,64 +94,72 @@ definition_tests: { not_circular: fail, not_defined_by_effects_or_causes: fail, 
 
 ## Definitions compared
 
-TODO: Every major definition, side by side and attributed. For each: what kind of thing it calls the concept, what it applies to (person, group, organization), essential features, dimensions, stability. End with the working definition and why it passes the tests.
+Wenger (brief introduction): groups sharing a concern or passion for something they do, learning as they interact; features domain, community, practice. Wenger and Snyder (chapter abstract): people informally bound by shared expertise and passion for a joint enterprise. Wenger 1998 as summarized by Li and colleagues: mutual engagement, joint enterprise, shared repertoire. 2002: shared concern, problems, or passion about a topic. All treat it as a group; it changes over time. The working definition names the group, the shared domain and practice, and continuing interaction; it excludes interest groups with no practice and teams bound only by a task. Li and colleagues find the later distinctions thin.
 
 ## Word history
 
-TODO: Who coined the term, first known use, the field and meaning it was borrowed from (if any), and how the meaning shifted. Aliases and older names.
+Wenger says Lave and Wenger coined the term while studying apprenticeship as a learning model. Their 1991 book Situated Learning introduced the concept (Omidvar and Kislov). Li and Grimshaw and colleagues say the term reached business literature in the mid-1990s. Wenger notes the phenomenon is older than the name.
 
 ## Intellectual lineage
 
-TODO: The earlier ideas, disciplines, and thinkers it grew from.
+The concept grew from the study of apprenticeship and situated learning, with examples of midwives, meat cutters, and tailors (Li and colleagues). Wenger says social scientists used versions of it for analysis before. Brown and Duguid drew on ethnographic studies of workplace practice.
 
 ## Historical context
 
-TODO: When and where it emerged, at which institutions, and what problem it was answering.
+It arose as a learning theory, about 1991, then moved into organizations as knowledge management drew attention. Brown and Duguid argued that job descriptions hide how people work and learn. Wenger says business adopted the concept most readily. Li and colleagues date its arrival in business writing to the middle of that decade.
+
 
 ## Development over time
 
-TODO: Key works in order, revisions, and splits.
+1991: novices, experts, and identity. 1998: participation, identity, and three dimensions. 2002: a management tool, with domain, community, and practice. Later: landscapes of practice (Pyrko and colleagues; Omidvar and Kislov on three phases). Li and colleagues document these divergences. Wenger and Snyder presented it as a new organizational form.
+
 
 ## Scope and boundaries
 
-TODO: Where the concept applies and where it does not.
+A neighborhood or website alone does not qualify (Wenger). In health care, the label was often used for groups and teams (Li and colleagues). Learning may be the purpose or a by-product of interaction. The same source says not everything called a community counts.
+
 
 ## Neighboring concepts
 
-TODO: How it differs from the concepts it is most often confused with.
+The working definition separates it from groups with no shared practice, including teams bound only by a task. Li and colleagues find the later distinctions thin. Brown and Duguid link the two. Li and colleagues find the 2002 distinctions from project teams and interest communities vague.
 
 ## Theoretical fit
 
-TODO: The theory it belongs to and the assumptions that come with it.
+It belongs to social theories of learning, where learning occurs through participation. Hannington and Govender describe situated learning theory as social constructivist and tie it to legitimate peripheral participation, the move from the edge to full membership. Wenger says its primary use has been in learning theory.
+
 
 ## Mechanism, measurement, and practice
 
-TODO: How it works, how it has been measured, how it is used.
+Newcomers take part peripherally and move toward full membership. Organizations cultivate communities; a Harvard Business School Working Knowledge article gives seven principles. Li and colleagues note that the 1998 indicators had no validated measure. Wenger names a shared repertoire built through sustained interaction.
+
 
 ## Evidence
 
-TODO: What empirical support exists and how strong it is (a meta-analysis outweighs a case study).
+Li and colleagues found no health-sector study that met criteria for quantitative analysis of effectiveness, and no dominant trend in how the concept is put into practice. Paasivaara and Lassenius report a single case at Ericsson based on interviews and observation.
 
 ## Downstream consequences
 
-TODO: Later concepts, methods, and practices it led to, and its spread into everyday language.
+The concept spread into business, health care, and education, and became a knowledge management tool. Wenger and colleagues developed landscapes of practice. Researchers in software development applied it to large agile organizations (Paasivaara and Lassenius). Li and colleagues report its spread from business into health care.
+
 
 ## Debates and critiques
 
-TODO: Competing views, each cited. Where sources disagree, say so.
+Hodkinson asks for more attention to inequality, power, and poor practice. Hannington and Govender raise colonial bias in expert modelling. Li and colleagues report tension between personal growth and organizational goals, and vagueness in definitions. Hannington and Govender also see potential to include silenced views.
+
 
 ## Open questions
 
-TODO: What no source you opened can settle. These become gaps on the page.
+Measured effect of cultivating communities on organizational performance. Whether cultivated groups behave like the emergent ones first described.
 
 ## Proposed links and relations
 
-TODO: Entries to link and relation fields to fill, each with the supporting source.
+concept:organizational-learning (Brown and Duguid); concept:learning-organization. Both are existing entries that treat learning in organizations.
+
 
 ## Procedure
 
-TODO
+The Harvard Business School Working Knowledge article advises designing for evolution, opening dialogue between inside and outside perspectives, inviting different levels of participation, developing public and private spaces, focusing on value, combining familiarity and excitement, and creating a rhythm. Paasivaara and Lassenius report success factors such as a good topic and a passionate leader.
 
 ## Conditions and ethics
 
-TODO
+Membership and legitimacy are not equal for all; Hannington and Govender argue experts need critical awareness of power. Hodkinson warns learning processes can pass on poor or unethical practice. Li and colleagues report a tension between members' growth and the organization's goals.
