@@ -6,7 +6,7 @@ summary: "Requisite organization is Elliott Jaques's system for designing manage
 aliases: ["RO", "Stratified systems theory", "Time-span theory"]
 domains: [od]
 tags: ["organization design", "hierarchy"]
-status: draft
+status: published
 created: 2026-12-26
 updated: 2026-12-26
 review: { status: automated, last_reviewed: 2026-12-26, reviewer: automated }

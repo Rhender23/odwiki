@@ -6,7 +6,7 @@ summary: 360-degree feedback collects ratings of a person's work behavior from s
 aliases: [Multisource feedback, Multi-rater feedback, Full-circle feedback, 360 feedback]
 domains: [od]
 tags: [feedback, assessment, leadership-development]
-status: draft
+status: published
 created: 2026-12-26
 updated: 2026-12-26
 review: { status: automated, last_reviewed: 2026-12-26, reviewer: automated }
@@ -147,7 +147,7 @@ sources:
 
 No single definition is agreed [@wietrak-2026]. David Bracken, Dale Rose, and Allan Church define it as "a process for collecting, quantifying, and reporting coworker observations about an individual" [@bracken-2016]. Their account adds an aim: lasting change in behavior the organization values [@bracken-2016]. They would limit the label to questionnaire-based methods that gather quantitative data on observable behavior [@bracken-2016]. Feedback that is never used, in their words, "is just an event" [@bracken-2016].
 
-It differs from traditional performance appraisal, which usually relies on downward feedback from a supervisor [@wikipedia-360].
+It differs from traditional performance appraisal [@london-beatty-1993], which usually relies on downward feedback from a supervisor [@wikipedia-360].
 
 ## Origins
 

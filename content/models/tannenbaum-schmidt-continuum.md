@@ -6,7 +6,7 @@ summary: "The Tannenbaum-Schmidt continuum is a model showing the range of ways 
 aliases: ["Leadership continuum", "Continuum of leadership behavior", "Leadership continuum theory", "Leadership behavior continuum"]
 domains: [od]
 tags: ["leadership", "participation"]
-status: draft
+status: published
 created: 2026-12-26
 updated: 2026-12-26
 review: { status: automated, last_reviewed: 2026-12-26, reviewer: automated }

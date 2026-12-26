@@ -270,6 +270,26 @@ Runs do not choose by hand. `npm run workflow -- pick` applies the order below a
 - model:leavitt-diamond
 - model:tpc-framework
 - model:denison-culture-model
+- model:bases-of-social-power
+- model:complex-responsive-processes
+- model:cultural-web
+- model:cynefin
+- model:firo
+- model:generativity
+- model:gibb-trust-model
+- model:hofstede-cultural-dimensions
+- model:immunity-to-change
+- model:ladder-of-inference
+- model:model-i-and-model-ii
+- model:mintzberg-configurations
+- model:requisite-organization
+- model:stacey-matrix
+- model:tannenbaum-schmidt-continuum
+- model:theory-u
+- method:360-degree-feedback
+- method:after-action-review
+- method:art-of-hosting
+- method:communities-of-practice
 
 ## Phase 10: Directory
 
@@ -302,12 +322,10 @@ The most fundamental, most connected pages, in priority order. Build these first
 
 ## Phase 2: Models
 
-, model:hofstede-cultural-dimensions, model:cultural-web, model:firo, model:gibb-trust-model, model:bases-of-social-power, model:model-i-and-model-ii, model:ladder-of-inference, model:immunity-to-change, model:tannenbaum-schmidt-continuum, model:mintzberg-configurations, model:requisite-organization, model:stacey-matrix, model:cynefin, model:theory-u, model:complex-responsive-processes, model:generativity
 
 ## Phase 3: Methods
 
-method:role-negotiation, method:role-analysis, method:team-charter, method:after-action-review, method:third-party-peacemaking, method:organization-mirror, method:conference-model, method:technology-of-participation, method:liberating-structures, method:art-of-hosting, method:sociotechnical-redesign, method:sensing-interviews, method:focus-groups, method:360-degree-feedback, method:executive-coaching, method:responsibility-charting, method:organizational-network-analysis, method:merger-integration, method:culture-change, method:strategic-planning, method:fishbowl, method:narrative-practice, method:communities-of-practice
-
+method:role-negotiation, method:role-analysis, method:team-charter, method:third-party-peacemaking, method:organization-mirror, method:conference-model, method:technology-of-participation, method:liberating-structures, method:sociotechnical-redesign, method:sensing-interviews, method:focus-groups, method:executive-coaching, method:responsibility-charting, method:organizational-network-analysis, method:merger-integration, method:culture-change, method:strategic-planning, method:fishbowl, method:narrative-practice
 ## Phase 4: Landmark studies
 
 study:food-habits-studies, study:connecticut-workshop-1946, study:detroit-edison-survey-feedback, study:weldon-study, study:glacier-metal-project, study:nursing-social-defense-study, study:trw-systems-od, study:topeka-pet-food-plant, study:volvo-kalmar, study:robbers-cave-experiment, study:project-aristotle

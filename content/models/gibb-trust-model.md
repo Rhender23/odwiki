@@ -6,7 +6,7 @@ summary: Gibb's trust level theory says that people and groups grow as fear give
 aliases: [TORI theory, Trust Level theory, Gibb trust model]
 domains: [od]
 tags: [trust, groups, communication]
-status: draft
+status: published
 created: 2026-12-26
 updated: 2026-12-26
 review: { status: automated, last_reviewed: 2026-12-26, reviewer: automated }

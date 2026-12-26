@@ -6,7 +6,7 @@ summary: "The Stacey matrix is a diagram for choosing how to manage a decision b
 aliases: ["Agreement and certainty matrix", "Stacey diagram", "Ralph Stacey's agreement and certainty matrix"]
 domains: [od]
 tags: ["complexity", "decision making"]
-status: draft
+status: published
 created: 2026-12-26
 updated: 2026-12-26
 review: { status: automated, last_reviewed: 2026-12-26, reviewer: automated }

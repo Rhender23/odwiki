@@ -1,13 +1,13 @@
 # Quality report
 
-Generated 2026-12-25 by `npm run audit`. Do not edit by hand.
+Generated 2026-12-26 by `npm run audit`. Do not edit by hand.
 
-Entries: 246. With no flags: 46.
+Entries: 266. With no flags: 53.
 
 | Flag | Count |
 | --- | --- |
 | Citation needed | 12 |
-| Gaps | 451 |
+| Gaps | 471 |
 | Uncited passages | 19 |
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |
@@ -375,9 +375,17 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Whether the society plans a conference for 2026 or 2027
 - Gaps: Location of the society's headquarters
 
+### `method:360-degree-feedback`
+
+- Gaps: Who first used the method, and when
+
 ### `method:action-learning`
 
 - Gaps: Year the name "action learning" was first used
+
+### `method:after-action-review`
+
+- Gaps: Who coined the name
 
 ### `method:appreciative-inquiry`
 
@@ -535,6 +543,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@nadler-tushman-1997] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: nadler-tushman-1997 is not marked verified
 
+### `model:cultural-web`
+
+- Gaps: First publication of the cultural web
+
 ### `model:denison-culture-model`
 
 - Gaps: Year the model was first published
@@ -553,10 +565,23 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Year the star diagram first appeared
 - Gaps: Tests of whether alignment improves performance
 
+### `model:generativity`
+
+- Gaps: First use of the term in Organization Development
+
+### `model:gibb-trust-model`
+
+- Gaps: Year the theory was first stated
+- Gaps: Independent tests of the theory
+
 ### `model:greiner-growth-model`
 
 - Gaps: Tests of the model in public and nonprofit organizations
 - Gaps: Tests of the proposed sixth phase
+
+### `model:immunity-to-change`
+
+- Gaps: Controlled studies of effectiveness
 
 ### `model:johari-window`
 
@@ -574,6 +599,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@appelbaum-2012] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: kotter-1995 is not marked verified
 - Unverified sources: kotter-1996 is not marked verified
+
+### `model:ladder-of-inference`
+
+- Gaps: Year of first use
+- Gaps: Controlled evidence on its effects
 
 ### `model:leavitt-diamond`
 
@@ -612,6 +642,16 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Date of the San Francisco meeting
 - Gaps: Tests of whether alignment of the elements improves performance
 
+### `model:mintzberg-configurations`
+
+- Gaps: Origin of the word adhocracy
+- Gaps: Later independent tests of the typology
+
+### `model:model-i-and-model-ii`
+
+- Gaps: When the two models were first named
+- Gaps: Independent tests of how common Model I is
+
 ### `model:open-systems-model`
 
 - Gaps: Year the open-system concept was first applied to organizations
@@ -625,6 +665,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 
 - Gaps: Year the model was first applied to organizations
 - Gaps: Main features of Tushman and Romanelli's 1985 metamorphosis model
+
+### `model:requisite-organization`
+
+- Gaps: Year of the first edition of the book Requisite Organization
+- Gaps: Independent tests of the theory of cognitive capability
 
 ### `model:schein-culture-model`
 
@@ -643,6 +688,20 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@weisbord-1976] supports text, but what was read is not recorded (set consulted)
 - Sources not confirmed by reading: [@weisbord-1978] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: weisbord-1978 is not marked verified
+
+### `model:stacey-matrix`
+
+- Gaps: Year and publication in which the diagram first appeared
+- Gaps: Research testing whether using the matrix improves decisions
+
+### `model:tannenbaum-schmidt-continuum`
+
+- Gaps: Changes the authors made to the model in 1973
+- Gaps: Research testing the model
+
+### `model:theory-u`
+
+- Gaps: Controlled studies of outcomes
 
 ### `model:theory-x-and-theory-y`
 

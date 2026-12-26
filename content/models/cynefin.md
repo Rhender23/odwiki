@@ -6,7 +6,7 @@ summary: The Cynefin framework sorts situations into five kinds, based on how ca
 aliases: [Cynefin]
 domains: [od]
 tags: [complexity, decision-making, sensemaking]
-status: draft
+status: published
 created: 2026-12-26
 updated: 2026-12-26
 review: { status: automated, last_reviewed: 2026-12-26, reviewer: automated }

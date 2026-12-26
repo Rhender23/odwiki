@@ -6,7 +6,7 @@ summary: Immunity to change is a model that explains why people often fail to ma
 aliases: [ITC, Immunity map, Immunity to change process]
 domains: [od]
 tags: [change, learning]
-status: draft
+status: published
 created: 2026-12-26
 updated: 2026-12-26
 review: { status: automated, last_reviewed: 2026-12-26, reviewer: automated }
@@ -157,6 +157,6 @@ Sofia Kjellström examined the process in university and organizational settings
 
 ## Related ideas
 
-The model places the obstacle to change in a person's own commitments [@hgse-2001]. David Bochman and Michael Kroth argued that the unilateral control pattern of [[model:model-i-and-model-ii|Model I]], from Argyris and Donald Schön, can be read as a competing commitment [@bochman-2010]. They also held that the immunity model adds underlying assumptions as a cause that Argyris and Schön's theory had not identified [@bochman-2010].
+The model places the obstacle to change in a person's own commitments [@hgse-2001]. David Bochman and Michael Kroth argued that the unilateral control pattern of [[model:model-i-and-model-ii|Model I]], from Argyris and [[person:donald-schon|Donald Schön]], can be read as a competing commitment [@bochman-2010]. They also held that the immunity model adds underlying assumptions as a cause that Argyris and Schön's theory had not identified [@bochman-2010].
 
 See also [[concept:resistance-to-change|resistance to change]].

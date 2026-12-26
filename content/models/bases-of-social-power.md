@@ -6,7 +6,7 @@ summary: The bases of social power are a way of sorting how one person can influ
 aliases: [Bases of social power, Bases of power, French and Raven taxonomy of power, Five bases of power]
 domains: [od]
 tags: [groups]
-status: draft
+status: published
 created: 2026-12-26
 updated: 2026-12-26
 review: { status: automated, last_reviewed: 2026-12-26, reviewer: automated }

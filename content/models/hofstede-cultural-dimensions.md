@@ -6,7 +6,7 @@ summary: Hofstede's cultural dimensions is a framework that compares countries b
 aliases: [Hofstede model, Hofstede's cultural dimensions theory, 6-D model]
 domains: [od]
 tags: [culture]
-status: draft
+status: published
 created: 2026-12-26
 updated: 2026-12-26
 review: { status: automated, last_reviewed: 2026-12-26, reviewer: automated }

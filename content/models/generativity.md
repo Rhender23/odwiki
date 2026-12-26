@@ -6,7 +6,7 @@ summary: In Organization Development, generativity is the power of an idea, imag
 aliases: [Generative capacity, Generative theory, Generative image]
 domains: [od]
 tags: [dialogic-od, appreciative-inquiry]
-status: draft
+status: published
 created: 2026-12-26
 updated: 2026-12-26
 review: { status: automated, last_reviewed: 2026-12-26, reviewer: automated }

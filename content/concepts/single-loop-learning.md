@@ -123,7 +123,7 @@ Argyris argued that many professionals are almost always successful, so they rar
 
 ## Limitations and critiques
 
-Most research on the Argyris and Schön models has been done by Argyris or associates, as Mark K. Smith notes [@smith-2013]. Smith also warns against two-sided models such as Model I and Model II, which invite either-or thinking [@smith-2013].
+Most research on the Argyris and Schön models has been done by Argyris or associates, as Mark K. Smith notes [@smith-2013]. Smith also warns against two-sided models such as [[model:model-i-and-model-ii|Model I and Model II]], which invite either-or thinking [@smith-2013].
 
 ## Influence
 

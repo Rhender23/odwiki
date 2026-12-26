@@ -6,7 +6,7 @@ summary: An after action review is a structured discussion held after an event, 
 aliases: [AAR, After-action review, Debrief]
 domains: [od]
 tags: [learning, teams, reflection]
-status: draft
+status: published
 created: 2026-12-26
 updated: 2026-12-26
 review: { status: automated, last_reviewed: 2026-12-26, reviewer: automated }

@@ -6,7 +6,7 @@ summary: A community of practice is a group of people who care about the same ki
 aliases: [Community of Practice, CoP, CoPs]
 domains: [od]
 tags: [learning, knowledge-management, apprenticeship, groups]
-status: draft
+status: published
 created: 2026-12-26
 updated: 2026-12-26
 review: { status: automated, last_reviewed: 2026-12-26, reviewer: automated }

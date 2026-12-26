@@ -6,7 +6,7 @@ summary: Theory U is a model of change that moves a group down one side of a U t
 aliases: [U process, U theory, Presencing]
 domains: [od]
 tags: [change, organizational-learning, awareness]
-status: draft
+status: published
 created: 2026-12-26
 updated: 2026-12-26
 review: { status: automated, last_reviewed: 2026-12-26, reviewer: automated }

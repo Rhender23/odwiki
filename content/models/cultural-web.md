@@ -6,7 +6,7 @@ summary: The cultural web is a framework that maps an organization's shared assu
 aliases: [Culture web, Cultural web analysis, Johnson and Scholes cultural web]
 domains: [od]
 tags: [culture, change]
-status: draft
+status: published
 created: 2026-12-26
 updated: 2026-12-26
 review: { status: automated, last_reviewed: 2026-12-26, reviewer: automated }

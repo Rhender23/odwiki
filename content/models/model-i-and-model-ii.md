@@ -6,7 +6,7 @@ summary: Model I and Model II are two patterns of the rules that guide how peopl
 aliases: [Model I, Model II, Model I and Model II theories-in-use]
 domains: [od]
 tags: [learning]
-status: draft
+status: published
 created: 2026-12-26
 updated: 2026-12-26
 review: { status: automated, last_reviewed: 2026-12-26, reviewer: automated }

@@ -6,7 +6,7 @@ summary: The Art of Hosting is a set of practices for leading group conversation
 aliases: [AoH, Art of Hosting and Harvesting, The Art of Hosting and Harvesting Conversations That Matter, Art of Participatory Leadership]
 domains: [od]
 tags: [facilitation, dialogue, large-group, participation]
-status: draft
+status: published
 created: 2026-12-26
 updated: 2026-12-26
 review: { status: automated, last_reviewed: 2026-12-26, reviewer: automated }

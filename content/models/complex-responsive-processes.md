@@ -6,7 +6,7 @@ summary: Complex responsive processes of relating is a theory that sees an organ
 aliases: [CRPR, Complex responsive processes, Complex responsive processes theory]
 domains: [od]
 tags: [systems]
-status: draft
+status: published
 created: 2026-12-26
 updated: 2026-12-26
 review: { status: automated, last_reviewed: 2026-12-26, reviewer: automated }

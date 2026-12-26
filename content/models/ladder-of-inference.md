@@ -6,7 +6,7 @@ summary: The ladder of inference is a model of how a person moves, step by step,
 aliases: [Argyris's ladder of inference]
 domains: [od]
 tags: [learning, communication]
-status: draft
+status: published
 created: 2026-12-26
 updated: 2026-12-26
 review: { status: automated, last_reviewed: 2026-12-26, reviewer: automated }
@@ -145,6 +145,6 @@ Theadora Sakata and colleagues used the model to study how intensive care clinic
 
 ## Origins and limits
 
-Kim credits Argyris with developing the ladder [@kim-2016]. D'Eon first met it through *The Fifth Discipline* (1990) and associates it with Argyris and [[person:peter-senge|Peter Senge]] [@deon-2022].
+Kim credits Argyris with developing the ladder [@kim-2016]. D'Eon first met it through *[[work:the-fifth-discipline|The Fifth Discipline]]* (1990) and associates it with Argyris and [[person:peter-senge|Peter Senge]] [@deon-2022].
 
 Clark reports that learning Model II, which includes illustrating claims with observable data, is difficult even for highly motivated people [@clark-2021].
