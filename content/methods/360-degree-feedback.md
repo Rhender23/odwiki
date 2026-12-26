@@ -37,6 +37,10 @@ sources:
     authors: [Emilia Wietrak, Iulia Alina Cioca, Jonny Gifford, Cristóbal Urbano]
     year: 2026
     title: "PROTOCOL: Multisource Feedback and Work Performance: A Systematic Review and Meta-analysis"
+    container: Campbell Systematic Reviews
+    volume: "22"
+    issue: "2"
+    doi: 10.1177/18911803261451264
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13251835/
     accessed: 2026-12-26
     verified: true
@@ -137,7 +141,7 @@ sources:
     consulted: abstract
 ---
 
-360-degree feedback is a method of collecting ratings of one person's work behavior from several kinds of coworkers and returning the results to that person [@bracken-2016] [@wietrak-2026]. The sources typically include the person's reports, peers, and supervisors, sometimes customers and suppliers, and a self-rating [@wietrak-2026]. It is also called multisource, multi-rater, or full-circle [[concept:feedback|feedback]] [@wietrak-2026].
+360-degree feedback is a method of collecting ratings of one person's work behavior from several kinds of people who work with them and returning the results to that person [@bracken-2016] [@wietrak-2026]. The sources typically include the person's reports, peers, and supervisors, sometimes customers and suppliers, and a self-rating [@wietrak-2026]. It is also called multisource, multi-rater, or full-circle [[concept:feedback|feedback]] [@wietrak-2026].
 
 ## Definitions
 
@@ -147,9 +151,9 @@ It differs from traditional performance appraisal, which usually relies on downw
 
 ## Origins
 
-The roots are older than the name. One history traces multirater work back to 1920 and marks Edward Lawler's 1967 article as a start of the modern approach [@bracken-2016]. Another account points to officer selection in the German military around 1930 and to employee surveys at Esso Research and Engineering in the 1950s [@wikipedia-360].
+The roots are older than the name. One history, as reported by Bracken and colleagues, traces multirater work back to 1920 and marks E. E. Lawler's 1967 article as a start of the modern approach [@bracken-2016]. Another account points to officer selection in the German military around 1930 and to employee surveys at Esso Research and Engineering in the 1950s [@wikipedia-360].
 
-Mark Edwards and Ann Ewen's firm, TEAMS, registered "360° Feedback" as a trademark, and they describe coining the term in the mid-1980s [@bracken-2016]. The approach became popular in the 1990s [@wietrak-2026]. Edwards and Ewen's 1996 book is described as arguably the first systematic treatment [@bracken-2016].
+Mark Edwards and Ann Ewen's [@wikipedia-360] firm, TEAMS, registered "360° Feedback" as a trademark, and they describe coining the term in the mid-1980s [@bracken-2016]. The approach became popular in the 1990s [@wietrak-2026]. Edwards and Ewen's 1996 book is described as arguably the first systematic treatment [@bracken-2016].
 
 ## How it works
 

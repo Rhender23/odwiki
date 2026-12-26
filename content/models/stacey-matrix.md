@@ -70,7 +70,7 @@ sources:
     consulted: excerpt
   - id: finegood-collection
     type: web
-    authors: ["Complex Systems Frameworks Collection"]
+    authors: ["Diane Finegood"]
     year: 2022
     title: "Stacey Matrix"
     url: https://www.complexsystemsframeworks.ca/framework/stacey-matrix
@@ -110,18 +110,18 @@ Each region calls for a different approach [@zimmerman-2001]:
 - **Far from both:** anarchy, a region to avoid as much as possible [@zimmerman-2001].
 - **The zone of complexity between them:** traditional management works poorly, but creativity and innovation are high [@zimmerman-2001].
 
-Zimmerman adds that the matrix is not a rigid map of fixed regions [@zimmerman-2001].
+Zimmerman reports that board members and staff who used a simplified version did not see it as a rigid landscape, since issues moved from one zone to another [@zimmerman-2001].
 
 ## Adaptations and use
 
-Other writers have adapted the diagram many times, often in ways that do not match Stacey's original [@wikipedia-stacey]. In one line of descent, Glouberman and Zimmerman sorted social problems into simple, complicated, and complex [@mowles-2014]. An educational collection presents the matrix as a visual tool that helps leaders and teams decide how to act [@finegood-collection].
+Other writers have adapted the diagram many times, often in ways that do not match Stacey's original [@wikipedia-stacey]. In one line of descent, Glouberman and Zimmerman sorted social problems into simple, complicated, and complex [@mowles-2014]. An online collection of frameworks presents the matrix as a visual tool that helps leaders and teams decide how to act [@finegood-collection].
 
 ## Cases and outcomes
 
-Seyyed Hadi Jabali and colleagues adapted the matrix for health policymaking [@jabali-2024]. They scored certainty and agreement on five indicators and described seven ways of deciding [@jabali-2024]. They also report earlier uses for organizational learning, coastal infrastructure, education and health policy, and general practice consultations [@jabali-2024].
+Seyyed Hadi Jabali and colleagues adapted the matrix for health policymaking [@jabali-2024]. They scored certainty and agreement on five indicators each and described seven ways of deciding [@jabali-2024]. They also report earlier uses for organizational learning, coastal infrastructure, education and health policy, and general practice consultations [@jabali-2024].
 
 ## Debates and critiques
 
-Stacey later dropped the diagram and argued against its use [@wikipedia-stacey]. The stated concern was that it collapses the paradox of certainty and uncertainty and repeats mainstream management thinking in the language of complexity [@wikipedia-stacey]. One account says Stacey saw it as an oversimplification, since uncertainty and disagreement shift constantly [@finegood-collection]. By then Stacey and colleagues had turned to [[model:complex-responsive-processes|complex responsive processes of relating]] [@wikipedia-stacey].
+Stacey later dropped the diagram and argued against its use [@wikipedia-stacey]. The stated concern was that it is easily read in a way that collapses the paradox of certainty and uncertainty and so supports mainstream management thinking in the language of complexity [@wikipedia-stacey]. One account says Stacey saw it as an oversimplification, since uncertainty and disagreement shift constantly [@finegood-collection]. By then Stacey and colleagues had turned to [[model:complex-responsive-processes|complex responsive processes of relating]] [@wikipedia-stacey].
 
-Chris Mowles argues that the simple, complicated, complex sorting looks helpful at first but does not stand up to careful study [@mowles-2014]. Jabali and colleagues found the matrix qualitative and subjective, with no clear way to measure how complex a situation is [@jabali-2024].
+Chris Mowles argues that the simple, complicated, complex sorting looks helpful at first but does not stand up to careful study [@mowles-2014]. Jabali and colleagues described the matrix as qualitative and subjective, with no clear way to measure how complex a situation is [@jabali-2024].

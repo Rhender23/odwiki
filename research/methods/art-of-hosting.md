@@ -32,7 +32,7 @@ claims:
   - { claim: "In 2001 a Berkana Institute initiative brought practitioners to Castle Borl in Slovenia.", source: aoh-site, location: "Where did it come from?", excerpt: "brought a number of practitioners together at Castle Borl in Slovenia.", read: full-text }
   - { claim: "They used Open Space to organize the gathering.", source: aoh-site, location: "Where did it come from?", excerpt: "using Open Space as an organizing system for the gathering", read: full-text }
   - { claim: "The training grew to three days and has been offered around the world.", source: aoh-site, location: "Where did it come from?", excerpt: "the training developed into three days and now it has been offered all over the world", read: full-text }
-  - { claim: "A university report traces roots to the late 1980s and Toke Paludan Moller.", source: carriere-2012, location: "p. 3", excerpt: "The roots of the Art of Hosting were planted in the late 1980's by Toke Paludan Moeller", read: full-text }
+  - { claim: "A university report traces roots to the late 1980s and Toke Paludan Moeller, Monica Nissén and Jan Hein Nielsen of Denmark.", source: carriere-2012, location: "p. 3", excerpt: "The roots of the Art of Hosting were planted in the late 1980's by Toke Paludan Moeller, Monica Nissén and Jan Hein Nielsen of Denmark.", read: full-text }
   - { claim: "The report dates a first possible training to San Francisco in 1998.", source: carriere-2012, location: "p. 3", excerpt: "The first session that could be considered an Art of Hosting training was in San Francisco in 1998.", read: full-text }
   - { claim: "Hunt says Moller is largely credited with initiating the first conversation.", source: hunt-2016, location: "p. 38", excerpt: "largely credited with being the initiator of the first conversation that birthed AoH", read: excerpt }
   - { claim: "Hunt quotes Nagel that the approach has many beginnings.", source: hunt-2016, location: "p. 37", excerpt: "as a self-organizing, emergent system the Art of Hosting has many beginnings", read: excerpt }
@@ -47,12 +47,12 @@ claims:
   - { claim: "Researchers identify metabolizing, situating, and coproducing as ways of learning.", source: quick-sandfort-2014, location: "abstract", excerpt: "metabolizing hosting techniques to understand and incorporate or eschew them their repertoire; by situating hosting knowledge to apply or adapt it", read: full-text }
   - { claim: "Coproducing means producing knowledge with a community of practitioners.", source: quick-sandfort-2014, location: "abstract", excerpt: "coproducing knowledge of hosting with a community of practitioners", read: full-text }
   - { claim: "The study was not an evaluation of hosting.", source: quick-sandfort-2014, location: "Introduction", excerpt: "is not an evaluation of hosting per se", read: full-text }
-  - { claim: "Some participants said training did not do enough on identity, power and privilege.", source: quick-sandfort-2014, location: "Metabolizing hosting knowledge", excerpt: "identity, power and privilege", read: full-text }
+  - { claim: "A few participants said training did not do enough on identity, power and privilege.", source: quick-sandfort-2014, location: "Metabolizing hosting knowledge", excerpt: "identity, power and privilege", read: full-text }
   - { claim: "Hosted relationships might not be enough to sustain long-term change.", source: quick-sandfort-2014, location: "Learning to deliberate", excerpt: "might not be enough to make and sustain long-term policy or systems change", read: full-text }
   - { claim: "Interviewees saw the training as geared more to extroverts.", source: carriere-2012, location: "p. 13", excerpt: "geared more towards extroverts than introverts", read: full-text }
-  - { claim: "Interviewees noted little literature or case study material.", source: carriere-2012, location: "p. 13", excerpt: "There isn't yet a lot of literature, examples, or case studies.", read: full-text }
+  - { claim: "The report noted little literature or case study material.", source: carriere-2012, location: "p. 13", excerpt: "There isn't yet a lot of literature, examples, or case studies.", read: full-text }
   - { claim: "Hunt found her attempts to define AoH nebulous.", source: hunt-2016, location: "p. 36", excerpt: "frustratingly nebulous and void of real content", read: excerpt }
-  - { claim: "Hunt calls the language of hosting opaque.", source: hunt-2016, location: "p. 40", excerpt: "opaque and inaccessible", read: excerpt }
+  - { claim: "Hunt says the language of hosting can be seen as opaque.", source: hunt-2016, location: "p. 40", excerpt: "can be seen as opaque and inaccessible", read: excerpt }
   - { claim: "Ryan-Hart says the lack of boundaries can be a barrier to access.", source: hunt-2016, location: "p. 37", excerpt: "Sometimes it's actually a barrier to accessing", read: excerpt }
   - { claim: "At Minnesota most participants reported using many techniques at work and in personal life.", source: carriere-2012, location: "p. 7", excerpt: "Most participants reported using many of the techniques in both work and their personal lives.", read: full-text }
   - { claim: "Most used were listening practices, World Café, check in, and harvesting.", source: carriere-2012, location: "p. 8", excerpt: "listening practices, world cafe, check in, and harvesting", read: full-text }
@@ -101,7 +101,7 @@ The approach blends older conversational methods: the community says the most pr
 
 ## Historical context
 
-Accounts differ. The community's site dates an early gathering to 2001 at Castle Borl, Slovenia, hosted through a Berkana Institute initiative. The Minnesota report traces roots to Toke Paludan Møller in the late 1980s and a first training in San Francisco in 1998. Quick and Sandfort say it was introduced in Denmark. Hunt quotes Nagel: many beginnings.
+Accounts differ. The community's site dates an early gathering to 2001 at Castle Borl, Slovenia, hosted through a Berkana Institute initiative. The Minnesota report traces roots to Toke Paludan Møller, Monica Nissén and Jan Hein Nielsen in the late 1980s and a first training in San Francisco in 1998. Quick and Sandfort say it was introduced in Denmark. Hunt quotes Nagel: many beginnings.
 
 ## Development over time
 
@@ -133,7 +133,7 @@ Spread from trainings into a worldwide network and into university programs and 
 
 ## Debates and critiques
 
-Quick and Sandfort record concerns that training did not do enough on identity, power, and privilege, and that some newcomers did not feel they belonged. Hunt finds definitions nebulous and the language opaque. Interviewees in the Minnesota report saw a tilt toward extroverts and a shortage of case literature.
+Quick and Sandfort record concerns that training did not do enough on identity, power, and privilege, and that some newcomers did not feel they belonged. Hunt finds definitions nebulous and the language opaque. Interviewees in the Minnesota report saw a tilt toward extroverts, and the report noted a shortage of case literature.
 
 ## Open questions
 

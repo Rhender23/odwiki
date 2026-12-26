@@ -31,11 +31,11 @@ sources:
     consulted: full-text
   - id: hsr-1979
     type: report
-    authors: [Human Sciences Research]
+    authors: [John J. Bosely]
     year: 1979
-    title: "The Role of the After Action Review Leader in REALTRAIN: Research and Training Needs"
+    title: "The Role of the After Action Review Leader in REALTRAIN: Research on Training Needs"
     container: Research Note 79-4
-    publisher: U.S. Army Research Institute for the Behavioral and Social Sciences
+    publisher: "Human Sciences Research, for the U.S. Army Research Institute for the Behavioral and Social Sciences"
     url: https://archive.org/stream/DTIC_ADA066717/DTIC_ADA066717_djvu.txt
     accessed: 2026-12-26
     verified: true
@@ -120,7 +120,7 @@ The Army adopted the training packages quickly, although the reviews within them
 
 ## How it works
 
-The Army's version asks three questions: what happened, why it happened, and how the unit can improve [@morrison-meliza-1999]. A leader who is usually not a member of the unit guides the discussion [@morrison-meliza-1999]. Formal reviews take more planning than informal ones [@morrison-meliza-1999], and short informal reviews are usually run by a team leader [@wikipedia-aar].
+The Army's version asks three questions: what happened, why it happened, and how the unit can improve [@morrison-meliza-1999]. A leader who is usually not a member of the unit guides the discussion [@morrison-meliza-1999]. Formal reviews take more planning than informal ones [@morrison-meliza-1999], and short informal reviews are usually run by a team leader or assistant [@wikipedia-aar].
 
 A version used in the British National Health Service asks [@walker-2012]:
 
@@ -139,7 +139,7 @@ The review is distinguished from a general debrief by its explicit comparison of
 
 ## Cases and outcomes
 
-University College London Hospitals trust adopted the review to support team learning without blame [@walker-2012]. In a staff survey, 160 people who had attended training replied [@walker-2012]. Of them, 72% had taken part in a review, and 49% had seen one make a clear difference to patient care [@walker-2012]. The authors noted the limits of self-reported answers [@walker-2012]. They also found that staff could be hesitant to hold reviews even after training [@walker-2012].
+University College London Hospitals trust adopted the review to support team learning without blame [@walker-2012]. In a staff survey, 160 people who had attended training replied [@walker-2012]. Of them, 72% had taken part in a review, and 49% had seen or participated in one that made a clear difference to patient care [@walker-2012]. The authors noted the limits of self-reported answers [@walker-2012]. They also found that staff could be hesitant to hold reviews even after training [@walker-2012].
 
 A survey of 330 firefighters linked safety norms to reviews [@dunn-2016]. Norms were strongest when reviews were frequent, reduced ambiguity, and took place with psychological safety [@dunn-2016].
 

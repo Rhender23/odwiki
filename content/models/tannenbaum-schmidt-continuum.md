@@ -2,7 +2,7 @@
 id: model:tannenbaum-schmidt-continuum
 title: "Tannenbaum-Schmidt leadership continuum"
 slug: tannenbaum-schmidt-continuum
-summary: "The Tannenbaum-Schmidt continuum is a model showing the range of ways a manager can make decisions, from deciding alone to letting staff decide within limits. Robert Tannenbaum and Warren Schmidt described it in 1958. It helps managers choose an approach and is often compared with situational leadership."
+summary: "The Tannenbaum-Schmidt continuum is a model showing the range of ways a manager can make decisions, from deciding alone to letting staff decide within limits. Robert Tannenbaum and Warren Schmidt described it in 1958. It helps managers choose an approach, and one account describes situational leadership as an extension of it."
 aliases: ["Leadership continuum", "Continuum of leadership behavior", "Leadership continuum theory", "Leadership behavior continuum"]
 domains: [od]
 tags: ["leadership", "participation"]
@@ -113,7 +113,7 @@ The Tannenbaum-Schmidt continuum is a model that arranges ways of reaching decis
 
 ## Origins
 
-Both authors were affiliated with the Graduate School of Management at the University of California, Los Angeles [@hbr-1973]. Their article appeared in the March-April 1958 issue of *Harvard Business Review* and was reprinted there in 1973 as a classic [@hbr-1973]. It starts from conflicting views of good leadership that leave managers in a dilemma [@hbr-1973]. It set a record for reprint requests at the journal, a distinction it shared with another article by the two authors [@uc-memorial].
+In 1973 both authors were affiliated with the Graduate School of Management at the University of California, Los Angeles [@hbr-1973]. Their article appeared in the March-April 1958 issue of *Harvard Business Review* and was reprinted there in 1973 as a classic [@hbr-1973]. It starts from conflicting views of good leadership that leave managers in a dilemma [@hbr-1973]. It set a record for reprint requests at the journal, a distinction it shared with another article by the two authors [@uc-memorial].
 
 A version of the line also appears in *Leadership and Organization* (1961), by Tannenbaum, I. Weschler, and F. Massarik [@corder-ed315800].
 
@@ -145,10 +145,10 @@ A more subordinate-centered pattern may suit people with the needed knowledge an
 
 Mitchell calls the work one of the earliest discussions of leadership as contingent on the situation [@mitchell-1988]. Wen describes Hersey and Blanchard's [[model:situational-leadership|situational leadership]] theory as an extension of the continuum, the [[model:managerial-grid|Managerial Grid]], and Reddin's styles [@wen-1999]. Jo Ann Mazzarella and Stuart Smith point to a difference: that later line of work centered on one factor, the maturity of followers [@mazzarella-1989].
 
-A related line of research is the contingency models of participation by Vroom, Yetton, and Jago [@vroom-jago-2007]. Vroom and Jago argue that contingency theories fit the evidence on leadership best [@vroom-jago-2007].
+A related line of research is the contingency models of participation by Vroom, Yetton, and Jago [@vroom-jago-2007]. Of three historically important kinds of leadership theory, Vroom and Jago argue that contingency theories are the most consistent with existing evidence [@vroom-jago-2007].
 
 ## Debates and critiques
 
 Readers disagree on whether the model favors one end. Mazzarella and Smith read the authors as seeing subordinate-centered behavior as the most effective, though they allow times for the boss-centered kind [@mazzarella-1989]. Mitchell reads the model as offering a variety of styles, not one best style [@mitchell-1988].
 
-Mitchell also reported in 1988 that research did not support the model, while still calling it an important early attempt [@mitchell-1988]. Mazzarella and Smith note that the authors give no recipe for becoming more subordinate-centered [@mazzarella-1989].
+Mitchell also reported in 1988 that the model was not supported by research studies, while still calling it an important early attempt [@mitchell-1988]. Mazzarella and Smith note that the authors give no recipe for becoming more subordinate-centered [@mazzarella-1989].

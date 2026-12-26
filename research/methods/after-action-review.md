@@ -49,14 +49,14 @@ claims:
   - { claim: "Participants need to feel psychologically safe to speak.", source: walker-2012, location: "After Action Review", excerpt: "It is essential that participants in an AAR feel psychologically 'safe' to speak and participate.", read: full-text }
   - { claim: "Higher status people tend to speak more, so conductors ask everyone the same questions.", source: walker-2012, location: "After Action Review", excerpt: "higher status individuals are more likely to speak and to do so for longer in a group context", read: full-text }
   - { claim: "Staff could be hesitant after training; blame culture and time pressure were barriers.", source: walker-2012, location: "implementation", excerpt: "Even after attending AAR training, once staff move away from the theoretical concept", read: full-text }
-  - { claim: "In a survey of 160 who attended training, 72% had participated in an AAR and 49% saw one that made a clear difference to patient care.", source: walker-2012, location: "outcomes", excerpt: "out of 160 respondents (of a cohort of 800 staff who had attended AAR training), 72% said that they have participated", read: full-text }
+  - { claim: "In a survey of 160 who attended training, 72% had participated in an AAR and 49% had seen or participated in one that made a clear difference to patient care.", source: walker-2012, location: "outcomes", excerpt: "out of 160 respondents (of a cohort of 800 staff who had attended AAR training), 72% said that they have participated", read: full-text }
   - { claim: "Forty-nine percent had seen or participated in an AAR that made a clear difference to patient care.", source: walker-2012, location: "outcomes", excerpt: "Forty-nine percent have seen or participated in an AAR that made a clear difference to patient care.", read: full-text }
   - { claim: "The authors note limits of self-report surveys.", source: walker-2012, location: "outcomes", excerpt: "While there are limits to the widespread applicability of such self report surveys", read: full-text }
   - { claim: "The AAR began in the U.S. Army and its use extended to business as a knowledge management tool.", source: wikipedia-aar, location: "lead", excerpt: "Their use has extended to business as a knowledge management tool.", read: full-text }
   - { claim: "It is distinct from a debrief in starting with a clear comparison of intended and actual results.", source: wikipedia-aar, location: "lead", excerpt: "An AAR is distinct from a de-brief in that it begins with a clear comparison of intended versus actual results achieved.", read: full-text }
   - { claim: "It is distinct from a post-mortem in its focus on participants' own actions.", source: wikipedia-aar, location: "lead", excerpt: "An AAR is distinct from a post-mortem in its tight focus on participants' own actions", read: full-text }
   - { claim: "Assigning blame is contrary to its purpose.", source: wikipedia-aar, location: "lead", excerpt: "Assigning blame or issuing reprimands is antithetical to the purpose of an AAR.", read: full-text }
-  - { claim: "Short informal AARs are usually run by a team leader.", source: wikipedia-aar, location: "lead", excerpt: "Short cycle informal AARs are typically run by a team leader or assistant and are very quick.", read: full-text }
+  - { claim: "Short informal AARs are usually run by a team leader or assistant.", source: wikipedia-aar, location: "lead", excerpt: "Short cycle informal AARs are typically run by a team leader or assistant and are very quick.", read: full-text }
   - { claim: "Debriefs or after-action reviews are used to learn from experience through reflection, discussion and goal setting.", source: tannenbaum-cerasoli-2013, location: "abstract", excerpt: "debriefs systematize reflection, discussion, and goal setting to promote experiential learning.", read: abstract }
   - { claim: "Across 46 samples (N = 2,136), debriefs improved effectiveness over control by about 25% (d = .67).", source: tannenbaum-cerasoli-2013, location: "abstract", excerpt: "Findings from 46 samples (N = 2,136) indicate that on average, debriefs improve effectiveness over a control group by approximately 25% (d = .67).", read: abstract }
   - { claim: "Alignment among participants, focus and intent, and measurement matters.", source: tannenbaum-cerasoli-2013, location: "abstract", excerpt: "it is important to ensure alignment between participants, focus and intent, and level of measurement.", read: abstract }
@@ -67,6 +67,7 @@ claims:
   - { claim: "In healthcare high and low structure showed comparable effectiveness.", source: keiser-arthur-2021, location: "abstract", excerpt: "high and low structured AARs display comparable effectiveness in healthcare.", read: abstract }
   - { claim: "A survey of 330 firefighters found safety norms highest when review frequency, ambiguity reduction and psychological safety were all high.", source: dunn-2016, location: "abstract", excerpt: "safety norms were highest when perceived after action review frequency, ambiguity reduction and psychological safety were simultaneously high", read: abstract }
   - { claim: "The sample was 330 firefighters.", source: dunn-2016, location: "abstract", excerpt: "Survey data were obtained from 330 firefighters.", read: abstract }
+  - { claim: "49% had seen or participated in an AAR that made a clear difference to patient care.", source: walker-2012, location: "outcomes", excerpt: "Forty-nine percent have seen or participated in an AAR that made a clear difference to patient care.", read: full-text }
 working_definition: "A structured review held after an action or event, in which the people who took part compare what was intended with what happened, explain the difference, and decide what to keep or change."
 definition_tests: { not_circular: pass, not_defined_by_effects_or_causes: pass, says_what_it_is_not_only_what_it_is_not: pass, not_too_broad: pass, not_too_narrow: pass }
 ---
@@ -152,7 +153,7 @@ Link concept:psychological-safety, concept:feedback, concept:organizational-lear
 
 ## Procedure
 
-Agree rules and purpose; set out what was expected; each participant reports what happened; discuss why they differ; agree what to keep and change; decide actions. The NHS version uses four questions; the Army version uses three. Informal reviews shorten these steps and are led by a team leader.
+Agree rules and purpose; set out what was expected; each participant reports what happened; discuss why they differ; agree what to keep and change; decide actions. The NHS version uses four questions; the Army version uses three. Informal reviews shorten these steps and are led by a team leader or assistant.
 
 ## Conditions and ethics
 

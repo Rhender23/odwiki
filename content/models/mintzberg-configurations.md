@@ -145,7 +145,7 @@ Mintzberg claimed that an effective organization favors a logically consistent c
 
 ## Development
 
-The first five forms were described, under slightly different labels, in 1979 [@mintzberg-1991]. Two more were developed in *Power In and Around Organizations* (1983) [@mintzberg-1991]. A common list of seven adds the missionary organization, coordinated by ideology, and the political organization, in which no part or mechanism dominates [@wiki-structure].
+The first five forms were described in 1979 [@mintzberg-1991]. A 1991 article used slightly different labels, such as entrepreneurial and diversified [@mintzberg-1991]. Two more were developed in *Power In and Around Organizations* (1983) [@mintzberg-1991]. A common list of seven adds the missionary organization, coordinated by ideology, and the political organization, in which no part or mechanism dominates [@wiki-structure].
 
 In 1991 Mintzberg expected the diversified and adhocracy forms to be the hardest to sustain, and so to be most common in hybrids [@mintzberg-1991]. Some hybrids reflect transitions, especially from the entrepreneurial form to the machine form [@mintzberg-1991].
 

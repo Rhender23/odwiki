@@ -177,7 +177,7 @@ In a 1990 article, Jaques called hierarchy the most natural structure ever devis
 
 At the Australian mining company CRA, chief executive Roderick Carnegie brought in Jaques after reading *A General Theory of Bureaucracy* [@lynch-2011]. Jaques was retained to test stratified systems theory inside the company [@lynch-2011]. Paul Lynch's case study describes a nine-year transition to a requisite structure and a restructured mining house [@lynch-2011].
 
-Art Kleiner reports that police in East Oakland were reorganized so that lieutenants were accountable for neighborhoods around the clock [@kleiner-2001]. Recorded crime there fell by about 25 percent [@kleiner-2001]. Jaques also did research on structure and pay in the U.S. and Australian armies [@kleiner-2001].
+Art Kleiner reports that police in East Oakland were reorganized so that lieutenants were accountable for neighborhoods around the clock [@kleiner-2001]. Recorded crime there fell by 25 percent [@kleiner-2001]. Jaques also did research on structure and pay in the U.S. and Australian armies [@kleiner-2001].
 
 Donald Gould used time-span measurement with 17 professional and 20 nonprofessional staff in four academic libraries [@gould-1985]. Gould found that the two groups' work overlapped at the second stratum [@gould-1985]. Pay that staff judged fair correlated closely with time span, at 0.95 [@gould-1985].
 
@@ -187,7 +187,7 @@ According to Gould, early criticism centered on Jaques's failure to provide enou
 
 Kleiner reports that Jaques has been called rigid, mechanistic, a fascist, and a Taylorist [@kleiner-2001]. The method for assessing a person's stratum, and the training to use it, are not publicly available [@kleiner-2001]. Kleiner also reports that the American Compensation Association "blackballed" the theories [@kleiner-2001].
 
-Bruce Hearn Mackinnon raises a different concern [@mackinnon-2006]. Success at one leading Australian company led others to adopt similar systems, and several are linked to efforts to weaken unions [@mackinnon-2006]. Mackinnon argues that such outcomes do not fit a theory concerned with equity, and that workplace democracy should be restored to it [@mackinnon-2006].
+Bruce Hearn Mackinnon raises a different concern [@mackinnon-2006]. Apparent success at one leading Australian company led others to adopt similar systems, and several are linked to efforts to weaken unions [@mackinnon-2006]. Mackinnon argues that such outcomes do not fit a theory concerned with equity, and that workplace democracy should be restored to it [@mackinnon-2006].
 
 ## Influence
 

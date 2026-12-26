@@ -22,11 +22,12 @@ sources_read:
   - { id: omidvar-2013, tier: secondary, read: abstract, note: "Interview abstract." }
   - { id: paasivaara-2014, tier: secondary, read: abstract, note: "Single-company case study." }
   - { id: hbswk-cultivating, tier: secondary, read: full-text, note: "Harvard Business School Working Knowledge article on cultivation; names no authors." }
+  - { id: mbadepot-principles, tier: secondary, read: excerpt, note: "Reprint record of the Working Knowledge article that names its three authors." }
   - { id: hodkinson-2004, tier: secondary, read: abstract, critical: true, note: "Critical paper; abstract only." }
   - { id: hannington-2023, tier: secondary, read: full-text, critical: true, note: "Viewpoint from a decolonial standpoint; authors state their own position." }
 claims:
   - { claim: "Lave and Wenger coined the term while studying apprenticeship as a learning model.", source: wenger-brief, location: "introduction", excerpt: "Anthropologist Jean Lave and I coined the term while studying apprenticeship as a learning model.", read: full-text }
-  - { claim: "Wenger defines communities of practice as groups sharing a concern or passion for something they do.", source: wenger-brief, location: "definition", excerpt: "Communities of practice are groups of people who share a concern or a passion for something they do", read: full-text }
+  - { claim: "Wenger defines communities of practice as groups sharing a concern or passion for something they do.", source: wenger-brief, location: "definition", excerpt: "groups of people who share a concern or a passion for something they do and learn how to do it better", read: full-text }
   - { claim: "Wenger names three characteristics: domain, community, practice.", source: wenger-brief, location: "characteristics", excerpt: "The domain, The community, The practice", read: full-text }
   - { claim: "Members develop a shared repertoire of resources.", source: wenger-brief, location: "practice", excerpt: "They develop a shared repertoire of resources", read: full-text }
   - { claim: "Developing it takes time and sustained interaction.", source: wenger-brief, location: "practice", excerpt: "This takes time and sustained interaction.", read: full-text }
@@ -60,12 +61,19 @@ claims:
   - { claim: "Data came from 52 interviews and observation.", source: paasivaara-2014, location: "abstract", excerpt: "52 semi-structured interviews on two sites, and longitudinal non-participant observation", read: abstract }
   - { claim: "The authors found communities central to the success of the agile change there.", source: paasivaara-2014, location: "abstract", excerpt: "CoPs became a central mechanism behind the success of the large-scale agile implementation in the case organization", read: abstract }
   - { claim: "Success factors include a good topic, a passionate leader, agenda and decision authority.", source: paasivaara-2014, location: "abstract", excerpt: "a good topic, passionate leader, proper agenda, decision making authority, open community", read: abstract }
-  - { claim: "Hodkinson argues the analysis needs wider social and economic inequality.", source: hodkinson-2004, location: "abstract", excerpt: "incorporate wider issues of social and economic inequalities beyond the actual site of learning", read: abstract }
-  - { claim: "Hodkinson argues power differentials in access to learning should be included.", source: hodkinson-2004, location: "abstract", excerpt: "the impact of power differentials in relation to access to learning", read: abstract }
+  - { claim: "Phil and Heather Hodkinson argue the analysis needs wider social and economic inequality.", source: hodkinson-2004, location: "abstract", excerpt: "incorporate wider issues of social and economic inequalities beyond the actual site of learning", read: abstract }
+  - { claim: "Phil and Heather Hodkinson argue power differentials in access to learning should be included.", source: hodkinson-2004, location: "abstract", excerpt: "the impact of power differentials in relation to access to learning", read: abstract }
   - { claim: "Workplace learning can promote poor or unethical practice.", source: hodkinson-2004, location: "abstract", excerpt: "workplace learning processes can be very effective in promoting poor or unethical practice", read: abstract }
   - { claim: "Hannington and Govender ask what happens when experts hold colonial views.", source: hannington-2023, location: "article", excerpt: "What happens if the experts modelling knowledge hold colonial views", read: full-text }
   - { claim: "Legitimate peripheral participation is a move to full membership through gradual acquisition of knowledge and skills.", source: hannington-2023, location: "article", excerpt: "a move from legitimate peripheral participation to full membership through the gradual acquisition of knowledge and skills", read: full-text }
   - { claim: "Communities of practice may also empower marginalized communities.", source: hannington-2023, location: "article", excerpt: "CoPs may also offer an avenue to empower marginalised communities by incorporating previously silenced views", read: full-text }
+  - { claim: "The seven principles article is by Wenger, McDermott and Snyder.", source: mbadepot-principles, location: "byline", excerpt: "Etienne Wenger, Richard McDermott, William M. Snyder", read: excerpt }
+  - { claim: "Wenger, McDermott and Snyder wrote Cultivating Communities of Practice in 2002.", source: li-2009a, location: "2002 section", excerpt: "In 2002 Wenger, McDermott, and Snyder authored Cultivating Communities of Practice", read: full-text }
+  - { claim: "Newcomers learn by engaging in simple tasks.", source: li-2009a, location: "1991 section", excerpt: "newcomers are given opportunities to learn by engaging in simple tasks", read: full-text }
+  - { claim: "Newcomers become involved in increasingly complicated tasks.", source: li-2009a, location: "1991 section", excerpt: "being involved in increasingly complicated tasks", read: full-text }
+  - { claim: "Communities of practice were identified as a concept for understanding knowledge sharing, management and creation.", source: li-2009b, location: "abstract", excerpt: "a concept for understanding knowledge sharing, management, and creation", read: full-text }
+  - { claim: "Phil and Heather Hodkinson are the authors of the critique.", source: hodkinson-2004, location: "abstract", excerpt: "the authors argue that although Lave and Wenger's (1991) seminal work on learning remains key", read: abstract }
+  - { claim: "The later interview is with Etienne Wenger-Trayner.", source: omidvar-2013, location: "title", excerpt: "An Interview with Etienne Wenger-Trayner", read: abstract }
 working_definition: "A community of practice is a group of people who share a domain of interest and a practice, and who interact over time so that members learn how to do it from one another."
 definition_tests: { not_circular: pass, not_defined_by_effects_or_causes: pass, says_what_it_is_not_only_what_it_is_not: pass, not_too_broad: pass, not_too_narrow: pass }
 ---
@@ -130,7 +138,7 @@ It belongs to social theories of learning, where learning occurs through partici
 
 ## Mechanism, measurement, and practice
 
-Newcomers take part peripherally and move toward full membership. Organizations cultivate communities; a Harvard Business School Working Knowledge article gives seven principles. Li and colleagues note that the 1998 indicators had no validated measure. Wenger names a shared repertoire built through sustained interaction.
+Newcomers take part peripherally and move toward full membership. Organizations cultivate communities; a Harvard Business School Working Knowledge excerpt by Wenger, McDermott and Snyder gives seven principles. Li and colleagues note that the 1998 indicators had no validated measure. Wenger names a shared repertoire built through sustained interaction.
 
 
 ## Evidence
@@ -144,7 +152,7 @@ The concept spread into business, health care, and education, and became a knowl
 
 ## Debates and critiques
 
-Hodkinson asks for more attention to inequality, power, and poor practice. Hannington and Govender raise colonial bias in expert modelling. Li and colleagues report tension between personal growth and organizational goals, and vagueness in definitions. Hannington and Govender also see potential to include silenced views.
+Phil and Heather Hodkinson ask for more attention to inequality, power, and poor practice. Hannington and Govender raise colonial bias in expert modelling. Li and colleagues report tension between personal growth and organizational goals, and vagueness in definitions. Hannington and Govender also see potential to include silenced views.
 
 
 ## Open questions
@@ -162,4 +170,4 @@ The Harvard Business School Working Knowledge article advises designing for evol
 
 ## Conditions and ethics
 
-Membership and legitimacy are not equal for all; Hannington and Govender argue experts need critical awareness of power. Hodkinson warns learning processes can pass on poor or unethical practice. Li and colleagues report a tension between members' growth and the organization's goals.
+Membership and legitimacy are not equal for all; Hannington and Govender argue experts need critical awareness of power. The Hodkinsons warn learning processes can pass on poor or unethical practice. Li and colleagues report a tension between members' growth and the organization's goals.

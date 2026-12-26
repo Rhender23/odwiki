@@ -29,7 +29,7 @@ claims:
   - { claim: "Edwards and Ewen describe coining the term 360 Feedback in the mid-1980s.", source: bracken-2016, location: "p. 762", excerpt: "Edwards and Ewen describe the \"coining\" of the term \"360° Feedback\" back in the mid-1980s.", read: full-text }
   - { claim: "Edwards and Ewen registered 360 Feedback as a trademark for their firm TEAMS, Inc.", source: bracken-2016, location: "p. 762", excerpt: "They then registered 360° Feedback as a trademark for their firm, TEAMS, Inc.", read: full-text }
   - { claim: "Bracken and colleagues call Edwards and Ewen's 1996 book arguably the first systematic treatment.", source: bracken-2016, location: "p. 762", excerpt: "arguably the first systematic treatment", read: full-text }
-  - { claim: "Hedge and colleagues trace the field to 1920 and point to Lawler's 1967 article as a starting point of the modern multirater view.", source: bracken-2016, location: "p. 763", excerpt: "identify Lawler's article (Lawler, 1967)", read: full-text }
+  - { claim: "Hedge and colleagues trace the field to 1920 and point to Lawler's 1967 article as a starting point of the modern multirater view.", source: bracken-2016, location: "p. 763", excerpt: "identifies Lawler's article (Lawler, 1967)", read: full-text }
   - { claim: "The same history goes back as far as 1920.", source: bracken-2016, location: "p. 763", excerpt: "treatment takes us back as far as 1920", read: full-text }
   - { claim: "All U.S. military branches use some form of 360 feedback, none for evaluation.", source: bracken-2016, location: "p. 772", excerpt: "but none of them use it for evaluation purposes", read: full-text }
   - { claim: "The Center for Creative Leadership has held that the feedback is owned only by the recipient.", source: bracken-2016, location: "p. 771", excerpt: "the CCL has always held that feedback is owned only by the feedback recipient.", read: full-text }
@@ -65,6 +65,8 @@ claims:
   - { claim: "Behaviors most influenced were communication and clinical competence.", source: ferguson-2014, location: "abstract", excerpt: "communication, both with colleagues and patients and an improvement in clinical competence/skills.", read: abstract }
   - { claim: "Facilitation, narrative comments and credible sources affected acceptance and use.", source: ferguson-2014, location: "abstract", excerpt: "whether it was facilitated, or if narrative comments were included in the review, and if the feedback was from sources", read: abstract }
   - { claim: "The review included 16 studies.", source: ferguson-2014, location: "abstract", excerpt: "A total of 16 studies met the inclusion criteria and quality assessment criteria.", read: abstract }
+  - { claim: "The 1967 article is by E. E. Lawler.", source: bracken-2016, location: "references", excerpt: "Lawler, E. E. (1967). The multitrait-multirater approach to measuring managerial job performance.", read: full-text }
+  - { claim: "The 1996 book is by Mark Robert Edwards and Ann J. Ewen.", source: wikipedia-360, location: "references", excerpt: "Edwards, Mark Robert; Ewen, Ann J. (1996). Three Hundred Sixty Degree Feedback", read: full-text }
 working_definition: "A method that collects ratings of one person's work behavior from several kinds of coworkers, often with a self-rating, and returns the results to that person."
 definition_tests: { not_circular: pass, not_defined_by_effects_or_causes: pass, says_what_it_is_not_only_what_it_is_not: pass, not_too_broad: pass, not_too_narrow: pass }
 ---

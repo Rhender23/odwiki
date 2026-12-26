@@ -28,7 +28,7 @@ sources:
     consulted: full-text
   - id: quick-sandfort-2014
     type: article
-    authors: [Kathy Quick, Jodi R. Sandfort]
+    authors: [Kathryn Quick, Jodi R. Sandfort]
     year: 2014
     title: "Learning to Facilitate Deliberation: Practicing the Art of Hosting"
     container: Critical Policy Studies
@@ -101,13 +101,13 @@ sources:
 
 The Art of Hosting is a set of practices, shared by a community of practitioners, for convening and facilitating group conversations on shared questions and recording what comes of them [@carriere-2012] [@quick-sandfort-2014] [@wikipedia-aoh]. Its full name is The Art of Hosting and Harvesting Conversations That Matter [@hunt-2016].
 
-Kathy Quick and Jodi Sandfort describe it as more an assemblage of practices than a method, in which hosts take a convening role [@quick-sandfort-2014]. An international community develops it on an open-source model [@wikipedia-aoh]. It has no formal structure, appointed leader, accreditation program, or controlling body [@aoh-site].
+Kathryn Quick and Jodi Sandfort describe it as more an assemblage of practices than a method, in which hosts take a convening role [@quick-sandfort-2014]. An international community develops it on an open-source model [@wikipedia-aoh]. It has no formal structure, appointed leader, accreditation program, or controlling body [@aoh-site].
 
 ## Origins
 
 The community's own account notes that the most practiced conversational methods are all more than 30 years old [@aoh-site]. In 2001, a Berkana Institute initiative brought practitioners together at Castle Borl in Slovenia [@aoh-site]. They used [[method:open-space-technology|Open Space]] to organize the gathering [@aoh-site].
 
-Other accounts reach further back. A University of Minnesota report traces the roots to Toke Paludan Møller in the late 1980s [@carriere-2012]. It dates what could be the first training to San Francisco in 1998 [@carriere-2012]. Quick and Sandfort say the approach was introduced in Denmark [@quick-sandfort-2014]. Elizabeth Hunt, a practitioner and researcher, writes that Møller is largely credited with starting the first conversation that led to it [@hunt-2016]. Hunt also quotes the view that the approach has many beginnings [@hunt-2016].
+Other accounts reach further back. A University of Minnesota report traces the roots to Toke Paludan Møller, Monica Nissén, and Jan Hein Nielsen, of Denmark, in the late 1980s [@carriere-2012]. It dates what could be the first training to San Francisco in 1998 [@carriere-2012]. Quick and Sandfort say the approach was introduced in Denmark [@quick-sandfort-2014]. Elizabeth Hunt, a practitioner and researcher, writes that Møller is largely credited with starting the first conversation that led to it [@hunt-2016]. Hunt also quotes the view that the approach has many beginnings [@hunt-2016].
 
 The training later grew into a three-day format that has been offered around the world [@aoh-site].
 
@@ -138,14 +138,14 @@ The study looked at learning. It was not an evaluation of hosting itself [@quick
 
 Magzan presents the approach as a tool for social and organizational development in uncertain times [@magzan-2011]. Magzan reports a vision camp where students and leaders worked on the future of technical schools in Denmark, and a directors' seminar for the European Commission [@magzan-2011].
 
-At the University of Minnesota, where trainings began in 2011, most participants reported using many of the techniques at work and in personal life [@carriere-2012]. The most used were listening practices, World Café, check-in, and harvesting [@carriere-2012].
+In Minnesota, where trainings began in 2011, most participants in a University of Minnesota study reported using many of the techniques at work and in personal life [@carriere-2012]. The most used were listening practices, World Café, check-in, and harvesting [@carriere-2012].
 
 Alissa Schwartz proposes that evaluation can study individuals, groups, or whole systems [@schwartz-2016].
 
 ## Limitations and critiques
 
-- **Power and identity.** Some trainees said the training did not do enough on identity, power, and privilege [@quick-sandfort-2014].
+- **Power and identity.** A few trainees said the training did not do enough on identity, power, and privilege [@quick-sandfort-2014].
 - **Lasting change.** Quick and Sandfort caution that hosted relationships might not be enough to sustain long-term policy or systems change [@quick-sandfort-2014].
 - **Fit.** Some interviewees at Minnesota saw the training as geared more to extroverts than introverts [@carriere-2012].
-- **Evidence.** Interviewees there also noted that there was not yet much literature or case study material [@carriere-2012].
-- **Clarity and access.** Hunt found attempts to define the approach hard to pin down and its language opaque [@hunt-2016]. One practitioner quoted by Hunt said its open boundaries can be a barrier to joining [@hunt-2016].
+- **Evidence.** The Minnesota report also noted that there was not yet much literature or case study material [@carriere-2012].
+- **Clarity and access.** Hunt found attempts to define the approach hard to pin down and said its language can be seen as opaque [@hunt-2016]. One practitioner quoted by Hunt said its open boundaries can be a barrier to joining [@hunt-2016].

@@ -19,8 +19,6 @@ fact_sources:
   originators: [heller-2019, scharmer-2007-summary]
   introduced: [heller-2019]
 gaps:
-  - item: Date of Friedrich Glasl's earlier U procedure
-    note: Wikipedia and Scharmer's excerpt describe it without a date.
   - item: Controlled studies of outcomes
     note: Searched OpenAlex and the web; found one small program evaluation.
 sources:
@@ -112,7 +110,7 @@ sources:
     consulted: abstract
   - id: lantu-2018
     type: article
-    authors: [Donald Crestofel Lantu, Henndy Ginting, M. Yorga Permana]
+    authors: [Donald Crestofel Lantu, Henndy Ginting, M. Yorga Permana, Dany Muhammad Athory Ramdlany]
     year: 2018
     title: "Evaluating the Effectiveness of the Use of Scharmer's Theory-U Model in Action-Learning-Based Leadership Development Program"
     doi: 10.5281/zenodo.1317411
@@ -134,7 +132,7 @@ A second premise is that the inner condition of the person intervening matters. 
 
 Scharmer and colleagues at MIT interviewed 150 entrepreneurs and innovators in science, business, and society [@wikipedia-theory-u]. The U was first introduced in *Presence*, which Scharmer wrote with [[person:peter-senge|Peter Senge]], Joseph Jaworski, and Betty Sue Flowers [@scharmer-2007-summary] [@scharmer-2010]. *Theory U* expanded it [@scharmer-2010].
 
-Scharmer credits an earlier U-shaped model to Friedrich Glasl, an Austrian OD and conflict resolution expert, and names Rudolf Steiner as a key inspiration for both of them [@scharmer-2018]. Glasl's U procedure moved from a diagnosis of the present organization to plans for the future, across three subsystem levels and seven stages [@wikipedia-theory-u]. Theory U differs by centering on the process of becoming aware and applying to all levels of systems change [@wikipedia-theory-u].
+Scharmer credits an earlier U-shaped model to Friedrich Glasl, an Austrian OD and conflict resolution expert, and names Rudolf Steiner as a key inspiration for both of them [@scharmer-2018]. Glasl's U procedure, first published in 1975, moved from a diagnosis of the present organization to plans for the future, across three subsystem levels and seven stages [@wikipedia-theory-u]. Theory U differs by centering on the process of becoming aware and applying to all levels of systems change [@wikipedia-theory-u].
 
 Other influences include the economist Brian Arthur, who described to Scharmer three core movements [@scharmer-2007-summary]. Scharmer credits the cognitive scientist Francisco Varela for three steps of becoming aware: suspension, redirection, and letting go [@heller-2019]. The u-school also names Senge, [[person:edgar-schein|Edgar Schein]], [[person:kurt-lewin|Kurt Lewin]], design thinking, and mindfulness research [@u-school].
 
@@ -154,14 +152,14 @@ At the bottom of the U, people drop what is not essential [@wikipedia-theory-u].
 
 Scharmer's own summary describes several uses [@scharmer-2007-summary]. A regional health care network in Germany held a dialogue between physicians and patients, and results included an emergency care program with cost savings [@scharmer-2007-summary]. Daimler used the method with newly promoted directors, who reported better listening [@scharmer-2007-summary]. Scharmer also reports that Shell EP Europe applied parts of it [@scharmer-2007-summary].
 
-An independent test was less positive. Donald Lantu and colleagues built a leadership program on Theory U and action learning for 30 high performers at a bank [@lantu-2018]. It ran six workshop days over two months [@lantu-2018]. They found the training did not raise participants' leadership competencies [@lantu-2018].
+One published test was less positive. Donald Lantu and colleagues built a leadership program on Theory U and action learning for 30 high performers at a bank [@lantu-2018]. It ran six workshop days over two months [@lantu-2018]. They found the training did not raise participants' leadership competencies [@lantu-2018].
 
 ## Criticism and debate
 
-The sociologist Stefan Kühl describes Theory U as a phase model and reads it as a management fashion [@kuhl-2016]. Kühl reports that it has been especially well received in systemically oriented OD [@kuhl-2016]. Kühl's objections include these [@kuhl-2016]:
+The sociologist Stefan Kühl describes Theory U as a phase model and reads it as a management fashion [@kuhl-2016]. Kühl reports that it has been especially well received in parts of systemically oriented OD [@kuhl-2016]. Kühl's objections include these [@kuhl-2016]:
 
 - It shields itself from criticism [@kuhl-2016].
-- Its community ideal suggests that conflicts disappear when everyone goes through the process together [@kuhl-2016].
+- Its community ideal suggests that conflicts of interest shrink or disappear when everyone goes through the process together [@kuhl-2016].
 - It treats society-wide change as something individual and group experiences can achieve [@kuhl-2016].
 - Behind its language it resembles the plan-do-check-act cycle and [[model:lewins-change-model|Lewin's models]] [@kuhl-2016].
 - Organizational decisions are loosely linked, not sequential [@kuhl-2016].

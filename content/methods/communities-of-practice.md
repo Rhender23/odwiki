@@ -22,9 +22,9 @@ sources:
   - id: wenger-brief
     type: report
     authors: [Etienne Wenger]
-    year: 2009
+    year: 2011
     title: "Communities of Practice: A Brief Introduction"
-    publisher: University of Oregon Scholars' Bank
+    publisher: National Science Foundation (U.S.)
     url: https://scholarsbank.uoregon.edu/xmlui/bitstream/handle/1794/11736/A%20brief%20introduction%20to%20CoP.pdf
     accessed: 2026-12-26
     verified: true
@@ -111,18 +111,30 @@ sources:
     consulted: abstract
   - id: hbswk-cultivating
     type: web
-    authors: [Harvard Business School Working Knowledge]
-    year: 2026
+    authors: [Etienne Wenger, Richard McDermott, William M. Snyder]
+    year: 2002
     title: "Cultivating Communities of Practice"
+    container: Harvard Business School Working Knowledge
     url: https://hbswk.hbs.edu/archive/2855.html
     accessed: 2026-12-26
     verified: true
     consulted: full-text
+  - id: mbadepot-principles
+    type: web
+    authors: [Etienne Wenger, Richard McDermott, William M. Snyder]
+    year: 2002
+    title: "Seven Principles for Cultivating Communities of Practice"
+    container: MBA Depot
+    url: https://www.mbadepot.com/seven-principles-for-cultivating-communities-of-practice/
+    accessed: 2026-12-26
+    verified: true
+    consulted: excerpt
   - id: hodkinson-2004
     type: report
-    authors: [Phil Hodkinson]
+    authors: [Phil Hodkinson, Heather Hodkinson]
     year: 2004
     title: "A Constructive Critique of Communities of Practice: Moving Beyond Lave and Wenger"
+    publisher: OVAL Research
     url: https://api.openalex.org/works/W2973463906
     accessed: 2026-12-26
     verified: true
@@ -150,7 +162,7 @@ Over time, members develop a shared repertoire of resources, which takes sustain
 
 Wenger writes that Jean Lave and Wenger coined the term while studying apprenticeship as a way of learning [@wenger-brief]. The concept appeared in their 1991 book, *Situated Learning* [@omidvar-2013]. Their examples included midwives, meat cutters, and tailors learning their skills on the job [@li-2009a].
 
-In that early work, the focus was on novices and experts, and on how newcomers form a professional identity [@li-2009a]. Newcomers move from legitimate peripheral participation, a place at the edge of the work, toward full membership as they gain knowledge and skills [@hannington-2023].
+In that early work, the focus was on novices and experts, and on how newcomers form a professional identity [@li-2009a]. Newcomers move from legitimate peripheral participation toward full membership as they gain knowledge and skills [@hannington-2023]. They learn by taking on simple tasks and become involved in increasingly complicated ones [@li-2009a].
 
 The same year, John Seely Brown and Paul Duguid applied the idea to organizations. They argued that job descriptions hide much of how people actually work, and the learning that informal communities of practice produce [@brown-duguid-1991]. See also [[concept:organizational-learning|organizational learning]].
 
@@ -162,13 +174,13 @@ Linda Li and colleagues traced three stages in work by Wenger and colleagues [@l
 - **1998.** Personal growth and each person's path of participation, with three dimensions: mutual engagement, joint enterprise, and a shared repertoire [@li-2009a].
 - **2002.** A management tool for improving an organization's competitiveness, defined around a shared concern, set of problems, or passion about a topic [@li-2009a].
 
-In a later interview, Wenger-Trayner described three phases in the theory and discussed how people become knowledgeable across a landscape of practice [@omidvar-2013].
+In a later interview, Wenger, there named Wenger-Trayner, described three phases in the theory and discussed how people become knowledgeable across a landscape of practice [@omidvar-2013].
 
 ## Cultivating communities
 
 Businesses adopted the concept most readily [@wenger-brief]. The term entered business writing in the mid-1990s [@li-2009b]. Wenger and William Snyder presented such communities as an organizational form that complements existing structures [@wenger-snyder-2006].
 
-A Harvard Business School Working Knowledge article offers seven principles for building them [@hbswk-cultivating]:
+Wenger, Richard McDermott, and William Snyder offer seven principles for building them [@hbswk-cultivating] [@mbadepot-principles]:
 
 1. Design for evolution.
 2. Open a dialogue between inside and outside perspectives.
@@ -188,6 +200,6 @@ This is one company. A review of the health sector found no study that met its c
 
 - **Vague measures.** No validated measure had been used for Wenger's 1998 indicators of a community [@li-2009a].
 - **Purpose.** Members' personal growth can pull against the organization's bottom line [@li-2009a].
-- **Power and inequality.** Phil Hodkinson argues that analysis should take in wider social and economic inequality and unequal access to learning [@hodkinson-2004].
+- **Power and inequality.** Phil Hodkinson and Heather Hodkinson argue that analysis should take in wider social and economic inequality and unequal access to learning [@hodkinson-2004].
 - **Bad practice.** Learning at work can also spread poor or unethical practice [@hodkinson-2004].
 - **Colonial assumptions.** Michelle Hannington and Lynelle Govender ask what happens when the experts who model knowledge hold colonial views. They also see a chance for such communities to bring in silenced voices [@hannington-2023].
