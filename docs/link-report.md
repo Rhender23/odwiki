@@ -1,30 +1,31 @@
 # Link report
 
-Generated 2026-12-25 by `npm run links`. Do not edit by hand.
+Generated 2026-12-26 by `npm run links`. Do not edit by hand.
 
-Published entries: 246. Planned entries: 166. Links between entries: 2709.
+Published entries: 266. Planned entries: 146. Links between entries: 2862.
 
 ## Most-wanted pages
 
 Planned entries that published entries already link to, most-linked first. Content runs build these first.
 
-1. `model:model-i-and-model-ii` (Model I And Model Ii): linked from 3
-2. `person:melanie-klein` (Melanie Klein): linked from 3
+1. `person:melanie-klein` (Melanie Klein): linked from 3
+2. `study:glacier-metal-project` (Glacier Metal Project): linked from 2
 3. `person:jay-galbraith` (Jay Galbraith): linked from 2
-4. `model:gibb-trust-model` (Gibb Trust Model): linked from 1
-5. `model:tannenbaum-schmidt-continuum` (Tannenbaum Schmidt Continuum): linked from 1
-6. `model:requisite-organization` (Requisite Organization): linked from 1
-7. `method:360-degree-feedback` (360 Degree Feedback): linked from 1
-8. `study:glacier-metal-project` (Glacier Metal Project): linked from 1
-9. `study:trw-systems-od` (Trw Systems OD): linked from 1
-10. `work:functional-roles-of-group-members` (Functional Roles Of Group Members): linked from 1
-11. `person:wendell-french` (Wendell French): linked from 1
-12. `person:william-torbert` (William Torbert): linked from 1
-13. `person:larry-greiner` (Larry Greiner): linked from 1
-14. `person:reg-revans` (Reg Revans): linked from 1
-15. `person:noel-tichy` (Noel Tichy): linked from 1
-16. `person:william-bridges` (William Bridges): linked from 1
-17. `person:glenda-eoyang` (Glenda Eoyang): linked from 1
+4. `study:trw-systems-od` (Trw Systems OD): linked from 1
+5. `work:functional-roles-of-group-members` (Functional Roles Of Group Members): linked from 1
+6. `person:wendell-french` (Wendell French): linked from 1
+7. `person:william-torbert` (William Torbert): linked from 1
+8. `person:larry-greiner` (Larry Greiner): linked from 1
+9. `person:reg-revans` (Reg Revans): linked from 1
+10. `person:noel-tichy` (Noel Tichy): linked from 1
+11. `person:william-bridges` (William Bridges): linked from 1
+12. `person:robert-kegan` (Robert Kegan): linked from 1
+13. `person:otto-scharmer` (Otto Scharmer): linked from 1
+14. `person:dave-snowden` (Dave Snowden): linked from 1
+15. `person:ralph-stacey` (Ralph Stacey): linked from 1
+16. `person:glenda-eoyang` (Glenda Eoyang): linked from 1
+17. `person:geert-hofstede` (Geert Hofstede): linked from 1
+18. `person:henry-mintzberg` (Henry Mintzberg): linked from 1
 
 ## Unlinked mentions
 
@@ -43,6 +44,7 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `content/concepts/od-ethics.md` mentions "OD Network": link to `organization:od-network`
 - `content/concepts/organizational-effectiveness.md` mentions "Lewin": link to `person:kurt-lewin`
 - `content/concepts/organizational-effectiveness.md` mentions "search": link to `method:search-conference`
+- `content/models/bases-of-social-power.md` mentions "Organization Development": link to `concept:organization-development`
 - `content/methods/appreciative-inquiry-summit.md` mentions "Dialogue": link to `method:dialogue`
 - `content/methods/appreciative-inquiry-summit.md` mentions "Future Search": link to `work:future-search`
 - `content/methods/dialogue.md` mentions "search": link to `method:search-conference`
@@ -56,6 +58,7 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `content/studies/rushton-mining-experiment.md` mentions "search": link to `method:search-conference`
 - `content/works/future-search.md` mentions "search": link to `method:search-conference`
 - `content/works/organizational-learning-a-theory-of-action-perspective.md` mentions "Intervention": link to `concept:intervention`
+- `content/works/organizational-learning-a-theory-of-action-perspective.md` mentions "Model I": link to `model:model-i-and-model-ii`
 
 ## Weakly connected entries (fewer than 2 links in or out)
 
@@ -64,10 +67,9 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `person:michael-beer`: 1 in, 3 out
 - `person:morton-deutsch`: 0 in, 3 out
 - `person:peter-vaill`: 1 in, 5 out
-- `person:robert-tannenbaum`: 0 in, 4 out
+- `person:robert-tannenbaum`: 1 in, 5 out
 - `person:sheldon-davis`: 0 in, 4 out
 - `person:thomas-cummings`: 1 in, 6 out
-- `concept:action-science`: 0 in, 7 out
 - `concept:functional-roles-in-groups`: 0 in, 5 out
 - `concept:high-performance-work-systems`: 0 in, 4 out
 - `concept:integration-of-individual-and-organization`: 0 in, 6 out
@@ -76,19 +78,38 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `concept:od-competencies`: 0 in, 8 out
 - `concept:process-vs-content`: 1 in, 5 out
 - `model:adkar`: 1 in, 4 out
+- `model:bases-of-social-power`: 1 in, 8 out
 - `model:change-curve`: 0 in, 4 out
+- `model:complex-responsive-processes`: 1 in, 4 out
+- `model:cultural-web`: 0 in, 3 out
+- `model:cynefin`: 0 in, 0 out
 - `model:denison-culture-model`: 0 in, 6 out
+- `model:firo`: 0 in, 2 out
+- `model:generativity`: 1 in, 7 out
+- `model:gibb-trust-model`: 1 in, 5 out
 - `model:greiner-growth-model`: 0 in, 2 out
+- `model:hofstede-cultural-dimensions`: 0 in, 3 out
+- `model:immunity-to-change`: 0 in, 5 out
 - `model:johari-window`: 1 in, 3 out
+- `model:ladder-of-inference`: 1 in, 8 out
 - `model:leavitt-diamond`: 0 in, 4 out
 - `model:lippitt-watson-westley-phases`: 0 in, 7 out
+- `model:mintzberg-configurations`: 0 in, 3 out
 - `model:organizational-transitions-model`: 1 in, 7 out
+- `model:requisite-organization`: 1 in, 1 out
+- `model:stacey-matrix`: 0 in, 1 out
+- `model:tannenbaum-schmidt-continuum`: 1 in, 3 out
+- `model:theory-u`: 0 in, 5 out
 - `model:tpc-framework`: 0 in, 5 out
+- `method:360-degree-feedback`: 1 in, 3 out
 - `method:action-learning`: 0 in, 2 out
+- `method:after-action-review`: 0 in, 4 out
+- `method:art-of-hosting`: 0 in, 4 out
+- `method:communities-of-practice`: 1 in, 2 out
 - `method:confrontation-meeting`: 1 in, 6 out
 - `method:intergroup-conflict-resolution`: 1 in, 7 out
 - `organization:academy-of-management-odc-division`: 1 in, 2 out
-- `organization:center-for-creative-leadership`: 1 in, 0 out
+- `organization:center-for-creative-leadership`: 2 in, 1 out
 - `organization:grubb-institute`: 0 in, 4 out
 - `organization:human-systems-dynamics-institute`: 0 in, 2 out
 - `organization:roffey-park`: 0 in, 4 out
@@ -402,6 +423,7 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `model:bridges-transition-model`: Tested results of using the model (Searched OpenAlex and PMC; only accounts and theoretical papers.)
 - `model:change-curve`: First use of the name change curve (Holdsworth and Bridgman read; OpenAlex and web searched; no coiner named.)
 - `model:change-curve`: Tests of the stage order among employees (No study testing stage order across organizations was opened.)
+- `model:cultural-web`: First publication of the cultural web (The 1989 Cranfield paper credits a 1987 work by Johnson with illustrating the idea; the 1987 book was not opened.)
 - `model:denison-culture-model`: Year the model was first published (1995 paper develops it; the 1990 book and a 1984 model cited by Abane and coauthors were not read.)
 - `model:denison-culture-model`: Year the culture survey was first issued (Searched OpenAlex and Wikipedia.)
 - `model:denison-culture-model`: Evidence that changing culture improves performance (Opened studies are cross-sectional.)
@@ -411,8 +433,14 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `model:five-disciplines`: Content of Robert Flood's critique of the model (Flood (1998) was read in abstract only; the abstract says the paper ends with a critique but does not state it.)
 - `model:galbraith-star-model`: Year the star diagram first appeared (Kates and Galbraith sample says used for thirty years as of 2007; a tribute cites the 1973 book. Neither dates the figure.)
 - `model:galbraith-star-model`: Tests of whether alignment improves performance (No controlled test or meta-analysis found.)
+- `model:generativity`: First use of the term in Organization Development (No opened source dates the first use of generativity in OD.)
+- `model:gibb-trust-model`: Year the theory was first stated (A 1972 article already states TORI theory; Franklin dates Trust-Level Theory to 1978.)
+- `model:gibb-trust-model`: Independent tests of the theory (Tests opened concern the 1961 communication categories only.)
 - `model:greiner-growth-model`: Tests of the model in public and nonprofit organizations (Only a family business test (Frezatti et al.) was opened.)
 - `model:greiner-growth-model`: Tests of the proposed sixth phase (Only Greiner's 1998 commentary was opened.)
+- `model:immunity-to-change`: Controlled studies of effectiveness (Only a field report, a coach interview study and one case study were opened.)
+- `model:ladder-of-inference`: Year of first use (Clark cites Argyris 1982 and 1993; no opened source says when the ladder was first drawn. Argyris 1982 and 1990 books were not readable.)
+- `model:ladder-of-inference`: Controlled evidence on its effects (OpenAlex and web searches found no controlled study.)
 - `model:leavitt-diamond`: Year the model was first published (Lyytinen and Newman cite 1964, a course page 1965; neither original read beyond an abstract.)
 - `model:leavitt-diamond`: Origin of the diamond name (Searched OpenAlex, archive.org, Wikipedia.)
 - `model:leavitt-diamond`: Tested results of using the model (Only a case study and conceptual reviews found.)
@@ -430,15 +458,28 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `model:managerial-grid`: Findings of Blake, Mouton, Barnes, and Greiner (1964) in Harvard Business Review (No open copy or abstract was found. Cai, Fink, and Walker summarize it only through Malloy (1998).)
 - `model:mckinsey-7s`: Date of the San Francisco meeting (Peters gives no date; SAGE says late 1970s; Wikipedia says 1980.)
 - `model:mckinsey-7s`: Tests of whether alignment of the elements improves performance (Only one cross-sectional hospital survey found.)
+- `model:mintzberg-configurations`: Origin of the word adhocracy (No opened source says who coined it.)
+- `model:mintzberg-configurations`: Later independent tests of the typology (Searches opened only the 1993 test and a 2015 review of its reception.)
+- `model:model-i-and-model-ii`: When the two models were first named (Argyris and Schön 1974 and Action Science 1985 were not opened; no opened source dates the labels.)
+- `model:model-i-and-model-ii`: Independent tests of how common Model I is (OpenAlex and web searches found no independent controlled study.)
 - `model:open-systems-model`: Year the open-system concept was first applied to organizations (Trist (1981) dates Tavistock use to the early 1950s and quotes Emery (1959); Katz and Kahn published in 1966. No source settles a first date.)
 - `model:organizational-transitions-model`: Date the three-state scheme was first set out (1977 book is the earliest seen; earlier Beckhard writing (for example 1975) not opened.)
 - `model:organizational-transitions-model`: Tested results of using the model (Searched PMC, ERIC, OpenAlex; no evaluation found.)
 - `model:punctuated-equilibrium`: Year the model was first applied to organizations (Romanelli and Tushman (1994) cite both Miller and Friesen (1980) and Tushman and Romanelli (1985) as organizational versions; neither was opened, so no first date is settled.)
 - `model:punctuated-equilibrium`: Main features of Tushman and Romanelli's 1985 metamorphosis model (Known only through Romanelli and Tushman (1994). The 1985 chapter in Research in Organizational Behavior was not opened.)
+- `model:requisite-organization`: Year of the first edition of the book Requisite Organization (Kleiner says the first edition appeared in 1987; Lynch dates the birth of requisite organization to 1989. The books were not opened.)
+- `model:requisite-organization`: Independent tests of the theory of cognitive capability (OpenAlex and web searches found theses, applied studies, and advocacy; no independent review was opened.)
 - `model:situational-leadership`: A meta-analysis of the model's predictions (Individual tests were read in abstract. Graeff (1997) and Thompson and Vecchio (2009) were found, but their abstracts were not available.)
+- `model:stacey-matrix`: Year and publication in which the diagram first appeared (Zimmerman cites Complexity and Creativity in Organizations (1996) as a source of the diagrams; Stacey's books were not opened.)
+- `model:stacey-matrix`: Research testing whether using the matrix improves decisions (OpenAlex and web searches found adaptations and commentary but no outcome study.)
+- `model:tannenbaum-schmidt-continuum`: Changes the authors made to the model in 1973 (The HBR page shows only the opening of the reprint; the retrospective commentary was not opened.)
+- `model:tannenbaum-schmidt-continuum`: Research testing the model (Mitchell reports no research support in 1988; no later test of the continuum itself was found.)
+- `model:theory-u`: Controlled studies of outcomes (Searched OpenAlex and the web; found one small program evaluation.)
 - `model:tpc-framework`: How Tichy first defined each of the three systems (Book and 1982 article not read.)
 - `model:tpc-framework`: Tests of the framework beyond one hospital (Searched OpenAlex.)
+- `method:360-degree-feedback`: Who first used the method, and when (Sources give several antecedents; none establishes a first use.)
 - `method:action-learning`: Year the name "action learning" was first used (Revans (1982) dates the first reference to the idea to October 1945; no opened source dates the name itself.)
+- `method:after-action-review`: Who coined the name (Searched Army histories and reviews; none names a coiner.)
 - `method:confrontation-meeting`: Why Beckhard chose the name confrontation meeting (No opened source explains it; the 1967 article was not opened.)
 - `method:confrontation-meeting`: Controlled studies of results (Only a self-evaluated school system case was opened.)
 - `method:dialogue`: Originator of the method and the year it was introduced (Bohm, Factor, and Garrett's 1991 proposal is the earliest opened statement. Bohm's book On Dialogue and earlier seminars were not opened, so no first year is recorded.)

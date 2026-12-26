@@ -134,7 +134,7 @@ French was one of the original program directors of the [[organization:research-
 
 **Testing participation.** In 1960, French, Joachim Israel, and Dagfinn Ås published an experiment on participation in a Norwegian factory [@french-israel-as-1960].
 
-**Bases of social power.** With Bertram Raven, French described five bases of social power: reward, coercive, legitimate, referent, and expert. The paper appeared in *Studies in Social Power*, a 1959 volume edited by [[person:dorwin-cartwright|Dorwin Cartwright]] [@french-raven-1959].
+**Bases of social power.** With Bertram Raven, French described five [[model:bases-of-social-power|bases of social power]]: reward, coercive, legitimate, referent, and expert. The paper appeared in *Studies in Social Power*, a 1959 volume edited by [[person:dorwin-cartwright|Dorwin Cartwright]] [@french-raven-1959].
 
 ## Influence and legacy
 

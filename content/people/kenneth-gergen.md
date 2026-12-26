@@ -152,7 +152,7 @@ Kenneth J. Gergen (born 1935) is an American social psychologist and emeritus pr
 
 **Social psychology as history.** In 1973 Gergen argued that theories of social behavior mainly reflect their own period in history [@gergen-1973]. As culture changes, the patterns they describe can change and the theories can stop holding [@gergen-1973]. The article proved widely controversial [@wikipedia-gergen].
 
-**Generative theory.** In 1978 Gergen proposed judging theory partly by its capacity to challenge prevailing assumptions about social life [@gergen-1978].
+**[[model:generativity|Generative theory]].** In 1978 Gergen proposed judging theory partly by its capacity to challenge prevailing assumptions about social life [@gergen-1978].
 
 **Constructionism.** A 1985 article described a social constructionist movement in psychology [@gergen-1985]. It treats discourse about the world as "an artifact of communal interchange," not a picture of the world, and places knowledge in the process of social interchange [@gergen-1985].
 
