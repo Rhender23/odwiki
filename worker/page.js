@@ -27,15 +27,19 @@ ${message ? `<p id="problem" class="problem" role="alert">${message}</p>` : ''}
 <button type="submit">Sign in</button>
 </form></main>`),
 
-  dashboard: () => shell(`<header class="bar">
+  dashboard: () => shell(`<header class="top">
+<div class="wrap bar">
+<img src="/assets/logo.svg" alt="" width="30" height="30">
 <h1>Site traffic</h1>
-<div class="ranges" role="group" aria-label="Date range">
-<button type="button" data-days="7">7 days</button><button type="button" data-days="30" aria-pressed="true">30 days</button><button type="button" data-days="90">90 days</button><button type="button" data-days="365">1 year</button>
+<a class="quiet" href="/">View site</a>
+<form method="post" action="/dashboard/logout"><button class="quiet" type="submit">Sign out</button></form>
 </div>
-<a href="/">View site</a>
-<form method="post" action="/dashboard/logout"><button type="submit">Sign out</button></form>
+<div class="wrap controls">
+<nav aria-label="Data source"><a href="#site" data-view="site">Readers</a><a href="#cloudflare" data-view="cloudflare">Cloudflare</a><a href="#bots" data-view="bots">Bots and AI</a></nav>
+<div class="ranges" role="group" aria-label="Date range"></div>
+</div>
 </header>
-<main id="report" aria-live="polite"><p class="note">Loading...</p></main>`, '<script src="/dashboard/client.js" defer></script>')
+<main id="report" class="wrap"><p class="note">Loading...</p></main>`, '<script src="/dashboard/client.js" defer></script>')
 };
 
 export const page = (name, message) => panels[name](message);
