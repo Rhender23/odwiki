@@ -1,10 +1,29 @@
 # Cloudflare Workers configuration for the OD Wiki.
 # The site is static: npm run build writes dist/, and Workers serves it as assets.
 # _headers and _redirects in dist/ are applied by Cloudflare.
+# The small Worker in worker/ runs only for the addresses in run_worker_first.
+# See docs/reading-counts.md.
 name = "odwiki"
+main = "worker/index.js"
 compatibility_date = "2026-11-01"
 
 [assets]
 directory = "./dist"
+binding = "ASSETS"
 not_found_handling = "404-page"
 html_handling = "auto-trailing-slash"
+run_worker_first = ["/dashboard", "/dashboard/*", "/flow"]
+
+# Visit counts live in one small SQLite database inside this Worker.
+[[durable_objects.bindings]]
+name = "TRAFFIC"
+class_name = "Traffic"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Traffic"]
+
+# Preview copies of the site, built for pull requests, get their own empty counts.
+[[previews.durable_objects.bindings]]
+name = "TRAFFIC"
+class_name = "Traffic"

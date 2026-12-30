@@ -1,6 +1,6 @@
 # Architecture
 
-The OD Wiki is a static site built by a small, modular Node.js generator. It has no server, no database, and no third-party scripts. Cloudflare Pages runs `npm run build` and serves `dist/`.
+The OD Wiki is a static site built by a small, modular Node.js generator. Its pages need no server or database. Cloudflare runs `npm run build` and serves `dist/`. One small Worker (`worker/`) stores anonymous reading counts; see `docs/reading-counts.md`.
 
 ## Design rule
 
@@ -38,6 +38,7 @@ pages/*.md ─────┘
 | Type templates | `src/render/templates.js` | Infobox fields per type | Edit one type's block |
 | Theme | `static/assets/tokens.css` | Colors, type, spacing | Edit tokens only |
 | Styles | `static/assets/site.css` | Layout and components (tokens only) | Edit rules |
+| Reading counts | `worker/`, `static/assets/flow.js` | Anonymous counts of how pages are read | See `docs/reading-counts.md`; set `analytics.readingCounts` to false to stop counting |
 | Checks | `src/checks/` | One rule per file | Add a file and list it in the pipeline |
 | Generators | `src/generators/` | One output per file | Add a file and list it in the pipeline |
 

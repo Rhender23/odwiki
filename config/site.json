@@ -113,9 +113,10 @@
   "minSourcesPerEntry": 2,
   "maxQuoteWords": 25,
   "analytics": {
-    "_comment": "Cookie-free Cloudflare Web Analytics, approved by the owner on December 3, 2026. enabled opens the security policy to Cloudflare's beacon only. token is the site token from the Cloudflare dashboard (Analytics & Logs > Web Analytics); leave it empty when Cloudflare injects the beacon automatically.",
+    "_comment": "Cookie-free Cloudflare Web Analytics, approved by the owner on December 3, 2026. enabled opens the security policy to Cloudflare's beacon only. token is the site token from the Cloudflare dashboard (Analytics & Logs > Web Analytics); leave it empty when Cloudflare injects the beacon automatically. readingCounts turns on the site's own anonymous reading counts, requested by the owner on December 30, 2026 (docs/reading-counts.md).",
     "enabled": true,
     "provider": "cloudflare-web-analytics",
-    "token": ""
+    "token": "",
+    "readingCounts": true
   }
 }

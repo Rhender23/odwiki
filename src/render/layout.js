@@ -45,7 +45,7 @@ ${jsonUrl ? `<link rel="alternate" type="application/json" href="${jsonUrl}" tit
 <meta name="twitter:card" content="summary">
 ${noindex ? '<meta name="robots" content="noindex">' : ''}
 ${ld}
-<script src="/assets/site.js" defer></script>${analyticsTag(ctx)}
+<script src="/assets/site.js" defer></script>${s.analytics?.readingCounts ? '\n<script src="/assets/flow.js" defer></script>' : ''}${analyticsTag(ctx)}
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
