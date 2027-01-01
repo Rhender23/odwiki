@@ -1,4 +1,5 @@
 // Search page backed by the static Pagefind index.
+import { assetUrl } from '../lib/asset-url.js';
 import { layout } from '../render/layout.js';
 import { breadcrumb } from '../render/components.js';
 
@@ -13,6 +14,6 @@ ${breadcrumb([{ label: 'Home', href: '/' }, { label: 'Search' }])}
 </form>
 <p id="search-status" class="search-status" role="status" aria-live="polite"></p>
 <ol id="search-results" class="search-results"></ol>
-<script type="module" src="/assets/search.js"></script>`;
+<script type="module" src="${assetUrl(ctx.root, '/assets/search.js')}"></script>`;
   ctx.write('/search/', layout(ctx, { title: 'Search', description: 'Search the OD Wiki.', path: '/search/', body, noindex: true, searchable: false }));
 }
