@@ -2,7 +2,7 @@
 id: person:otto-scharmer
 title: Otto Scharmer
 slug: otto-scharmer
-summary: Otto Scharmer (born 1961) is a German-born researcher at MIT who developed Theory U, a change process that moves from observing, through reflection, to trying new action. Scharmer built it on research at MIT and co-founded the Presencing Institute. Theory U is used in change management and has drawn academic criticism.
+summary: "Otto Scharmer (born 1961) is a German-born researcher at MIT who developed Theory U, a change process shaped like the letter U: people listen closely to the world around them, let new insight emerge, then try it out. Scharmer built it on research at MIT. Theory U is used in change management and has drawn academic criticism."
 aliases: [C. Otto Scharmer, Claus Otto Scharmer, C. O. Scharmer]
 domains: [od]
 tags: [scholar, change, organizational-learning]
@@ -153,11 +153,11 @@ Otto Scharmer (born 1961) is a senior lecturer in Work and Organization Studies 
 
 The core idea is a path shaped like the letter U. People move down one side to connect with the world outside their usual bubble, reach the bottom, and move up the other side to bring the new into the world [@wikipedia-theory-u]. At the heart of the path is *presencing*, a blend of "sensing" and "presence" [@wikipedia-theory-u]. Scharmer introduced the concept, which MIT Sloan describes as learning from the emerging future [@mit-sloan].
 
-An earlier article shows a related concern. In 2001, Scharmer split tacit knowledge into two kinds: knowledge already embodied, and "self-transcending" knowledge that is not yet embodied [@scharmer-2001]. Each form of knowledge, Scharmer argued, needs its own knowledge environment and learning infrastructure [@scharmer-2001].
+In 2001, Scharmer split tacit knowledge into two kinds: knowledge already embodied, and "self-transcending" knowledge that is not yet embodied [@scharmer-2001]. Each of the three forms, explicit, embodied, and self-transcending, needs its own knowledge environment and learning infrastructure, Scharmer argued [@scharmer-2001].
 
 ## Roots
 
-Scharmer grew up on a farm near Hamburg [@scharmer-2018] that Scharmer has described as biodynamic, and has linked that experience to the idea of a "social field" [@wikipedia-scharmer]. As a young person, Scharmer took part in the environmental, green, antinuclear, and peace movements of the late 1970s and 1980s [@scharmer-2018].
+Scharmer grew up on a farm near Hamburg [@scharmer-2018] that Scharmer has described as biodynamic, and has linked that experience to the idea of a "social field" [@wikipedia-scharmer]. Scharmer took part in the environmental, green, antinuclear, and peace movements of the late 1970s and 1980s [@scharmer-2018].
 
 Scharmer earned a diploma and a PhD in economics from Witten/Herdecke University in Germany [@wikipedia-scharmer] [@mit-sloan]. Scharmer also attended a seminar on macrohistory that the peace researcher Johan Galtung held at the University of Hawaii [@scharmer-2022].
 
@@ -167,7 +167,7 @@ For the U itself, Scharmer names an earlier model by Friedrich Glasl, an Austria
 
 Scharmer came to MIT from Germany wanting to learn how to help people who make change [@scharmer-2018]. There Scharmer worked with the MIT Organizational Learning Center, directed by [[person:peter-senge|Peter Senge]] [@scharmer-2018]. Scharmer calls [[person:edgar-schein|Edgar Schein]] an MIT mentor [@scharmer-2018].
 
-Scharmer and colleagues at MIT interviewed 150 entrepreneurs and innovators in science, business, and society, and extended what they learned into Theory U [@wikipedia-theory-u]. The economist Brian Arthur was among those they met [@scharmer-2018].
+Scharmer and colleagues at MIT interviewed 150 entrepreneurs and innovators in science, business, and society, and extended what they learned into Theory U [@wikipedia-theory-u]. In 1999, Scharmer and Joseph Jaworski met the economist W. Brian Arthur at Xerox PARC [@scharmer-2018].
 
 At MIT, Scharmer chairs the IDEAS program for cross-sector innovation [@mit-sloan]. Scharmer co-founded the MITx u.lab in 2015 [@mit-sloan] and is founding chair of the Presencing Institute [@ottoscharmer-bio].
 
@@ -182,6 +182,6 @@ Honors include MIT's Jamieson Prize for teaching (2015) [@wikipedia-scharmer] an
 
 ## Reception and critique
 
-The sociologist Stefan Kühl reports that Theory U is very popular in parts of the change management field [@kuhl-2016]. Kühl also argues that it has the structure of a management fashion, shields itself from criticism, and is an esoteric version of classical goal-directed thinking [@kuhl-2016]. Scharmer replied that Kühl's four main claims are unfounded or misguided [@scharmer-2020].
+Stefan Kühl of Bielefeld University reports that Theory U is very popular in parts of the change management field [@kuhl-2016]. Kühl also argues that it has the structure of a management fashion, shields itself from criticism, and is an esoteric version of classical goal-directed thinking [@kuhl-2016]. Scharmer replied that Kühl's four main claims are unfounded or misguided [@scharmer-2020].
 
 Peter Heller examined the theory's historical and philosophical grounding. Heller concluded that it does not adequately capture real-world complexity or meet widely accepted academic standards [@heller-2019]. Heller also credited it with drawing on unconventional schools of thought beyond mainstream leadership writing [@heller-2019].

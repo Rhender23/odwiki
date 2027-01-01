@@ -2,7 +2,7 @@
 id: person:geert-hofstede
 title: Geert Hofstede
 slug: geert-hofstede
-summary: Geert Hofstede (1928 to 2020) was a Dutch social psychologist who compared national cultures along a set of value dimensions. Hofstede drew them from surveys of IBM employees and published them in 1980. Later researchers used national value comparisons to ask whether Organization Development suits every country.
+summary: Geert Hofstede (1928 to 2020) was a Dutch social psychologist who compared national cultures along a set of value dimensions. Hofstede drew the first four from surveys of IBM employees and published them in 1980. Later researchers used national value comparisons to ask whether Organization Development suits every country.
 aliases: [Gerard Hendrik Hofstede, G. Hofstede]
 domains: [od]
 tags: [scholar, culture]
@@ -22,7 +22,7 @@ fact_sources:
   born: [sent-kroese-2020]
   died: [sent-kroese-2020]
   roles: [wikipedia-hofstede, maastricht-2020]
-  known_for: [hofstede-2011]
+  known_for: [wikipedia-hofstede, hofstede-2011]
 gaps: []
 sources:
   - id: sent-kroese-2020
@@ -144,7 +144,7 @@ sources:
     consulted: abstract
 ---
 
-Gerard Hendrik "Geert" Hofstede (October 2, 1928, to February 12, 2020) was a Dutch social psychologist who studied how national cultures differ and what that means for organizations [@sent-kroese-2020] [@wikipedia-hofstede]. Hofstede is best known for [[model:hofstede-cultural-dimensions|a set of cultural dimensions]] drawn from surveys of IBM employees [@wikipedia-hofstede] [@hofstede-2011].
+Gerard Hendrik "Geert" Hofstede (October 2, 1928, to February 12, 2020) was a Dutch social psychologist who studied how national cultures differ and what that means for organizations [@sent-kroese-2020] [@wikipedia-hofstede]. Hofstede is best known for [[model:hofstede-cultural-dimensions|a framework of cultural dimensions]] [@wikipedia-hofstede]. The first four came from surveys of IBM employees [@wikipedia-hofstede] [@hofstede-2011].
 
 ## The thinking
 
@@ -179,6 +179,6 @@ Hofstede was made a Knight in the Order of the Netherlands Lion in 2011 [@wikipe
 
 ## Reception and critique
 
-Brendan McSweeney challenged the assumptions behind the claim to have uncovered the character of whole national cultures, and questioned whether national cultures cause behavior in a systematic way [@mcsweeney-2002]. Hofstede replied that the rewritten second edition would make many of those comments obsolete, and objected to McSweeney's abrasive style [@hofstede-2002].
+Brendan McSweeney challenged the assumptions behind the claim to have uncovered the character of whole national cultures, and questioned whether national cultures can plausibly be treated as systematic causes [@mcsweeney-2002]. Hofstede replied that the rewritten second edition would make many of those comments obsolete, and objected to McSweeney's abrasive style [@hofstede-2002].
 
 Galit Ailon is reported to have found inconsistencies in theory and method and to have cautioned against an uncritical reading [@wikipedia-hofstede]. Paul Brewer and Sunil Venaik warned that patterns among national scores do not hold in the same way for individuals or organizations, and that assuming they do is an "ecological fallacy" [@brewer-2014].

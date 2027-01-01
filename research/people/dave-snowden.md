@@ -18,7 +18,7 @@ sources_read:
   - { id: wikipedia-snowden, tier: tertiary, read: full-text, note: "Wikipedia biography; editable, cites LinkedIn for some dates." }
   - { id: wikipedia-cynefin, tier: tertiary, read: full-text, note: "Wikipedia article; history, names, applications and reported criticisms.", critical: true }
   - { id: french-2015, tier: secondary, read: excerpt, note: "Peer-reviewed operational research article that uses Cynefin and qualifies it.", critical: true }
-  - { id: van-der-merwe-2019, tier: secondary, read: excerpt, note: "Peer-reviewed methods introduction to SenseMaker; declares that Snowden heads the company offering it.", critical: true }
+  - { id: van-der-merwe-2019, tier: secondary, read: excerpt, note: "Peer-reviewed methods introduction to SenseMaker; Snowden is a co-author and heads the company offering it." }
 claims:
   - { claim: "David John Snowden was born in 1954 and is a Welsh management consultant and researcher.", source: wikipedia-snowden, location: "lead", excerpt: "'''David John Snowden''' (born 1954) is a [[Welsh people|Welsh]] [[Management consulting|management consultant]] and researcher", read: full-text }
   - { claim: "Snowden works in knowledge management and the application of complexity science.", source: wikipedia-snowden, location: "lead", excerpt: "in the field of [[knowledge management]] and the application of [[complexity science]]", read: full-text }
@@ -52,13 +52,17 @@ claims:
   - { claim: "Snowden began work on the model to help manage intellectual capital within IBM.", source: wikipedia-cynefin, location: "History", excerpt: "began work on a Cynefin model in 1999 to help manage [[intellectual capital]] within the company", read: full-text }
   - { claim: "Williams and Hummelbrunner write that Cynefin draws heavily on network theory, learning theories and third-generation knowledge management.", source: wikipedia-cynefin, location: "note quoting Williams and Hummelbrunner", excerpt: "Cynefin draws heavily on network theory, learning theories, and third-generation knowledgement management.", read: full-text }
   - { claim: "Criticisms include that the framework is difficult and confusing, needs a more rigorous foundation and covers too limited a selection of contexts (Firestone and McElroy).", source: wikipedia-cynefin, location: "Applications and reception", excerpt: "the framework is difficult and confusing, needs a more rigorous foundation, and covers too limited a selection of possible contexts", read: full-text }
-  - { claim: "French judged that Cynefin says little that is new while providing an intuitive backdrop for discussing analytical processes.", source: french-2015, location: "p. 1638", excerpt: "Cynefin, while saying little that is new, provides an intuitive backdrop for discussing many analytical processes.", read: excerpt }
+  - { claim: "French judged that Cynefin says little that is new while providing an intuitive backdrop for discussing analytical processes.", source: french-2015, location: "p. 1637", excerpt: "Cynefin, while saying little that is new, provides an intuitive backdrop for discussing many analytical processes.", read: excerpt }
   - { claim: "French says the contexts are not a hard categorization; boundaries are soft.", source: french-2015, location: "p. 1638", excerpt: "These should not be thought of as providing a hard categorisation; the boundaries are soft", read: excerpt }
   - { claim: "Van der Merwe and colleagues say academic literature describing SenseMaker was lacking.", source: van-der-merwe-2019, location: "abstract", excerpt: "academic literature describing the tool-set and method is lacking", read: excerpt }
   - { claim: "They say the numerical data from SenseMaker can be seen as weak.", source: van-der-merwe-2019, location: "section 5.1", excerpt: "the numerical data derived from SenseMaker can be seen as weak", read: excerpt }
   - { claim: "They say becoming familiar with the approach takes an initial investment that sets a high barrier to entry.", source: van-der-merwe-2019, location: "section 5", excerpt: "the initial investment in becoming familiar with the approach sets a high barrier to entry", read: excerpt }
   - { claim: "SenseMaker is used for monitoring and evaluation, mapping attitudes and detecting weak signals.", source: van-der-merwe-2019, location: "abstract", excerpt: "used for monitoring and evaluation; mapping ideas, mind-sets, and attitudes; and detecting trends and weak signals", read: excerpt }
   - { claim: "SenseMaker is grounded in insights from complex adaptive systems and the cognitive sciences.", source: van-der-merwe-2019, location: "section 2", excerpt: "grounded in insights gleaned from complex adaptive systems and the cognitive sciences", read: excerpt }
+  - { claim: "Snowden is a co-author of the 2019 SenseMaker article", source: van-der-merwe-2019, location: "author list", excerpt: "David J. Snowden", read: excerpt }
+  - { claim: "Snowden is known for developing the Cynefin framework", source: wikipedia-snowden, location: "lead", excerpt: "Known for the development of the [[Cynefin framework]]", read: full-text }
+  - { claim: "Snowden used complex adaptive systems theory to build a sense-making model that uses the self-organizing capabilities of informal communities", source: snowden-2002, location: "abstract", excerpt: "Complex adaptive systems theory is used to create a sense‐making model that utilises self‐organising capabilities of the informal communities", read: abstract }
+  - { claim: "Firestone and McElroy are the authors cited for criticisms of the framework", source: wikipedia-cynefin, location: "References", excerpt: "Firestone, Joseph M.; McElroy, Mark W. (2011).", read: full-text }
 ---
 
 ## Scope plan
@@ -102,7 +106,7 @@ Third-generation knowledge management (2002): separating context, narrative and 
 
 ## Reception and critique
 
-French (2015) finds the framework useful as an intuitive backdrop, with soft boundaries and little that is new. Wikipedia reports criticisms by Firestone and McElroy: difficult, confusing, needing firmer foundation, limited contexts, and that it models sensemaking rather than knowledge management as a whole. Van der Merwe and colleagues (2019) note thin academic literature on SenseMaker, numerical data that can be seen as weak, and a high barrier to entry.
+French (2015) finds the framework useful as an intuitive backdrop, with soft boundaries and little that is new. Wikipedia reports criticisms by Firestone and McElroy: difficult, confusing, needing firmer foundation, limited contexts, and that it models sensemaking rather than knowledge management as a whole. Van der Merwe and co-authors, including Snowden (2019), note thin academic literature on SenseMaker, numerical data that can be seen as weak, and a high barrier to entry.
 
 ## Open questions
 

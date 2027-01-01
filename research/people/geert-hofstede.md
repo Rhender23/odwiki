@@ -62,6 +62,9 @@ claims:
   - { claim: "Hofstede was made a Knight in the Order of the Netherlands Lion in 2011.", source: wikipedia-hofstede, location: "Biography", excerpt: "in 2011 was made a Knight in the [[Order of the Netherlands Lion]]", read: full-text }
   - { claim: "Hofstede's archives at the University of Groningen library opened to the public in February 2020.", source: wikipedia-hofstede, location: "Archives", excerpt: "The Archives of Geert Hofstede at the Library of the [[University of Groningen]] are open to the public as of February 2020.", read: full-text }
   - { claim: "Sent and Kroese identify four phases in Hofstede's career and wrote that Hofstede developed a paradigm of national cultures based on empirical analysis and related it to organizational behaviour.", source: sent-kroese-2020, location: "abstract", excerpt: "devoted to developing the paradigm of national cultures based on empirical analysis, and to relate it to organisational behaviour", read: excerpt }
+  - { claim: "Hofstede is best known for a framework of cultural dimensions", source: wikipedia-hofstede, location: "lead", excerpt: "He is best known for developing one of the earliest and most popular", read: full-text }
+  - { claim: "Hofstede's analysis defined four initial dimensions of national culture", source: wikipedia-hofstede, location: "Research on national cultures", excerpt: "Hofstede's analysis defined four initial dimensions of national culture", read: full-text }
+  - { claim: "The analysis used survey data collected at IBM", source: wikipedia-hofstede, location: "Research on national cultures", excerpt: "he began his analysis of the survey data he had collected at IBM at the individual respondent level", read: full-text }
 ---
 
 ## Scope plan
@@ -99,7 +102,7 @@ Michael Harris Bond's research supplied the fifth dimension and Michael Minkov's
 
 ## Contributions
 
-National culture dimensions from IBM survey data, checked with managers at IMEDE; Culture's Consequences (1980, rewritten 2001); Cultures and Organizations (1991). Organizational culture study: large differences in practices, modest in values, on a base of twenty units in two countries. Warned against stereotyping individuals. OD relevance: Jaeger compared OD values with values across 40 countries; Johnson and Golembiewski tested culture fit with Hofstede's dimensions.
+National culture dimensions, the first four from IBM survey data, checked with managers at IMEDE; Culture's Consequences (1980, rewritten 2001); Cultures and Organizations (1991). Organizational culture study: large differences in practices, modest in values, on a base of twenty units in two countries. Warned against stereotyping individuals. OD relevance: Jaeger compared OD values with values across 40 countries; Johnson and Golembiewski tested culture fit with Hofstede's dimensions.
 
 ## Reception and critique
 

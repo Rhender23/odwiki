@@ -45,7 +45,7 @@ claims:
   - { claim: "Scharmer and colleagues at MIT conducted 150 interviews with entrepreneurs and innovators.", source: wikipedia-theory-u, location: "lead", excerpt: "Scharmer with colleagues at MIT conducted 150 interviews with entrepreneurs and innovators in science, business, and society", read: full-text }
   - { claim: "The U process moves down one side to a bottom and up the other to bring forth the new.", source: wikipedia-theory-u, location: "Presencing", excerpt: "We move down one side of the U ... to the bottom of the U ... and up the other side", read: full-text }
   - { claim: "Presencing blends sensing and presence.", source: wikipedia-theory-u, location: "Presencing", excerpt: "At the core of the \"U\" theory is presencing: ''sensing'' + ''presence''.", read: full-text }
-  - { claim: "Scharmer and colleagues met Brian Arthur, whose account informed the three movements.", source: scharmer-2018, location: "ch. 2", excerpt: "We met with W. Brian Arthur, the founding head of the economics program at the Santa Fe Institute", read: excerpt }
+  - { claim: "In early 1999 Scharmer and Joseph Jaworski met W. Brian Arthur at Xerox PARC.", source: scharmer-2018, location: "ch. 2", excerpt: "We met with W. Brian Arthur, the founding head of the economics program at the Santa Fe Institute", read: excerpt }
   - { claim: "Scharmer names Friedrich Glasl's work as an earlier U-shaped model.", source: scharmer-2018, location: "ch. 2", excerpt: "One was in the work of the Austrian organizational development and conflict resolution expert Friedrich Glasl.", read: excerpt }
   - { claim: "Scharmer says reading Steiner was the key inspiration for him and for Glasl.", source: scharmer-2018, location: "ch. 2", excerpt: "Reading Steiner was the key source of inspiration not only for me but also for Glasl.", read: excerpt }
   - { claim: "In 2001 Scharmer proposed self-transcending, or not-yet-embodied, knowledge as a second kind of tacit knowledge.", source: scharmer-2001, location: "abstract", excerpt: "tacit‐embodied knowledge on the one hand and not‐yet‐embodied knowledge on the other hand", read: abstract }
@@ -63,6 +63,12 @@ claims:
   - { claim: "Scharmer replied that Kühl's four claims are unfounded or misguided.", source: scharmer-2020, location: "abstract", excerpt: "these four claims are unfounded or misguided", read: abstract }
   - { claim: "Heller concluded that Theory U's grounding falls short of capturing real world complexity and does not match academic standards.", source: heller-2019, location: "abstract", excerpt: "falling short of adequately capturing real world complexity and does not match widely accepted academic standards", read: abstract }
   - { claim: "Heller credited Theory U with embracing schools of thought beyond mainstream leadership literature.", source: heller-2019, location: "abstract", excerpt: "uniquely embracing non conventional schools of thought beyond the mainstream literature on leadership theories", read: abstract }
+  - { claim: "In co-sensing, people go to places of potential and listen openly.", source: wikipedia-theory-u, location: "Presencing", excerpt: "Go to the places of most potential and listen with your mind and heart wide open.", read: full-text }
+  - { claim: "In presencing, people let inner knowing emerge.", source: wikipedia-theory-u, location: "Presencing", excerpt: "Go to the threshold and allow the inner knowing to emerge.", read: full-text }
+  - { claim: "In co-creating, people prototype the new to explore the future by doing.", source: wikipedia-theory-u, location: "Presencing", excerpt: "Prototype the new to explore the future by doing.", read: full-text }
+  - { claim: "Stefan Kühl is at Bielefeld University", source: kuhl-2016, location: "title page", excerpt: "Bielefeld University", read: excerpt }
+  - { claim: "Scharmer worked in the OLC network", source: scharmer-2018, location: "ch. 1", excerpt: "the opportunity to work in this network", read: excerpt }
+  - { claim: "Scharmer counted three forms of knowledge: explicit, tacit-embodied, and self-transcending.", source: scharmer-2001, location: "abstract", excerpt: "each of the three forms of knowledge – explicit, tacit‐embodied, and self‐transcending", read: abstract }
 ---
 
 ## Scope plan
