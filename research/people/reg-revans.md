@@ -37,7 +37,7 @@ claims:
   - { claim: "Revans was Director of Education in the newly nationalised coal industry, 1945 to 1950.", source: archiveshub, location: "biographical history", excerpt: "Director of Education in the recently nationalised coal industry (1945 - 50).", read: excerpt }
   - { claim: "Revans was the first Professor of Industrial Administration at Manchester University, 1955 to 1965.", source: archiveshub, location: "biographical history", excerpt: "the first Professor of Industrial Administration at Manchester University (1955 - 65).", read: excerpt }
   - { claim: "Revans headed the Inter-University project in Belgium.", source: archiveshub, location: "biographical history", excerpt: "he headed the Inter-University project.", read: excerpt }
-  - { claim: "The Belgian project aimed to boost the country's economic productivity.", source: salford, location: "about the collection", excerpt: "headed the Inter-University Project, which aimed to boost the country's economic productivity", read: excerpt }
+  - { claim: "The Belgian project aimed to boost the country's economic productivity.", source: salford, location: "about the collection", excerpt: "This aimed to boost the productivity of the country’s economy.", read: excerpt }
   - { claim: "The Belgian project worked with five universities and 23 large businesses.", source: wikipedia, location: "Belgium", excerpt: "Working with five universities and 23 of the country's largest businesses", read: full-text }
   - { claim: "Revans received Belgium's top honour from the King.", source: archiveshub, location: "biographical history", excerpt: "awarded with the nation's top honour by the King of Belgium.", read: excerpt }
   - { claim: "Revans began a long association with the National Health Service.", source: archiveshub, location: "biographical history", excerpt: "began his long association with the National Health Service.", read: excerpt }
@@ -50,11 +50,14 @@ claims:
   - { claim: "Brook says Revans grew disillusioned with experts generating solutions to management problems.", source: brook-2013, location: "abstract", excerpt: "Revans becomes increasingly disillusioned with the idea of ‘experts’", read: abstract }
   - { claim: "From 1969 to 1972 Revans led a project in services for people with learning disabilities across seven local authorities.", source: brook-2020, location: "abstract", excerpt: "between 1969 and 1972 across seven local authorities in the UK", read: abstract }
   - { claim: "Books include Developing Effective Managers (1971), The Origins and Growth of Action Learning (1982) and ABC of Action Learning (1983).", source: wikipedia, location: "Later life", excerpt: "Developing Effective Managers (1971); The Origins and Growth of Action Learning (1982) and ABC of Action Learning (1983).", read: full-text }
-  - { claim: "Revans donated flip charts, papers and books to the University of Salford's Revans Centre in 1994.", source: salford, location: "about the collection", excerpt: "Revans himself donated the flip charts, personal papers and books", read: excerpt }
+  - { claim: "Revans donated flip charts, papers and books to the University of Salford's Revans Centre in 1994.", source: salford, location: "about the collection", excerpt: "Revans donated these flip charts, along with personal papers and books to the University’s former Revans Centre", read: excerpt }
   - { claim: "Willis found ten US case histories tended to be partial, hierarchical and leader controlled against Revans's theory.", source: willis-2004, location: "abstract", excerpt: "applications tend to be partial, hierarchical, and leader controlled", read: abstract }
   - { claim: "Leonard and Marquardt found very little rigorous research on action learning's effectiveness.", source: leonard-2010, location: "abstract", excerpt: "very little rigorous research has been conducted to determine the effectiveness of action learning.", read: abstract }
   - { claim: "Organizations have reported success using action learning to solve problems and develop leaders.", source: leonard-2010, location: "abstract", excerpt: "use of action learning programs to solve problems, develop leaders, build teams", read: abstract }
   - { claim: "Revans was born in Portsmouth in 1907.", source: salford, location: "about the collection", excerpt: "Reginald Revans was born in Portsmouth in 1907.", read: excerpt }
+  - { claim: "Revans moved from the National Coal Board into academia.", source: archiveshub, location: "biographical history", excerpt: "From the National Coal Board, Revans moved into academia", read: excerpt }
+  - { claim: "Leonard and Marquardt reviewed 21 studies of action learning.", source: leonard-2010, location: "abstract", excerpt: "The authors reviewed 21 refereed articles, theses and dissertations", read: abstract }
+  - { claim: "The reviewed studies support that action learning develops leadership skills.", source: leonard-2010, location: "abstract", excerpt: "action learning develops broad executive and managerial leadership skills", read: abstract }
   - { claim: "Vince argues action learning is tied to organizational power relations.", source: vince-2012, location: "abstract", excerpt: "any method for learning, no matter how convinced we are of its efficacy, is tied to organizational power relations", read: abstract }
 ---
 
@@ -90,7 +93,7 @@ Action learning, first stated in 1945 for coal mine managers [revans-1982]; the 
 
 ## Reception and critique
 
-Willis found applications often depart from Revans's standard [willis-2004]. Leonard and Marquardt found little rigorous research on effectiveness [leonard-2010]. Vince argues that the method is tied to organizational power relations [vince-2012]. Brook reads early work as shaped by administrative rationalism [brook-2013].
+Willis found applications often depart from Revans's standard [willis-2004]. Leonard and Marquardt found little rigorous research on effectiveness, though the 21 studies they reviewed support gains in leadership skills [leonard-2010]. Vince argues that the method is tied to organizational power relations [vince-2012]. Brook reads early work as shaped by administrative rationalism [brook-2013].
 
 ## Open questions
 

@@ -2,7 +2,7 @@
 id: person:reg-revans
 title: Reg Revans
 slug: reg-revans
-summary: Reg Revans (1907 to 2003) was a British physicist turned educator and management professor. Revans created action learning, in which small groups learn by working on real problems and questioning one another, starting from a 1945 proposal for coal mine managers. Organizations use it to develop leaders and solve problems.
+summary: Reg Revans (1907 to 2003) was a British physicist turned educator and management professor. Revans created action learning, in which managers learn with and from each other by working on real problems, starting from a 1945 proposal for coal mine managers. Organizations use it to develop leaders and solve problems.
 aliases: [R. W. Revans, Reginald William Revans]
 domains: [od]
 tags: [scholar, learning]
@@ -167,13 +167,13 @@ Revans summed up learning as L = P + Q, where P is programmed knowledge and Q is
 
 ## Putting it to work
 
-In the 1960s, Revans launched the Hospital Internal Communications Project [@brook-2013]. The historian Cheryl Brook argues that this early work followed the goals and tools of "administrative rationalism," and that Revans later grew disillusioned with having experts, not the people doing the work, produce solutions [@brook-2013]. From 1969 to 1972, Revans led a project in services for people with learning disabilities across seven local authorities [@brook-2020].
+The Hospital Internal Communications Project of the 1960s was Revans's idea [@brook-2013]. Cheryl Brook argues that this early work followed the goals and tools of "administrative rationalism," and that Revans later grew disillusioned with having experts, not the people doing the work, produce solutions [@brook-2013]. From 1969 to 1972, Revans led a project in services for people with learning disabilities across seven local authorities [@brook-2020].
 
 In Belgium, Revans headed the Inter-University project [@archiveshub], which aimed to raise the country's economic productivity [@salford]. Revans received the nation's top honor from the King of Belgium [@archiveshub].
 
 ## Reception
 
-Verna Willis compared ten American case histories with Revans's theory and found applications tending to be partial, hierarchical, and controlled by leaders [@willis-2004]. A 2010 review by H. Skipton Leonard and Michael Marquardt said very little rigorous research had tested the method's effectiveness [@leonard-2010]. Russ Vince, a supporter, argues that any learning method, action learning included, is tied to organizational power relations [@vince-2012].
+Verna Willis compared ten American case histories with Revans's theory and found applications tending to be partial, hierarchical, and controlled by leaders [@willis-2004]. A 2010 review by H. Skipton Leonard and Michael Marquardt said very little rigorous research had tested the method's effectiveness [@leonard-2010]. The 21 studies they reviewed did support gains in leadership skills [@leonard-2010]. Russ Vince, a supporter, argues that any learning method, action learning included, is tied to organizational power relations [@vince-2012].
 
 ## Life and career
 

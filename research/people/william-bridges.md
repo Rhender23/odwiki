@@ -14,11 +14,13 @@ searches:
 sources_read:
   - { id: atd-obituary-2013, tier: secondary, read: excerpt, note: "Obituary by a professional association; admiring." }
   - { id: bridges-bio, tier: primary, read: excerpt, note: "Biography on the site of the firm Bridges founded; promotional." }
-  - { id: bridges-interview, tier: primary, read: excerpt, note: "Published interview in Bridges's own words, on a consultant's website." }
+  - { id: bridges-interview, tier: primary, read: excerpt, note: "Published interview in Bridges's own words, on a consultant's website. The page shows no date; it mentions a book due in February 2001, so the year 2000 in the entry is inferred." }
   - { id: wikipedia-bridges, tier: tertiary, read: full-text, note: "Short encyclopedia article marked as lacking inline citations." }
   - { id: lamm-2018, tier: secondary, read: full-text, note: "Peer-reviewed study that summarizes the model, relying partly on Cameron and Green." }
   - { id: phillips-klein-2022, tier: secondary, read: full-text, critical: true, note: "Peer-reviewed review of change models; reports weak evidence for preferring any model." }
 claims:
+  - { claim: "Bridges was an American author, speaker and organizational consultant.", source: wikipedia-bridges, location: "lead", excerpt: "was an American author, speaker, and organizational consultant.", read: full-text }
+  - { claim: "Bridges is known for pioneering work on transition.", source: atd-obituary-2013, location: "opening", excerpt: "whose pioneering work on transition transformed the way people think about change", read: excerpt }
   - { claim: "Bridges was born in 1933 and died in 2013.", source: wikipedia-bridges, location: "categories", excerpt: "1933 births 2013 deaths", read: full-text }
   - { claim: "Bridges died on February 17, 2013, at home in Larkspur, California, aged 79.", source: atd-obituary-2013, location: "opening", excerpt: "died on February 17, 2013, at his home in Larkspur, California.", read: excerpt }
   - { claim: "Bridges was 79.", source: atd-obituary-2013, location: "opening", excerpt: "He was 79.", read: excerpt }
@@ -83,7 +85,7 @@ BA in English, Harvard; MA in history, Columbia; PhD in American civilization, B
 
 ## Career and affiliations
 
-Taught American literature at Mills College until 1974. Led a summer training program there in 1970 in humanistic and depth psychology, and taught a course on being in transition. Consultant from 1974; founded William Bridges Associates in 1985; developed a program to certify practitioners. First president of the Society for Humanistic Psychology. Later work with the Andrus Family Fund and the Annie E. Casey Foundation.
+Taught American literature at Mills College until 1974. Led a summer training program there in 1970 in humanistic and depth psychology, and taught a course on being in transition. Consultant from 1974; founded William Bridges Associates in 1985; developed a program to certify practitioners. The firm biography says Bridges was the first president of the Society for Humanistic Psychology. Later work with the Andrus Family Fund and the Annie E. Casey Foundation.
 
 ## Teachers, collaborators, and students
 

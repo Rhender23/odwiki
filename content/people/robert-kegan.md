@@ -91,7 +91,7 @@ Robert Kegan (born 1946) is an American developmental psychologist who studies h
 
 ## Making meaning
 
-In *The Evolving Self* (1982), Kegan looked at human problems through one process, called meaning-making. This is the activity of making sense of experience [@wikipedia-kegan]. Kegan described it as lifelong: it begins in infancy and can grow more complex over time [@wikipedia-kegan].
+In *The Evolving Self* (1982), Kegan looked at human problems through one process, called meaning-making. This is the activity of making sense of experience [@wikipedia-kegan] [@hgse-faculty]. Kegan described it as lifelong: it begins in infancy and can grow more complex over time [@wikipedia-kegan].
 
 The growth is a series of balances between self and other. In each, there are things a person is "subject" to, without necessarily being aware of them. There are also things the person can treat as "object": see them and act on them. What was subject at one stage becomes object at the next [@wikipedia-kegan].
 
@@ -99,11 +99,11 @@ The book set out to join three traditions in psychology: humanistic and existent
 
 ## Orders of consciousness
 
-*In Over Our Heads* (1994) renamed the balances "orders of consciousness". It traced them in parenting, couple relationships, work, psychotherapy, and schooling [@wikipedia-kegan]. A recurring point is that people suffer when they meet hard demands without the support needed to master them [@wikipedia-kegan]. Kegan also co-wrote a guide to the subject-object interview (1988) [@hgse-faculty].
+*In Over Our Heads* (1994) renamed the balances "orders of consciousness". It traced them in parenting, couple relationships, work, psychotherapy, and schooling [@wikipedia-kegan] [@hgse-faculty]. A recurring point is that people suffer when they meet hard demands without the support needed to master them [@wikipedia-kegan]. Kegan also co-wrote a guide to the subject-object interview (1988) [@hgse-faculty].
 
 ## Immunity to change
 
-With Lisa Laskow Lahey, Kegan set out a practical method, the immunity map, in *How the Way We Talk Can Change the Way We Work* (2001) [@wikipedia-kegan]. Their 2009 book, *Immunity to Change*, links it to three mindsets: socialized, self-authoring, and self-transforming [@wikipedia-kegan]. The [[model:immunity-to-change|immunity to change]] approach borrows from others, including [[person:chris-argyris|Chris Argyris]]'s [[model:ladder-of-inference|ladder of inference]] [@wikipedia-kegan].
+With Lisa Laskow Lahey, Kegan set out a practical method, the immunity map, in *How the Way We Talk Can Change the Way We Work* (2001) [@wikipedia-kegan] [@hgse-faculty]. Their 2009 book, *Immunity to Change*, links it to three mindsets: socialized, self-authoring, and self-transforming [@wikipedia-kegan]. The [[model:immunity-to-change|immunity to change]] approach borrows from others, including [[person:chris-argyris|Chris Argyris]]'s [[model:ladder-of-inference|ladder of inference]] [@wikipedia-kegan].
 
 Kegan and colleagues also applied these ideas to school leaders. They argued that the leaders' demands called for professional development that is genuinely developmental, and followed one participant's growth [@helsing-2008].
 
@@ -113,11 +113,11 @@ Kegan and colleagues also applied these ideas to school leaders. They argued tha
 
 ## Education and career
 
-Kegan was born in Minnesota and graduated from Dartmouth College in 1968. The civil rights movement and the protests against the Vietnam War were formative [@wikipedia-kegan]. Kegan earned a PhD at Harvard in 1977 [@hgse-faculty]. Kegan taught at Harvard's education school for forty years, as William and Miriam Meehan Professor in Adult Learning and Professional Development, and retired in 2016 [@wikipedia-kegan].
+Kegan was born in Minnesota and graduated from Dartmouth College in 1968. The civil rights movement and the protests against the Vietnam War were formative [@wikipedia-kegan]. Kegan earned a PhD at Harvard in 1977 [@hgse-faculty]. Kegan taught at Harvard's education school for forty years and retired in 2016. Kegan was the William and Miriam Meehan Professor in Adult Learning and Professional Development [@wikipedia-kegan].
 
 ## Reception and critique
 
-Ann K. Brooks, an adult education scholar, argued that *In Over Our Heads* reflects the rationalist values of academia. Brooks also said it left out development toward greater connection with others [@wikipedia-kegan]. Ruthellen Josselson judged instead that Kegan had worked hard to balance individuality and connection [@wikipedia-kegan]. Michael Basseches and Michael Mascolo rejected theories of global stages, such as those in Kegan's earlier writing [@wikipedia-kegan]. Kegan told Otto Scharmer in 2000 that some earlier writing stated ideas in a "raw and distorted way" [@wikipedia-kegan].
+Wikipedia summarizes several assessments of Kegan's work. Ann K. Brooks, an adult education scholar, argued that *In Over Our Heads* reflects the rationalist values of academia. Brooks also said it left out development toward greater connection with others [@wikipedia-kegan]. Ruthellen Josselson had earlier judged, in 1992, that Kegan worked hard to balance individuality and connection [@wikipedia-kegan]. Michael Basseches and Michael Mascolo rejected theories of global stages, such as those in Kegan's earlier writing [@wikipedia-kegan]. In a 2000 interview with Otto Scharmer, as quoted on Wikipedia, Kegan called some earlier writing a "raw and distorted way" of stating ideas [@wikipedia-kegan].
 
 Sofia Kjellström found that some people in immunity to change work were unwilling or unable to take part adequately [@kjellstrom-2009]. Kjellström argued that the process probably assumes that growth in mental complexity is always good [@kjellstrom-2009].
 

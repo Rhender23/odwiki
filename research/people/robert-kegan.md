@@ -28,6 +28,10 @@ claims:
   - { claim: "Kegan was the William and Miriam Meehan Professor and taught at Harvard for forty years until retiring in 2016.", source: wikipedia-kegan, location: "lead", excerpt: "He taught there for forty years until his retirement in 2016.", read: full-text }
   - { claim: "Kegan held the William and Miriam Meehan Professorship in Adult Learning and Professional Development.", source: wikipedia-kegan, location: "lead", excerpt: "He was the William and Miriam Meehan Professor in Adult Learning and Professional Development", read: full-text }
   - { claim: "The Evolving Self (1982) looked at human problems through a single process called meaning-making, the activity of making sense of experience.", source: wikipedia-kegan, location: "The Evolving Self", excerpt: "meaning-making, the activity of making sense of experience through discovering and resolving problems.", read: full-text }
+  - { claim: "The Evolving Self was published in 1982.", source: hgse-faculty, location: "publications", excerpt: "The Evolving Self: Problem and Process in Human Development. Harvard University Press, 1982.", read: excerpt }
+  - { claim: "In Over Our Heads was published in 1994.", source: hgse-faculty, location: "publications", excerpt: "In Over Our Heads: The Mental Demands of Modern Life. Harvard University Press, 1994.", read: excerpt }
+  - { claim: "How the Way We Talk was published in 2001.", source: hgse-faculty, location: "publications", excerpt: "Jossey-Bass/Wiley, 2001.", read: excerpt }
+  - { claim: "Josselson's judgment dates from 1992.", source: wikipedia-kegan, location: "references, note to the reception quotation", excerpt: "Josselson 1992 , p. 264", read: full-text }
   - { claim: "Kegan described meaning-making as lifelong, beginning in infancy and able to grow more complex.", source: wikipedia-kegan, location: "The Evolving Self", excerpt: "a lifelong activity that begins in early infancy and can evolve in complexity", read: full-text }
   - { claim: "The book sought to integrate humanistic, neo-psychoanalytic and constructive-developmental traditions, the last including Piaget and Kohlberg.", source: wikipedia-kegan, location: "The Evolving Self", excerpt: "attempted a theoretical integration of three different intellectual traditions in psychology.", read: full-text }
   - { claim: "The constructive-developmental tradition includes Piaget, Kohlberg and Loevinger.", source: wikipedia-kegan, location: "The Evolving Self", excerpt: "Jean Piaget, Lawrence Kohlberg, William G. Perry, and Jane Loevinger", read: full-text }
@@ -97,7 +101,7 @@ The Evolving Self (1982): meaning-making and evolutionary balances. In Over Our 
 
 ## Reception and critique
 
-Brooks faulted the rationalist slant and the neglect of development toward connection; Josselson defended the balance (both as reported by Wikipedia). Basseches and Mascolo rejected global stages. Kjellström raised ethical concerns about the immunity process. A 2023 scoping review in healthcare leadership found only seven studies to include.
+Brooks faulted the rationalist slant and the neglect of development toward connection; Josselson had earlier, in 1992, judged that Kegan worked hard to balance individuality and connection (both as reported by Wikipedia). Basseches and Mascolo rejected global stages. Kjellström raised ethical concerns about the immunity process. A 2023 scoping review in healthcare leadership found only seven studies to include.
 
 ## Open questions
 

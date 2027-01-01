@@ -2,7 +2,7 @@
 id: person:william-bridges
 title: William Bridges
 slug: william-bridges
-summary: William Bridges (1933 to 2013) was an American literature teacher who became a consultant. From the 1970s, Bridges wrote about transition, the inner adjustment people make when something changes. Bridges described it as an ending, a neutral zone, and a new beginning, and applied the idea to organizations.
+summary: William Bridges (1933 to 2013) was an American literature teacher who became a consultant. From 1974, Bridges worked on transition, the inner adjustment people make when something changes. Bridges described it as an ending, a neutral zone, and a new beginning, and applied the idea to organizations.
 aliases: [Bill Bridges]
 domains: [od]
 tags: [change]
@@ -50,7 +50,7 @@ sources:
   - id: bridges-interview
     type: web
     authors: [William Bridges]
-    year: 2000
+    year: 2000  # inferred: undated page mentions a book due in February 2001
     title: "Bridges, William"
     container: tompeters.com
     url: https://tompeters.com/cool-friends/bridges-william/
@@ -97,7 +97,7 @@ sources:
     consulted: full-text
 ---
 
-William Bridges (1933 to 2013) was an American scholar of literature who became a consultant, known for a model of how people experience change [@wikipedia-bridges]. Bridges separated change, which is situational, from transition, which is psychological [@atd-obituary-2013].
+William Bridges (1933 to 2013) was an American scholar of literature who became a consultant, known for a model of how people experience change [@wikipedia-bridges] [@atd-obituary-2013]. Bridges separated change, which is situational, from transition, which is psychological [@atd-obituary-2013].
 
 ## Change and transition
 
@@ -124,8 +124,8 @@ From then on, Bridges worked first with individuals and later with organizations
 
 ## Recognition and service
 
-Bridges was the first president of the Society for Humanistic Psychology [@bridges-bio]. *The Wall Street Journal* listed Bridges among the top ten independent presenters on executive development in America [@bridges-bio]. Later work included projects with the Andrus Family Fund and the Annie E. Casey Foundation [@bridges-bio].
+The biography from Bridges's firm says Bridges was the first president of the Society for Humanistic Psychology [@bridges-bio]. The same biography says *The Wall Street Journal* listed Bridges among the top ten independent presenters on executive development in America [@bridges-bio]. Later work included projects with the Andrus Family Fund and the Annie E. Casey Foundation [@bridges-bio].
 
 ## Reception
 
-A 2022 review set Bridges's model beside others, including [[model:lewins-change-model|Lewin's]] three steps and [[model:kotter-eight-steps|Kotter's]] model [@phillips-klein-2022]. Kevan Lamm and coauthors, drawing on Cameron and Green, note that Bridges's model is less prescriptive than others. It mainly points to the unease to expect during change [@lamm-2018]. Its authors, Jeffrey Phillips and James Klein, reported little empirical evidence for preferring any one change model [@phillips-klein-2022].
+A 2022 review by Jeffrey Phillips and James Klein set Bridges's model beside others, including [[model:lewins-change-model|Lewin's]] three steps and [[model:kotter-eight-steps|Kotter's]] model [@phillips-klein-2022]. They reported little empirical evidence for preferring any one change model [@phillips-klein-2022]. Kevan Lamm and coauthors, drawing on Cameron and Green, note that Bridges's model is less prescriptive than others. It mainly points to the unease to expect during change [@lamm-2018].
