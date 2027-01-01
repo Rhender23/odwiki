@@ -9,7 +9,7 @@ const card = (e) => `<li class="card"><span class="type-label">${esc(e.typeDef.l
 // Starts collapsed. Without JavaScript the stylesheet shows all of it; site.js runs the button.
 const aboutFormat = `<section class="about-format is-collapsed" id="about-format" aria-labelledby="about-format-title">
   <h2 id="about-format-title">About This Format</h2>
-  <p>Unlike a static publication or traditional archive, this platform operates as a continuously maintained knowledge base. It is structured<span class="about-format-dots" aria-hidden="true">…</span><span class="about-format-rest"> to reflect the ongoing evolution of Organization Development through three core principles:</span></p>
+  <p>Unlike a static publication or traditional archive, this platform operates as a collaborative, continuously maintained knowledge base. It is structured<span class="about-format-dots" aria-hidden="true">…</span><span class="about-format-rest"> to reflect the ongoing evolution of Organization Development through three core principles:</span></p>
   <ul class="about-format-rest">
     <li><strong>Structured Cross-Linking:</strong> Entries for practitioners, methodologies, and institutions are interconnected, allowing readers to trace the lineage of ideas and examine how frameworks moved from research settings into applied practice.</li>
     <li><strong>Ongoing Maintenance:</strong> Because the field continues to evolve, pages are designed to be updated, expanded, and refined as new research, practices, and institutional developments emerge.</li>
