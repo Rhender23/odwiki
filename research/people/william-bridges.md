@@ -14,11 +14,11 @@ searches:
 sources_read:
   - { id: atd-obituary-2013, tier: secondary, read: excerpt, note: "Obituary by a professional association; admiring." }
   - { id: bridges-bio, tier: primary, read: excerpt, note: "Biography on the site of the firm Bridges founded; promotional." }
-  - { id: bridges-interview, tier: primary, read: excerpt, note: "Published interview in Bridges's own words, on a consultant's website. The page shows no date; it mentions a book due in February 2001, so the year 2000 in the entry is inferred." }
   - { id: wikipedia-bridges, tier: tertiary, read: full-text, note: "Short encyclopedia article marked as lacking inline citations." }
   - { id: lamm-2018, tier: secondary, read: full-text, note: "Peer-reviewed study that summarizes the model, relying partly on Cameron and Green." }
   - { id: phillips-klein-2022, tier: secondary, read: full-text, critical: true, note: "Peer-reviewed review of change models; reports weak evidence for preferring any model." }
 claims:
+  - { claim: "Bridges saw understanding transitions as a key to organizations succeeding in making changes.", source: wikipedia-bridges, location: "lead", excerpt: "He emphasized the importance of understanding transitions as a key for organizations to succeed in making changes.", read: full-text }
   - { claim: "Bridges was an American author, speaker and organizational consultant.", source: wikipedia-bridges, location: "lead", excerpt: "was an American author, speaker, and organizational consultant.", read: full-text }
   - { claim: "Bridges is known for pioneering work on transition.", source: atd-obituary-2013, location: "opening", excerpt: "whose pioneering work on transition transformed the way people think about change", read: excerpt }
   - { claim: "Bridges was born in 1933 and died in 2013.", source: wikipedia-bridges, location: "categories", excerpt: "1933 births 2013 deaths", read: full-text }
@@ -32,18 +32,13 @@ claims:
   - { claim: "Bridges taught a course called Being in Transition.", source: atd-obituary-2013, location: "career", excerpt: "he decided to teach a course called \"Being in Transition.\"", read: excerpt }
   - { claim: "In the summer of 1970 Bridges led a three-week training program in humanistic and depth psychology at Mills.", source: atd-obituary-2013, location: "career", excerpt: "In the summer of 1970, he established and led a three-week training program in humanistic and depth psychology", read: excerpt }
   - { claim: "Bridges was influenced by the human potential movement.", source: atd-obituary-2013, location: "influences", excerpt: "He was influenced by the human potential movement", read: excerpt }
-  - { claim: "Bridges worked from 1974 first with individuals and later with organizations.", source: bridges-interview, location: "interview", excerpt: "I've spent a whole career since 1974 working first with individuals", read: excerpt }
   - { claim: "Bridges founded William Bridges Associates in 1985 in Mill Valley, California.", source: bridges-bio, location: "biography", excerpt: "Bill founded William Bridges Associates in 1985 in Mill Valley, California.", read: excerpt }
   - { claim: "Bridges developed a program to train and certify practitioners.", source: atd-obituary-2013, location: "consulting", excerpt: "developed a custom program to train and certify practitioners", read: excerpt }
   - { claim: "Bridges was the first president of the Society for Humanistic Psychology.", source: bridges-bio, location: "biography", excerpt: "becoming the first President for the Society for Humanistic Psychology.", read: excerpt }
   - { claim: "The Wall Street Journal listed Bridges among the top ten independent executive development presenters in America.", source: bridges-bio, location: "biography", excerpt: "listed him as one of the top ten independent executive development presenters in America.", read: excerpt }
   - { claim: "Bridges's later work included the Andrus Family Fund and the Annie E. Casey Foundation.", source: bridges-bio, location: "biography", excerpt: "most notably the Andrus Family Fund and the Annie E. Casey Foundation.", read: excerpt }
   - { claim: "Change is situational and transition psychological.", source: atd-obituary-2013, location: "transition model", excerpt: "while change was situational, transition was psychological", read: excerpt }
-  - { claim: "Bridges said change is situational.", source: bridges-interview, location: "interview", excerpt: "In my thinking change is situational.", read: excerpt }
   - { claim: "The three phases are letting go of the past, a neutral zone where the past is gone but the new is not fully present, and a new beginning.", source: wikipedia-bridges, location: "lead", excerpt: "the \"neutral zone\" where the past is gone but the new isn't fully present", read: full-text }
-  - { claim: "Bridges described the second phase as an in-between phase.", source: bridges-interview, location: "interview", excerpt: "The second phase is this neutral zone, this in-between phase", read: excerpt }
-  - { claim: "Bridges observed that people try to start with the new beginning.", source: bridges-interview, location: "interview", excerpt: "they try to start with making the new beginning", read: excerpt }
-  - { claim: "Bridges noted that mergers are planned as change events, though the transitions are not planned.", source: bridges-interview, location: "interview", excerpt: "Corporate mergers, for instance, are planned as change events", read: excerpt }
   - { claim: "Bridges saw that Western culture offers few rites of passage to mark the stages.", source: bridges-bio, location: "biography", excerpt: "Western culture offers few rituals or rites of passage to mark the passage through these stages.", read: excerpt }
   - { claim: "Transitions appeared in 1979 according to the obituary.", source: atd-obituary-2013, location: "books", excerpt: "published Transitions: Making Sense of Life's Changes", read: excerpt }
   - { claim: "The firm biography dates Transitions to 1980.", source: bridges-bio, location: "books", excerpt: "In 1980, Bill published Transitions: Making Sense of Life's Changes.", read: excerpt }
@@ -93,7 +88,7 @@ Not found: a teacher, doctoral advisor, or named student in the sources opened. 
 
 ## Contributions
 
-The distinction between change, which is situational, and transition, which is psychological; and the three phases of ending, neutral zone, and new beginning. Books: Transitions (1979 or 1980), Managing Transitions (1991), JobShift (1994), The Way of Transition (2001). The firm biography and a published interview present the same three-phase account.
+The distinction between change, which is situational, and transition, which is psychological; and the three phases of ending, neutral zone, and new beginning. Books: Transitions (1979 or 1980), Managing Transitions (1991), JobShift (1994), The Way of Transition (2001). The firm biography presents the same three-phase account.
 
 ## Reception and critique
 

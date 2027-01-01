@@ -91,7 +91,7 @@ Robert Kegan (born 1946) is an American developmental psychologist who studies h
 
 ## Making meaning
 
-In *The Evolving Self* (1982), Kegan looked at human problems through one process, called meaning-making. This is the activity of making sense of experience [@wikipedia-kegan] [@hgse-faculty]. Kegan described it as lifelong: it begins in infancy and can grow more complex over time [@wikipedia-kegan].
+In *The Evolving Self* (1982) [@hgse-faculty], Kegan looked at human problems through one process, called meaning-making. This is the activity of making sense of experience [@wikipedia-kegan]. Kegan described it as lifelong: it begins in infancy and can grow more complex over time [@wikipedia-kegan].
 
 The growth is a series of balances between self and other. In each, there are things a person is "subject" to, without necessarily being aware of them. There are also things the person can treat as "object": see them and act on them. What was subject at one stage becomes object at the next [@wikipedia-kegan].
 
@@ -99,11 +99,11 @@ The book set out to join three traditions in psychology: humanistic and existent
 
 ## Orders of consciousness
 
-*In Over Our Heads* (1994) renamed the balances "orders of consciousness". It traced them in parenting, couple relationships, work, psychotherapy, and schooling [@wikipedia-kegan] [@hgse-faculty]. A recurring point is that people suffer when they meet hard demands without the support needed to master them [@wikipedia-kegan]. Kegan also co-wrote a guide to the subject-object interview (1988) [@hgse-faculty].
+*In Over Our Heads* (1994) [@hgse-faculty] renamed the balances "orders of consciousness". It traced them in parenting, couple relationships, work, psychotherapy, and schooling [@wikipedia-kegan]. A recurring point is that people suffer when they meet hard demands without the support needed to master them [@wikipedia-kegan]. Kegan also co-wrote a guide to the subject-object interview (1988) [@hgse-faculty].
 
 ## Immunity to change
 
-With Lisa Laskow Lahey, Kegan set out a practical method, the immunity map, in *How the Way We Talk Can Change the Way We Work* (2001) [@wikipedia-kegan] [@hgse-faculty]. Their 2009 book, *Immunity to Change*, links it to three mindsets: socialized, self-authoring, and self-transforming [@wikipedia-kegan]. The [[model:immunity-to-change|immunity to change]] approach borrows from others, including [[person:chris-argyris|Chris Argyris]]'s [[model:ladder-of-inference|ladder of inference]] [@wikipedia-kegan].
+With Lisa Laskow Lahey, Kegan set out a practical method, the immunity map, in *How the Way We Talk Can Change the Way We Work* [@wikipedia-kegan], published in 2001 [@hgse-faculty]. Their 2009 book, *Immunity to Change*, links it to three mindsets: socialized, self-authoring, and self-transforming [@wikipedia-kegan]. The [[model:immunity-to-change|immunity to change]] approach borrows from others, including [[person:chris-argyris|Chris Argyris]]'s [[model:ladder-of-inference|ladder of inference]] [@wikipedia-kegan].
 
 Kegan and colleagues also applied these ideas to school leaders. They argued that the leaders' demands called for professional development that is genuinely developmental, and followed one participant's growth [@helsing-2008].
 

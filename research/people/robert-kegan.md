@@ -58,6 +58,7 @@ claims:
   - { claim: "Kjellström argued that the process probably assumes that change toward greater complexity is always good.", source: kjellstrom-2009, location: "abstract", excerpt: "an implicit assumption that change into greater mental complexity is always good and right", read: abstract }
   - { claim: "A 2023 scoping review of constructive-developmental theory in healthcare leadership included seven studies and concluded the theory could provide a roadmap.", source: richards-green-2023, location: "abstract", excerpt: "7 studies included in the final analysis.", read: abstract }
   - { claim: "The review concluded the theory could provide a roadmap for individual change and adult growth.", source: richards-green-2023, location: "abstract", excerpt: "CDT could provide a roadmap for individual change and adult developmental growth", read: abstract }
+  - { claim: "Kegan and Lahey borrowed from other thinkers, including Chris Argyris's ladder of inference.", source: wikipedia-kegan, location: "immunity", excerpt: "Kegan and Lahey also borrow and incorporate some frameworks and methods from other thinkers", read: full-text }
 ---
 
 ## Scope plan

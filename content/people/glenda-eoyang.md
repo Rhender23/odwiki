@@ -3,7 +3,7 @@ id: person:glenda-eoyang
 title: Glenda Eoyang
 slug: glenda-eoyang
 summary: Glenda Eoyang is the American founder of human systems dynamics, which applies ideas about complexity and self-organization to people and organizations. Eoyang's research led to the CDE Model, which names three conditions that shape how patterns form in a group. Eoyang started the Human Systems Dynamics Institute in 2003.
-aliases: [Glenda H. Eoyang, Glenda Holladay Eoyang]
+aliases: [Glenda H. Eoyang]
 domains: [od]
 tags: [scholar, complexity]
 status: draft
@@ -167,11 +167,11 @@ Eoyang studied history and philosophy of science at St. John's College in Santa 
 
 In 1986, Eoyang and Eoyang's company were stuck [@hsdi-story]. With business partner Becky Bohan, Eoyang looked for advice on regaining control [@hsdi-story]. A friend suggested James Gleick's *Chaos: Making a New Science* [@hsdi-story]. Eoyang's search for a new theory and practice of leading change led to nonlinear dynamics [@sosc-profile].
 
-A doctoral program then led Eoyang into research [@hsdi-story]. The Institute reports a doctorate in human systems dynamics from The Union Institute and University [@hsdi-dissertation].
+A doctoral program then led Eoyang into research [@hsdi-story]. The Institute reports a doctorate in human systems dynamics from The Union Institute and University in 2001 [@hsdi-dissertation].
 
 ## The CDE Model
 
-The 2001 doctoral research, *Conditions for Self-Organizing in Human Systems*, asked what made some human systems organize quickly and as expected [@hsdi-dissertation]. Drawing on several branches of complexity science, Eoyang named three conditions that influence self-organizing [@hsdi-dissertation]. These form the CDE Model [@hsdi-dissertation]. The conditions affect the path, speed, and results of self-organizing [@wikipedia-eoyang].
+The doctoral research, *Conditions for Self-Organizing in Human Systems*, asked what made some human systems organize quickly and as expected [@hsdi-dissertation]. Drawing on several branches of complexity science, Eoyang named three conditions that influence self-organizing [@hsdi-dissertation]. These form the CDE Model [@hsdi-dissertation]. The conditions affect the path, speed, and results of self-organizing [@wikipedia-eoyang].
 
 - **Container:** anything that holds people or other agents together until a system-wide pattern forms [@wikipedia-eoyang].
 - **Difference:** the diversity or energy that matters to the system and helps shape its patterns [@wikipedia-eoyang].
@@ -191,4 +191,4 @@ Eoyang's clients have included the Finnish research center VTT, the US Environme
 
 The researcher Kai Lehmann has applied ideas from complexity and HSD to European Union efforts against violence in Central America [@lehmann-2021].
 
-A wider question is how far complexity theory fits organizations. After a four-year study of a public-sector organization, K. Houchin and D. MacLean questioned whether organizations are naturally complex adaptive systems that produce new forms of order [@houchin-maclean-2005]. Their study addresses complexity theory in general, not Eoyang's model [@houchin-maclean-2005].
+A wider question is how far complexity theory fits organizations. After a four-year study of a public-sector organization, K. Houchin and D. MacLean questioned whether organizations are naturally complex adaptive systems that produce new forms of order [@houchin-maclean-2005].

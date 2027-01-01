@@ -47,16 +47,6 @@ sources:
     accessed: 2027-01-01
     verified: true
     consulted: excerpt
-  - id: bridges-interview
-    type: web
-    authors: [William Bridges]
-    year: 2000  # inferred: undated page mentions a book due in February 2001
-    title: "Bridges, William"
-    container: tompeters.com
-    url: https://tompeters.com/cool-friends/bridges-william/
-    accessed: 2027-01-01
-    verified: true
-    consulted: excerpt
   - id: wikipedia-bridges
     type: web
     authors: [Wikipedia contributors]
@@ -101,9 +91,7 @@ William Bridges (1933 to 2013) was an American scholar of literature who became 
 
 ## Change and transition
 
-A transition, as Bridges described it, has three phases [@wikipedia-bridges]. The first is letting go of the past. Next comes a "neutral zone," where the past is gone but the new is not yet fully present. The third is a new beginning [@wikipedia-bridges]. This is the [[model:bridges-transition-model|Bridges transition model]].
-
-Bridges observed that people often try to start with the new beginning [@bridges-interview]. In organizations, Bridges noted, a merger is planned as a change event [@bridges-interview], while the transitions it demands go unplanned [@bridges-interview].
+A transition, as Bridges described it, has three phases [@wikipedia-bridges]. The first is letting go of the past. Next comes a "neutral zone," where the past is gone but the new is not yet fully present. The third is a new beginning [@wikipedia-bridges]. Bridges saw understanding transitions as a key to organizations succeeding in making changes [@wikipedia-bridges]. This is the [[model:bridges-transition-model|Bridges transition model]].
 
 The idea also had a cultural side. A biography from Bridges's firm says Western culture offers few rituals or rites of passage to mark the stages a person goes through [@bridges-bio].
 
@@ -113,7 +101,7 @@ Bridges studied English at Harvard, took a master's degree in history at Columbi
 
 Bridges then taught American literature at Mills College [@wikipedia-bridges]. There Bridges taught a course called "Being in Transition," and in 1970 led a three-week training program in humanistic and depth psychology [@atd-obituary-2013]. The human potential movement was an influence [@atd-obituary-2013]. Bridges resigned from Mills in 1974 to pursue the subject of transition [@bridges-bio].
 
-From then on, Bridges worked first with individuals and later with organizations [@bridges-interview]. Bridges founded William Bridges Associates in Mill Valley, California, in 1985 [@bridges-bio]. Bridges also developed a program to train and certify practitioners [@atd-obituary-2013].
+Bridges then became a consultant [@wikipedia-bridges]. Bridges founded William Bridges Associates in Mill Valley, California, in 1985 [@bridges-bio]. Bridges also developed a program to train and certify practitioners [@atd-obituary-2013].
 
 ## Books
 

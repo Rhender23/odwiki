@@ -1,36 +1,29 @@
 ---
 id: person:william-bridges
-round: 1
-verdict: fail
+round: 3
+verdict: pass
 reviewed: 2027-01-01
 reviewer_model: "claude-opus-5-6"
-entry_hash: b90ff55a00a97cea
-research_hash: b0a56734995a63bb
-checks: { definition: pass, claims: pass, summary: fail, sources: pass, coverage: fail, filler: pass }
-claims_checked: 33
+entry_hash: 4267b38667229dae
+research_hash: 3a4c52e6fb8cf7cd
+checks: { definition: pass, claims: pass, summary: pass, sources: pass, coverage: pass, filler: pass }
+claims_checked: 31
 claims_failed: 0
 ---
 
 ## Findings
 
-**Failures**
+**Verdict: pass.** No failures.
 
-1. Summary. "From the 1970s, Bridges wrote about transition" is not supported. The first book is dated 1979 by the obituary and 1980 by the firm biography, and the entry itself lists that year as unconfirmed. No source opened describes earlier writing. Sources support work on the subject from 1974. Replace with: "From 1974, Bridges worked on transition, the inner adjustment people make when something changes."
-2. Coverage, Reception. "Its authors, Jeffrey Phillips and James Klein, reported little empirical evidence" follows the sentences on Lamm, so "Its authors" points to the Lamm study or to Bridges's model. That is a wrong attribution as written. Replace the paragraph with: "A 2022 review by Jeffrey Phillips and James Klein set Bridges's model beside others, including [[model:lewins-change-model|Lewin's]] three steps and [[model:kotter-eight-steps|Kotter's]] model [@phillips-klein-2022]. They reported little empirical evidence for preferring any one change model [@phillips-klein-2022]. Kevan Lamm and coauthors, drawing on Cameron and Green, note that Bridges's model is less prescriptive than others. It mainly points to the unease to expect during change [@lamm-2018]."
-3. Coverage, lead and summary. "American" has no ledger row. Wikipedia supports it: "was an American author, speaker, and organizational consultant." Add the row.
+- Changes: the tompeters.com interview, its ledger rows, and the sentences that rested on it are gone. No sentence or ledger row still uses it. Its replacement, "Bridges saw understanding transitions as a key to organizations succeeding in making changes," matches Wikipedia: "He emphasized the importance of understanding transitions as a key for organizations to succeed in making changes." "Bridges then became a consultant" matches "until 1974, when he became a consultant."
+- Round 1 failures are fixed: the summary now says "From 1974"; Phillips and Klein are named before "They reported"; "American" has a ledger row.
+- Claims: 31 of 31 counted, 0 failed. The 10 rows for Wikipedia, Lamm, and Phillips and Klein were matched again against the opened text. The 21 rows for the obituary and the firm biography were confirmed in round 1 and carry forward; those two pages were not reopened.
+- Coverage: every factual sentence traces to a ledger row.
+- Definition: says who Bridges was and what the work concerned.
+- Summary: under 60 words and supported. The firm biography has Bridges leaving Mills in 1974 to pursue this interest.
+- Sources: the five remaining sources exist, and the consulted levels match the research file.
+- Filler: none. Claims known only from the firm's biography are attributed to it.
 
-**Make these in the same round (not failures)**
+Note (not a failure): the research file's scope plan still names the Tom Peters interview as a planned source. It is a plan, not a claim.
 
-- "Bridges was the first president of the Society for Humanistic Psychology [@bridges-bio]" rests only on the firm's promotional page, which gives no date. Wikipedia and ahpweb.org name James Bugental as first president of the similarly named Association for Humanistic Psychology. No independent list of the Society's presidents could be opened. Replace with: "The biography from Bridges's firm says Bridges was the first president of the Society for Humanistic Psychology [@bridges-bio]", or cut.
-- "*The Wall Street Journal* listed Bridges among the top ten" is also known only from the firm. Replace with: "The same biography says *The Wall Street Journal* listed Bridges among the top ten independent presenters on executive development in America [@bridges-bio]."
-- "known for a model of how people experience change [@wikipedia-bridges]": Wikipedia describes the model but does not say "known for". Add [@atd-obituary-2013], which speaks of "pioneering work on transition", and a ledger row.
-- The bridges-interview source is dated 2000, but the page shows no date. It mentions a book due in February 2001. Remove the year or note that it is inferred.
-
-**Verified**
-
-- Claims: all 33 rows checked and found.
-- Book dates: Transitions 1979 (obituary) and 1980 (firm); archive.org and OpenAlex records also say 1980, so 1980 is better supported and the entry may keep both. Managing Transitions 1991 and JobShift 1994 are in both the obituary and the firm page; archive.org also lists a 1991 copy of the former. The Way of Transition 2001 is in both.
-- The merger passage: the interview says mergers are planned as change events "but nobody plans those", meaning the transitions.
-- Definition: passes. Sources: all exist; consulted levels match. Filler: none.
-
-**Opened:** https://td.org/content/newsletter/obituary-transition-pioneer-william-bridges ; https://wmbridges.com/about/william-bridges-bio ; https://tompeters.com/cool-friends/bridges-william/ (these three through a summarizing fetch with short quotes); https://en.wikipedia.org/wiki/William_Bridges_(author) ; https://files.eric.ed.gov/fulltext/EJ1176256.pdf ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9462626/ ; https://ahpweb.org/ahp-past-presidents/ ; https://en.wikipedia.org/wiki/Association_for_Humanistic_Psychology ; archive.org and OpenAlex title searches.
+**Opened this round:** https://en.wikipedia.org/wiki/William_Bridges_(author) ; https://files.eric.ed.gov/fulltext/EJ1176256.pdf ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9462626/

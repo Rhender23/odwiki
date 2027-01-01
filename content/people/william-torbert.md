@@ -2,7 +2,7 @@
 id: person:william-torbert
 title: William Torbert
 slug: william-torbert
-summary: William R. Torbert (1944 to 2025) was a scholar of leadership at Boston College. Torbert conceived Collaborative Developmental Action Inquiry, a method that combines first-, second-, and third-person perspectives to transform people and organizations. Torbert also described "action logics," the differing ways leaders make sense of events. Researchers have compared the action inquiry model with other models of Organization Development stages.
+summary: William R. Torbert (1944 to 2025) was a scholar of leadership at Boston College. Torbert conceived Collaborative Developmental Action Inquiry, a method that combines first-, second-, and third-person perspectives to transform people and organizations. Torbert also described "action logics," the ways leaders make sense of events. Researchers have compared Torbert's model with other stage models of Organization Development.
 aliases: [Bill Torbert, William R. Torbert, William Rockwell Torbert]
 domains: [od]
 tags: [scholar, leadership]

@@ -127,7 +127,7 @@ Ralph D. Stacey (September 10, 1942, to September 4, 2021) was a British organiz
 
 ## From forecasting to complexity
 
-Stacey's guiding question was why leaders and managers are so bad at forecasting what their actions will bring [@wikipedia-stacey]. Experience with forecasting and corporate planning lay behind it [@wikipedia-stacey].
+Stacey's guiding question was why leaders and managers are so bad at forecasting what their actions will bring [@wikipedia-stacey]. Training in econometrics and years in corporate planning lay behind it [@wikipedia-stacey].
 
 In the first phase of this work, Stacey applied chaos theory and then models of complex adaptive systems to organizations [@wikipedia-stacey]. *The Chaos Frontier* (1991) explored what the complexity sciences meant for management [@wikipedia-stacey]. The textbook *Strategic Management and Organisational Dynamics* (1993) set that thinking inside the wider literature on strategy [@wikipedia-stacey].
 

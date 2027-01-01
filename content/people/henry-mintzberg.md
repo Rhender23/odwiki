@@ -208,7 +208,7 @@ H. Igor Ansoff replied that the critique was deficient in both method and facts 
 
 *Managers Not MBAs* (2004) argues that leading business schools are fixed on numbers [@wikipedia-mintzberg]. It holds that their attempts to make management a science damage it [@wikipedia-mintzberg]. Mintzberg favors programs for practicing managers that use action learning and the managers' own problems [@wikipedia-mintzberg]. Such programs include the International Masters Program for Managers, from 1996, and the International Masters for Health Leadership, from 2006 [@cv-2024]. Mintzberg also became a founding partner of CoachingOurselves in 2007 [@cv-2024].
 
-Mintzberg has argued for engaging cultures. In a 2019 interview, Mintzberg said, "the word I like is communityship instead of leadership" [@mahajan-2019]. In the same interview, Mintzberg held that leaders cannot be created in a classroom [@mahajan-2019].
+Mintzberg has argued for engaging cultures. In a 2019 interview, Mintzberg said, "the word I like is communityship instead of leadership" [@mahajan-2019]. The article's introduction reports an earlier remark by Mintzberg that leaders cannot be created in a classroom [@mahajan-2019].
 
 ## Life and career
 
