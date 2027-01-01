@@ -6,7 +6,7 @@ summary: William R. Torbert (1944 to 2025) was a scholar of leadership at Boston
 aliases: [Bill Torbert, William R. Torbert, William Rockwell Torbert]
 domains: [od]
 tags: [scholar, leadership]
-status: draft
+status: published
 created: 2027-01-01
 updated: 2027-01-01
 review: { status: automated, last_reviewed: 2027-01-01, reviewer: automated }

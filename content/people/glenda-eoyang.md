@@ -6,7 +6,7 @@ summary: Glenda Eoyang is the American founder of human systems dynamics, which 
 aliases: [Glenda H. Eoyang]
 domains: [od]
 tags: [scholar, complexity]
-status: draft
+status: published
 created: 2027-01-01
 updated: 2027-01-01
 review: { status: automated, last_reviewed: 2027-01-01, reviewer: automated }

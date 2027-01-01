@@ -6,7 +6,7 @@ summary: Dave Snowden (born 1954) is a Welsh management consultant and researche
 aliases: [David J. Snowden, David John Snowden]
 domains: [od]
 tags: [scholar, complexity, sensemaking]
-status: draft
+status: published
 created: 2027-01-01
 updated: 2027-01-01
 review: { status: automated, last_reviewed: 2027-01-01, reviewer: automated }

@@ -6,7 +6,7 @@ summary: Functional Roles of Group Members is a 1948 journal article by Kenneth 
 aliases: [Benne and Sheats 1948]
 domains: [od]
 tags: [article, groups, group-dynamics]
-status: draft
+status: published
 created: 2027-01-01
 updated: 2027-01-01
 review: { status: automated, last_reviewed: 2027-01-01, reviewer: automated }

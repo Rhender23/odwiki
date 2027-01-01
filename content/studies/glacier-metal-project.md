@@ -6,7 +6,7 @@ summary: The Glacier Metal project was a long study of one British engineering c
 aliases: [Glacier Project, Glacier studies, Glacier investigations]
 domains: [od]
 tags: [history, research, organization-design]
-status: draft
+status: published
 created: 2027-01-01
 updated: 2027-01-01
 review: { status: automated, last_reviewed: 2027-01-01, reviewer: automated }

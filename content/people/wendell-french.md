@@ -6,7 +6,7 @@ summary: "Wendell French was a management scholar at the University of Washingto
 aliases: [Wendell L. French]
 domains: [od]
 tags: [scholar]
-status: draft
+status: published
 created: 2027-01-01
 updated: 2027-01-01
 review: { status: automated, last_reviewed: 2027-01-01, reviewer: automated }

@@ -6,7 +6,7 @@ summary: Robert Kegan (born 1946) is an American developmental psychologist who 
 aliases: [Bob Kegan]
 domains: [od]
 tags: [scholar, learning]
-status: draft
+status: published
 created: 2027-01-01
 updated: 2027-01-01
 review: { status: automated, last_reviewed: 2027-01-01, reviewer: automated }

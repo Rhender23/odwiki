@@ -290,6 +290,26 @@ Runs do not choose by hand. `npm run workflow -- pick` applies the order below a
 - method:after-action-review
 - method:art-of-hosting
 - method:communities-of-practice
+- person:dave-snowden
+- person:geert-hofstede
+- person:glenda-eoyang
+- person:henry-mintzberg
+- person:jay-galbraith
+- person:larry-greiner
+- person:melanie-klein
+- person:noel-tichy
+- person:otto-scharmer
+- person:ralph-stacey
+- person:reg-revans
+- person:robert-kegan
+- person:wendell-french
+- person:william-bridges
+- person:william-torbert
+- method:role-analysis
+- method:role-negotiation
+- study:glacier-metal-project
+- study:trw-systems-od
+- work:functional-roles-of-group-members
 
 ## Phase 10: Directory
 
@@ -325,18 +345,17 @@ The most fundamental, most connected pages, in priority order. Build these first
 
 ## Phase 3: Methods
 
-method:role-negotiation, method:role-analysis, method:team-charter, method:third-party-peacemaking, method:organization-mirror, method:conference-model, method:technology-of-participation, method:liberating-structures, method:sociotechnical-redesign, method:sensing-interviews, method:focus-groups, method:executive-coaching, method:responsibility-charting, method:organizational-network-analysis, method:merger-integration, method:culture-change, method:strategic-planning, method:fishbowl, method:narrative-practice
+, method:team-charter, method:third-party-peacemaking, method:organization-mirror, method:conference-model, method:technology-of-participation, method:liberating-structures, method:sociotechnical-redesign, method:sensing-interviews, method:focus-groups, method:executive-coaching, method:responsibility-charting, method:organizational-network-analysis, method:merger-integration, method:culture-change, method:strategic-planning, method:fishbowl, method:narrative-practice
 ## Phase 4: Landmark studies
 
-study:food-habits-studies, study:connecticut-workshop-1946, study:detroit-edison-survey-feedback, study:weldon-study, study:glacier-metal-project, study:nursing-social-defense-study, study:trw-systems-od, study:topeka-pet-food-plant, study:volvo-kalmar, study:robbers-cave-experiment, study:project-aristotle
+study:food-habits-studies, study:connecticut-workshop-1946, study:detroit-edison-survey-feedback, study:weldon-study, study:nursing-social-defense-study, study:topeka-pet-food-plant, study:volvo-kalmar, study:robbers-cave-experiment, study:project-aristotle
 
 ## Phase 5: Defining works
 
-, work:overcoming-resistance-to-change, work:the-human-side-of-enterprise, work:personality-and-organization, work:new-patterns-of-management, work:the-human-organization, work:organization-development-strategies-and-models, work:organization-development-its-nature-origins-and-prospects, work:process-consultation, work:t-group-theory-and-laboratory-method, work:the-planning-of-change, work:the-dynamics-of-planned-change, work:organization-development-french-and-bell, work:organizational-transitions, work:flawless-consulting, work:organizational-culture-and-leadership, work:organizational-diagnosis-workbook, work:appreciative-inquiry-in-organizational-life, work:appreciative-inquiry-a-positive-revolution-in-change, work:organization-development-and-change, work:organization-change-theory-and-practice, work:the-practical-theorist, work:humble-inquiry, work:helping, work:coercive-persuasion, work:competing-by-design, work:experiences-in-groups, work:longwall-method-of-coal-getting, work:functional-roles-of-group-members
-
+, work:overcoming-resistance-to-change, work:the-human-side-of-enterprise, work:personality-and-organization, work:new-patterns-of-management, work:the-human-organization, work:organization-development-strategies-and-models, work:organization-development-its-nature-origins-and-prospects, work:process-consultation, work:t-group-theory-and-laboratory-method, work:the-planning-of-change, work:the-dynamics-of-planned-change, work:organization-development-french-and-bell, work:organizational-transitions, work:flawless-consulting, work:organizational-culture-and-leadership, work:organizational-diagnosis-workbook, work:appreciative-inquiry-in-organizational-life, work:appreciative-inquiry-a-positive-revolution-in-change, work:organization-development-and-change, work:organization-change-theory-and-practice, work:the-practical-theorist, work:humble-inquiry, work:helping, work:coercive-persuasion, work:competing-by-design, work:experiences-in-groups, work:longwall-method-of-coal-getting
 ## Phase 6: Builders (1965 to 2000)
 
-, person:wendell-french, person:cecil-bell, person:peter-block*, person:william-torbert*, person:jay-galbraith, person:david-nadler, person:larry-greiner, person:christopher-worley*, person:geoffrey-bellman, person:roger-harrison, person:reg-revans, person:ralph-kilmann*, person:noel-tichy*, person:william-pasmore*, person:david-bowers, person:lester-coch, person:ronald-fry*, person:frank-barrett*, person:albert-cherns, person:hugh-murray
+, person:cecil-bell, person:peter-block*, person:david-nadler, person:christopher-worley*, person:geoffrey-bellman, person:roger-harrison, person:ralph-kilmann*, person:william-pasmore*, person:david-bowers, person:lester-coch, person:ronald-fry*, person:frank-barrett*, person:albert-cherns, person:hugh-murray
 
 ## Phase 7: Programs
 
@@ -344,7 +363,7 @@ program:pepperdine-msod, program:american-university-msod, program:bowling-green
 
 ## Phase 8: Adjacent figures
 
-, person:william-bridges, person:daryl-conner*, person:robert-kegan*, person:otto-scharmer*, person:dave-snowden*, person:ralph-stacey, person:patricia-shaw*, person:glenda-eoyang*, person:geert-hofstede, person:henry-mintzberg*, person:allan-church*, person:peter-schein*, person:melanie-klein, person:paulo-freire, person:jacob-moreno, person:max-weber, person:muzafer-sherif
+, person:daryl-conner*, person:patricia-shaw*, person:allan-church*, person:peter-schein*, person:paulo-freire, person:jacob-moreno, person:max-weber, person:muzafer-sherif
 
 ## Phase 9: History, debates, and practice
 

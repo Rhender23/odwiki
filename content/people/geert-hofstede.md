@@ -6,7 +6,7 @@ summary: Geert Hofstede (1928 to 2020) was a Dutch social psychologist who compa
 aliases: [Gerard Hendrik Hofstede, G. Hofstede]
 domains: [od]
 tags: [scholar, culture]
-status: draft
+status: published
 created: 2027-01-01
 updated: 2027-01-01
 review: { status: automated, last_reviewed: 2027-01-01, reviewer: automated }

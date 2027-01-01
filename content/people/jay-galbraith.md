@@ -6,7 +6,7 @@ summary: "Jay Galbraith (1939 to 2014) was an American theorist and consultant i
 aliases: [Jay R. Galbraith, J. R. Galbraith]
 domains: [od]
 tags: [scholar, structure]
-status: draft
+status: published
 created: 2027-01-01
 updated: 2027-01-01
 review: { status: automated, last_reviewed: 2027-01-01, reviewer: automated }

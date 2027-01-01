@@ -6,7 +6,7 @@ summary: "Melanie Klein (1882 to 1960) was a psychoanalyst, born in Vienna, who 
 aliases: [Melanie Reizes]
 domains: [od]
 tags: [scholar]
-status: draft
+status: published
 created: 2027-01-01
 updated: 2027-01-01
 review: { status: automated, last_reviewed: 2027-01-01, reviewer: automated }

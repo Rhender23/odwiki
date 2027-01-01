@@ -6,7 +6,7 @@ summary: William Bridges (1933 to 2013) was an American literature teacher who b
 aliases: [Bill Bridges]
 domains: [od]
 tags: [change]
-status: draft
+status: published
 created: 2027-01-01
 updated: 2027-01-01
 review: { status: automated, last_reviewed: 2027-01-01, reviewer: automated }

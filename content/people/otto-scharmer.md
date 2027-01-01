@@ -6,7 +6,7 @@ summary: "Otto Scharmer (born 1961) is a German-born researcher at MIT who devel
 aliases: [C. Otto Scharmer, Claus Otto Scharmer, C. O. Scharmer]
 domains: [od]
 tags: [scholar, change, organizational-learning]
-status: draft
+status: published
 created: 2027-01-01
 updated: 2027-01-01
 review: { status: automated, last_reviewed: 2027-01-01, reviewer: automated }

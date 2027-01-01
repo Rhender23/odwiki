@@ -6,7 +6,7 @@ summary: Role negotiation is a method in which team members write down what they
 aliases: [Role negotiation technique]
 domains: [od]
 tags: [intervention, team]
-status: draft
+status: published
 created: 2027-01-01
 updated: 2027-01-01
 review: { status: automated, last_reviewed: 2027-01-01, reviewer: automated }

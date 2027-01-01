@@ -6,7 +6,7 @@ summary: TRW Systems, a California aerospace company, ran a long Organization De
 aliases: [TRW Systems Group OD effort, TRW team building program]
 domains: [od]
 tags: [history, team, organization-design]
-status: draft
+status: published
 created: 2027-01-01
 updated: 2027-01-01
 review: { status: automated, last_reviewed: 2027-01-01, reviewer: automated }

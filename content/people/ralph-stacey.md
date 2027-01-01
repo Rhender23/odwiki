@@ -6,7 +6,7 @@ summary: Ralph Stacey (1942 to 2021) was a management scholar at the University 
 aliases: [Ralph D. Stacey, Ralph Douglas Stacey]
 domains: [od]
 tags: [scholar, complexity, strategy]
-status: draft
+status: published
 created: 2027-01-01
 updated: 2027-01-01
 review: { status: automated, last_reviewed: 2027-01-01, reviewer: automated }

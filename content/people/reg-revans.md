@@ -6,7 +6,7 @@ summary: Reg Revans (1907 to 2003) was a British physicist turned educator and m
 aliases: [R. W. Revans, Reginald William Revans]
 domains: [od]
 tags: [scholar, learning]
-status: draft
+status: published
 created: 2027-01-01
 updated: 2027-01-01
 review: { status: automated, last_reviewed: 2027-01-01, reviewer: automated }

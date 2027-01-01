@@ -6,7 +6,7 @@ summary: Noel M. Tichy is an American management professor and consultant traine
 aliases: [Noel M. Tichy, N. M. Tichy]
 domains: [od]
 tags: [scholar, change, leadership]
-status: draft
+status: published
 created: 2027-01-01
 updated: 2027-01-01
 review: { status: automated, last_reviewed: 2027-01-01, reviewer: automated }

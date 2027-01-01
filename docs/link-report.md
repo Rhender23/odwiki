@@ -1,31 +1,16 @@
 # Link report
 
-Generated 2026-12-26 by `npm run links`. Do not edit by hand.
+Generated 2027-01-01 by `npm run links`. Do not edit by hand.
 
-Published entries: 266. Planned entries: 146. Links between entries: 2862.
+Published entries: 286. Planned entries: 126. Links between entries: 3047.
 
 ## Most-wanted pages
 
 Planned entries that published entries already link to, most-linked first. Content runs build these first.
 
-1. `person:melanie-klein` (Melanie Klein): linked from 3
-2. `study:glacier-metal-project` (Glacier Metal Project): linked from 2
-3. `person:jay-galbraith` (Jay Galbraith): linked from 2
-4. `study:trw-systems-od` (Trw Systems OD): linked from 1
-5. `work:functional-roles-of-group-members` (Functional Roles Of Group Members): linked from 1
-6. `person:wendell-french` (Wendell French): linked from 1
-7. `person:william-torbert` (William Torbert): linked from 1
-8. `person:larry-greiner` (Larry Greiner): linked from 1
-9. `person:reg-revans` (Reg Revans): linked from 1
-10. `person:noel-tichy` (Noel Tichy): linked from 1
-11. `person:william-bridges` (William Bridges): linked from 1
-12. `person:robert-kegan` (Robert Kegan): linked from 1
-13. `person:otto-scharmer` (Otto Scharmer): linked from 1
-14. `person:dave-snowden` (Dave Snowden): linked from 1
-15. `person:ralph-stacey` (Ralph Stacey): linked from 1
-16. `person:glenda-eoyang` (Glenda Eoyang): linked from 1
-17. `person:geert-hofstede` (Geert Hofstede): linked from 1
-18. `person:henry-mintzberg` (Henry Mintzberg): linked from 1
+1. `method:responsibility-charting` (Responsibility Charting): linked from 1
+2. `person:cecil-bell` (Cecil Bell): linked from 1
+3. `person:roger-harrison` (Roger Harrison): linked from 1
 
 ## Unlinked mentions
 
@@ -36,15 +21,26 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `content/people/david-kolb.md` mentions "Intervention": link to `concept:intervention`
 - `content/people/edith-whitfield-seashore.md` mentions "Lewin": link to `person:kurt-lewin`
 - `content/people/edith-whitfield-seashore.md` mentions "Feedback": link to `concept:feedback`
+- `content/people/elliott-jaques.md` mentions "Melanie Klein": link to `person:melanie-klein`
 - `content/people/frederick-taylor.md` mentions "Participation": link to `concept:participation`
+- `content/people/glenda-eoyang.md` mentions "search": link to `method:search-conference`
+- `content/people/jay-galbraith.md` mentions "Organization Development": link to `concept:organization-development`
 - `content/people/john-dewey.md` mentions "search": link to `method:search-conference`
 - `content/people/marvin-weisbord.md` mentions "Future Search": link to `work:future-search`
 - `content/people/michael-tushman.md` mentions "Paul R. Lawrence": link to `person:paul-lawrence`
+- `content/people/noel-tichy.md` mentions "Organization Design": link to `concept:organization-design`
+- `content/people/otto-scharmer.md` mentions "OD Network": link to `organization:od-network`
+- `content/people/robert-kegan.md` mentions "Otto Scharmer": link to `person:otto-scharmer`
 - `content/people/robert-tannenbaum.md` mentions "Sensitivity training": link to `concept:laboratory-training`
+- `content/people/thomas-cummings.md` mentions "Larry Greiner": link to `person:larry-greiner`
+- `content/people/william-torbert.md` mentions "Organization Development": link to `concept:organization-development`
+- `content/people/william-torbert.md` mentions "Organization Development and Change Division": link to `organization:academy-of-management-odc-division`
+- `content/people/william-torbert.md` mentions "Organization Development and Change Division": link to `listing:aom-odc-division`
 - `content/concepts/od-ethics.md` mentions "OD Network": link to `organization:od-network`
 - `content/concepts/organizational-effectiveness.md` mentions "Lewin": link to `person:kurt-lewin`
 - `content/concepts/organizational-effectiveness.md` mentions "search": link to `method:search-conference`
 - `content/models/bases-of-social-power.md` mentions "Organization Development": link to `concept:organization-development`
+- `content/models/complex-responsive-processes.md` mentions "Ralph Stacey": link to `person:ralph-stacey`
 - `content/methods/appreciative-inquiry-summit.md` mentions "Dialogue": link to `method:dialogue`
 - `content/methods/appreciative-inquiry-summit.md` mentions "Future Search": link to `work:future-search`
 - `content/methods/dialogue.md` mentions "search": link to `method:search-conference`
@@ -52,9 +48,11 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `content/methods/future-search.md` mentions "Future Search": link to `work:future-search`
 - `content/methods/large-group-interventions.md` mentions "Future Search": link to `work:future-search`
 - `content/methods/real-time-strategic-change.md` mentions "Participation": link to `concept:participation`
+- `content/methods/role-negotiation.md` mentions "search": link to `method:search-conference`
 - `content/methods/search-conference.md` mentions "Future Search": link to `work:future-search`
 - `content/organizations/isodc.md` mentions "OD Network": link to `organization:od-network`
 - `content/organizations/tavistock-institute.md` mentions "Group relations": link to `concept:group-relations`
+- `content/studies/glacier-metal-project.md` mentions "Ken Rice": link to `person:a-k-rice`
 - `content/studies/rushton-mining-experiment.md` mentions "search": link to `method:search-conference`
 - `content/works/future-search.md` mentions "search": link to `method:search-conference`
 - `content/works/organizational-learning-a-theory-of-action-perspective.md` mentions "Intervention": link to `concept:intervention`
@@ -62,15 +60,25 @@ Entries that name another entry without linking to it. Linking runs add these li
 
 ## Weakly connected entries (fewer than 2 links in or out)
 
+- `person:dave-snowden`: 1 in, 1 out
+- `person:geert-hofstede`: 1 in, 4 out
+- `person:glenda-eoyang`: 1 in, 2 out
+- `person:henry-mintzberg`: 1 in, 3 out
 - `person:john-kotter`: 1 in, 3 out
+- `person:larry-greiner`: 1 in, 4 out
 - `person:mary-parker-follett`: 1 in, 1 out
-- `person:michael-beer`: 1 in, 3 out
-- `person:morton-deutsch`: 0 in, 3 out
+- `person:morton-deutsch`: 1 in, 3 out
+- `person:noel-tichy`: 1 in, 7 out
 - `person:peter-vaill`: 1 in, 5 out
+- `person:ralph-stacey`: 1 in, 4 out
+- `person:reg-revans`: 1 in, 2 out
+- `person:robert-kegan`: 1 in, 4 out
 - `person:robert-tannenbaum`: 1 in, 5 out
-- `person:sheldon-davis`: 0 in, 4 out
-- `person:thomas-cummings`: 1 in, 6 out
-- `concept:functional-roles-in-groups`: 0 in, 5 out
+- `person:sheldon-davis`: 1 in, 5 out
+- `person:wendell-french`: 1 in, 3 out
+- `person:william-bridges`: 1 in, 3 out
+- `person:william-torbert`: 1 in, 2 out
+- `concept:functional-roles-in-groups`: 1 in, 6 out
 - `concept:high-performance-work-systems`: 0 in, 4 out
 - `concept:integration-of-individual-and-organization`: 0 in, 6 out
 - `concept:internal-and-external-consulting`: 0 in, 6 out
@@ -80,41 +88,40 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `model:adkar`: 1 in, 4 out
 - `model:bases-of-social-power`: 1 in, 8 out
 - `model:change-curve`: 0 in, 4 out
-- `model:complex-responsive-processes`: 1 in, 4 out
 - `model:cultural-web`: 0 in, 3 out
-- `model:cynefin`: 0 in, 0 out
+- `model:cynefin`: 1 in, 1 out
 - `model:denison-culture-model`: 0 in, 6 out
 - `model:firo`: 0 in, 2 out
 - `model:generativity`: 1 in, 7 out
 - `model:gibb-trust-model`: 1 in, 5 out
-- `model:greiner-growth-model`: 0 in, 2 out
-- `model:hofstede-cultural-dimensions`: 0 in, 3 out
-- `model:immunity-to-change`: 0 in, 5 out
+- `model:greiner-growth-model`: 1 in, 3 out
+- `model:hofstede-cultural-dimensions`: 1 in, 4 out
+- `model:immunity-to-change`: 1 in, 6 out
 - `model:johari-window`: 1 in, 3 out
-- `model:ladder-of-inference`: 1 in, 8 out
 - `model:leavitt-diamond`: 0 in, 4 out
 - `model:lippitt-watson-westley-phases`: 0 in, 7 out
-- `model:mintzberg-configurations`: 0 in, 3 out
+- `model:mintzberg-configurations`: 1 in, 4 out
 - `model:organizational-transitions-model`: 1 in, 7 out
-- `model:requisite-organization`: 1 in, 1 out
-- `model:stacey-matrix`: 0 in, 1 out
+- `model:stacey-matrix`: 1 in, 2 out
 - `model:tannenbaum-schmidt-continuum`: 1 in, 3 out
-- `model:theory-u`: 0 in, 5 out
-- `model:tpc-framework`: 0 in, 5 out
+- `model:theory-u`: 1 in, 6 out
+- `model:tpc-framework`: 1 in, 6 out
 - `method:360-degree-feedback`: 1 in, 3 out
-- `method:action-learning`: 0 in, 2 out
 - `method:after-action-review`: 0 in, 4 out
 - `method:art-of-hosting`: 0 in, 4 out
 - `method:communities-of-practice`: 1 in, 2 out
 - `method:confrontation-meeting`: 1 in, 6 out
 - `method:intergroup-conflict-resolution`: 1 in, 7 out
-- `organization:academy-of-management-odc-division`: 1 in, 2 out
+- `method:role-analysis`: 1 in, 3 out
+- `method:role-negotiation`: 1 in, 5 out
 - `organization:center-for-creative-leadership`: 2 in, 1 out
 - `organization:grubb-institute`: 0 in, 4 out
-- `organization:human-systems-dynamics-institute`: 0 in, 2 out
+- `organization:human-systems-dynamics-institute`: 1 in, 3 out
 - `organization:roffey-park`: 0 in, 4 out
 - `study:general-motors-tarrytown`: 0 in, 4 out
+- `study:trw-systems-od`: 1 in, 6 out
 - `study:volvo-uddevalla`: 1 in, 6 out
+- `work:functional-roles-of-group-members`: 1 in, 5 out
 - `work:open-space-technology-a-users-guide`: 1 in, 3 out
 - `work:the-reflective-practitioner`: 1 in, 2 out
 - `listing:cbodn`: 0 in, 1 out
@@ -139,6 +146,7 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `person:bruce-tuckman`: Title, author, and journal of the 2017 memorial tribute (The informahealthcare.com page showed none. Crossref and OpenAlex lookups of DOI 10.1080/00220973.2017.1236514 were blocked.)
 - `person:carl-rogers`: Direct work with Organization Development practitioners or the NTL Institute (The sources opened do not say whether Rogers worked directly with either.)
 - `person:chris-argyris`: Birth year (Not yet added with a source.)
+- `person:dave-snowden`: Birth date and birthplace (Wikipedia gives the year only.)
 - `person:david-bohm`: Measured results of Bohm's dialogue method in organizations (The 1991 proposal, Isaacs (1993), and Macy (2020) give no controlled or comparative study. None was found.)
 - `person:david-isaacs`: Birth year (The Systems Thinker and Gurteen bios give no birth year.)
 - `person:david-isaacs`: Education, including degrees, schools, and years (Neither bio names his own schooling; they list only places he taught.)
@@ -185,6 +193,10 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `person:gervase-bushe`: First edition of Clear Leadership (His bio names only the 2009 edition. The first edition was not opened.)
 - `person:gervase-bushe`: Papers that won his two Douglas McGregor awards (His bio reports the awards but does not name the papers or years.)
 - `person:gervase-bushe`: Published critiques of his work (No critique that names him was opened. Only the abstract of Oswick (2013), on the turn to emergent OD, was read. Grant and Humphries (2006) was planned but not opened.)
+- `person:glenda-eoyang`: Birth year and place (No birth year on Wikipedia, the Institute pages or the speaker profiles.)
+- `person:glenda-eoyang`: Year of the undergraduate degree (The School of System Change profile says what was studied, not whether or when a degree was taken.)
+- `person:glenda-eoyang`: Dates of early teaching and business posts (Profiles list them in order without years.)
+- `person:glenda-eoyang`: Independent evaluation of the CDE Model (OpenAlex, Crossref and web searches found applications but no evaluation.)
 - `person:gregory-bateson`: Academic posts and their dates (The encyclopedia article returned these only as paraphrase.)
 - `person:harrison-owen`: Year H.H. Owen and Company was founded (The obituary says 1979. The Open Space World biography says 1977. No third source was found.)
 - `person:harrison-owen`: Place of the 1985 symposium where Open Space was first used (The obituary names the Third International Symposium on Organization Transformation but not where it met.)
@@ -207,6 +219,7 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `person:jane-mouton`: University of Texas faculty posts and their years (Wikipedia lists posts from 1953 to 1964; no source opened confirms them.)
 - `person:jane-mouton`: Whether and when she became president of Scientific Methods, Inc. (Sources opened confirm only the vice presidency. Wikipedia says president from 1982.)
 - `person:jane-mouton`: Her individual contributions, as distinct from joint work with Blake (All sources opened describe the work as joint.)
+- `person:jay-galbraith`: University that awarded the doctorate (Wikipedia names the PhD but not the university; searched web and OpenAlex.)
 - `person:john-r-p-french`: Birth year (The University Record obituary (October 1995) gives his age at death as 82 but not his birth year, so it could be 1912 or 1913.)
 - `person:juanita-brown`: Birth year (The bios read give no birth year.)
 - `person:juanita-brown`: Field, institution, and year of her Ph.D. (Bios give only "Ph.D." Fielding Graduate Institute is an unconfirmed lead.)
@@ -220,6 +233,9 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `person:kim-cameron`: Year the Center for Positive Organizations was founded (The center's page names him a co-founder but gives no year.)
 - `person:kim-cameron`: Years of his deanship at the Weatherhead School of Management (The CV dates his time at Weatherhead (1998-2001) but does not state his rank or dean years.)
 - `person:kim-cameron`: Published critiques of the competing values framework or his culture instrument (None opened. Fineman (2006) critiques the positive turn in organizational theory but its abstract does not name Cameron.)
+- `person:larry-greiner`: Birthplace (Not in Wikipedia or USC profile.)
+- `person:larry-greiner`: Doctoral research topic (Not in any opened source.)
+- `person:larry-greiner`: Argument of the 1967 article on patterns of organization change (Text not opened.)
 - `person:laura-perls`: Her work as a practicing psychotherapist (Leibig and O'Leary describe her teaching and the institute but no ledger row states her clinical practice in so many words; the role was removed from roles in the fix round.)
 - `person:laura-perls`: Which chapters of Ego, Hunger and Aggression she wrote (Only Wikipedia states that she wrote several chapters. No opened source lists them.)
 - `person:leland-bradford`: Birth year (Not yet added with a source.)
@@ -236,8 +252,14 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `person:michael-beer`: Birth year (Checked the HBS profile, Conference Board bio and National Academy of HR directory.)
 - `person:michael-tushman`: Birth year and place (Harvard directory page gives none.)
 - `person:morton-deutsch`: Exact birth date (Sources disagree, February 4 or March 4, 1920.)
+- `person:noel-tichy`: Birth year and birthplace (CV, Wikipedia, and the strategy+business interview give neither.)
+- `person:noel-tichy`: Independent evaluation of the teaching organization idea (Searched web and OpenAlex; found only the authors' own accounts.)
 - `person:norbert-wiener`: Direct use of Wiener's feedback idea in Organization Development methods (Searched for Lewin and T-group borrowing of the term from cybernetics; no readable source traced it.)
+- `person:otto-scharmer`: Doctoral dissertation title (MIT Sloan, ottoscharmer.com bio and Wikipedia give the degree only.)
+- `person:otto-scharmer`: Year of arrival at MIT (The 2018 book excerpt gives only a relative number of years.)
 - `person:peter-senge`: Academic posts at MIT between 1978 and 1990 (Senge (2016) covers his years on Forrester's team; Fisher (2005) calls him an MIT instructor in 1990. No source read gives his titles or dates in between, or when he became senior lecturer.)
+- `person:reg-revans`: Year of the move to Belgium (Salford says the 1950s; Manchester post ran to 1965; not reconciled.)
+- `person:reg-revans`: Measured effects of Revans's own programs (Only celebratory productivity claims were seen.)
 - `person:rensis-likert`: Role in developing survey feedback (No opened source names Likert as a developer of survey feedback. His 1961 and 1967 books may say more; only their catalog records were read.)
 - `person:reuben-harris`: Birth year (No birth year is used; only a repository resume gives personal details, which the living-person rules exclude.)
 - `person:reuben-harris`: Career after 1992 (The latest source on posts is the February 1992 resume in the Naval Postgraduate School repository.)
@@ -250,6 +272,8 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `person:robert-blake`: Titles of his 1991 and 1994 books (Cai, Fink, and Walker give the years only.)
 - `person:robert-blake`: Independent empirical tests of the Managerial Grid (Bernardin and Alvares (1976) and Larson, Hunt, and Osborn (1976) were not opened; a Scilit and an OpenAlex request were blocked.)
 - `person:robert-blake`: Consistent count of his publications (The T+D memorial and the NCMR tribute give different counts.)
+- `person:robert-kegan`: Doctoral advisor and dissertation topic (Harvard faculty page and Wikipedia give neither.)
+- `person:robert-kegan`: Tested effects of deliberately developmental organizations (Searched web and OpenAlex.)
 - `person:robert-marshak`: Years of his degrees (His American University profile lists a BA, an MPA, and a PhD but gives no years.)
 - `person:robert-marshak`: Dates and nature of his US government and US Army service (His profile and Wagner (2017) name the service but give no dates or posts.)
 - `person:robert-marshak`: Years of his board service and his term as Acting Editor of JABS (His profile names the NTL Institute and OD Network boards and the editorship without dates.)
@@ -281,7 +305,15 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `person:warren-bennis`: Ideas or methods he is best known for (Sources read do not tie him to psychological safety. The Edmondson and Lei (2014) abstract names no early authors. Needs the full text of Schein and Bennis (1965) or of a review that cites it.)
 - `person:warren-bennis`: Who influenced his work (Thinkers50 says he studied under Douglas McGregor but does not describe McGregor's influence.)
 - `person:warren-bennis`: Whether he studied or trained with Herbert Shepard and Edgar Schein (Sources read confirm only that he co-wrote works with them.)
+- `person:wendell-french`: Dates of birth and death (The Internet Archive heading French, Wendell L., 1923-2009 (isbn_9780618627035) is a catalog record, which the gate does not accept as a source. A funeral listing could not be tied to this person.)
+- `person:wendell-french`: Birthplace (No opened source tied to this person states it.)
+- `person:wendell-french`: Education and degrees (Library records, web search, Crossref, and OpenAlex state none.)
 - `person:wilfred-bion`: When and why the first Northfield experiment ended (The Society history page gives 1942-3 only; Harrison's work on Northfield may answer.)
+- `person:william-bridges`: Year Transitions first appeared (ATD obituary says 1979; firm biography says 1980.)
+- `person:william-bridges`: Influence of anthropology on the neutral zone idea (No opened source ties it to van Gennep or Turner.)
+- `person:william-bridges`: Tested results of the transition model (Searched OpenAlex; only accounts and reviews found.)
+- `person:william-torbert`: Birthplace (Memorial and profile give none.)
+- `person:william-torbert`: Independent tests linking action logics to leader performance (Only the authors' own account and a general measurement critique were opened.)
 - `concept:action-science`: When the term was first used (SAGE encyclopedia preview credits William Torbert with first use but the date and work are not in the readable text.)
 - `concept:action-science`: Independent evidence of its effects (OpenAlex and web searches found no independent systematic review or controlled study.)
 - `concept:autonomous-work-groups`: Who coined the term "autonomous work group" (Trist (1981) describes "relatively autonomous groups" observed in 1949, and Hackman (1976) credits the concept to sociotechnical theorists, but neither names a coiner. Trist and Bamforth (1951) could not be opened.)
@@ -497,6 +529,10 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `method:large-group-interventions`: How the methods differ from town halls, focus groups, and team building (No source opened compares them directly.)
 - `method:large-group-interventions`: Ethical issues such as consent and who is invited (Not discussed in the sources opened.)
 - `method:participative-design`: Independent evaluations of participative design outcomes (Opened sources are case reports by the method's developers. Searched OpenAlex and the web for controlled or independent studies of the Participative Design Workshop; none found.)
+- `method:role-analysis`: Controlled tests of the technique itself (OpenAlex searches found only team-building reviews that group role clarification with other components.)
+- `method:role-analysis`: Links to particular role theorists (No opened source ties the technique to Merton, Katz and Kahn, or others.)
+- `method:role-negotiation`: Year the method was first published (Harrison names the journal European Training but not the year; Crossref and web searches found none.)
+- `method:role-negotiation`: Controlled studies of results (OpenAlex, Crossref, archive.org and web searches found no study of role negotiation itself.)
 - `method:search-conference`: Year of the first search conference (Merrelyn Emery dates it to 1959 (1994, 2016); Oels (2002) gives 1960, the year of the Emery and Trist report. No opened source settles which is correct.)
 - `method:search-conference`: Origin of the name "search conference" (No opened source says who coined the name or when it first appeared in print.)
 - `method:search-conference`: Independent evaluations of search conference outcomes (Opened sources rest on the developers' own cases or evaluate future search. A 1997 Emerald article on search conferences could not be opened.)
@@ -554,6 +590,8 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `study:general-motors-tarrytown`: Who trained the supervisors and workers (Pauley (1981) mentions a third party without naming it.)
 - `study:general-motors-tarrytown`: Number of employees taking part (Shareef (1989, p. 51) gives a figure, but the OCR text is damaged.)
 - `study:general-motors-tarrytown`: Union criticisms of the program (A 1982 Sage article that may discuss Tarrytown could not be opened. No opened critique names the plant.)
+- `study:glacier-metal-project`: Measured results of the Glacier reorganization and pay work (Searched OpenAlex and the web; the opened accounts list lines of work, not outcome data.)
+- `study:glacier-metal-project`: Agreed start and end years of the project (Kirsner: 1947-1977; Wikipedia on Brown: 1948-1965; Jaques: 32 continuous years.)
 - `study:national-training-laboratory-bethel-1947`: Exact dates and length of the 1947 session (No opened source gives the dates or the number of weeks. A 1947 or 1948 session report was searched for and not found.)
 - `study:national-training-laboratory-bethel-1947`: Number and backgrounds of the 1947 participants (Blake (1995) describes members of the early laboratories in general, not of 1947.)
 - `study:national-training-laboratory-bethel-1947`: Full staff and research observers of the 1947 session (Opened sources name only the three founders as organizers.)
@@ -569,6 +607,8 @@ Facts that entries leave out because no published source has been found yet. Eac
 - `study:rushton-mining-experiment`: When and how the project ended (No opened source states when or how the project ended. Searched for a union vote or termination; nothing found.)
 - `study:rushton-mining-experiment`: Federal agency that funded the research team (Goodman (1980) says only that federal funds gave initial support.)
 - `study:rushton-mining-experiment`: Results of the full independent evaluation (Goodman's Assessing Organizational Change (Wiley, 1979) was not opened; catalog pages were blocked or empty.)
+- `study:trw-systems-od`: Controlled evaluation of the effort (OpenAlex, web, and Internet Archive searches found none; the SRI report says no controlled situation was set up.)
+- `study:trw-systems-od`: How and when the program ended (The opened sources run only to 1968.)
 - `study:volvo-uddevalla`: Role of the union in the plant's design (The opened chapters did not give quotable statements on union agreements or labor-market conditions.)
 - `study:volvo-uddevalla`: Employee turnover and absence at the plant (Not found in the parts of Sandberg (1994) read.)
 - `study:volvo-uddevalla`: A single productivity series on one measurement basis (Berggren gives 36 hours per car for late October 1992; Sandberg gives 32.8 work-hours for October 1992. The sources do not reconcile the two.)

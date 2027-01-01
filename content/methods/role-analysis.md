@@ -6,7 +6,7 @@ summary: Role analysis is a team procedure for agreeing what one member's job is
 aliases: [Role Analysis Technique, RAT, Role Analysis Transaction]
 domains: [od]
 tags: [team, intervention, design]
-status: draft
+status: published
 created: 2027-01-01
 updated: 2027-01-01
 review: { status: automated, last_reviewed: 2027-01-01, reviewer: automated }

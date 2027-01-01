@@ -6,7 +6,7 @@ summary: Henry Mintzberg (born 1939) is a Canadian management scholar at McGill 
 aliases: [H. Mintzberg]
 domains: [od]
 tags: [scholar, organization design, management]
-status: draft
+status: published
 created: 2027-01-01
 updated: 2027-01-01
 review: { status: automated, last_reviewed: 2027-01-01, reviewer: automated }

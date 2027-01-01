@@ -6,7 +6,7 @@ summary: Larry E. Greiner (1933 to 2013) was an American professor of management
 aliases: [Larry E. Greiner, Larry Eugene Greiner]
 domains: [od]
 tags: [scholar, change]
-status: draft
+status: published
 created: 2027-01-01
 updated: 2027-01-01
 review: { status: automated, last_reviewed: 2027-01-01, reviewer: automated }
