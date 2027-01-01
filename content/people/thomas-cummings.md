@@ -105,7 +105,7 @@ Cummings describes four targets of OD change [@cummings-2004]:
 
 **Work design.** Cummings has had a long engagement with [[concept:sociotechnical-systems|sociotechnical systems]] and organization design, and has joined them with traditional OD [@adler-2017]. A 1978 article called [[concept:autonomous-work-groups|self-regulating work groups]] a promising alternative to traditional work design [@cummings-1978]. It traced them to sociotechnical theory and field experiments and set out how to put them in place [@cummings-1978]. It also proposed what managers should do to design and supervise them [@cummings-1978].
 
-**Beyond one organization.** Cummings has also worked on transorganizational design [@adler-2017]. In 1983 Cummings, Larry Greiner, and Judith Blumenthal described transorganizational systems as an innovative and increasingly frequent response to organizational decline [@cummings-1983].
+**Beyond one organization.** Cummings has also worked on transorganizational design [@adler-2017]. In 1983 Cummings, [[person:larry-greiner|Larry Greiner]], and Judith Blumenthal described transorganizational systems as an innovative and increasingly frequent response to organizational decline [@cummings-1983].
 
 Other work concerns the strategy process, along with emerging work on "care" in organization studies [@adler-2017].
 

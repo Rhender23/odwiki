@@ -24,7 +24,7 @@ fact_sources:
   roles: [wikipedia, usc]
   known_for: [greiner-1998]
 gaps:
-  - { item: "Birthplace", field: birthplace, note: "Not in Wikipedia or USC profile." }
+  - { item: "Birthplace", note: "Not in Wikipedia or USC profile." }
   - { item: "Doctoral research topic", note: "Not in any opened source." }
   - { item: "Argument of the 1967 article on patterns of organization change", note: "Text not opened." }
 sources:

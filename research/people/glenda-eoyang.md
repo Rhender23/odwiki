@@ -15,7 +15,6 @@ sources_read:
   - { id: hsdi-story, tier: primary, read: excerpt, note: "The HSD Institute's own history. Promotional; Eoyang founded the Institute." }
   - { id: hsdi-dissertation, tier: primary, read: excerpt, note: "The Institute's page on Eoyang's doctoral research. Self-description." }
   - { id: soif-speaker, tier: primary, read: excerpt, note: "Speaker profile at a foresight organization; lists books. Promotional." }
-  - { id: eoyang-1996, tier: primary, read: excerpt, note: "Publisher record of Eoyang's 1996 article, read for the author affiliation only." }
   - { id: eoyang-2012, tier: primary, read: abstract, note: "Eoyang's own conference paper on the CDE model." }
   - { id: wiley-2001, tier: primary, read: excerpt, note: "Publisher page for the Olson and Eoyang book, including an endorsement. Sales material." }
   - { id: mennin-2019, tier: primary, read: abstract, note: "Article by Eoyang and Stewart Mennin on Adaptive Action." }
@@ -43,7 +42,6 @@ claims:
   - { claim: "Eoyang is the founding executive director of the Institute.", source: soif-speaker, location: "biography", excerpt: "As the Founding Executive Director of Human Systems Dynamics Institute", read: excerpt }
   - { claim: "Eoyang's clients have included VTT of Finland, the US Environmental Protection Agency and Oxfam International.", source: soif-speaker, location: "biography", excerpt: "Recent clients include the Finnish Research Institute (VTT), US Environmental Protection Agency, Oxfam International", read: excerpt }
   - { claim: "Eoyang's books include Radical Rules for Schools, Coping with Chaos (1996) and Adaptive Action (2013).", source: soif-speaker, location: "publications", excerpt: "Coping with Chaos (Lagumo Press, 1996) and Adaptive Action: Leveraging Uncertainty in Your Organization (Stanford University Press, 2013)", read: excerpt }
-  - { claim: "Eoyang's 1996 article gave Chaos Limited, Circle Pines, Minnesota, as the author affiliation.", source: eoyang-1996, location: "author affiliation", excerpt: "Glenda H. Eoyang Chaos Limited, 50 East Golden, Lake Road, Circle Pines, MN", read: excerpt }
   - { claim: "Olson and Eoyang's 2001 book presents complex adaptive systems science as an alternative to traditional change models.", source: wiley-2001, location: "description", excerpt: "alternative to traditional change models", read: excerpt }
   - { claim: "The book holds that change is most powerful at the micro level, where relationship, interaction and simple rules shape patterns.", source: wiley-2001, location: "description", excerpt: "where relationship, interaction and simple rules shape emerging patterns", read: excerpt }
   - { claim: "Kevin Dooley endorsed the book for using complexity science to develop methods and tools.", source: wiley-2001, location: "endorsement", excerpt: "do a superb job of using complexity science to develop numerous methods and tools", read: excerpt }

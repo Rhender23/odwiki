@@ -2,7 +2,7 @@
 
 Generated 2027-01-01 by `npm run links`. Do not edit by hand.
 
-Published entries: 286. Planned entries: 126. Links between entries: 3047.
+Published entries: 286. Planned entries: 126. Links between entries: 3054.
 
 ## Most-wanted pages
 
@@ -21,7 +21,6 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `content/people/david-kolb.md` mentions "Intervention": link to `concept:intervention`
 - `content/people/edith-whitfield-seashore.md` mentions "Lewin": link to `person:kurt-lewin`
 - `content/people/edith-whitfield-seashore.md` mentions "Feedback": link to `concept:feedback`
-- `content/people/elliott-jaques.md` mentions "Melanie Klein": link to `person:melanie-klein`
 - `content/people/frederick-taylor.md` mentions "Participation": link to `concept:participation`
 - `content/people/glenda-eoyang.md` mentions "search": link to `method:search-conference`
 - `content/people/jay-galbraith.md` mentions "Organization Development": link to `concept:organization-development`
@@ -29,18 +28,11 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `content/people/marvin-weisbord.md` mentions "Future Search": link to `work:future-search`
 - `content/people/michael-tushman.md` mentions "Paul R. Lawrence": link to `person:paul-lawrence`
 - `content/people/noel-tichy.md` mentions "Organization Design": link to `concept:organization-design`
-- `content/people/otto-scharmer.md` mentions "OD Network": link to `organization:od-network`
-- `content/people/robert-kegan.md` mentions "Otto Scharmer": link to `person:otto-scharmer`
 - `content/people/robert-tannenbaum.md` mentions "Sensitivity training": link to `concept:laboratory-training`
-- `content/people/thomas-cummings.md` mentions "Larry Greiner": link to `person:larry-greiner`
-- `content/people/william-torbert.md` mentions "Organization Development": link to `concept:organization-development`
-- `content/people/william-torbert.md` mentions "Organization Development and Change Division": link to `organization:academy-of-management-odc-division`
-- `content/people/william-torbert.md` mentions "Organization Development and Change Division": link to `listing:aom-odc-division`
 - `content/concepts/od-ethics.md` mentions "OD Network": link to `organization:od-network`
 - `content/concepts/organizational-effectiveness.md` mentions "Lewin": link to `person:kurt-lewin`
 - `content/concepts/organizational-effectiveness.md` mentions "search": link to `method:search-conference`
 - `content/models/bases-of-social-power.md` mentions "Organization Development": link to `concept:organization-development`
-- `content/models/complex-responsive-processes.md` mentions "Ralph Stacey": link to `person:ralph-stacey`
 - `content/methods/appreciative-inquiry-summit.md` mentions "Dialogue": link to `method:dialogue`
 - `content/methods/appreciative-inquiry-summit.md` mentions "Future Search": link to `work:future-search`
 - `content/methods/dialogue.md` mentions "search": link to `method:search-conference`
@@ -52,7 +44,6 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `content/methods/search-conference.md` mentions "Future Search": link to `work:future-search`
 - `content/organizations/isodc.md` mentions "OD Network": link to `organization:od-network`
 - `content/organizations/tavistock-institute.md` mentions "Group relations": link to `concept:group-relations`
-- `content/studies/glacier-metal-project.md` mentions "Ken Rice": link to `person:a-k-rice`
 - `content/studies/rushton-mining-experiment.md` mentions "search": link to `method:search-conference`
 - `content/works/future-search.md` mentions "search": link to `method:search-conference`
 - `content/works/organizational-learning-a-theory-of-action-perspective.md` mentions "Intervention": link to `concept:intervention`
@@ -65,19 +56,17 @@ Entries that name another entry without linking to it. Linking runs add these li
 - `person:glenda-eoyang`: 1 in, 2 out
 - `person:henry-mintzberg`: 1 in, 3 out
 - `person:john-kotter`: 1 in, 3 out
-- `person:larry-greiner`: 1 in, 4 out
 - `person:mary-parker-follett`: 1 in, 1 out
 - `person:morton-deutsch`: 1 in, 3 out
 - `person:noel-tichy`: 1 in, 7 out
 - `person:peter-vaill`: 1 in, 5 out
-- `person:ralph-stacey`: 1 in, 4 out
 - `person:reg-revans`: 1 in, 2 out
-- `person:robert-kegan`: 1 in, 4 out
+- `person:robert-kegan`: 1 in, 5 out
 - `person:robert-tannenbaum`: 1 in, 5 out
 - `person:sheldon-davis`: 1 in, 5 out
 - `person:wendell-french`: 1 in, 3 out
 - `person:william-bridges`: 1 in, 3 out
-- `person:william-torbert`: 1 in, 2 out
+- `person:william-torbert`: 1 in, 3 out
 - `concept:functional-roles-in-groups`: 1 in, 6 out
 - `concept:high-performance-work-systems`: 0 in, 4 out
 - `concept:integration-of-individual-and-organization`: 0 in, 6 out

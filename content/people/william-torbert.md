@@ -23,7 +23,7 @@ fact_sources:
   died: [bc-2025, gorelick-2026]
   roles: [bc-2025, ir-profile]
 gaps:
-  - { item: "Birthplace", field: birthplace, note: "Memorial and profile give none." }
+  - { item: "Birthplace", note: "Memorial and profile give none." }
   - { item: "Independent tests linking action logics to leader performance", note: "Only the authors' own account and a general measurement critique were opened." }
 sources:
   - id: bc-2025
@@ -155,6 +155,6 @@ Tatiana Bachkirova counts action logics among the extensions of ego development 
 
 Torbert graduated magna cum laude from Yale and earned a doctorate there, which Boston College describes as being in individual and organizational behavior [@bc-2025]. Early posts included founding Yale's Upward Bound program and directing The Theatre of Inquiry [@bc-2025]. Torbert then taught at Southern Methodist University and the Harvard Graduate School of Education [@bc-2025].
 
-At Boston College, Torbert was graduate dean of the Carroll School of Management and director of its doctoral program in organizational transformation [@bc-2025]. Torbert also chaired the Organization Development and Change Division [@ir-profile]. Later ventures included Action Inquiry Associates, founded in 2012, and Global Leadership Associates in London, co-founded in 2016 [@bc-2025].
+At Boston College, Torbert was graduate dean of the Carroll School of Management and director of its doctoral program in organizational transformation [@bc-2025]. Torbert also chaired the [[organization:academy-of-management-odc-division|Organization Development and Change Division]] [@ir-profile]. Later ventures included Action Inquiry Associates, founded in 2012, and Global Leadership Associates in London, co-founded in 2016 [@bc-2025].
 
 Torbert's 11 books [@bc-2025] include *Managing the Corporate Dream* (1987), *The Power of Balance* (1991), and *Action Inquiry* (2004) [@ir-profile]. The Organization Behavior Teaching Society gave Torbert its David L. Bradford Distinguished Educator Award in 2008 [@bc-2025].

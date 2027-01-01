@@ -1,13 +1,13 @@
 # Quality report
 
-Generated 2026-12-26 by `npm run audit`. Do not edit by hand.
+Generated 2027-01-01 by `npm run audit`. Do not edit by hand.
 
-Entries: 266. With no flags: 53.
+Entries: 286. With no flags: 58.
 
 | Flag | Count |
 | --- | --- |
 | Citation needed | 12 |
-| Gaps | 471 |
+| Gaps | 504 |
 | Uncited passages | 19 |
 | Sources not confirmed by reading | 143 |
 | Unverified sources | 60 |
@@ -462,6 +462,16 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Unverified sources: schein-1969 is not marked verified
 - Unverified sources: schein-1999 is not marked verified
 
+### `method:role-analysis`
+
+- Gaps: Controlled tests of the technique itself
+- Gaps: Links to particular role theorists
+
+### `method:role-negotiation`
+
+- Gaps: Year the method was first published
+- Gaps: Controlled studies of results
+
 ### `method:search-conference`
 
 - Gaps: Year of the first search conference
@@ -876,6 +886,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Unverified sources: argyris-1957 is not marked verified
 - Unverified sources: argyris-schon-1978 is not marked verified
 
+### `person:dave-snowden`
+
+- Gaps: Birth date and birthplace
+
 ### `person:david-bohm`
 
 - Gaps: Measured results of Bohm's dialogue method in organizations
@@ -995,6 +1009,13 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Papers that won his two Douglas McGregor awards
 - Gaps: Published critiques of his work
 
+### `person:glenda-eoyang`
+
+- Gaps: Birth year and place
+- Gaps: Year of the undergraduate degree
+- Gaps: Dates of early teaching and business posts
+- Gaps: Independent evaluation of the CDE Model
+
 ### `person:gregory-bateson`
 
 - Gaps: Academic posts and their dates
@@ -1034,6 +1055,10 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: University of Texas faculty posts and their years
 - Gaps: Whether and when she became president of Scientific Methods, Inc.
 - Gaps: Her individual contributions, as distinct from joint work with Blake
+
+### `person:jay-galbraith`
+
+- Gaps: University that awarded the doctorate
 
 ### `person:john-r-p-french`
 
@@ -1077,6 +1102,12 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@lewin-lippitt-white-1939] supports text, but what was read is not recorded (set consulted)
 - Sources not confirmed by reading: [@lewin-1946] supports text, but what was read is not recorded (set consulted)
 - Unverified sources: marrow-1969 is not marked verified
+
+### `person:larry-greiner`
+
+- Gaps: Birthplace
+- Gaps: Doctoral research topic
+- Gaps: Argument of the 1967 article on patterns of organization change
 
 ### `person:laura-perls`
 
@@ -1124,9 +1155,19 @@ How to clear a flag: find a published source you can open and read, cite it, and
 
 - Gaps: Exact birth date
 
+### `person:noel-tichy`
+
+- Gaps: Birth year and birthplace
+- Gaps: Independent evaluation of the teaching organization idea
+
 ### `person:norbert-wiener`
 
 - Gaps: Direct use of Wiener's feedback idea in Organization Development methods
+
+### `person:otto-scharmer`
+
+- Gaps: Doctoral dissertation title
+- Gaps: Year of arrival at MIT
 
 ### `person:peter-senge`
 
@@ -1137,6 +1178,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Citation needed: 1 statement(s) marked [citation needed]
 - Sources not confirmed by reading: [@lewin-lippitt-white-1939] supports text, but only its catalog record was read
 - Sources not confirmed by reading: [@white-lippitt-1960] supports text, but only its catalog record was read
+
+### `person:reg-revans`
+
+- Gaps: Year of the move to Belgium
+- Gaps: Measured effects of Revans's own programs
 
 ### `person:rensis-likert`
 
@@ -1175,6 +1221,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Titles of his 1991 and 1994 books
 - Gaps: Independent empirical tests of the Managerial Grid
 - Gaps: Consistent count of his publications
+
+### `person:robert-kegan`
+
+- Gaps: Doctoral advisor and dissertation topic
+- Gaps: Tested effects of deliberately developmental organizations
 
 ### `person:robert-marshak`
 
@@ -1244,9 +1295,26 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Sources not confirmed by reading: [@bennis-shepard-1956] supports text, but only its catalog record was read
 - Sources not confirmed by reading: [@schein-bennis-1965] supports text, but only its catalog record was read
 
+### `person:wendell-french`
+
+- Gaps: Dates of birth and death
+- Gaps: Birthplace
+- Gaps: Education and degrees
+
 ### `person:wilfred-bion`
 
 - Gaps: When and why the first Northfield experiment ended
+
+### `person:william-bridges`
+
+- Gaps: Year Transitions first appeared
+- Gaps: Influence of anthropology on the neutral zone idea
+- Gaps: Tested results of the transition model
+
+### `person:william-torbert`
+
+- Gaps: Birthplace
+- Gaps: Independent tests linking action logics to leader performance
 
 ### `study:ahmedabad-textile-experiments`
 
@@ -1269,6 +1337,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: Who trained the supervisors and workers
 - Gaps: Number of employees taking part
 - Gaps: Union criticisms of the program
+
+### `study:glacier-metal-project`
+
+- Gaps: Measured results of the Glacier reorganization and pay work
+- Gaps: Agreed start and end years of the project
 
 ### `study:harwood-studies`
 
@@ -1323,6 +1396,11 @@ How to clear a flag: find a published source you can open and read, cite it, and
 - Gaps: When and how the project ended
 - Gaps: Federal agency that funded the research team
 - Gaps: Results of the full independent evaluation
+
+### `study:trw-systems-od`
+
+- Gaps: Controlled evaluation of the effort
+- Gaps: How and when the program ended
 
 ### `study:volvo-uddevalla`
 

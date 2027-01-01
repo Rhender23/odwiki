@@ -178,7 +178,7 @@ At MIT, Scharmer chairs the IDEAS program for cross-sector innovation [@mit-sloa
 - *Leading from the Emerging Future* (2013), with Katrin Kaufer [@ottoscharmer-bio].
 - *The Essentials of Theory U* (2018) [@ottoscharmer-bio].
 
-Honors include MIT's Jamieson Prize for teaching (2015) [@wikipedia-scharmer] and the OD Network's Elevating Humanity Award (2021) [@ottoscharmer-bio].
+Honors include MIT's Jamieson Prize for teaching (2015) [@wikipedia-scharmer] and the [[organization:od-network|OD Network]]'s Elevating Humanity Award (2021) [@ottoscharmer-bio].
 
 ## Reception and critique
 

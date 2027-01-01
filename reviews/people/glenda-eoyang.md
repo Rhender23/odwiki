@@ -1,30 +1,30 @@
 ---
 id: person:glenda-eoyang
-round: 2
+round: 3
 verdict: pass
 reviewed: 2027-01-01
 reviewer_model: claude-opus-5-6
-entry_hash: ec39cc9d09a9837d
-research_hash: efc4b98d1e14d76f
+entry_hash: 82372319ce3ce6fa
+research_hash: 6fd1cff24cc138ed
 checks: { definition: pass, claims: pass, summary: pass, sources: pass, coverage: pass, filler: pass }
-claims_checked: 36
+claims_checked: 35
 claims_failed: 0
 ---
 
 ## Findings
 
-Round 2. All three round 1 failures are fixed.
+Round 3. The only changes since the round 2 pass are the removal of `eoyang-1996` from the entry's `sources` and from the research file (one `sources_read` row, one claim row), and `status`, which is now published. Confirmed by comparing both files with the versions that passed.
 
-- Claims: pass. 36 of 36 rows. 32 unchanged rows carry forward from round 1. Four new or corrected rows were checked again. The Institute's page reads "received her doctorate in human systems dynamics from The Union Institute and University in 2001", and that is its only use of 2001; the title row matches the page; the page has "three conditions that influence the self-organizing processes of all human systems"; the Houchin and MacLean abstract opens "We present a four-year ethnographic study of a public-sector organization".
-- Definition: pass. The opening says who the subject is and what human systems dynamics applies to.
-- Summary: pass. 49 words, unchanged since round 1.
-- Sources: pass. Records are unchanged since round 1.
-- Coverage: pass. 2001 now dates the degree, not the research. The sentence on what the Houchin and MacLean study does not address is cut, and so is the unsupported alias.
-- Filler: pass. None found.
+- Claims: pass. All 35 remaining rows are unchanged from round 2 and carry forward from rounds 1 and 2. No source was reopened this round. The removed row was the only one that used `eoyang-1996`.
+- Definition: pass. Unchanged. The opening says who the subject is and what human systems dynamics applies to.
+- Summary: pass. Unchanged since round 1, under 60 words.
+- Sources: pass. All 10 remaining sources are cited in the text and have `sources_read` and ledger rows. No reference to `eoyang-1996` is left in the entry or research file.
+- Coverage: pass. No sentence or frontmatter fact depended on the removed source. It supported only the Chaos Limited affiliation, which the entry does not mention. The 1986 company passage rests on `hsdi-story`; `roles` and `affiliations` rest on `soif-speaker` and `hsdi-story`.
+- Filler: pass. Text unchanged.
 
 **Notes (not failures)**
 
+- The research file's "Career and affiliations" prose still gives "Chaos Limited as affiliation in 1996", which no listed source now supports. It is not in the entry.
 - `hsdi-dissertation` still has `year: 2001`, which is the degree year, not a date the page gives for itself.
-- `eoyang-1996` is listed in `sources` but not cited in the entry.
 
-**Opened:** https://hsdinstitute.org/resources/conditions-for-self-organizing-in-human-systems.html (WebFetch, short quotations from a stored copy); OpenAlex record for 10.1111/j.1467-8551.2005.00427.x
+**Opened:** nothing this round; earlier checks carried forward.

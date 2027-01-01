@@ -159,7 +159,7 @@ Gilles Amado replied that psychoanalysis remains the best theory for investigati
 
 ## Life and career
 
-Jaques took a bachelor's degree from the University of Toronto at eighteen and studied medicine at Johns Hopkins [@encyclopedia-jaques] [@wikipedia-jaques]. A doctorate in social relations from Harvard followed in 1942 [@encyclopedia-jaques]. Jaques served as a major in the Canadian Army [@wikipedia-jaques]. Psychoanalytic training in Britain was done under Melanie Klein [@wikipedia-jaques]. Sources give the year of qualification as 1950 or 1951 [@kirsner-jaques] [@encyclopedia-jaques].
+Jaques took a bachelor's degree from the University of Toronto at eighteen and studied medicine at Johns Hopkins [@encyclopedia-jaques] [@wikipedia-jaques]. A doctorate in social relations from Harvard followed in 1942 [@encyclopedia-jaques]. Jaques served as a major in the Canadian Army [@wikipedia-jaques]. Psychoanalytic training in Britain was done under [[person:melanie-klein|Melanie Klein]] [@wikipedia-jaques]. Sources give the year of qualification as 1950 or 1951 [@kirsner-jaques] [@encyclopedia-jaques].
 
 In 1964, Jaques founded the School of Social Sciences at Brunel University of London [@wikipedia-jaques]. In 1991, Jaques moved to Gloucester, Massachusetts, and became a research professor at George Washington University [@wikipedia-jaques].
 

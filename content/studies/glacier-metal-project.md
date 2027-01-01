@@ -21,7 +21,7 @@ fact_sources:
   setting: [jaques-1982, wikipedia-jaques]
 gaps:
   - { item: "Measured results of the Glacier reorganization and pay work", note: "Searched OpenAlex and the web; the opened accounts list lines of work, not outcome data." }
-  - { item: "Agreed start and end years of the project", field: "dates", note: "Kirsner: 1947-1977; Wikipedia on Brown: 1948-1965; Jaques: 32 continuous years." }
+  - { item: "Agreed start and end years of the project", note: "Kirsner: 1947-1977; Wikipedia on Brown: 1948-1965; Jaques: 32 continuous years." }
 sources:
   - id: jaques-1982
     type: article
@@ -133,7 +133,7 @@ Paul du Gay and Thomas Lopdrup-Hjorth show Brown as a critic of much human relat
 
 The Works Council agreed to the project at Christmas 1948 [@kirsner-jaques]. The arrangement was reviewed each year, and it could continue only if the council was unanimous [@kirsner-jaques]. Jaques later wrote that the contract was with the council, which represented employees at all levels [@jaques-1982].
 
-A grant paid for the work from mid-1948 to mid-1951 [@kirsner-jaques]. Ken Rice joined as the second senior member, and six trade unionists were recruited as research "Fellows" [@kirsner-jaques].
+A grant paid for the work from mid-1948 to mid-1951 [@kirsner-jaques]. [[person:a-k-rice|Ken Rice]] joined as the second senior member, and six trade unionists were recruited as research "Fellows" [@kirsner-jaques].
 
 Jaques called the method social analysis, adapted from work begun at the Tavistock in 1947 [@jaques-1982]. Its rules were strict:
 

@@ -70,20 +70,6 @@ sources:
     accessed: 2027-01-01
     verified: true
     consulted: excerpt
-  - id: eoyang-1996
-    type: article
-    authors: [Glenda H. Eoyang]
-    year: 1996
-    title: "Complex? Yes! Adaptive? Well, maybe…"
-    container: Interactions
-    volume: "3"
-    issue: "1"
-    pages: 31-37
-    doi: 10.1145/223500.223509
-    url: https://doi.org/10.1145/223500.223509
-    accessed: 2027-01-01
-    verified: true
-    consulted: excerpt
   - id: wiley-2001
     type: web
     authors: [Wiley]

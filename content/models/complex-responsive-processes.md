@@ -98,7 +98,7 @@ sources:
     consulted: abstract
 ---
 
-Complex responsive processes of relating is a theoretical perspective that understands an organization as ongoing patterns of interaction between people [@stacey-2005]. Ralph Stacey and colleagues at the University of Hertfordshire described these as repeated processes of cooperative and competitive relating [@stacey-2005]. On this view, organizations are not [[concept:systems-thinking|systems]] [@stacey-2005]. Patterns of interaction produce further patterns of interaction, not some thing outside the interaction [@stacey-2005].
+Complex responsive processes of relating is a theoretical perspective that understands an organization as ongoing patterns of interaction between people [@stacey-2005]. [[person:ralph-stacey|Ralph Stacey]] and colleagues at the University of Hertfordshire described these as repeated processes of cooperative and competitive relating [@stacey-2005]. On this view, organizations are not [[concept:systems-thinking|systems]] [@stacey-2005]. Patterns of interaction produce further patterns of interaction, not some thing outside the interaction [@stacey-2005].
 
 ## How it works
 

@@ -20,7 +20,7 @@ fact_sources:
   roles: [french-2000]
 gaps:
   - { item: "Dates of birth and death", note: "The Internet Archive heading French, Wendell L., 1923-2009 (isbn_9780618627035) is a catalog record, which the gate does not accept as a source. A funeral listing could not be tied to this person." }
-  - { item: "Birthplace", field: birthplace, note: "No opened source tied to this person states it." }
+  - { item: "Birthplace", note: "No opened source tied to this person states it." }
   - { item: "Education and degrees", note: "Library records, web search, Crossref, and OpenAlex state none." }
 sources:
   - id: french-1969

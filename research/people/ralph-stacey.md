@@ -12,7 +12,6 @@ searches:
   - { where: "en.wikipedia.org", query: "Ralph D. Stacey" }
 sources_read:
   - { id: mowles-2021-obit, tier: secondary, read: excerpt, note: "Memorial by Chris Mowles, a close colleague and successor. Admiring; strong on dates." }
-  - { id: mowles-2021-remember, tier: secondary, read: excerpt, note: "Second memorial by Mowles. Admiring." }
   - { id: rance-2021, tier: secondary, read: excerpt, note: "Personal memorial by C. K. Rance in the Group Analytic Society's magazine." }
   - { id: stacey-1995, tier: primary, read: abstract, note: "Stacey's own article on complexity and strategic change." }
   - { id: stacey-2003, tier: primary, read: abstract, note: "Stacey applying the theory to organizational learning." }
@@ -51,8 +50,6 @@ claims:
   - { claim: "Stacey, Griffin and Shaw termed their theory complex responsive processes of relating.", source: mowles-2021-obit, location: "text", excerpt: "he, Doug Griffin and Patricia Shaw termed complex responsive processes of relating", read: excerpt }
   - { claim: "Stacey, Griffin and Shaw started the Doctor of Management in 2000; Stacey directed it until 2011, succeeded by Chris Mowles.", source: wikipedia-stacey, location: "Biography", excerpt: "Stacey took the role of its director until 2011 when he was succeeded by Professor Chris Mowles", read: full-text }
   - { claim: "Stacey continued part time as a Doctor of Management supervisor into the mid-70s.", source: mowles-2021-obit, location: "text", excerpt: "Ralph continued to have a part time role as a supervisor on the DMan programme into his mid-70s", read: excerpt }
-  - { claim: "Mowles says the Doctor of Management uses group analytic theory as a research method and practice.", source: mowles-2021-remember, location: "text", excerpt: "drawing on group analytic theory as key research method and practice", read: excerpt }
-  - { claim: "Mowles writes that Stacey held local interaction forms wider patterns of relating.", source: mowles-2021-remember, location: "text", excerpt: "local human interaction forms wider patterns of relating", read: excerpt }
   - { claim: "Stacey argued that talk of organizations learning reifies and anthropomorphises them.", source: stacey-2003, location: "abstract", excerpt: "to talk about organisations learning is to reify and anthropomorphise organisations", read: abstract }
   - { claim: "Stacey argued it is closer to experience to think of an organization as the patterning of people's interactions.", source: stacey-2003, location: "abstract", excerpt: "closer to experience to think of an organisation as the patterning of peoples' interactions with each other", read: abstract }
   - { claim: "Stacey argued that learning is an activity of interdependent people and that organizations can never learn.", source: stacey-2003, location: "abstract", excerpt: "Individuals cannot learn in isolation and organisations can never learn.", read: abstract }

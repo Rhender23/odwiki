@@ -35,16 +35,6 @@ sources:
     accessed: 2027-01-01
     verified: true
     consulted: excerpt
-  - id: mowles-2021-remember
-    type: web
-    authors: [Chris Mowles]
-    year: 2021
-    title: "Remembering Ralph Stacey"
-    publisher: Complexity and Management Centre
-    url: https://complexityandmanagement.com/2021/12/03/remembering-ralph-stacey/
-    accessed: 2027-01-01
-    verified: true
-    consulted: excerpt
   - id: rance-2021
     type: web
     authors: [C. K. Rance]
