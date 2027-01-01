@@ -18,18 +18,27 @@ fact_sources:
 gaps:
   - { item: "Field evidence from working teams", note: "Opened studies are method or theory work; searched OpenAlex for empirical tests." }
 sources:
-  - id: bion-1948
+  - id: wikipedia-bion
+    type: web
+    authors: ["Wikipedia contributors"]
+    year: 2026
+    title: "Wilfred Bion"
+    publisher: "Wikimedia Foundation"
+    url: https://en.wikipedia.org/wiki/Wilfred_Bion
+    accessed: 2027-01-01
+    verified: true
+    consulted: excerpt
+  - id: bion-1952
     type: article
-    authors: ["Wilfred R. Bion"]
-    year: 1948
-    title: "Experiences in Groups: I"
-    container: "Human Relations"
-    volume: "1"
-    issue: "3"
-    pages: "314-320"
-    doi: "10.1177/001872674800100303"
-    url: "https://api.openalex.org/works/doi:10.1177/001872674800100303"
-    accessed: 2026-12-25
+    authors: [Wilfred R. Bion]
+    year: 1952
+    title: "Group dynamics: a review"
+    container: "International Journal of Psycho-Analysis"
+    volume: "33"
+    issue: "2"
+    pages: "235-247"
+    url: https://pubmed.ncbi.nlm.nih.gov/14917468
+    accessed: 2027-01-01
     verified: true
     consulted: abstract
   - id: defontaine
@@ -127,7 +136,7 @@ A basic-assumption group is a group whose members act together, without knowing 
 
 ## Origins
 
-Bion's first paper in the series "Experiences in Groups" appeared in *Human Relations* in 1948 [@bion-1948]. It followed Freud's attempt to explain what Le Bon, McDougall, and others had observed about groups [@bion-1948]. Bion set out to apply newer psychoanalysis, especially that of [[person:melanie-klein|Melanie Klein]] [@bion-1948]. In group life, Bion argued, adults may fall back heavily on mental mechanisms Klein described in infancy [@bion-1948]. Bion's book *Experiences in Groups* was published in 1961 [@defontaine].
+Bion's papers titled "Experiences in Groups" appeared in *Human Relations* from 1948 to 1951 [@wikipedia-bion]. In a 1952 review of group dynamics, Bion began from Freud's attempt to explain what Le Bon, McDougall, and others had observed about groups [@bion-1952]. Bion set out to apply newer psychoanalysis, especially that of [[person:melanie-klein|Melanie Klein]], to the same problems [@bion-1952]. Bion's book *Experiences in Groups* was published in 1961 [@defontaine].
 
 ## The work group and three assumptions
 

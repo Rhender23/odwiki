@@ -2,7 +2,7 @@
 id: person:jay-galbraith
 title: Jay Galbraith
 slug: jay-galbraith
-summary: "Jay Galbraith (1939 to 2014) was an American theorist and consultant in organization design, born in Cincinnati. Galbraith explained how the form of an organization relates to the uncertainty of its work. Galbraith also developed the Star Model for fitting strategy, structure, processes, rewards, and people together."
+summary: "Jay Galbraith (1939 to 2014) was an American theorist and consultant in organization design, born in Cincinnati. Galbraith explained how the form of an organization relates to the uncertainty of its work. Galbraith also developed the Star Model, which names five levers of design: strategy, structure, process, people, and rewards."
 aliases: [Jay R. Galbraith, J. R. Galbraith]
 domains: [od]
 tags: [scholar, structure]
@@ -14,7 +14,7 @@ moderation: { locked: false }
 living: false
 born: 1939
 died: 2014
-roles: ["Professor, MIT Sloan, Wharton, USC, and IMD", "Organization design consultant"]
+roles: ["Faculty member, MIT Sloan, Wharton, USC, and IMD", "Organization design consultant"]
 affiliations: []
 known_for: [model:galbraith-star-model]
 related: [concept:organization-design, model:galbraith-star-model, model:contingency-theory, person:edward-lawler, person:michael-beer]
@@ -104,7 +104,7 @@ William Joyce recalled that Galbraith had studied with James D. Thompson and was
 
 ## Design ideas in practice
 
-Later work ranged over the Star Model, the front-back organization, and lateral forms of organization [@sgalbraith-2017]. [[person:michael-beer|Mike Beer]] credits Galbraith with seeing and shaping early matrix organizing in theory and practice [@obel-snow-2014]. Andrew Van de Ven notes Galbraith's argument that a single ideal design for a given setting is not theoretically viable [@obel-snow-2014]. Raymond Levitt reports that a Galbraith insight inspired a research group to build the Virtual Design Team simulation [@obel-snow-2014].
+Later work ranged over the Star Model, the front-back organization, and lateral forms of organization [@sgalbraith-2017]. [[person:michael-beer|Mike Beer]] praised Galbraith's work on matrix organizations as breaking new ground [@obel-snow-2014]. Andrew Van de Ven notes Galbraith's argument that a single ideal design for a given setting is not theoretically viable [@obel-snow-2014]. Raymond Levitt reports that a Galbraith insight inspired a research group to build the Virtual Design Team simulation [@obel-snow-2014].
 
 Sasha Galbraith, writing in a 2017 handbook, says Galbraith's research came mainly from clients rather than from the usual academic route [@sgalbraith-2017].
 

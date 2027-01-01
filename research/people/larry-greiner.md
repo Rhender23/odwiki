@@ -48,6 +48,10 @@ claims:
   - { claim: "They argued OD could revitalize itself by taking a strategic role and focusing its core values on problems it had avoided or ignored.", source: greiner-cummings-2004, location: "abstract", excerpt: "taking on a strategic role in organizations to focus its core values on solving problems it has largely avoided", read: abstract }
   - { claim: "Phelps, Adams and Bessant report arguments that life cycle assumptions do not apply to organizations.", source: phelps-2007, location: "abstract", excerpt: "assumptions underpinning the life‐cycle perspective (growth is linear, sequential, deterministic and invariant) have been argued not to pertain", read: abstract }
   - { claim: "Levie and Lichtenstein analyzed 104 stage models in management literature and found no consensus on basic constructs and no empirical confirmation of stages theory.", source: levie-2010, location: "abstract", excerpt: "(n = 104) published in the management literature showed no consensus on basic constructs of the approach, and no empirical confirmation", read: abstract }
+  - { claim: "Each phase begins with a period of evolution with steady growth and stability.", source: greiner-1998, location: "body", excerpt: "Each phase begins with a period of evolution, with steady growth and stability", read: excerpt }
+  - { claim: "The first phase ends in a crisis of leadership, which begins the first revolution.", source: greiner-1998, location: "Phase 1", excerpt: "a crisis of leadership occurs, which is the onset of the first revolution", read: excerpt }
+  - { claim: "Greiner is known for the growth model.", source: wikipedia, location: "infobox", excerpt: "Known for Greiner's growth model", read: full-text }
+  - { claim: "Virginia E. Schein coauthored Power and Organization Development (1988).", source: wikipedia, location: "publications", excerpt: "(mit Virginia E. Schein), Power and Organization Development: Mobilizing Power to Implement Change", read: full-text }
 ---
 
 ## Scope plan

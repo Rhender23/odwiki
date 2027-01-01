@@ -2,7 +2,7 @@
 id: person:larry-greiner
 title: Larry Greiner
 slug: larry-greiner
-summary: Larry E. Greiner (1933 to 2013) was an American professor of management at the University of Southern California. Greiner is known for a 1972 model saying organizations grow through calm phases, each ending in a crisis over how to manage. Greiner also assessed the past and future of Organization Development.
+summary: Larry E. Greiner (1933 to 2013) was an American professor of management at the University of Southern California. Greiner is known for a 1972 model saying organizations grow in phases that begin calmly and end in a management crisis. Greiner also assessed the past and future of Organization Development.
 aliases: [Larry E. Greiner, Larry Eugene Greiner]
 domains: [od]
 tags: [scholar, change]
@@ -119,7 +119,7 @@ Larry Eugene Greiner (December 6, 1933, to March 1, 2013) was a professor of man
 
 ## How organizations grow
 
-Greiner's best-known article, "Evolution and Revolution as Organizations Grow," appeared in *Harvard Business Review* in 1972 [@greiner-1998]. It sets out five phases of growth: creativity, direction, delegation, coordination, and collaboration [@greiner-1998]. Between calmer stretches come revolutions, marked by serious upheaval in management practices [@greiner-1998]. The underlying point is that organizational solutions create problems for the future [@greiner-1998]. Greiner borrowed from European psychologists who argued that past events largely determine how individuals behave [@greiner-1998]. The [[model:greiner-growth-model|Greiner growth model]] has its own page.
+Greiner's article "Evolution and Revolution as Organizations Grow," appeared in *Harvard Business Review* in 1972 [@greiner-1998]. It sets out five phases of growth: creativity, direction, delegation, coordination, and collaboration [@greiner-1998]. Each phase begins with steady growth and ends in a revolution, marked by serious upheaval in management practices [@greiner-1998]. The underlying point is that organizational solutions create problems for the future [@greiner-1998]. Greiner borrowed from European psychologists who argued that past events largely determine how individuals behave [@greiner-1998]. The [[model:greiner-growth-model|Greiner growth model]] has its own page.
 
 When the article was reprinted in 1998, Greiner's commentary suggested that a sixth phase might be evolving, in which growth depends on solutions that reach beyond the organization [@greiner-1998]. Greiner also cautioned that the model was no "cookie-cutter solution or panacea" [@greiner-1998]. *Harvard Business Review* named the article a classic [@usc].
 
@@ -127,7 +127,7 @@ When the article was reprinted in 1998, Greiner's commentary suggested that a si
 
 In 2004, Greiner and [[person:thomas-cummings|Thomas Cummings]] traced [[concept:organization-development|Organization Development]] from its exciting start to what they saw as a confusing present [@greiner-cummings-2004]. In their account, the field rose as a fad in the 1960s, came under attack in the 1970s, and split into many forms in the 1980s and 1990s [@greiner-cummings-2004]. They warned that it was hardly recognizable in most organizations and might end up a historical artifact [@greiner-cummings-2004]. Their remedy was a strategic role, with the field's core values aimed at problems it had largely avoided or ignored [@greiner-cummings-2004].
 
-Flemming Poulfelt and Anthony Buono call Greiner a significant contributor to the field of organizational intervention and change, who took an applied route to creating and spreading knowledge [@poulfelt-2017]. Greiner's books include *Power and Organization Development* (1988, with Virginia Schein), on mobilizing power to implement change [@poulfelt-2017]. See [[concept:od-and-power|OD and power]]. Others deal with consulting to management (1983), management consulting (a handbook edited with Poulfelt, 2005), and strategy making (with Cummings, 2009) [@poulfelt-2017].
+Flemming Poulfelt and Anthony Buono call Greiner a significant contributor to the field of organizational intervention and change, who took an applied route to creating and spreading knowledge [@poulfelt-2017]. Greiner's books include *Power and Organization Development* (1988, with Virginia Schein) [@wikipedia], on mobilizing power to implement change [@poulfelt-2017]. See [[concept:od-and-power|OD and power]]. Others deal with consulting to management (1983), management consulting (a handbook edited with Poulfelt, 2005), and strategy making (with Cummings, 2009) [@poulfelt-2017].
 
 ## Criticism of stage thinking
 

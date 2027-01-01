@@ -18,7 +18,7 @@ sources_read:
   - { id: wwh-klein, tier: tertiary, read: full-text, note: "Biographical encyclopedia article; used for dates and books." }
   - { id: donaldson-klein, tier: tertiary, read: full-text, note: "Signed encyclopedia article on childhood; used for Budapest and Berlin years." }
   - { id: bion-talamo, tier: secondary, read: full-text, note: "Dictionary article on Bion by Parthenope Bion Talamo." }
-  - { id: bion-1948, tier: primary, read: abstract, note: "Bion's first group paper, stating the debt to Klein." }
+  - { id: bion-1952, tier: primary, read: abstract, note: "Bion's 1952 review of group dynamics, PubMed-derived OpenAlex record W2407732566; only its opening is given. The same opening is attached to the 1948 Human Relations record, which appears to be a metadata error." }
   - { id: jaques-1955, tier: primary, read: excerpt, note: "Opening of Jaques's paper in a 2018 reprint record." }
   - { id: long-2006, tier: secondary, read: abstract, note: "Peer-reviewed review of social defense theory since 1955." }
   - { id: stein-2000, tier: secondary, read: abstract, critical: true, note: "Peer-reviewed critique of the Kleinian paradigm in organization studies." }
@@ -31,9 +31,8 @@ claims:
   - { claim: "Klein died in London on September 22, 1960.", source: wwh-klein, location: "opening", excerpt: "died in London, England, on September 22, 1960", read: full-text }
   - { claim: "Klein moved to Berlin in 1921 and to London in 1926.", source: wwh-klein, location: "career summary", excerpt: "moved to Berlin (1921); elected a full member of the Berlin Psychoanalytic Society (1923); developed the technique of \"play analysis\"", read: full-text }
   - { claim: "Klein moved to London in 1926.", source: wwh-klein, location: "career summary", excerpt: "moved to London (1926)", read: full-text }
-  - { claim: "Books include The Psycho-Analysis of Children (1932), Envy and Gratitude (1957) and, posthumously, Narrative of a Child Psycho-Analysis (1961).", source: wwh-klein, location: "publications", excerpt: "The Psycho-Analysis of Children (1932); Contributions to Psycho-Analysis, 1921–1945 (1948); Envy and Gratitude (1957)", read: full-text }
-  - { claim: "Narrative of a Child Psycho-Analysis was published posthumously in 1961.", source: wwh-klein, location: "publications", excerpt: "(published posthumously) Narrative of a Child Psycho-Analysis (1961)", read: full-text }
-  - { claim: "Klein planned to study medicine but gave up the plan after becoming engaged at 17.", source: rosenfeld-klein, location: "biography", excerpt: "became engaged at 17 and gave up her plans for a medical career", read: full-text }
+  - { claim: "Books include The Psycho-Analysis of Children (1932), Envy and Gratitude (1957) and other titles.", source: wwh-klein, location: "publications", excerpt: "The Psycho-Analysis of Children (1932); Contributions to Psycho-Analysis, 1921–1945 (1948); Envy and Gratitude (1957)", read: full-text }
+  - { claim: "Rosenfeld says Klein became engaged at 17 and gave up plans for medicine.", source: rosenfeld-klein, location: "biography", excerpt: "became engaged at 17 and gave up her plans for a medical career", read: full-text }
   - { claim: "Klein had a grammar-school education.", source: donaldson-klein, location: "biography", excerpt: "where she received a grammar-school education", read: full-text }
   - { claim: "Klein married Arthur Klein in 1903 and the family moved to Budapest in 1910.", source: donaldson-klein, location: "biography", excerpt: "married Arthur Klein in 1903 and had three children before the family moved to Budapest in 1910", read: full-text }
   - { claim: "In Budapest Klein was treated by Sandor Ferenczi, who encouraged an interest in psychoanalysis.", source: donaldson-klein, location: "biography", excerpt: "she began treatment for depression with the Hungarian psychoanalyst Sandor Ferenczi, who encouraged her intellectual interest", read: full-text }
@@ -59,14 +58,17 @@ claims:
   - { claim: "Between October 1942 and February 1944 the British Psychoanalytical Society held the controversial discussions between the Viennese school and Klein's supporters.", source: wikipedia-discussions, location: "lead", excerpt: "between October 1942 and February 1944 between the Viennese school and the supporters of Melanie Klein", read: full-text }
   - { claim: "The discussions led to three training groups: Kleinians, Anna Freudians and the Middle group.", source: wikipedia-discussions, location: "lead", excerpt: "tripartite division of training in the society after the war with the three groups of the Kleinians, the Anna Freudians", read: full-text }
   - { claim: "Bion entered analysis with Klein in 1945.", source: bion-talamo, location: "biography", excerpt: "He entered analysis with Melanie Klein in 1945", read: full-text }
-  - { claim: "In 1948 Bion set out to apply newer psychoanalysis, especially Klein's work, to problems of the group.", source: bion-1948, location: "abstract", excerpt: "in particular those associated with the work of Melanie Klein, on the same problems.", read: abstract }
-  - { claim: "Bion argued that adults in groups may regress to mechanisms Klein described as typical of the earliest phases of mental life.", source: bion-1948, location: "abstract", excerpt: "mechanisms described by Melanie Klein (1931, 1946) as typical of the earliest phases of mental life", read: abstract }
   - { claim: "Jaques held that institutions are used by members to reinforce defenses against anxiety, especially early paranoid and depressive anxieties first described by Klein.", source: jaques-1955, location: "opening", excerpt: "recurrence of the early paranoid and depressive anxieties first described by Melanie Klein", read: excerpt }
   - { claim: "Jaques wrote of how much institutions are used by members to reinforce individual defenses against anxiety.", source: jaques-1955, location: "opening", excerpt: "how much institutions are used by their individual members to reinforce individual mechanisms of defence against anxiety", read: excerpt }
   - { claim: "Jaques's 1955 hypothesis grew into a theory of social defenses.", source: long-2006, location: "abstract", excerpt: "a working hypothesis put forward by Jaques in 1955 into a theory of social defenses", read: abstract }
   - { claim: "Jaques later rejected the early ideas in favor of structural explanations.", source: long-2006, location: "abstract", excerpt: "Jaques reneged on his early ideas, dismissing psychodynamic causes and embracing structural explanations.", read: abstract }
   - { claim: "Stein argues that the Kleinian school set up a paradigm of social systems as a defense against anxiety that left no room for envy.", source: stein-2000, location: "abstract", excerpt: "The implicit delimiting of this paradigm has allowed no room for envy", read: abstract }
   - { claim: "Stein says envy is central to the Kleinian study of individuals but was long left out of psychoanalytic studies of social systems.", source: stein-2000, location: "abstract", excerpt: "envy has been virtually excluded from psychoanalytic studies of social systems", read: abstract }
+  - { claim: "Women in World History says Klein became engaged at 19 and shelved plans to study medicine.", source: wwh-klein, location: "biography", excerpt: "at the age of 19, she became engaged to Arthur Klein", read: full-text }
+  - { claim: "Klein shelved the plan to study medicine after the engagement.", source: wwh-klein, location: "biography", excerpt: "she shelved her own plans to study medicine", read: full-text }
+  - { claim: "Narrative of a Child Analysis was published in 1961.", source: rosenfeld-klein, location: "Works by Klein", excerpt: "1961 Narrative of a Child Analysis . London: Hogarth. ? Published posthumously.", read: full-text }
+  - { claim: "Donaldson says the 1961 case study appeared shortly after Klein died.", source: donaldson-klein, location: "biography", excerpt: "famous 1961 case study Narrative of a Child Analysis was published shortly after she died", read: full-text }
+  - { claim: "In a 1952 review, Bion set out to apply newer psychoanalysis, especially Klein's work, to problems of the group.", source: bion-1952, location: "abstract", excerpt: "the bearing of modern developments of psychoanalysis, in particular those associated with die work of Melanie Klein, on the same problems", read: abstract }
 ---
 
 ## Scope plan
@@ -94,7 +96,7 @@ Born Melanie Reizes in Vienna, March 30, 1882; died in London, September 22, 196
 
 ## Education and training
 
-A grammar-school education. Klein planned to study medicine but gave up the plan after an engagement at 17. Training came through analysis: treatment with Sandor Ferenczi in Budapest and analysis with Karl Abraham in 1924 and 1925. No university degree is reported.
+A grammar-school education. Klein planned to study medicine but gave up the plan after becoming engaged (Rosenfeld says at 17, Women in World History at 19). Training came through analysis: treatment with Sandor Ferenczi in Budapest and analysis with Karl Abraham in 1924 and 1925. No university degree is reported.
 
 ## Career and affiliations
 

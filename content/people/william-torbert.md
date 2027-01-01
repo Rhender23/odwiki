@@ -2,7 +2,7 @@
 id: person:william-torbert
 title: William Torbert
 slug: william-torbert
-summary: William R. Torbert (1944 to 2025) was a scholar of leadership at Boston College. Torbert created developmental action inquiry, a way of learning while acting. Torbert also described "action logics," the differing ways leaders make sense of events. Researchers have compared the action inquiry model with other models of Organization Development stages.
+summary: William R. Torbert (1944 to 2025) was a scholar of leadership at Boston College. Torbert conceived Collaborative Developmental Action Inquiry, a method that combines first-, second-, and third-person perspectives to transform people and organizations. Torbert also described "action logics," the differing ways leaders make sense of events. Researchers have compared the action inquiry model with other models of Organization Development stages.
 aliases: [Bill Torbert, William R. Torbert, William Rockwell Torbert]
 domains: [od]
 tags: [scholar, leadership]
@@ -129,9 +129,11 @@ sources:
     consulted: abstract
 ---
 
-William Rockwell Torbert (1944 to October 21, 2025) was a scholar of leadership and organizational change at Boston College who created Collaborative Developmental Action Inquiry [@bc-2025] [@gorelick-2026]. Torbert joined the college's faculty in 1978 [@ir-profile].
+William Rockwell Torbert (1944 to October 21, 2025) was a scholar of adult development, leadership, and organizational transformation at Boston College who created Collaborative Developmental Action Inquiry [@bc-2025] [@gorelick-2026]. Torbert joined the college's faculty in 1978 [@ir-profile].
 
 ## Developmental action inquiry
+
+Boston College describes the approach as a method that combines first-, second-, and third-person perspectives to transform individuals, organizations, and social science [@bc-2025].
 
 Action inquiry has been described as a concept from the literature on [[concept:organizational-learning|organizational learning]] and change [@walsh-2005]. Former collaborators name several of Torbert's ideas: inquiry and practice in the first, second, and third person, timely action, and developmental friendship [@gorelick-2026].
 

@@ -63,6 +63,9 @@ claims:
   - { claim: "Torbert received the David L. Bradford Distinguished Educator Award in 2008.", source: bc-2025, location: "awards", excerpt: "He received the David L. Bradford Distinguished Educator Award from the Organization Behavior Teaching Society in 2008", read: excerpt }
   - { claim: "Torbert founded Action Inquiry Associates in 2012.", source: bc-2025, location: "career", excerpt: "In 2012, Dr. Torbert founded and led Action Inquiry Associates LLC, a consulting and leadership development firm", read: excerpt }
   - { claim: "Torbert co-founded Global Leadership Associates in London in 2016.", source: bc-2025, location: "career", excerpt: "a London-based organizational development firm he co-founded in 2016", read: excerpt }
+  - { claim: "Collaborative Developmental Action Inquiry combines first-, second- and third-person perspectives.", source: bc-2025, location: "research", excerpt: "a method that integrates first-, second-, and third-person perspectives", read: excerpt }
+  - { claim: "The method aims to transform individuals, organizations and social science.", source: bc-2025, location: "research", excerpt: "to transform individuals, organizations, and social science", read: excerpt }
+  - { claim: "Torbert's fields were adult development, leadership and organizational transformation.", source: bc-2025, location: "memorial text", excerpt: "adult development, leadership, and organization transformation", read: excerpt }
 ---
 
 ## Scope plan

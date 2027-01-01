@@ -13,7 +13,7 @@ searches:
   - { where: "OpenAlex", query: "Bion dependency fight-flight pairing work group" }
   - { where: "OpenAlex", query: "works by W. R. Bion 1940 to 1962" }
 sources_read:
-  - { id: bion-1948, tier: primary, read: abstract, note: "Bion's first Experiences in Groups paper in Human Relations; abstract via OpenAlex." }
+  - { id: bion-1952, tier: primary, read: abstract, note: "Bion's 1952 review of group dynamics; opening as given by the PubMed-derived OpenAlex record W2407732566. The same text attached to the 1948 Human Relations record appears to be a metadata error." }
   - { id: bion-leaderless, tier: primary, read: abstract, note: "Bion's text on the leaderless group project, as reprinted in the Complete Works; abstract via OpenAlex." }
   - { id: bion-rickman-1943, tier: primary, read: abstract, note: "Bion and Rickman's Lancet paper as reprinted in the Complete Works; abstract via OpenAlex." }
   - { id: talamo-dictionary, tier: tertiary, read: excerpt, note: "Entry by Parthenope Bion Talamo in the International Dictionary of Psychoanalysis; sympathetic." }
@@ -59,8 +59,6 @@ claims:
   - { claim: "Bion and Rickman distinguished treating individuals in sessions from developing forces in a group for smooth co-operative activity.", source: bion-rickman-1943, location: "abstract", excerpt: "a planned endeavour to develop in a group the forces that lead to smoothly running co-operative activity", read: abstract }
   - { claim: "They expected group therapy to turn on knowledge and experience of what makes good group spirit.", source: bion-rickman-1943, location: "abstract", excerpt: "knowledge and experience of the factors which make for a good group spirit", read: abstract }
   - { claim: "Talamo wrote that Bion's best-known group theories were developed over about ten years, from 1943 to 1952.", source: talamo-1992, location: "abstract", excerpt: "the first published work being in 1943 and the last in 1952", read: abstract }
-  - { claim: "Bion's 1948 paper applied psychoanalytic developments, especially Klein's, to the study of human groups.", source: bion-1948, location: "abstract", excerpt: "those associated with the work of Melanie Klein, on the same problems.", read: abstract }
-  - { claim: "Bion proposed that the adult in a group resorts to early mental mechanisms in a regression.", source: bion-1948, location: "abstract", excerpt: "the adult resorts, in what may be a massive regression, to mechanisms described by Melanie Klein", read: abstract }
   - { claim: "Menzies Lyth wrote that Bion saw individual and group psychology as different ways of looking at the same phenomenon.", source: menzies-lyth-1981, location: "abstract", excerpt: "individual and group psychology as different ways of looking at the same phenomenon", read: abstract }
   - { claim: "The three basic assumptions are dependency, fight-flight and pairing.", source: menzies-lyth-1981, location: "abstract", excerpt: "the basic assumptions of dependency, fight-flight and pairing.", read: abstract }
   - { claim: "The basic assumptions are about how the group achieves its objectives.", source: menzies-lyth-1981, location: "abstract", excerpt: "three basic assumptions in groups about how to achieve their objectives", read: abstract }
@@ -72,6 +70,7 @@ claims:
   - { claim: "The dictionary lists Experiences in Groups (1961) among Bion's most important publications.", source: talamo-dictionary, location: "works", excerpt: "His other most important publications are Experiences in Groups (1961)", read: excerpt }
   - { claim: "Another account says Bion qualified as an associate member of the British Psychoanalytical Society in 1950.", source: talamo-dictionary, location: "biography", excerpt: "qualified as an associate member of the British Psychoanalytical Society in 1950.", read: excerpt }
   - { claim: "The Society says the inspiration was especially among Tavistock Clinic circles.", source: bpas-northfield, location: "page", excerpt: "especially among the Tavistock Clinic circles", read: excerpt }
+  - { claim: "In a 1952 review, Bion set out to apply newer psychoanalysis, especially Klein's work, to problems of the group.", source: bion-1952, location: "abstract", excerpt: "the bearing of modern developments of psychoanalysis, in particular those associated with die work of Melanie Klein, on the same problems", read: abstract }
 ---
 
 ## Scope plan
@@ -92,7 +91,7 @@ Army psychiatrist in the Second World War, including Northfield (Hollymoor Hospi
 
 ## Teachers, collaborators, and students
 
-John Rickman was Bion's analyst and Northfield collaborator. Melanie Klein was Bion's later analyst and the main theoretical source in the 1948 paper. Bion met Wilfred Trotter while studying medicine in London. No opened source named any students of Bion.
+John Rickman was Bion's analyst and Northfield collaborator. Melanie Klein was Bion's later analyst and the main theoretical source in the 1952 review. Bion met Wilfred Trotter while studying medicine in London. No opened source named any students of Bion.
 
 ## Contributions
 
@@ -108,4 +107,4 @@ Why and when the first Northfield experiment ended. The exact date of the start 
 
 ## Proposed links and relations
 
-concept:basic-assumption-groups (menzies-lyth-1981), concept:group-relations (armstrong-2005), person:melanie-klein (bion-1948), concept:group-dynamics, all from sourced mentions of group work.
+concept:basic-assumption-groups (menzies-lyth-1981), concept:group-relations (armstrong-2005), person:melanie-klein (bion-1952), concept:group-dynamics, all from sourced mentions of group work.

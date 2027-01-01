@@ -27,18 +27,17 @@ gaps:
   - item: When and why the first Northfield experiment ended
     note: The Society history page gives 1942-3 only; Harrison's work on Northfield may answer.
 sources:
-  - id: bion-1948
+  - id: bion-1952
     type: article
     authors: [Wilfred R. Bion]
-    year: 1948
-    title: "Experiences in Groups: I"
-    container: Human Relations
-    volume: "1"
-    issue: "3"
-    pages: 314-320
-    doi: 10.1177/001872674800100303
-    url: https://doi.org/10.1177/001872674800100303
-    accessed: 2026-12-25
+    year: 1952
+    title: "Group dynamics: a review"
+    container: "International Journal of Psycho-Analysis"
+    volume: "33"
+    issue: "2"
+    pages: "235-247"
+    url: https://pubmed.ncbi.nlm.nih.gov/14917468
+    accessed: 2027-01-01
     verified: true
     consulted: abstract
   - id: bion-leaderless
@@ -210,7 +209,7 @@ sources:
     consulted: abstract
 ---
 
-Wilfred Bion was a psychoanalyst whose study of groups drew on psychoanalysis, especially the work of [[person:melanie-klein|Melanie Klein]] [@bion-1948]. Bion was born at Mattra, India, on September 8, 1897, and died in Oxford on November 8, 1979 [@talamo-dictionary].
+Wilfred Bion was a psychoanalyst whose study of groups drew on psychoanalysis, especially the work of [[person:melanie-klein|Melanie Klein]] [@bion-1952]. Bion was born at Mattra, India, on September 8, 1897, and died in Oxford on November 8, 1979 [@talamo-dictionary].
 
 ## Early life and education
 
@@ -226,7 +225,7 @@ Bion entered analysis with John Rickman in 1938 [@talamo-dictionary]. A later an
 
 **Northfield.** In 1942 and 1943, Bion and Rickman were army psychiatrists at Hollymoor Hospital [@bpas-northfield]. There they tried "leaderless" group therapy with soldier patients, later known as the First Northfield Experiment [@bpas-northfield]. In a joint paper they distinguished two meanings of group therapy [@bion-rickman-1943]. One treats individuals gathered in sessions; the other develops in a group the forces for smoothly running cooperation [@bion-rickman-1943].
 
-**Groups.** Parthenope Bion Talamo dates the best-known group theories to about ten years of publishing, from 1943 to 1952 [@talamo-1992]. *Experiences in Groups* (1961) is listed among Bion's most important publications [@talamo-dictionary]. In 1948 Bion argued that an adult in a group may slip back into early ways of mental functioning [@bion-1948].
+**Groups.** Parthenope Bion Talamo dates the best-known group theories to about ten years of publishing, from 1943 to 1952 [@talamo-1992]. *Experiences in Groups* (1961) is listed among Bion's most important publications [@talamo-dictionary]. In a 1952 review, Bion set out to bring newer psychoanalysis, above all Klein's, to bear on the study of groups [@bion-1952].
 
 [[person:isabel-menzies-lyth|Isabel Menzies Lyth]] explains that Bion saw individual and group psychology as two ways of looking at the same thing [@menzies-lyth-1981]. Bion described three [[concept:basic-assumption-groups|basic assumptions]] about how a group will reach its aims: dependency, fight-flight, and pairing [@menzies-lyth-1981]. Bion borrowed the word "valency" from chemistry [@hafsi-2007]. It named the bond linking an individual to the group's shared mental activity [@hafsi-2007].
 

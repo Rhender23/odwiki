@@ -75,17 +75,16 @@ sources:
     accessed: 2027-01-01
     verified: true
     consulted: full-text
-  - id: bion-1948
+  - id: bion-1952
     type: article
     authors: [Wilfred R. Bion]
-    year: 1948
-    title: "Experiences in Groups: I"
-    container: "Human Relations"
-    volume: "1"
-    issue: "3"
-    pages: "314-320"
-    doi: "10.1177/001872674800100303"
-    url: https://doi.org/10.1177/001872674800100303
+    year: 1952
+    title: "Group dynamics: a review"
+    container: "International Journal of Psycho-Analysis"
+    volume: "33"
+    issue: "2"
+    pages: "235-247"
+    url: https://pubmed.ncbi.nlm.nih.gov/14917468
     accessed: 2027-01-01
     verified: true
     consulted: abstract
@@ -139,11 +138,11 @@ sources:
     consulted: full-text
 ---
 
-Melanie Klein (March 30, 1882, to September 22, 1960) was a Vienna-born psychoanalyst who worked with children and adults and wrote about the earliest anxieties of mental life [@wwh-klein] [@rosenfeld-klein]. [[person:wilfred-bion|Wilfred Bion]] and [[person:elliott-jaques|Elliott Jaques]] drew on Klein's ideas to study groups and institutions [@bion-1948] [@jaques-1955].
+Melanie Klein (March 30, 1882, to September 22, 1960) was a Vienna-born psychoanalyst who worked with children and adults and wrote about the earliest anxieties of mental life [@wwh-klein] [@rosenfeld-klein]. [[person:wilfred-bion|Wilfred Bion]] and [[person:elliott-jaques|Elliott Jaques]] drew on Klein's ideas to study groups and institutions [@bion-1952] [@jaques-1955].
 
 ## Life and career
 
-Klein was born Melanie Reizes in Vienna [@wwh-klein] and had a grammar-school education [@donaldson-klein]. A plan to study medicine was given up after Klein became engaged at 17 [@rosenfeld-klein]. Klein married Arthur Klein in 1903, and the family moved to Budapest in 1910 [@donaldson-klein].
+Klein was born Melanie Reizes in Vienna [@wwh-klein] and had a grammar-school education [@donaldson-klein]. Klein gave up a plan to study medicine after becoming engaged [@rosenfeld-klein] [@wwh-klein]. Klein married Arthur Klein in 1903, and the family moved to Budapest in 1910 [@donaldson-klein].
 
 In Budapest, the psychoanalyst Sandor Ferenczi treated Klein and encouraged an interest in psychoanalysis [@donaldson-klein]. In July 1919, Klein gave a paper on child analysis to the Budapest Psychoanalytic Society and became a member [@donaldson-klein].
 
@@ -161,17 +160,17 @@ In 1925, Ernest Jones invited Klein to lecture in London [@rosenfeld-klein]. Kle
 
 **Envy.** Klein's later work treated envy as a primary source of aggression, in a 1955 paper and a 1957 book, *Envy and Gratitude* [@rosenfeld-klein].
 
-Other books include *The Psycho-Analysis of Children* (1932) and *Narrative of a Child Psycho-Analysis*, published after Klein's death in 1961 [@wwh-klein].
+Other books include *The Psycho-Analysis of Children* (1932) [@wwh-klein] and *Narrative of a Child Analysis*, published in 1961, after Klein's death [@rosenfeld-klein] [@donaldson-klein].
 
 ## Controversy
 
 Klein's view of child analysis differed from that of Anna Freud, and the two sides debated it in 1927 [@donaldson-klein]. Klein favored deep analysis of the child's fantasies, while Anna Freud argued for strengthening the child's ego [@donaldson-klein].
 
-From October 1942 to February 1944, the British Psychoanalytical Society held a long series of "controversial discussions" between Klein's supporters and the Viennese school [@wikipedia-discussions]. The result was three training groups: the Kleinians, the Anna Freudians, and a Middle group [@wikipedia-discussions]. The idea of envy also became one of the more disputed parts of Klein's work [@rosenfeld-klein].
+From October 1942 to February 1944, the British Psychoanalytical Society held a long series of "controversial discussions" between Klein's supporters and the Viennese school [@wikipedia-discussions]. They led to a three-way division of training among the Kleinians, the Anna Freudians, and a Middle group [@wikipedia-discussions]. The idea of envy also became one of the more disputed parts of Klein's work [@rosenfeld-klein].
 
 ## Influence on the study of groups and organizations
 
-Bion entered analysis with Klein in 1945 [@bion-talamo]. In a 1948 paper, Bion set out to apply newer psychoanalysis, above all Klein's, to the group [@bion-1948]. Bion argued that adults in groups may fall back on mental mechanisms that Klein had described in early infancy [@bion-1948]. See [[concept:basic-assumption-groups|basic assumption groups]].
+Bion entered analysis with Klein in 1945 [@bion-talamo]. In a 1952 paper, Bion set out to apply newer psychoanalysis, above all Klein's, to the group [@bion-1952]. See [[concept:basic-assumption-groups|basic assumption groups]].
 
 Jaques wrote that members use institutions to reinforce their own defenses against anxiety [@jaques-1955]. These included the early paranoid and depressive anxieties that Klein had first described [@jaques-1955]. Jaques's 1955 hypothesis grew into the theory of [[concept:social-defenses|social defenses]] [@long-2006]. Jaques later rejected the psychodynamic account in favor of structural explanations [@long-2006].
 

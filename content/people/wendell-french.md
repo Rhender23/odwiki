@@ -2,8 +2,8 @@
 id: person:wendell-french
 title: Wendell French
 slug: wendell-french
-summary: "Wendell French (1923 to 2009) was an American management scholar at the University of Washington who wrote about Organization Development. With Cecil Bell, French defined the field and wrote a long-used textbook on it. French was also the founding chair of the Academy of Management's division for the field."
-aliases: [Wendell L. French, Wendell Lowell French]
+summary: "Wendell French was a management scholar at the University of Washington who wrote about Organization Development. With Cecil Bell, French defined the field and wrote a long-used textbook on it. French was also the founding chair of the Academy of Management's division for the field."
+aliases: [Wendell L. French]
 domains: [od]
 tags: [scholar]
 status: draft
@@ -12,18 +12,16 @@ updated: 2027-01-01
 review: { status: automated, last_reviewed: 2027-01-01, reviewer: automated }
 moderation: { locked: false }
 living: false
-born: 1923
-died: 2009
 roles: ["Management scholar, University of Washington"]
 affiliations: []
 known_for: []
 related: [concept:organization-development, person:cecil-bell, concept:action-research, organization:academy-of-management-odc-division]
 fact_sources:
-  born: [dignity-french]
-  died: [dignity-french]
   roles: [french-2000]
 gaps:
-  - { item: "Education and degrees", note: "Memorial page, library records, web search, Crossref, and OpenAlex state none." }
+  - { item: "Dates of birth and death", note: "The Internet Archive heading French, Wendell L., 1923-2009 (isbn_9780618627035) is a catalog record, which the gate does not accept as a source. A funeral listing could not be tied to this person." }
+  - { item: "Birthplace", field: birthplace, note: "No opened source tied to this person states it." }
+  - { item: "Education and degrees", note: "Library records, web search, Crossref, and OpenAlex state none." }
 sources:
   - id: french-1969
     type: article
@@ -88,18 +86,9 @@ sources:
     accessed: 2027-01-01
     verified: true
     consulted: excerpt
-  - id: dignity-french
-    type: web
-    authors: [Dignity Memorial]
-    year: 2009
-    title: "Wendell French Obituary"
-    url: https://www.dignitymemorial.com/obituaries/seattle-wa/wendell-french-8169106
-    accessed: 2027-01-01
-    verified: true
-    consulted: excerpt
 ---
 
-Wendell Lowell French (September 29, 1923, to October 12, 2009) was an American management scholar who wrote about [[concept:organization-development|Organization Development]], born in Inman, Nebraska [@dignity-french] [@french-1969]. French was affiliated with the University of Washington in Seattle [@french-2000].
+Wendell L. French was a management scholar who wrote about [[concept:organization-development|Organization Development]] [@french-1969]. French was affiliated with the University of Washington in Seattle [@french-2000].
 
 ## Defining Organization Development
 

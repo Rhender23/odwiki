@@ -42,7 +42,8 @@ sources:
     type: report
     authors: [Howard M. Vollmer, John J. McAuliffe, William C. Pedersen]
     year: 1968
-    title: "R&D Organizational Design Studies Series: Process and Concepts"
+    title: "Organizational Design: Process and Concepts"
+    container: "R&D Studies Series"
     publisher: Stanford Research Institute
     url: https://apps.dtic.mil/sti/pdfs/AD0684168.pdf
     accessed: 2026-12-25

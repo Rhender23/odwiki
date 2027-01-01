@@ -18,12 +18,7 @@ sources_read:
   - { id: french-2000, tier: primary, read: excerpt, note: "Publisher page; only title and affiliation visible." }
   - { id: zand-2009, tier: secondary, read: excerpt, note: "Reflection by a former division chair; warm toward French." }
   - { id: coghlan-2000, tier: secondary, read: excerpt, critical: true, note: "Journal book review with praise and two limits." }
-  - { id: dignity-french, tier: tertiary, read: excerpt, note: "Memorial page; dates match the library heading 1923 to 2009, but it names no career." }
 claims:
-  - { claim: "Wendell Lowell French was born September 29, 1923, in Inman, Nebraska.", source: dignity-french, location: "notice", excerpt: "September 29, 1923", read: excerpt }
-  - { claim: "The birthplace was Inman, Nebraska.", source: dignity-french, location: "notice", excerpt: "Inman, Nebraska", read: excerpt }
-  - { claim: "French died October 12, 2009, in Everett, Washington.", source: dignity-french, location: "notice", excerpt: "October 12, 2009", read: excerpt }
-  - { claim: "The place of death was Everett, Washington.", source: dignity-french, location: "notice", excerpt: "Everett, Washington", read: excerpt }
   - { claim: "French's affiliation in 2000 was the University of Washington-Seattle.", source: french-2000, location: "article page", excerpt: "University of Washington-Seattle", read: excerpt }
   - { claim: "French wrote the 1969 article Organization Development Objectives, Assumptions, and Strategies in California Management Review.", source: french-1969, location: "publisher page", excerpt: "Organization Development Objectives, Assumptions, and Strategies", read: abstract }
   - { claim: "The 1969 article says OD was a little more than a decade old and grew from applying laboratory training to total organizations.", source: french-1969, location: "abstract", excerpt: "is only slightly more than a decade old and has emerged largely through attempts to apply insights and values from laboratory training", read: abstract }
@@ -42,6 +37,7 @@ claims:
   - { claim: "Coghlan praised its comprehensiveness.", source: coghlan-2000, location: "review", excerpt: "It continues to stand as the most comprehensive OD text.", read: excerpt }
   - { claim: "Coghlan missed discussion of OD's role in IT-related change.", source: coghlan-2000, location: "review", excerpt: "the absence of any discussion on the role OD might play in IT-related change.", read: excerpt }
   - { claim: "Coghlan thought the action research chapters could better reflect its divergent forms.", source: coghlan-2000, location: "review", excerpt: "the chapters dealing with action research could reflect more the divergent forms of action research", read: excerpt }
+  - { claim: "Zand's paper identifies Dale Zand as a former chair of the OD Division.", source: zand-2009, location: "author note", excerpt: "Dale Zand chaired the OD Division in 1975.", read: excerpt }
 ---
 
 ## Scope plan
@@ -63,11 +59,11 @@ claims:
 
 ## Sourced life facts
 
-Born September 29, 1923, in Inman, Nebraska; died October 12, 2009, in Everett, Washington. The memorial page names no university, so identity rests on the match of the name and of the years with the library author heading French, Wendell L., 1923-2009.
+No readable source tied to this scholar gives dates or places of birth or death. An Internet Archive catalog heading reads French, Wendell L., 1923-2009; it is a catalog record, so no entry fact rests on it, but it is the reason the entry is marked not living. A funeral listing for a Wendell Lowell French names no university, profession, or book, so it is not used.
 
 ## Education and training
 
-Not found: degrees, schools, or teachers. Searched web search, the Internet Archive catalog, Crossref, OpenAlex, and the memorial page; none states where French studied.
+Not found: degrees, schools, or teachers. Searched web search, the Internet Archive catalog, Crossref, OpenAlex; none states where French studied.
 
 ## Career and affiliations
 

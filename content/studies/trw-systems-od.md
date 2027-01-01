@@ -41,7 +41,8 @@ sources:
     type: report
     authors: ["Howard M. Vollmer", "John J. McAuliffe", "William C. Pedersen"]
     year: 1968
-    title: "R&D Organizational Design Studies Series: Process and Concepts"
+    title: "Organizational Design: Process and Concepts"
+    container: "R&D Studies Series"
     publisher: "Stanford Research Institute"
     url: https://archive.org/details/DTIC_AD0684168
     accessed: 2027-01-01
@@ -111,9 +112,9 @@ Over the first four or five years, more than 500 key people attended sensitivity
 
 A 1968 Stanford Research Institute report set out favorable figures [@vollmer-1968]. In a 1967 survey, 71 percent of TRW Systems engineers were satisfied or very satisfied with their work [@vollmer-1968]. The figure for engineers at other Los Angeles area companies was 51 percent [@vollmer-1968]. Annual turnover of professional employees fell from 17.1 percent to 6.9 percent during the effort [@vollmer-1968]. Total employment grew from 6,000 to 11,000 [@vollmer-1968].
 
-The same report warned that no one could tell how much of the gains came from the effort [@vollmer-1968]. It noted that other factors may have had some influence [@vollmer-1968]. Top managers, including the president, believed the effort deserved a good deal of the credit [@vollmer-1968]. No controlled situation was set up to test how far the objectives had been achieved [@vollmer-1968].
+The same report warned that no one could tell how much of the gains came from the effort [@vollmer-1968]. It noted that other factors may have had some influence, but called the effort the major factor that seemed to set TRW Systems apart from its competitors [@vollmer-1968]. Top managers, including the president, believed the effort deserved a good deal of the credit [@vollmer-1968]. No controlled situation was set up to test how far the objectives had been achieved [@vollmer-1968].
 
-The authors depended on access granted by the organizations studied, including TRW Systems [@vollmer-1968].
+The authors were granted access by people in the organizations studied, including TRW Systems [@vollmer-1968].
 
 ## Place in the field
 

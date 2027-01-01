@@ -59,7 +59,7 @@ claims:
   - { claim: "Organizing for the Future, with Edward Lawler, appeared in 1993.", source: wikipedia-galbraith, location: "Selected publications", excerpt: "Galbraith, Jay R., and Edward E. Lawler. Organizing for the future", read: full-text }
   - { claim: "Designing Organizations appeared in 1995.", source: wikipedia-galbraith, location: "Selected publications", excerpt: "Designing organizations: An executive briefing on strategy, structure, and process , Jossey-Bass, 1995.", read: full-text }
   - { claim: "Puranam says Jay's Star Model identified five levers.", source: obel-snow-2014, location: "Puranam, p. 69", excerpt: "Jay's Star Model identified five key 'levers' - strategy, structure, process, people, and rewards", read: excerpt }
-  - { claim: "Beer says Galbraith saw and shaped the theory and practice of early matrix organizing.", source: obel-snow-2014, location: "Beer, p. 58", excerpt: "It was the early days of matrix organizing which Jay saw, understood, and put into the theory and practice.", read: excerpt }
+  - { claim: "Beer called Galbraith's work on matrix organizations groundbreaking.", source: obel-snow-2014, location: "Beer, p. 58", excerpt: "Jay's work on matrix organizations was groundbreaking.", read: excerpt }
 ---
 
 ## Scope plan

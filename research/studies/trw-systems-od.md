@@ -64,6 +64,7 @@ claims:
   - { claim: "Shepard served as principal consultant to TRW Systems.", source: wikipedia-shepard, location: "article", excerpt: "served as principal consultant to TRW Systems in the applications of behavioral science to organizations and teams.", read: excerpt }
   - { claim: "Thompson Ramo Wooldridge officially became TRW Inc. in July 1965.", source: wikipedia-trw, location: "history section", excerpt: "Thompson Ramo Wooldridge officially became TRW Inc. in July 1965.", read: excerpt }
   - { claim: "Space Technology Laboratories was renamed TRW Systems Group that month.", source: wikipedia-trw, location: "history section", excerpt: "STL was renamed TRW Systems Group that same month.", read: excerpt }
+  - { claim: "The report called the effort the major factor that seemed to set TRW Systems apart from less successful competitors.", source: vollmer-1968, location: "p. 128", excerpt: "the major factor that seems to differentiate TRW Systems from its competitors", read: excerpt }
 ---
 
 ## Scope plan
@@ -84,7 +85,7 @@ The split ended a role as manager of the Air Force missile program that had draw
 
 ## Replications and critiques
 
-Not found: a replication or a controlled evaluation. OpenAlex, web, and Internet Archive searches found none. The report itself is the main qualification: no controlled situation, and other factors may have had some influence [vollmer-1968]. Books that may assess TRW, such as Kleiner's Age of Heretics, could not be read.
+Not found: a replication or a controlled evaluation. OpenAlex, web, and Internet Archive searches found none. The report itself is the main qualification: no controlled situation, and other factors may have had some influence, though it called the effort the major factor setting TRW Systems apart [vollmer-1968]. Books that may assess TRW, such as Kleiner's Age of Heretics, could not be read.
 
 ## Significance
 

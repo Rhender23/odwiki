@@ -119,13 +119,15 @@ sources:
     consulted: full-text
 ---
 
-The Glacier Metal project was a long program of research and consulting inside one engineering company, the Glacier Metal Company, led by [[person:elliott-jaques|Elliott Jaques]] [@du-gay-2016] [@jaques-1982]. It was among the first major projects of the [[organization:tavistock-institute|Tavistock Institute of Human Relations]] [@du-gay-2016]. The firm's managing director, Wilfred Brown, was Jaques's partner in the work [@du-gay-2016] [@mant-2007].
+The Glacier Metal project was a long program of research and consulting inside one engineering company, the Glacier Metal Company, led by [[person:elliott-jaques|Elliott Jaques]] [@du-gay-2016] [@jaques-1982]. It was among the first major projects of the [[organization:tavistock-institute|Tavistock Institute of Human Relations]] [@du-gay-2016] [@mant-2007]. The firm's managing director, Wilfred Brown, was Jaques's partner in the work [@du-gay-2016] [@mant-2007].
 
 Accounts date the project differently. Kirsner gives 1947 to 1977 [@kirsner-jaques]. Another account gives 1948 to 1965, sponsored by the company and its Works Council [@wikipedia-brown]. Jaques wrote that the initial project ran continuously for 32 years [@jaques-1982].
 
 ## Setting
 
 Jaques described Glacier as a medium engineering firm employing 5,000 people [@jaques-1982]. Brown was its chairman and managing director from 1939 to 1965 [@wikipedia-brown]. According to Alistair Mant, Brown had set up works councils with veto power in all six factories as early as 1941 [@mant-2007]. Mant also credits Brown's determination for bringing the firm into the Tavistock program [@mant-2007].
+
+Paul du Gay and Thomas Lopdrup-Hjorth show Brown as a critic of much human relations and group relations thinking [@du-gay-2016]. They report that Brown, as Glacier's chief executive between 1939 and 1947, had followed such ideas. They quote Brown on the result: a dangerous weakening of managers' authority, with no feelings of freedom in return [@du-gay-2016].
 
 ## How the work was run
 
@@ -144,15 +146,13 @@ Jaques called the method social analysis, adapted from work begun at the Tavisto
 
 The projects included methods of payment and managerial organization, among many other problems [@jaques-1982]. A companywide reorganization was carried through between 1956 and 1960 [@jaques-1982].
 
-Pay was one thread. Jaques noticed that manual workers were paid by the hour while supervisors received salaries [@encyclopedia-jaques]. Jaques then argued that pay should depend on how much time and planning a job's responsibilities require [@encyclopedia-jaques].
+Pay was one thread. At Glacier, Jaques learned that manual workers were paid by the hour while supervisors received salaries [@encyclopedia-jaques]. Jaques then argued that pay should depend on how much time and planning a job's responsibilities require [@encyclopedia-jaques].
 
 Organization structure became another. Kirsner reports that Jaques came to insist on getting structure clear first and gave up the earlier group approach [@kirsner-jaques]. The Tavistock did not accept or pursue that direction [@kirsner-jaques]. Jaques left the institute and continued at Glacier alone from 1952 [@kirsner-jaques].
 
-Paul du Gay and Thomas Lopdrup-Hjorth show Brown as a critic of much human relations and group relations thinking [@du-gay-2016]. They quote Brown on Glacier: the result had been a dangerous weakening of managers' authority, with no feelings of freedom in return [@du-gay-2016].
-
 ## Reception and critique
 
-The sociologist Richard Brown reviewed the Tavistock's industrial research in 1967, including its ideas on management organization [@brown-1967]. The review found that combining research with consultancy meant problems were taken as company directors defined them [@brown-1967]. It also found little discussion of industrial conflict and industrial relations [@brown-1967].
+Richard Brown reviewed the Tavistock's industrial research in 1967, including its ideas on management organization [@brown-1967]. The review found that combining research with consultancy meant problems were taken as company directors defined them [@brown-1967]. It also found little discussion of industrial conflict and industrial relations [@brown-1967].
 
 Jaques's pay theory was adopted at only a few firms, and some experts criticized it as elitist [@encyclopedia-jaques].
 

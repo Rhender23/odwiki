@@ -33,6 +33,7 @@ claims:
   - { claim: "TRW used sensitivity training for key executives.", source: vollmer-1968, location: "p. 21", excerpt: "the use of 'sensitivity training' for key executives.", read: excerpt }
   - { claim: "Golembiewski and Blumberg cited Davis among observers who had pointed to the need for and benefits of confronting in organizations.", source: golembiewski-blumberg-1967, location: "abstract", excerpt: "Numerous observers have cited the necessity and positive consequences of 'confronting' in organizations (Davis,:1967", read: abstract }
   - { claim: "Herbert Shepard served as principal consultant to TRW Systems in applying behavioral science to organizations and teams.", source: wikipedia-shepard, location: "article", excerpt: "served as principal consultant to TRW Systems in the applications of behavioral science to organizations and teams.", read: excerpt }
+  - { claim: "The report is titled Organizational Design: Process and Concepts, in the R&D Studies Series.", source: vollmer-1968, location: "title and documentation page", excerpt: "ORGANIZATIONAL DESIGN, PROCESS AND CONCEPTS", read: excerpt }
 ---
 
 ## Scope plan
