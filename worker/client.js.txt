@@ -2,23 +2,32 @@
 // Every value is set as text, never as HTML.
 (function () {
   var report = document.getElementById('report');
+  var RANGES = [[1, 'Today'], [7, '7 days'], [30, '30 days'], [90, '90 days'], [365, '1 year']];
+  var CLOUDFLARE_MAX = 30;
+  var SHOWN = 8; // rows a table shows before "Show all"
   var days = 30;
   var request = 0;
+  var cache = {};
 
   // ---- Helpers ----
   function el(tag, attrs, children) {
-    var svg = /^(svg|g|path|line|circle|text|rect)$/.test(tag);
+    var svg = /^(svg|g|path|line|circle|text)$/.test(tag);
     var node = svg ? document.createElementNS('http://www.w3.org/2000/svg', tag) : document.createElement(tag);
     Object.keys(attrs || {}).forEach(function (k) {
       if (k === 'onclick') node.addEventListener('click', attrs[k]); else node.setAttribute(k, attrs[k]);
     });
     [].concat(children === undefined ? [] : children).forEach(function (c) {
-      if (c !== null) node.append(c);
+      if (c !== null && c !== undefined) node.append(c);
     });
     return node;
   }
   var num = function (n) { return Math.round(n).toLocaleString('en-US'); };
-  var percent = function (n) { return Math.round(n * 100) + '%'; };
+  function percent(part, whole) {
+    var p = 100 * part / whole;
+    return p > 0 && p < 1 ? 'under 1%' : p > 99 && p < 100 ? 'over 99%' : Math.round(p) + '%';
+  }
+  var plural = function (n, one, many) { return num(n) + ' ' + (n === 1 ? one : many); };
+  var sum = function (rows, key) { return rows.reduce(function (t, r) { return t + r[key || 'n']; }, 0); };
   function time(s) {
     if (s === null || s === undefined) return '\u2013';
     s = Math.round(s);
@@ -27,51 +36,113 @@
   function dateLabel(d) {
     return new Date(d + 'T00:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
   }
-  function tile(value, label) { return el('div', { class: 'tile' }, [el('b', {}, value), el('span', {}, label)]); }
+  function everyDay(since, until) {
+    var list = [];
+    for (var t = Date.parse(since); t <= Date.parse(until); t += 86400000) list.push(new Date(t).toISOString().slice(0, 10));
+    return list;
+  }
+  // "/people/kurt-lewin/" reads as "Kurt Lewin", with its section beside it.
+  function pageName(path) {
+    var parts = path.split('/').filter(Boolean);
+    if (!parts.length) return { title: 'Home page', section: '' };
+    if (/\.\w+$/.test(path)) return { title: path, section: '' };
+    var words = function (s) { return s.replace(/-/g, ' ').replace(/(^|\s)\S/g, function (c) { return c.toUpperCase(); }); };
+    return { title: words(parts[parts.length - 1]), section: parts.length > 1 ? words(parts[0]) : '' };
+  }
+  function pageLabel(path, open) {
+    var p = pageName(path);
+    var title = open ? el('button', { type: 'button', class: 'link', title: path, onclick: function () { open(path); } }, p.title) : el('span', { title: path }, p.title);
+    return el('span', {}, [title, p.section ? el('span', { class: 'tag' }, p.section) : null]);
+  }
+  var regions = window.Intl && Intl.DisplayNames ? new Intl.DisplayNames(['en'], { type: 'region' }) : null;
+  function country(code) {
+    try { return regions && /^[A-Z]{2}$/.test(code) ? regions.of(code) : code; } catch (e) { return code; }
+  }
+  var said = function (path) { return path === '/' ? 'the home page' : pageName(path).title; };
+  var capital = function (s) { return s.charAt(0).toUpperCase() + s.slice(1); };
+
+  // ---- Building blocks ----
+  function tile(value, label, meaning, lead) {
+    return el('div', { class: 'tile' + (lead ? ' lead' : '') }, [el('span', { class: 'label' }, label), el('b', {}, value), el('span', { class: 'note' }, meaning)]);
+  }
   function panel(title, note, body, wide) {
-    return el('section', { class: 'panel' + (wide ? ' wide' : '') }, [el('h3', {}, title), note ? el('p', { class: 'note' }, note) : null, body]);
+    return el('section', { class: 'panel' + (wide ? ' wide' : '') }, [el('h2', {}, title), note ? el('p', { class: 'note' }, note) : null, body]);
   }
   function empty(text) { return el('p', { class: 'note' }, text || 'Nothing yet.'); }
+  function problem(text) { return el('p', { class: 'problem' }, text); }
+  function glance(lines) {
+    lines = lines.filter(Boolean);
+    return lines.length ? el('section', { class: 'glance' }, [el('h2', {}, 'At a glance'), el('ul', {}, lines.map(function (l) { return el('li', {}, l); }))]) : null;
+  }
 
-  // columns: [{ label, value(row), num, meter(row) -> 0..1 }]
-  function table(rows, columns) {
+  // A sortable table. columns: [{ label, key(row) for sorting, show(row), num, meter }]
+  function table(rows, columns, sortedBy) {
     if (!rows.length) return empty();
-    return el('table', {}, [
-      el('thead', {}, el('tr', {}, columns.map(function (c) { return el('th', { scope: 'col', class: c.num ? 'num' : '' }, c.label); }))),
-      el('tbody', {}, rows.map(function (row) {
+    var by = sortedBy === undefined ? columns.length - 1 : sortedBy;
+    var down = true;
+    var all = false;
+    var box = el('div', { class: 'scroll' });
+    function draw(focus) {
+      var key = columns[by].key;
+      var sorted = rows.slice().sort(function (a, b) {
+        var x = key(a), y = key(b);
+        if (x === null || x === undefined) return 1;
+        if (y === null || y === undefined) return -1;
+        var c = typeof x === 'string' ? x.localeCompare(y) : x - y;
+        return down ? -c : c;
+      });
+      var shown = all ? sorted : sorted.slice(0, SHOWN);
+      var heads = columns.map(function (c, i) {
+        var button = el('button', { type: 'button', onclick: function () {
+          if (by === i) down = !down; else { by = i; down = !!c.num; }
+          draw(i);
+        } }, [c.label, el('span', { class: 'arrow', 'aria-hidden': 'true' }, by === i ? (down ? '\u25BC' : '\u25B2') : '')]);
+        return el('th', { scope: 'col', class: c.num ? 'num' : '', 'aria-sort': by === i ? (down ? 'descending' : 'ascending') : 'none' }, button);
+      });
+      var body = shown.map(function (row) {
         return el('tr', {}, columns.map(function (c) {
-          var cell = el('td', { class: c.num ? 'num' : 'name' }, c.value(row));
+          var cell = el('td', { class: c.num ? 'num' : 'name' }, (c.show || c.key)(row));
           if (c.meter) {
             var bar = el('span', { class: 'meter' });
-            bar.style.width = Math.max(1, 100 * c.meter(row)) + '%';
+            bar.style.width = (c.meter(row) && Math.max(1, 100 * c.meter(row))) + '%';
             cell.append(bar);
           }
           return cell;
         }));
-      }))
-    ]);
+      });
+      box.replaceChildren(el('table', {}, [el('thead', {}, el('tr', {}, heads)), el('tbody', {}, body)]));
+      if (rows.length > SHOWN) {
+        box.append(el('button', { type: 'button', class: 'more', onclick: function () { all = !all; draw('more'); } }, all ? 'Show fewer' : 'Show all ' + num(rows.length)));
+      }
+      if (focus === 'more') box.querySelector('.more').focus();
+      else if (focus !== undefined) box.querySelectorAll('th button')[focus].focus();
+    }
+    draw();
+    return box;
   }
-  function ranked(rows, label, count, name) {
+  // Name, count and share: the shape most lists have.
+  function ranked(rows, label, count, show) {
     var max = Math.max.apply(null, rows.map(function (r) { return r.n; }).concat(1));
+    var total = sum(rows) || 1;
     return table(rows, [
-      { label: label, value: name || function (r) { return r.name; }, meter: function (r) { return r.n / max; } },
-      { label: count, num: true, value: function (r) { return num(r.n); } }
+      { label: label, key: function (r) { return r.name; }, show: show, meter: function (r) { return r.n / max; } },
+      { label: 'Share', num: true, key: function (r) { return r.n; }, show: function (r) { return percent(r.n, total); } },
+      { label: count, num: true, key: function (r) { return r.n; }, show: function (r) { return num(r.n); } }
     ]);
   }
 
   // ---- Line chart: series is [{ name, values }], one shared axis ----
   function lineChart(dates, series, label) {
-    var W = 1000, H = 240, L = 48, R = 12, T = 10, B = 26;
+    if (dates.length < 2) return empty('The daily chart appears once there are two days to compare.');
+    var H = 220, L = 48, R = 12, T = 10, B = 26;
     var box = el('div', { class: 'chart' });
     function draw() {
-      W = Math.max(280, box.clientWidth || 1000);
+      var W = Math.max(280, box.clientWidth || 1000);
       var top = Math.max.apply(null, series.reduce(function (a, s) { return a.concat(s.values); }, [4]));
-      var step = Math.pow(10, Math.floor(Math.log10(top / 4)));
-      step = [1, 2, 5, 10].map(function (m) { return m * step; }).find(function (s) { return s * 4 >= top; });
-      step = Math.max(1, step);
-      var max = step * 4;
-      var x = function (i) { return L + (dates.length === 1 ? (W - L - R) / 2 : i * (W - L - R) / (dates.length - 1)); };
-      var y = function (v) { return T + (H - T - B) * (1 - v / max); };
+      var base = Math.pow(10, Math.floor(Math.log10(top / 4)));
+      var step = Math.max(1, [1, 2, 5, 10].map(function (m) { return m * base; }).find(function (s) { return s * 4 >= top; }));
+      var x = function (i) { return L + i * (W - L - R) / (dates.length - 1); };
+      var y = function (v) { return T + (H - T - B) * (1 - v / (step * 4)); };
       var svg = el('svg', { viewBox: '0 0 ' + W + ' ' + H, role: 'img', 'aria-label': label });
       for (var g = 0; g <= 4; g++) {
         svg.append(el('line', { class: 'gridline', x1: L, x2: W - R, y1: y(g * step), y2: y(g * step) }),
@@ -79,18 +150,17 @@
       }
       var ticks = Math.min(dates.length, Math.max(2, Math.floor(W / 130)));
       for (var t = 0; t < ticks; t++) {
-        var i = ticks === 1 ? 0 : Math.round(t * (dates.length - 1) / (ticks - 1));
-        svg.append(el('text', { x: x(i), y: H - 6, 'text-anchor': dates.length === 1 ? 'middle' : t === 0 ? 'start' : t === ticks - 1 ? 'end' : 'middle' }, dateLabel(dates[i])));
+        var i = Math.round(t * (dates.length - 1) / (ticks - 1));
+        svg.append(el('text', { x: x(i), y: H - 6, 'text-anchor': t === 0 ? 'start' : t === ticks - 1 ? 'end' : 'middle' }, dateLabel(dates[i])));
       }
       series.forEach(function (s, k) {
         svg.append(el('path', { class: 'line s' + (k + 1), d: s.values.map(function (v, i) { return (i ? 'L' : 'M') + x(i) + ' ' + y(v); }).join('') }));
-        if (dates.length === 1) svg.append(el('circle', { class: 'dot s' + (k + 1), r: 5, cx: x(0), cy: y(s.values[0]) }));
       });
       var hover = el('g', {});
       var tip = el('div', { class: 'tip', hidden: '' });
       svg.append(hover);
       svg.addEventListener('pointermove', function (e) {
-        var px = (e.clientX - svg.getBoundingClientRect().left);
+        var px = e.clientX - svg.getBoundingClientRect().left;
         var i = Math.max(0, Math.min(dates.length - 1, Math.round((px - L) / (W - L - R) * (dates.length - 1))));
         hover.replaceChildren(el('line', { class: 'cross', x1: x(i), x2: x(i), y1: T, y2: H - B }));
         series.forEach(function (s, k) { hover.append(el('circle', { class: 'dot s' + (k + 1), r: 5, cx: x(i), cy: y(s.values[i]) })); });
@@ -105,113 +175,262 @@
     new ResizeObserver(draw).observe(box);
     return box;
   }
-
-  function everyDay(since, until) {
-    var list = [];
-    for (var t = Date.parse(since); t <= Date.parse(until); t += 86400000) list.push(new Date(t).toISOString().slice(0, 10));
-    return list;
+  // rows: [{ day, ... }]; fields: [[key, name]]
+  function daily(rows, until, fields, label) {
+    if (!rows.length) return empty('Nothing counted in these dates yet.');
+    var byDay = {};
+    rows.forEach(function (r) { byDay[r.day] = r; });
+    var dates = everyDay(rows[0].day, until);
+    var value = function (day, key) { return byDay[day] ? byDay[day][key] : 0; };
+    return el('div', {}, [
+      fields.length > 1 && dates.length > 1 ? el('div', { class: 'legend' }, fields.map(function (f) { return el('span', {}, f[1]); })) : null,
+      lineChart(dates, fields.map(function (f) { return { name: f[1], values: dates.map(function (d) { return value(d, f[0]); }) }; }), label),
+      el('details', {}, [el('summary', {}, 'Show as a table'), table(dates, [{ label: 'Day', num: false, key: function (d) { return d; }, show: dateLabel }].concat(fields.map(function (f) {
+        return { label: f[1], num: true, key: function (d) { return value(d, f[0]); }, show: function (d) { return num(value(d, f[0])); } };
+      })), 0)])
+    ]);
   }
 
-  // ---- Our own counts ----
-  function own(d) {
+  // ---- The site's own counts ----
+  function siteView(d) {
     var t = d.totals;
-    var first = d.daily.length ? d.daily[0].day : d.until;
-    var dates = everyDay(first, d.until);
-    var byDay = {};
-    d.daily.forEach(function (r) { byDay[r.day] = r; });
-    var values = function (key) { return dates.map(function (x) { return byDay[x] ? byDay[x][key] : 0; }); };
-    var views = values('views'), visits = values('visits');
-    var detail = el('div', {});
-
-    function openPage(path) {
+    if (!t.views && !d.missing.length) return [empty('No visits counted in these dates yet. Counting began on December 30, 2026, and your own visits are left out while you are signed in here.')];
+    var detail = el('div', { id: 'around' });
+    function open(path) {
       detail.replaceChildren(empty('Loading...'));
       get('/dashboard/page?days=' + days + '&path=' + encodeURIComponent(path)).then(function (p) {
-        detail.replaceChildren(el('h3', {}, 'Around ' + p.path), el('div', { class: 'grid' }, [
-          panel('Came from', '', ranked(p.before, 'Page or site', 'Views')),
-          panel('Went on to', '', ranked(p.after, 'Page', 'Clicks'))
+        var name = function (r) { return r.name.charAt(0) === '/' ? pageLabel(r.name) : r.name; };
+        detail.replaceChildren(el('h2', { class: 'break', tabindex: '-1' }, 'Before and after: ' + pageName(p.path).title), el('div', { class: 'grid' }, [
+          panel('Came from', '', ranked(p.before, 'Page or site', 'Views', name)),
+          panel('Went on to', '', ranked(p.after, 'Page', 'Clicks', name))
         ]));
-        detail.scrollIntoView({ block: 'nearest' });
-      }).catch(function (e) { detail.replaceChildren(empty(e.message)); });
+        detail.firstChild.focus();
+        detail.scrollIntoView({ block: 'start', behavior: 'smooth' });
+      }).catch(function (e) { detail.replaceChildren(problem(e.message)); });
     }
-    var pageButton = function (path) {
-      return el('button', { type: 'button', class: 'link', onclick: function () { openPage(path); } }, path);
-    };
-    var buckets = ['Under 10s', '10 to 30s', '30 to 60s', '1 to 3 min', '3 to 10 min', 'Over 10 min'].map(function (name, i) {
-      var hit = d.times.find(function (b) { return b.bucket === i; });
-      return { name: name, n: hit ? hit.n : 0 };
-    });
+    var label = function (r) { return pageLabel(r.name, open); };
     var maxViews = Math.max.apply(null, d.pages.map(function (p) { return p.views; }).concat(1));
+    var source = d.sources[0];
+    var timed = sum(d.times);
+    var quick = sum(d.times.filter(function (b) { return b.bucket === 0; }));
+    var buckets = ['Under 10s', '10 to 30s', '30 to 60s', '1 to 3 min', '3 to 10 min', 'Over 10 min'].map(function (name, i) {
+      return { name: name, order: i, n: sum(d.times.filter(function (b) { return b.bucket === i; })) };
+    });
+    var maxBucket = Math.max.apply(null, buckets.map(function (b) { return b.n; }).concat(1));
 
     return [
       el('div', { class: 'tiles' }, [
-        tile(num(t.visits), 'Visits'),
-        tile(num(t.views), 'Pages viewed'),
-        tile(t.visits ? (t.views / t.visits).toFixed(1) : '\u2013', 'Pages per visit'),
-        tile(t.visits ? time(t.secs / t.visits) : '\u2013', 'Average time on site'),
-        tile(time(d.median), 'Typical time on a page')
+        tile(num(t.views), 'Pages read', 'Pages opened in a real browser', true),
+        tile(num(t.visits), 'Visits', 'Arrivals from outside the site'),
+        tile(t.visits ? (t.views / t.visits).toFixed(1) : '\u2013', 'Pages per visit', 'How far people go once here'),
+        tile(t.visits ? time(t.secs / t.visits) : '\u2013', 'Time per visit', 'Average, while the page is in use'),
+        tile(time(d.median), 'Time per page', 'The middle reader, half stay longer')
       ]),
-      panel('Visits and pages by day', 'Days run on UTC.', el('div', {}, d.daily.length ? [
-        el('div', { class: 'legend' }, [el('span', {}, 'Pages viewed'), el('span', {}, 'Visits')]),
-        lineChart(dates, [{ name: 'Pages viewed', values: views }, { name: 'Visits', values: visits }], 'Pages viewed and visits by day'),
-        el('details', {}, [el('summary', {}, 'Show as a table'), table(dates.slice().reverse(), [
-          { label: 'Day', value: dateLabel },
-          { label: 'Pages viewed', num: true, value: function (x) { return num(byDay[x] ? byDay[x].views : 0); } },
-          { label: 'Visits', num: true, value: function (x) { return num(byDay[x] ? byDay[x].visits : 0); } }
-        ])])
-      ] : empty('No visits counted yet. Your own visits are left out while you are signed in here.')), true),
+      glance([
+        d.pages[0] ? 'The most-read page is ' + said(d.pages[0].path) + ', with ' + plural(d.pages[0].views, 'view', 'views') + '.' : null,
+        source && t.visits ? (source.name ? 'The top source is ' + source.name : 'Most often, visitors arrive directly or from an unknown source') + ' (' + percent(source.n, t.visits) + ' of visits).' : null,
+        timed ? percent(quick, timed) + ' of page views end within 10 seconds.' : null,
+        d.moves[0] ? 'The most common step is from ' + said(d.moves[0].from_path) + ' to ' + said(d.moves[0].path) + '.' : null
+      ]),
+      panel('Day by day', '', daily(d.daily, d.until, [['views', 'Pages read'], ['visits', 'Visits']], 'Pages read and visits by day'), true),
       panel('What people read', 'Choose a page to see where its readers came from and went next.', table(d.pages, [
-        { label: 'Page', value: function (p) { return pageButton(p.path); }, meter: function (p) { return p.views / maxViews; } },
-        { label: 'Views', num: true, value: function (p) { return num(p.views); } },
-        { label: 'Typical time', num: true, value: function (p) { return time(p.secs); } },
-        { label: 'Read down to', num: true, value: function (p) { return p.depth === null ? '\u2013' : Math.round(p.depth) + '%'; } },
-        { label: 'Clicks onward per view', num: true, value: function (p) { return (p.onward / p.views).toFixed(2); } }
-      ]), true),
+        { label: 'Page', key: function (p) { return pageName(p.path).title; }, show: function (p) { return pageLabel(p.path, open); }, meter: function (p) { return p.views / maxViews; } },
+        { label: 'Views', num: true, key: function (p) { return p.views; }, show: function (p) { return num(p.views); } },
+        { label: 'Time on page', num: true, key: function (p) { return p.secs; }, show: function (p) { return time(p.secs); } },
+        { label: 'Read down to', num: true, key: function (p) { return p.depth; }, show: function (p) { return p.depth === null ? '\u2013' : Math.round(p.depth) + '%'; } },
+        { label: 'Clicks onward', num: true, key: function (p) { return p.onward; }, show: function (p) { return num(p.onward); } }
+      ], 1), true),
       detail,
       el('div', { class: 'grid' }, [
-        panel('Most common steps', 'From one page to the next.', ranked(d.moves, 'Step', 'Clicks', function (m) { return m.from_path + ' \u2192 ' + m.path; })),
-        panel('Where visits start', '', ranked(d.starts, 'First page', 'Visits', function (r) { return pageButton(r.name); })),
         panel('Where visitors come from', '', ranked(d.sources, 'Site', 'Visits', function (r) { return r.name || 'Direct or unknown'; })),
-        panel('How long pages are read', 'Counts only time with the page in view and in use.', ranked(buckets, 'Time', 'Views')),
+        panel('Where visits start', 'The first page people land on.', ranked(d.starts, 'Page', 'Visits', label)),
+        panel('Steps between pages', '', ranked(d.moves.map(function (m) {
+          return { name: pageName(m.from_path).title + ' \u2192 ' + pageName(m.path).title, n: m.n };
+        }), 'From and to', 'Clicks')),
+        panel('How long pages are read', '', table(buckets, [
+          { label: 'Time', key: function (b) { return -b.order; }, show: function (b) { return b.name; }, meter: function (b) { return b.n / maxBucket; } },
+          { label: 'Views', num: true, key: function (b) { return b.n; }, show: function (b) { return num(b.n); } }
+        ], 0)),
         panel('Outside links people follow', '', ranked(d.outbound, 'Site', 'Views')),
         panel('Missing pages people hit', '', table(d.missing, [
-          { label: 'Address', value: function (r) { return r.name; } },
-          { label: 'Linked from', value: function (r) { return r.linked || 'Unknown'; } },
-          { label: 'Views', num: true, value: function (r) { return num(r.n); } }
+          { label: 'Address', key: function (r) { return r.name; } },
+          { label: 'Linked from', key: function (r) { return r.linked || 'Unknown'; } },
+          { label: 'Views', num: true, key: function (r) { return r.n; }, show: function (r) { return num(r.n); } }
         ]))
       ])
     ];
   }
 
   // ---- Cloudflare's counts ----
-  function cloudflare(c) {
-    var heading = el('h2', {}, 'From Cloudflare');
-    if (c.setup) return [heading, empty('Add a secret named CLOUDFLARE_READ_TOKEN to the odwiki Worker to show countries, devices, AI crawlers, and errors here.')];
-    if (c.error) return [heading, el('p', { class: 'problem' }, 'Cloudflare did not answer: ' + c.error)];
-    var part = function (group, draw) { return group.error ? el('p', { class: 'problem' }, 'Not available: ' + group.error) : draw(group); };
+  // Addresses that attack tools try on every site. This site has never had them.
+  var PROBE = /\.(php|asp|aspx|jsp|cgi|env|git|sql|bak|zip|gz|tar|ini|ya?ml|log|sh|pem|key)\b|\/\.(?!well-known)|wp-|wordpress|xmlrpc|phpmyadmin|cgi-bin|\/(admin|administrator|login|config|backup|vendor|actuator|console|api|graphql|telescope)(\/|$)/i;
+  function statusGroup(code) {
+    return code < '300' ? 'Worked' : code < '400' ? 'Sent elsewhere or unchanged' : code < '500' ? 'Missing or refused' : 'Site error';
+  }
+  function part(group, draw) { return group.error ? problem('Not available: ' + group.error) : draw(group); }
+  function unavailable(c) {
+    if (c.setup) return [empty('Add a secret named CLOUDFLARE_READ_TOKEN to the odwiki Worker to show these numbers.')];
+    return c.error ? [problem('Cloudflare did not answer: ' + c.error)] : null;
+  }
+  function capped() { return days > CLOUDFLARE_MAX ? el('p', { class: 'note' }, 'Showing 30 days, the most Cloudflare gives at once.') : null; }
+
+  function cloudflareView(c) {
+    var p = c.people, t = c.traffic;
     var tiles = [];
-    if (!c.people.error) tiles.push(tile(num(c.people.views), 'Page views by people'), tile(num(c.people.visits), 'Visits by people'));
-    if (!c.traffic.error) {
-      tiles.push(tile(num(c.traffic.total), 'All requests, including bots'), tile((c.traffic.bytes / 1e6).toFixed(0) + ' MB', 'Data sent'));
-      var bad = c.traffic.statuses.reduce(function (t, s) { return t + (s.name >= '400' ? s.n : 0); }, 0);
-      tiles.push(tile(c.traffic.total ? percent(bad / c.traffic.total) : '\u2013', 'Requests that got an error'));
+    if (!p.error) tiles.push(tile(num(p.views), 'Page views by people', 'Pages opened in a browser, known bots left out', true), tile(num(p.visits), 'Visits by people', 'Arrivals from outside, not unique people'));
+    var groups = [];
+    if (!t.error) {
+      ['Worked', 'Sent elsewhere or unchanged', 'Missing or refused', 'Site error'].forEach(function (name) {
+        groups.push({ name: name, n: sum(t.statuses.filter(function (s) { return statusGroup(s.name) === name; })) });
+      });
+      tiles.push(tile(num(t.total), 'All requests', 'Every file asked for, by people and machines'));
     }
+    if (!c.agents.error) tiles.push(tile(num(sum(c.agents.named)), 'Requests by known crawlers', 'Named one by one under Bots and AI'));
+    if (!t.error) tiles.push(tile(t.total ? percent(groups[2].n + groups[3].n, t.total) : '\u2013', 'Requests that failed', 'Mostly missing addresses; see the list below'));
+
+    var errors = c.errors.error ? [] : c.errors.paths.map(function (r) {
+      return { name: r.name, status: r.status, n: r.n, kind: PROBE.test(r.name) ? 'Bot probe' : 'Worth a look' };
+    });
+    var probes = sum(errors.filter(function (r) { return r.kind === 'Bot probe'; }));
+    var topCountry = !p.error && p.countries[0];
+    var topPage = !c.reading.error && c.reading.pages[0];
+    var topCrawler = !c.agents.error && c.agents.named[0];
+    var maxPages = c.reading.error ? 1 : Math.max.apply(null, c.reading.pages.map(function (r) { return r.n; }).concat(1));
+
     return [
-      heading,
-      el('p', { class: 'note' }, 'Last ' + c.days + ' days' + (c.days < days ? ', the most Cloudflare gives at once' : '') + '. Cloudflare counts differently, so its totals will not match the ones above.'),
+      capped(),
       el('div', { class: 'tiles' }, tiles),
+      glance([
+        topPage ? 'The most-read page is ' + said(topPage.name) + ', with ' + plural(topPage.n, 'view', 'views') + '.' : null,
+        topCountry && p.views ? 'The top country is ' + country(topCountry.name) + ', with ' + percent(topCountry.n, p.views) + ' of page views.' : null,
+        topCrawler ? 'The busiest known crawler is ' + topCrawler.name + ', with ' + plural(topCrawler.n, 'request', 'requests') + '.' : null,
+        errors.length ? 'Of the failed requests listed below, ' + percent(probes, sum(errors)) + ' look like bots hunting for weak spots.' : null
+      ]),
+      panel('People, day by day', 'Includes your own visits.', part(p, function () {
+        return daily(p.daily, c.until, [['views', 'Page views'], ['visits', 'Visits']], 'Page views and visits by people, by day');
+      }), true),
+      panel('What people read', '', part(c.reading, function (r) {
+        return table(r.pages, [
+          { label: 'Page', key: function (x) { return pageName(x.name).title; }, show: function (x) { return pageLabel(x.name); }, meter: function (x) { return x.n / maxPages; } },
+          { label: 'Visits started', num: true, key: function (x) { return x.visits; }, show: function (x) { return num(x.visits); } },
+          { label: 'Views', num: true, key: function (x) { return x.n; }, show: function (x) { return num(x.n); } }
+        ]);
+      }), true),
       el('div', { class: 'grid' }, [
-        panel('Countries', '', part(c.people, function (p) { return ranked(p.countries, 'Country', 'Views'); })),
-        panel('Devices', '', part(c.people, function (p) { return ranked(p.devices, 'Device', 'Views'); })),
-        panel('Browsers', '', part(c.people, function (p) { return ranked(p.browsers, 'Browser', 'Views'); })),
-        panel('Search engines and AI crawlers', 'Named by what they call themselves.', part(c.agents, function (a) { return ranked(a.named, 'Crawler', 'Requests'); })),
-        panel('Answers by status code', '200s are fine, 300s are redirects, 400s are missing or refused.', part(c.traffic, function (t) { return ranked(t.statuses, 'Status', 'Requests'); })),
-        panel('Addresses that got an error', 'Addresses this site never had, such as /wp-login.php, are bots looking for weak spots.', part(c.errors, function (x) {
-          return ranked(x.paths, 'Address', 'Requests', function (r) { return r.name + ' (' + r.status + ')'; });
-        }))
+        panel('Where visitors come from', '', part(c.reading, function (r) { return ranked(r.sources, 'Site', 'Visits'); })),
+        panel('Countries', '', part(p, function () { return ranked(p.countries, 'Country', 'Views', function (r) { return country(r.name); }); })),
+        panel('Devices', '', part(p, function () { return ranked(p.devices, 'Device', 'Views', function (r) { return capital(r.name); }); })),
+        panel('Browsers', '', part(p, function () { return ranked(p.browsers, 'Browser', 'Views'); }))
+      ]),
+      el('h2', { class: 'break' }, 'All requests, including machines'),
+      panel('Requests, day by day', '', part(t, function () { return daily(t.daily, c.until, [['n', 'Requests']], 'Requests by day'); }), true),
+      el('div', { class: 'grid' }, [
+        panel('What happened to each request', '', part(t, function () { return ranked(groups.filter(function (g) { return g.n; }), 'Result', 'Requests'); }))
+      ]),
+      panel('Failed requests by address', 'Bot probes are attack tools trying addresses this site never had. The rest are worth a look.', part(c.errors, function () {
+        return table(errors, [
+          { label: 'Address', key: function (r) { return r.name; } },
+          { label: 'Kind', key: function (r) { return r.kind; } },
+          { label: 'Status', num: true, key: function (r) { return r.status; }, show: function (r) { return String(r.status); } },
+          { label: 'Requests', num: true, key: function (r) { return r.n; }, show: function (r) { return num(r.n); } }
+        ]);
+      }), true)
+    ];
+  }
+
+  // ---- Bots and AI: who each crawler is and what it comes for ----
+  var SEARCH = 'Search engine', AI_SEARCH = 'AI search', TRAINING = 'AI training', ASKED = 'Answering a person';
+  var CRAWLERS = {
+    Googlebot: ['Google', SEARCH], Bingbot: ['Microsoft', SEARCH], DuckDuckBot: ['DuckDuckGo', SEARCH], Applebot: ['Apple', SEARCH],
+    GPTBot: ['OpenAI', TRAINING], 'OAI-SearchBot': ['OpenAI', AI_SEARCH], 'ChatGPT-User': ['OpenAI', ASKED],
+    ClaudeBot: ['Anthropic', TRAINING], 'Claude-SearchBot': ['Anthropic', AI_SEARCH], 'Claude-User': ['Anthropic', ASKED],
+    PerplexityBot: ['Perplexity', AI_SEARCH], 'Perplexity-User': ['Perplexity', ASKED],
+    CCBot: ['Common Crawl', TRAINING], 'Meta-ExternalAgent': ['Meta', TRAINING], Amazonbot: ['Amazon', TRAINING],
+    'MistralAI-User': ['Mistral', ASKED], YouBot: ['You.com', AI_SEARCH]
+  };
+  function about(name) { return CRAWLERS[name] || ['Unknown', 'Not known']; }
+  function botsView(c) {
+    if (c.agents.error) return [problem('Not available: ' + c.agents.error)];
+    var named = c.agents.named, total = sum(named);
+    var kind = function (k) { return sum(named.filter(function (r) { return about(r.name)[1] === k; })); };
+    var results = c.crawls.results || [];
+    var failed = function (test, name) {
+      return sum(results.filter(function (r) { return test(r.status) && (!name || r.name === name); }));
+    };
+    var refused = function (s) { return s === 401 || s === 403 || s === 429; };
+    var missing = function (s) { return s === 404 || s === 410; };
+    var lastSeen = {}, byDay = {};
+    (c.crawls.daily || []).forEach(function (r) {
+      if (!lastSeen[r.name] || r.day > lastSeen[r.name]) lastSeen[r.name] = r.day;
+      var day = byDay[r.day] || (byDay[r.day] = { day: r.day, ai: 0, search: 0 });
+      day[about(r.name)[1] === SEARCH ? 'search' : 'ai'] += r.n;
+    });
+    var dailyRows = Object.keys(byDay).sort().map(function (d) { return byDay[d]; });
+    var max = Math.max.apply(null, named.map(function (r) { return r.n; }).concat(1));
+    var kinds = [TRAINING, SEARCH, AI_SEARCH, ASKED, 'Not known'].map(function (k) { return { name: k, n: kind(k) }; }).filter(function (k) { return k.n; });
+    // The "-Extended" names are permission labels in robots.txt, never visitors.
+    var absent = c.welcome.filter(function (b) { return !/-Extended$/.test(b) && !named.some(function (r) { return r.name === b; }); });
+    var ok = !c.crawls.error, pages = c.crawled;
+    var topPage = !pages.error && pages.pages[0];
+
+    return [
+      capped(),
+      el('div', { class: 'tiles' }, [
+        tile(num(total), 'Requests by crawlers', 'Search engines and AI companies you welcome', true),
+        tile(num(named.length), 'Different crawlers', 'Out of ' + num(named.length + absent.length) + ' the site welcomes by name'),
+        tile(num(total - kind(SEARCH)), 'From AI companies', 'Training, AI search and live answers'),
+        tile(num(kind(ASKED)), 'Answering a person', 'Someone asked an AI, and it opened a page here'),
+        ok ? tile(total ? percent(failed(refused), total) : '\u2013', 'Turned away', 'Refused by the site or Cloudflare; near zero is good') : null
+      ]),
+      glance([
+        named[0] ? 'The busiest crawler is ' + named[0].name + ' (' + about(named[0].name)[0] + '), with ' + percent(named[0].n, total) + ' of crawler requests.' : null,
+        total ? percent(total - kind(SEARCH), total) + ' of crawler requests come from AI companies, the rest from search engines.' : null,
+        topPage ? 'Crawlers ask most often for ' + said(topPage.name) + '.' : null,
+        ok && failed(refused) ? 'The most often turned away is ' + named.slice().sort(function (a, b) { return failed(refused, b.name) - failed(refused, a.name); })[0].name + '.' : null
+      ]),
+      panel('Crawlers by name', 'Each is named by what it calls itself, which a fake can copy.', table(named, [
+        { label: 'Crawler', key: function (r) { return r.name; }, meter: function (r) { return r.n / max; } },
+        { label: 'Requests', num: true, key: function (r) { return r.n; }, show: function (r) { return num(r.n); } },
+        { label: 'Company', key: function (r) { return about(r.name)[0]; } },
+        { label: 'What it is here for', key: function (r) { return about(r.name)[1]; } }
+      ].concat(ok ? [
+        { label: 'Last seen', num: true, key: function (r) { return lastSeen[r.name]; }, show: function (r) { return lastSeen[r.name] ? dateLabel(lastSeen[r.name]) : '\u2013'; } },
+        { label: 'Not found', num: true, key: function (r) { return failed(missing, r.name); }, show: function (r) { return num(failed(missing, r.name)); } },
+        { label: 'Turned away', num: true, key: function (r) { return failed(refused, r.name); }, show: function (r) { return num(failed(refused, r.name)); } }
+      ] : []), 1), true),
+      panel('Crawlers, day by day', '', part(c.crawls, function () {
+        return daily(dailyRows, c.until, [['ai', 'AI companies'], ['search', 'Search engines']], 'Crawler requests by day');
+      }), true),
+      panel('What crawlers read', pages.error ? '' : num(pages.total) + (pages.partial ? ' or more' : '') + ' different addresses.', part(pages, function () {
+        var most = Math.max.apply(null, pages.pages.map(function (r) { return r.n; }).concat(1));
+        return table(pages.pages, [
+          { label: 'Page or file', key: function (r) { return pageName(r.name).title; }, show: function (r) { return pageLabel(r.name); }, meter: function (r) { return r.n / most; } },
+          { label: 'Crawlers', num: true, key: function (r) { return r.crawlers; }, show: function (r) { return num(r.crawlers); } },
+          { label: 'Requests', num: true, key: function (r) { return r.n; }, show: function (r) { return num(r.n); } }
+        ]);
+      }), true),
+      el('div', { class: 'grid' }, [
+        panel('What they come for', '', ranked(kinds, 'Purpose', 'Requests')),
+        panel('Other bots', 'Not on the welcome list. Often marketing tools.', ranked(c.agents.others, 'Name', 'Requests')),
+        absent.length ? panel('Welcome, but not seen', 'On the welcome list, with no requests in these dates.', el('p', {}, absent.join(', '))) : null
       ])
     ];
   }
 
+  // Lets the owner go straight to a section by name.
+  function jumpList() {
+    var heads = report.querySelectorAll('.panel h2');
+    if (heads.length < 2) return;
+    report.prepend(el('nav', { class: 'jump', 'aria-label': 'Sections' }, [el('span', { class: 'note' }, 'Go to')].concat([].map.call(heads, function (h) {
+      return el('button', { type: 'button', onclick: function () {
+        h.setAttribute('tabindex', '-1');
+        h.focus({ preventScroll: true });
+        h.parentNode.scrollIntoView({ block: 'start', behavior: 'smooth' });
+      } }, h.textContent);
+    }))));
+  }
+
+  // ---- Loading and switching ----
   function get(url) {
     return fetch(url).then(function (r) {
       if (r.status === 401) { location.reload(); throw new Error('Signed out.'); }
@@ -219,26 +438,32 @@
       return r.json();
     });
   }
+  function view() { return { '#cloudflare': 'cloudflare', '#bots': 'bots' }[location.hash] || 'site'; }
 
-  function load() {
+  function show() {
     var mine = ++request;
-    var ours = el('div', {}, empty('Loading...'));
-    var theirs = el('div', {});
-    report.replaceChildren(ours, theirs);
-    function fill(box, url, draw) {
-      get(url).then(function (data) { if (mine === request) box.replaceChildren.apply(box, draw(data)); })
-        .catch(function (e) { box.replaceChildren(el('p', { class: 'problem' }, e.message)); });
-    }
-    fill(ours, '/dashboard/data?days=' + days, own);
-    fill(theirs, '/dashboard/cloudflare?days=' + days, cloudflare);
+    var current = view();
+    document.querySelectorAll('[data-view]').forEach(function (a) {
+      if (a.dataset.view === current) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
+    document.querySelectorAll('.ranges button').forEach(function (b) { b.setAttribute('aria-pressed', String(Number(b.dataset.days) === days)); });
+    var url = current === 'site' ? '/dashboard/data?days=' + days : '/dashboard/cloudflare?days=' + days;
+    report.setAttribute('aria-busy', 'true');
+    if (!cache[url]) report.replaceChildren(empty('Loading...'));
+    (cache[url] || (cache[url] = get(url))).then(function (data) {
+      if (mine !== request) return;
+      var parts = current === 'site' ? siteView(data) : unavailable(data) || (current === 'bots' ? botsView : cloudflareView)(data);
+      report.replaceChildren.apply(report, parts.filter(Boolean));
+      jumpList();
+    }).catch(function (e) {
+      delete cache[url];
+      if (mine === request) report.replaceChildren(problem(e.message));
+    }).finally(function () { if (mine === request) report.removeAttribute('aria-busy'); });
   }
 
-  document.querySelectorAll('.ranges button').forEach(function (b) {
-    b.addEventListener('click', function () {
-      days = Number(b.dataset.days);
-      document.querySelectorAll('.ranges button').forEach(function (o) { o.setAttribute('aria-pressed', String(o === b)); });
-      load();
-    });
-  });
-  load();
+  document.querySelector('.ranges').append.apply(document.querySelector('.ranges'), RANGES.map(function (r) {
+    return el('button', { type: 'button', 'data-days': r[0], onclick: function () { days = r[0]; show(); } }, r[1]);
+  }));
+  addEventListener('hashchange', function () { show(); scrollTo(0, 0); });
+  show();
 })();

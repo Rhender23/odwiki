@@ -1,6 +1,7 @@
 // Page shell: head metadata, header, footer. Every HTML page passes through here.
 import { escapeHtml as esc } from '../lib/markdown.js';
 import { types } from '../schemas/types.js';
+import { assetUrl } from '../lib/asset-url.js';
 
 // Cloudflare Web Analytics beacon, only when a site token is configured.
 // (When Cloudflare injects the beacon automatically, no tag is needed.)
@@ -35,8 +36,8 @@ ${jsonUrl ? `<link rel="alternate" type="application/json" href="${jsonUrl}" tit
 <link rel="alternate" type="application/feed+json" href="/feed.json" title="${esc(s.name)} updates">
 <link rel="alternate" type="application/atom+xml" href="/feed.xml" title="${esc(s.name)} updates">
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/tokens.css">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="${assetUrl(ctx.root, '/assets/tokens.css')}">
+<link rel="stylesheet" href="${assetUrl(ctx.root, '/assets/site.css')}">
 <meta property="og:type" content="${type}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
@@ -45,7 +46,7 @@ ${jsonUrl ? `<link rel="alternate" type="application/json" href="${jsonUrl}" tit
 <meta name="twitter:card" content="summary">
 ${noindex ? '<meta name="robots" content="noindex">' : ''}
 ${ld}
-<script src="/assets/site.js" defer></script>${s.analytics?.readingCounts ? '\n<script src="/assets/flow.js" defer></script>' : ''}${analyticsTag(ctx)}
+<script src="${assetUrl(ctx.root, '/assets/site.js')}" defer></script>${s.analytics?.readingCounts ? `\n<script src="${assetUrl(ctx.root, '/assets/flow.js')}" defer></script>` : ''}${analyticsTag(ctx)}
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>

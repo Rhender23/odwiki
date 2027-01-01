@@ -37,4 +37,12 @@
       });
     });
   });
+
+  document.querySelectorAll('.show-more').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var collapsed = document.getElementById(btn.getAttribute('aria-controls')).classList.toggle('is-collapsed');
+      btn.setAttribute('aria-expanded', String(!collapsed));
+      btn.textContent = collapsed ? 'Show more' : 'Show less';
+    });
+  });
 })();

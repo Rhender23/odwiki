@@ -6,6 +6,18 @@ import { websiteLd } from '../lib/jsonld.js';
 
 const card = (e) => `<li class="card"><span class="type-label">${esc(e.typeDef.label)}</span><h3><a href="${e.url}">${esc(e.title)}</a></h3><p>${esc(e.summary)}</p></li>`;
 
+// Starts collapsed. Without JavaScript the stylesheet shows all of it; site.js runs the button.
+const aboutFormat = `<section class="about-format is-collapsed" id="about-format" aria-labelledby="about-format-title">
+  <h2 id="about-format-title">About This Format</h2>
+  <p>Unlike a static publication or traditional archive, this platform operates as a collaborative, continuously maintained knowledge base. It is structured<span class="about-format-dots" aria-hidden="true">…</span><span class="about-format-rest"> to reflect the ongoing evolution of Organization Development through three core principles:</span></p>
+  <ul class="about-format-rest">
+    <li><strong>Structured Cross-Linking:</strong> Entries for practitioners, methodologies, and institutions are interconnected, allowing readers to trace the lineage of ideas and examine how frameworks moved from research settings into applied practice.</li>
+    <li><strong>Ongoing Maintenance:</strong> Because the field continues to evolve, pages are designed to be updated, expanded, and refined as new research, practices, and institutional developments emerge.</li>
+    <li><strong>Transparent Attribution:</strong> Claims and historical milestones are anchored to cited sources, maintaining a clear record of the underlying literature. Each entry shows the date it was last updated.</li>
+  </ul>
+  <button class="show-more" type="button" aria-expanded="false" aria-controls="about-format">Show more</button>
+</section>`;
+
 export default function homePage(ctx) {
   const s = ctx.site;
   const recent = [...ctx.entries].sort((a, b) => b.updated.localeCompare(a.updated) || a.title.localeCompare(b.title)).slice(0, 6);
@@ -16,13 +28,14 @@ export default function homePage(ctx) {
 
   const body = `
 <section class="hero">
-  <h1>${esc(s.tagline)}</h1>
-  <p class="lede">The OD Wiki is the definitive record of Organization Development: the people who built the field, the ideas and methods they created, and the institutions where that work happened. Every claim is linked to its source.</p>
+  <h1>${esc(s.name)}</h1>
+  <p class="lede">An authoritative, ongoing record of Organization Development. Documenting the practitioners, core methodologies, and institutions defining the discipline, past and present, with cited sources.</p>
   <form class="hero-search" action="/search/" method="get" role="search">
     <input type="search" name="q" aria-label="Search the OD Wiki" placeholder="Search people, concepts, and methods">
     <button type="submit">Search</button>
   </form>
 </section>
+${aboutFormat}
 <section aria-labelledby="browse-title">
   <h2 id="browse-title">Browse the field</h2>
   <ul class="card-grid">${sections}</ul>
