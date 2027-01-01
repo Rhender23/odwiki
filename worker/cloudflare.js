@@ -31,6 +31,9 @@ const sumBy = (rows, name, value = (r) => r.count) => {
   return [...totals].map(([name, n]) => ({ name, n })).sort((a, b) => b.n - a.n);
 };
 
+// The welcomed crawler a user agent names, if any. It is only a claim.
+const crawler = (agent) => bots.welcome.find((b) => agent.toLowerCase().includes(b.toLowerCase()));
+
 export async function cloudflareStats(env, days) {
   const token = env.CLOUDFLARE_READ_TOKEN;
   if (!token) return { setup: true };
@@ -61,33 +64,66 @@ export async function cloudflareStats(env, days) {
   };
 
   const seen = 'datetime_geq: $since, datetime_leq: $until';
-  const requests = (filter, dims, limit, more = '') =>
-    `httpRequestsAdaptiveGroups(filter: { ${seen}, requestSource: "eyeball"${filter} }, limit: ${limit}, orderBy: [count_DESC]) { count ${more} dimensions { ${dims} } }`;
+  const requests = (alias, filter, dims, limit, more = '') =>
+    `${alias}: httpRequestsAdaptiveGroups(filter: { ${seen}, requestSource: "eyeball"${filter} }, limit: ${limit}, orderBy: [count_DESC]) { count ${more} dimensions { ${dims} } }`;
   const readers = (alias, dim, limit) =>
     `${alias}: rumPageloadEventsAdaptiveGroups(filter: { ${seen}, requestHost: $host, bot: 0 }, limit: ${limit}, orderBy: [count_DESC]) { count sum { visits } dimensions { ${dim} } }`;
+  const total = (rows, value) => rows.reduce((t, r) => t + value(r), 0);
+  const byDay = (rows) => rows.sort((a, b) => (a.day < b.day ? -1 : 1));
 
-  const [people, traffic, errors, agents] = await Promise.all([
-    group('account', [readers('daily', 'date', 40), readers('countries', 'countryName', 15), readers('devices', 'deviceType', 10), readers('browsers', 'userAgentBrowser', 10)].join('\n'), (a) => ({
-      views: a.daily.reduce((t, r) => t + r.count, 0),
-      visits: a.daily.reduce((t, r) => t + r.sum.visits, 0),
+  const [people, reading, traffic, errors, agents] = await Promise.all([
+    group('account', [readers('daily', 'date', 40), readers('countries', 'countryName', 50), readers('devices', 'deviceType', 10), readers('browsers', 'userAgentBrowser', 20)].join('\n'), (a) => ({
+      views: total(a.daily, (r) => r.count),
+      visits: total(a.daily, (r) => r.sum.visits),
+      daily: byDay(a.daily.map((r) => ({ day: r.dimensions.date, views: r.count, visits: r.sum.visits }))),
       countries: sumBy(a.countries, (r) => r.dimensions.countryName),
       devices: sumBy(a.devices, (r) => r.dimensions.deviceType),
       browsers: sumBy(a.browsers, (r) => r.dimensions.userAgentBrowser)
     })),
-    group('zone', requests('', 'edgeResponseStatus', 100, 'sum { edgeResponseBytes }'), (z) => {
-      const rows = z.httpRequestsAdaptiveGroups;
-      return {
-        total: rows.reduce((t, r) => t + r.count, 0),
-        bytes: rows.reduce((t, r) => t + r.sum.edgeResponseBytes, 0),
-        statuses: sumBy(rows, (r) => String(r.dimensions.edgeResponseStatus))
-      };
-    }),
-    group('zone', requests(', edgeResponseStatus_geq: 400, edgeResponseStatus_lt: 600', 'clientRequestPath edgeResponseStatus', 40), (z) => ({
-      paths: z.httpRequestsAdaptiveGroups.map((r) => ({ name: r.dimensions.clientRequestPath, status: r.dimensions.edgeResponseStatus, n: r.count }))
+    group('account', [readers('pages', 'requestPath', 100), readers('sources', 'refererHost', 100)].join('\n'), (a) => ({
+      pages: a.pages.map((r) => ({ name: r.dimensions.requestPath, n: r.count, visits: r.sum.visits })),
+      sources: sumBy(a.sources.filter((r) => r.sum.visits > 0), (r) => r.dimensions.refererHost || 'Direct or unknown', (r) => r.sum.visits)
     })),
-    group('zone', requests('', 'userAgent', 2000), (z) => ({
-      named: sumBy(z.httpRequestsAdaptiveGroups, (r) => bots.welcome.find((b) => r.dimensions.userAgent.toLowerCase().includes(b.toLowerCase())))
+    group('zone', [requests('statuses', '', 'edgeResponseStatus', 100, 'sum { edgeResponseBytes }'), requests('daily', '', 'date', 40)].join('\n'), (z) => ({
+      total: total(z.statuses, (r) => r.count),
+      bytes: total(z.statuses, (r) => r.sum.edgeResponseBytes),
+      statuses: sumBy(z.statuses, (r) => String(r.dimensions.edgeResponseStatus)),
+      daily: byDay(z.daily.map((r) => ({ day: r.dimensions.date, n: r.count })))
+    })),
+    group('zone', requests('errors', ', edgeResponseStatus_geq: 400, edgeResponseStatus_lt: 600', 'clientRequestPath edgeResponseStatus', 300), (z) => ({
+      paths: z.errors.map((r) => ({ name: r.dimensions.clientRequestPath, status: r.dimensions.edgeResponseStatus, n: r.count }))
+    })),
+    group('zone', requests('agents', '', 'userAgent', 2000), (z) => ({
+      named: sumBy(z.agents, (r) => crawler(r.dimensions.userAgent)),
+      others: sumBy(z.agents, (r) => (crawler(r.dimensions.userAgent) ? null : r.dimensions.userAgent.match(/[\w-]*(?:bot|crawler|spider)[\w-]*/i)?.[0])),
+      strings: z.agents.map((r) => r.dimensions.userAgent).filter(crawler).slice(0, 200)
     }))
   ]);
-  return { days: range, people, traffic, errors, agents };
+
+  // What the named crawlers did: by day, by result and by page.
+  const strings = agents.strings || [];
+  delete agents.strings;
+  const by = (r) => crawler(r.dimensions.userAgent);
+  const only = `, userAgent_in: ${JSON.stringify(strings)}`;
+  const [crawls, crawled] = strings.length ? await Promise.all([
+    group('zone', [requests('daily', only, 'date userAgent', 5000), requests('results', only, 'edgeResponseStatus userAgent', 2000)].join('\n'), (z) => ({
+      daily: z.daily.map((r) => ({ day: r.dimensions.date, name: by(r), n: r.count })),
+      results: z.results.map((r) => ({ status: r.dimensions.edgeResponseStatus, name: by(r), n: r.count }))
+    })),
+    group('zone', requests('paths', only, 'clientRequestPath userAgent', 5000), (z) => {
+      const pages = new Map();
+      for (const r of z.paths) {
+        const page = pages.get(r.dimensions.clientRequestPath) || { n: 0, names: new Set() };
+        page.n += r.count;
+        page.names.add(by(r));
+        pages.set(r.dimensions.clientRequestPath, page);
+      }
+      return {
+        total: pages.size,
+        partial: z.paths.length === 5000,
+        pages: [...pages].map(([name, p]) => ({ name, n: p.n, crawlers: p.names.size })).sort((a, b) => b.n - a.n).slice(0, 200)
+      };
+    })
+  ]) : [{ daily: [], results: [] }, { total: 0, pages: [] }];
+  return { days: range, since: variables.since.slice(0, 10), until: variables.until.slice(0, 10), people, reading, traffic, errors, agents, crawls, crawled, welcome: bots.welcome };
 }

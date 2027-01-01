@@ -71,7 +71,8 @@ async function dashboard(request, url, env, traffic) {
   if (!signedIn) return json({ error: 'Signed out' }, 401);
   if (url.pathname === '/dashboard/client.js') return reply(clientScript, 200, { 'Content-Type': 'text/javascript; charset=utf-8' });
 
-  const days = [7, 30, 90, 365].includes(Number(url.searchParams.get('days'))) ? Number(url.searchParams.get('days')) : 30;
+  const asked = Number(url.searchParams.get('days'));
+  const days = [1, 7, 30, 90, 365].includes(asked) ? asked : 30;
   if (url.pathname === '/dashboard/data') return json(await traffic.stats(days));
   if (url.pathname === '/dashboard/page') return json(await traffic.pageFlow(days, url.searchParams.get('path') || '/'));
   if (url.pathname === '/dashboard/cloudflare') return json(await cloudflareStats(env, days));

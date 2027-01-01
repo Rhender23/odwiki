@@ -6,6 +6,8 @@
 name = "odwiki"
 main = "worker/index.js"
 compatibility_date = "2026-11-01"
+# Keep the variables that were entered in Cloudflare when the site is redeployed.
+keep_vars = true
 
 [assets]
 directory = "./dist"
